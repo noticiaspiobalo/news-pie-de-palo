@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   actualizar:
-    if: false  # APAGADO: borrá esta línea para activar la actualización automática
+
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
