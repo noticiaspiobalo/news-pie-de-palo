@@ -1,1 +1,25 @@
-[]
+[
+ {
+  "id": "6f4815e042",
+  "region": "pais",
+  "titulo": "Tenembaum, Sietecase e Iglesias dejan Radio Con Vos tras el despido de Bercovich",
+  "resumen": "Ernesto Tenembaum, Reynaldo Sietecase y Diego Iglesias anunciaron que dejarán Radio Con Vos en solidaridad con Alejandro Bercovich, que fue desvinculado de Pasaron Cosas. Según elDiarioAR, Tenembaum terminará su contrato el 28 de febrero, mientras que Bercovich atribuyó su…",
+  "cuerpo": "Los periodistas Ernesto Tenembaum, Reynaldo Sietecase y Diego Iglesias anunciaron que dejarán Radio Con Vos después de que la emisora desvinculara a Alejandro Bercovich, conductor de Pasaron Cosas, que se emitía de 14 a 17.\n\nBercovich denunció que lo estaban \"persiguiendo ideológicamente\" y que las autoridades le explicaron que había cruzado \"dos líneas rojas\": un homenaje al exjefe del ERP Mario Roberto Santucho y sus críticas a Luis Majul. Él también mencionó la cobertura sobre Gaza como un posible factor, pero según los textos, la decisión fue tomada por Gabriel Hochbaum, dueño del 70% de la radio desde fines de 2024.\n\nTenembaum, que conduce Y ahora quién podrá ayudarnos, dijo que terminará su contrato el 28 de febrero y que ese día se desvinculará de la emisora. Sietecase, a cargo de La inmensa minoría, comunicó el final de su programa. Iglesias, que conduce Vamo a calmarno, expresó su total desacuerdo con los motivos y la fecha de la decisión.\n\nSegún elDiarioAR, Tenembaum y Sietecase ya evaluaban otro destino para febrero, aunque el despido de Bercovich habría acelerado la decisión, según una fuente. Los textos no aclaran del todo si esa versión es completa, y las dos notas tienen algunas diferencias en los detalles de fechas y programas.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/entretenimiento/ernesto-tenembaum-sietecase-y-diego-iglesias-renunciaron-a-radio-con-vos-tras-el-despido-de-alejandro-bercovich-aYgxy2A0XJM3"
+   },
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/politica/despido-bercovich-tenembaum-sietecase-dejan-radio-vos_1_13752375.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-22T17:35:01.544670-03:00"
+ }
+]
