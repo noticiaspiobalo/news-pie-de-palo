@@ -303,18 +303,58 @@ def cifras_sin_fuente(r, g):
     return sorted(_numeros(_texto_propio(r)) - _numeros(_texto_fuente(g)))
 
 
-def copia_textual(r, g, largo=10):
-    """Devuelve un pedazo si el resumen o el texto repiten 10 palabras seguidas del medio (copió en vez de
-    reescribir). El título no cuenta: dos títulos sobre el mismo hecho pueden coincidir sin querer."""
-    def pal(t):
-        return re.findall(r"\w+", sin_tildes((t or "").lower()))
-    fuente = pal(_texto_fuente(g))
+def _palabras_texto(t):
+    return re.findall(r"\w+", sin_tildes((t or "").lower()))
+
+
+def frases_copiadas(texto, g, largo=12):
+    """Pedazos de 12 palabras seguidas que son iguales a lo que publicó el medio (copió en vez de reescribir).
+    No cuentan los pedazos con números (un resultado de votación o una fecha se escriben igual en todos lados)."""
+    fuente = _palabras_texto(_texto_fuente(g))
     vistos = {tuple(fuente[i:i + largo]) for i in range(len(fuente) - largo + 1)}
-    propio = pal(r.get("resumen", "") + " " + r.get("cuerpo", ""))
-    for i in range(len(propio) - largo + 1):
-        if tuple(propio[i:i + largo]) in vistos:
-            return " ".join(propio[i:i + largo])
-    return ""
+    propio = _palabras_texto(texto)
+    salida, i = [], 0
+    while i <= len(propio) - largo:
+        trozo = tuple(propio[i:i + largo])
+        if trozo in vistos and not any(w.isdigit() for w in trozo):
+            salida.append(" ".join(trozo))
+            i += largo
+        else:
+            i += 1
+    return salida
+
+
+def copia_textual(r, g):
+    """Compatibilidad: primer pedazo copiado del resumen o del texto, o vacío."""
+    copias = frases_copiadas(r.get("resumen", "") + "\n\n" + r.get("cuerpo", ""), g)
+    return copias[0] if copias else ""
+
+
+def revisar_redaccion(r, g):
+    """Revisa lo que escribió la IA contra los textos de los medios. Arregla lo que se puede arreglar
+    (saca del texto completo los párrafos con una cifra sin fuente o una frase igual al medio) y devuelve
+    las alertas. Solo traban la nota una cifra inventada o una copia en el título o el resumen."""
+    alertas = []
+    fuente_nums = _numeros(_texto_fuente(g))
+    dudosas = sorted(_numeros(r.get("titulo", "") + " " + r.get("resumen", "")) - fuente_nums)
+    if dudosas:
+        alertas.append("Cifra que no está en la fuente: " + ", ".join(dudosas))
+    copias = frases_copiadas(r.get("resumen", ""), g)
+    if copias:
+        alertas.append(f"Frase copiada del medio: «{copias[0]}»")
+    buenos, sacados = [], 0
+    for parrafo in [x for x in (r.get("cuerpo") or "").split("\n\n") if x.strip()]:
+        if (_numeros(parrafo) - fuente_nums) or frases_copiadas(parrafo, g):
+            sacados += 1
+        else:
+            buenos.append(parrafo)
+    if sacados:
+        alertas.append(f"Saqué {sacados} párrafo(s) del texto completo (cifra sin fuente o frase igual al medio)")
+    if len(buenos) < 2:
+        buenos = []
+        alertas.append("Sin texto completo propio: sale solo el resumen")
+    r["cuerpo"] = "\n\n".join(buenos)
+    return alertas
 
 
 def marcas(titulo, resumen, fuentes):
@@ -383,10 +423,10 @@ def resumen_simple(g):
     return {"titulo": recortar(n["titulo"], 90), "resumen": recortar(base, 280), "cuerpo": "", "categoria": "otros"}
 
 
-def resumen_ollama(g, modelo):
+def resumen_ollama(g, modelo, extra=""):
     cuerpo = json.dumps({
         "model": modelo, "stream": False, "format": ESQUEMA,
-        "system": INSTRUCCIONES, "prompt": datos_para_ia(g),
+        "system": INSTRUCCIONES, "prompt": datos_para_ia(g) + extra,
         "options": {"temperature": 0.2},
     }).encode()
     req = urllib.request.Request("http://localhost:11434/api/generate", data=cuerpo,
@@ -398,7 +438,7 @@ def resumen_ollama(g, modelo):
 _cliente = None
 
 
-def resumen_claude(g, modelo):
+def resumen_claude(g, modelo, extra=""):
     global _cliente
     import anthropic  # pip install anthropic
     if _cliente is None:
@@ -408,7 +448,7 @@ def resumen_claude(g, modelo):
         max_tokens=6000,
         system=INSTRUCCIONES,
         output_config={"effort": "low", "format": {"type": "json_schema", "schema": ESQUEMA}},
-        messages=[{"role": "user", "content": datos_para_ia(g)}],
+        messages=[{"role": "user", "content": datos_para_ia(g) + extra}],
     )
     if modelo.startswith("claude-haiku"):
         # Haiku no tiene modelo de respaldo del lado del servidor: pedido simple.
@@ -466,27 +506,47 @@ def limpiar_cuerpo(texto, maximo=1800):
     return "\n\n".join(salida)
 
 
+VERSION_MEMORIA = 2  # sube cuando cambia cómo se revisa; lo guardado con otra versión se rehace una vez
+
+
+def _normalizar(r):
+    r["titulo"] = recortar(str(r.get("titulo", "")).strip(), 90)
+    r["resumen"] = recortar(str(r.get("resumen", "")).strip(), 280)
+    r["cuerpo"] = limpiar_cuerpo(r.get("cuerpo", ""))
+    return r
+
+
 def resumir(g, modo, modelo, avisos):
     if modo in ("ollama", "claude"):
         guardado = memoria().get(clave_grupo(g))
-        if guardado and guardado["resumen"].get("cuerpo"):  # los viejos (sin texto completo) se rehacen una vez
+        if guardado and guardado.get("v") == VERSION_MEMORIA:
             return dict(guardado["resumen"]), True
     if modo == "ollama":
-        fn = lambda: resumen_ollama(g, modelo or "qwen3.5:4b")
+        fn = lambda extra="": resumen_ollama(g, modelo or "qwen3.5:4b", extra)
     elif modo == "claude":
-        fn = lambda: resumen_claude(g, modelo or "claude-haiku-5-5")
+        fn = lambda extra="": resumen_claude(g, modelo or "claude-haiku-5-5", extra)
     else:
         return resumen_simple(g), False
     for n in [x for x in g["notas"] if not x.get("radar")][:3]:
         if "texto" not in n:
             n["texto"] = texto_articulo(n["link"])
     try:
-        r = fn()
-        r["titulo"] = recortar(r["titulo"].strip(), 90)
-        r["resumen"] = recortar(r["resumen"].strip(), 280)
-        r["cuerpo"] = limpiar_cuerpo(r.get("cuerpo", ""))
-        memoria()[clave_grupo(g)] = {"resumen": r, "cuando": dt.datetime.now(ZONA).isoformat()}
-        return r, True
+        r = _normalizar(fn())
+        copias = frases_copiadas(r["resumen"] + "\n\n" + r["cuerpo"], g)
+        if copias:  # una segunda vuelta, pidiéndole que lo cuente con otras palabras
+            pedido = ("\n\nOjo: tu versión anterior repetía frases iguales a las del medio, por ejemplo: "
+                      + "; ".join(f"«{c}»" for c in copias[:3])
+                      + ". Escribí todo de nuevo con otras palabras y otro orden, sin cambiar los hechos.")
+            try:
+                r2 = _normalizar(fn(pedido))
+                if len(frases_copiadas(r2["resumen"] + "\n\n" + r2["cuerpo"], g)) < len(copias):
+                    r = r2
+            except Exception as e:
+                avisos.append(f"La segunda vuelta falló en «{g['notas'][0]['titulo'][:50]}»: {e}")
+        r["alertas"] = revisar_redaccion(r, g)
+        memoria()[clave_grupo(g)] = {"resumen": r, "cuando": dt.datetime.now(ZONA).isoformat(),
+                                    "v": VERSION_MEMORIA}
+        return dict(r), True
     except Exception as e:
         avisos.append(f"IA falló en «{g['notas'][0]['titulo'][:50]}»: {e}. Usé el resumen simple.")
         return resumen_simple(g), False
@@ -511,19 +571,12 @@ def armar_notas(elegidos, modo, modelo, avisos):
             "categoria": r.get("categoria", "otros"), "fuentes": fuentes,
             "resumen_con_ia": con_ia,
             "copia_extracto_del_medio": not con_ia,
-            "revisar": marcas(r["titulo"], r["resumen"], fuentes),
+            "revisar": marcas(r["titulo"], r["resumen"], fuentes) + (list(r.get("alertas", [])) if con_ia else []),
         })
-    for n, g in zip(notas, elegidos):
-        dudosas = cifras_sin_fuente(n, g) if n["resumen_con_ia"] else []
-        if dudosas:
-            n["revisar"].append("Cifra que no está en la fuente: " + ", ".join(dudosas))
-        copiado = copia_textual(n, g) if n["resumen_con_ia"] else ""
-        if copiado:
-            n["revisar"].append(f"Frase copiada del medio: «{copiado}»")
-        if n["resumen_con_ia"] and not n["cuerpo"]:
-            n["revisar"].append("Sin texto completo propio")
-        n["retenida"] = any(x.startswith(("Tema sensible", "Palabras cargadas", "Cifra que no",
-                                          "Frase copiada", "Sin texto completo"))
+    for n in notas:
+        # Traban la nota: lo sensible, las palabras cargadas, una cifra inventada o una copia en el resumen.
+        # El texto completo, si tiene algo raro, se corrige solo (se sacan esos párrafos) y la nota sale igual.
+        n["retenida"] = any(x.startswith(("Tema sensible", "Palabras cargadas", "Cifra que no", "Frase copiada"))
                             for x in n["revisar"])
     return notas
 
@@ -540,7 +593,8 @@ linea_fuentes = credito  # nombre viejo, por si algo lo usa
 
 
 def url_nota(nota, dominio):
-    return f"{dominio.rstrip('/')}/nota-{nota['id']}.html" if dominio and nota.get("id") else ""
+    return (f"{dominio.rstrip('/')}/nota-{nota['id']}.html"
+            if dominio and nota.get("id") and nota.get("cuerpo") else "")
 
 
 def textos_por_red(notas, marca, hoy, dominio=""):
@@ -814,9 +868,21 @@ def main():
     if a.web:
         import web
         archivo = archivar(publicables, hoy) if not a.demo else publicables
-        destino = web.generar_sitio(publicables, AQUI / "sitio", a.marca, hoy, cfg.get("redes", {}),
-                                    config["fuentes"], archivo=archivo, propias=web.leer_propias(AQUI / "propias", avisos))
-        print(f"Página web lista en {destino} (revisala antes de subirla).")
+        portada = list(publicables)
+        if len(portada) < 3 and not a.demo:
+            # Pocas notas nuevas aptas: la portada se completa con las que ya salieron (últimas 36 horas).
+            ya = {n.get("id") for n in portada}
+            limite = (hoy - dt.timedelta(hours=36)).isoformat()
+            previas = [n for n in archivo if n.get("id") not in ya and n.get("publicada", "") >= limite]
+            portada += previas[:10 - len(portada)]
+        if not portada and (AQUI / "sitio" / "index.html").exists():
+            # Nunca publicar una portada vacía: si no hay nada apto, la página queda como estaba.
+            print("No hubo notas aptas para publicar: dejo la página como estaba.")
+        else:
+            destino = web.generar_sitio(portada, AQUI / "sitio", a.marca, hoy, cfg.get("redes", {}),
+                                        config["fuentes"], archivo=archivo,
+                                        propias=web.leer_propias(AQUI / "propias", avisos))
+            print(f"Página web lista en {destino} con {len(portada)} notas.")
 
     if retenidas:
         print(f"{len(retenidas)} notas quedaron sin publicar (sensibles o sin resumen propio), para revisar a mano.")
