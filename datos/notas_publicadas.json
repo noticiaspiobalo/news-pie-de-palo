@@ -1,10 +1,192 @@
 [
  {
+  "id": "69edde92e6",
+  "region": "sanjuan",
+  "titulo": "El Súper RIGI es ley tras la aprobación final en Diputados con 134 votos a favor",
+  "resumen": "Diputados convalidó los cambios que había hecho el Senado y el Súper RIGI quedó sancionado por 134 votos a favor, 96 en contra y cinco abstenciones. Según las notas, la norma amplía el régimen a sectores productivos que ya existen en el país y ofrece beneficios fiscales…",
+  "cuerpo": "El Congreso convirtió en ley el Súper RIGI después de que Diputados aceptara las modificaciones que había introducido el Senado. La votación fue 134 a favor, 96 en contra y cinco abstenciones, según informaron Tiempo de San Juan y La Nación.\n\nEl proyecto había sido presentado por el Gobierno como una herramienta para atraer industrias que todavía no existen en el país. Sin embargo, en el Senado se amplió el alcance a actividades ya establecidas: podrán acceder los proyectos que incorporen tecnología o procesos \"sustancialmente distintos\" y que superen la escala de inversión registrada en ese sector a nivel nacional.\n\nEntre los beneficios, la norma fija una alícuota del 15% en Ganancias, frente al 25% del RIGI y al 35% del régimen general, además de estabilidad tributaria y cambiaria por 30 años, exenciones de derechos de importación y exportación, amortización acelerada y reducción de contribuciones patronales. También prevé una liberación progresiva de divisas hasta el 100% desde el tercer año de exportaciones.\n\nEl oficialismo lo defendió como una forma de transformar la matriz productiva, mientras que la oposición cuestionó el costo fiscal y habló de un régimen pensado para pocos grandes proyectos. Según las notas, la ley también habilita arbitrajes internacionales ante controversias con el Estado y exige destinar al menos el 20% de la inversión a bienes de industria nacional.\n\nOtro punto que se discutió es el consumo eléctrico: los proyectos que demanden mucha energía deberán generar la propia, algo pensado sobre todo para posibles data centers.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/el-super-rigi-ya-es-ley-beneficios-a-las-grandes-inversiones-de-las-nuevas-industrias_1797965998"
+   },
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/el-congreso-sanciono-la-ley-del-super-rigi-que-amplia-los-beneficios-para-las-grandes-inversiones-nid22122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-22T17:48:17.806117-03:00"
+ },
+ {
+  "id": "2b1700af47",
+  "region": "sanjuan",
+  "titulo": "La Corte declaró inconstitucional la cláusula que permitía a Insfrán buscar otro mandato",
+  "resumen": "La Corte Suprema declaró inconstitucional la cláusula transitoria cuarta de la Constitución de Formosa, según informaron los medios, y con eso Gildo Insfrán no podrá postularse para las elecciones de 2027. La decisión también alcanza al vicegobernador Eber Solís, que tampoco…",
+  "cuerpo": "La disposición había sido incorporada en la reforma constitucional de septiembre de 2025. Esa reforma establecía un límite de una sola reelección consecutiva, pero una cláusula transitoria computaba como primeros los mandatos en curso. Según la nota de Tiempo de San Juan, esa cláusula contaba como primer mandato el octavo período de Insfrán. El reclamo fue presentado por la Confederación Frente Amplio Formoseño, que cuestionó la norma ante la Corte.\n\nEn diciembre de 2024, el mismo tribunal ya había declarado inconstitucional la reelección indefinida en Formosa, por considerar que afectaba la división de poderes y la igualdad en la competencia electoral. Los jueces Horacio Rosatti, Carlos Rosenkrantz y Ricardo Lorenzetti firmaron el fallo. Según elDiarioAR, la decisión fue unánime y la Corte impuso las costas judiciales a la provincia. La nota también informa que el procurador interino Eduardo Casal había dictaminado en contra de la reelección una semana antes.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/la-corte-suprema-fallo-contra-gildo-insfran-y-no-podra-buscar-un-nuevo-mandato_1797960429"
+   },
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/politica/corte-suprema-fallo-gildo-insfran-no-podra-volver-postularse-gobernador-formosa_1_13754723.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra sin fuente o frase igual al medio)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-22T17:48:17.806117-03:00"
+ },
+ {
+  "id": "92a33878eb",
+  "region": "sanjuan",
+  "titulo": "El Senado postergó el tratamiento del acuerdo comercial con Estados Unidos (ARTI)",
+  "resumen": "El Senado debía tratar este martes 22 de diciembre el Acuerdo sobre Comercio e Inversiones Recíprocos (ARTI) firmado por Argentina y Estados Unidos, pero el oficialismo no logró quórum y la sesión se postergó. Según el Gobierno, el acuerdo permitiría ampliar exportaciones…",
+  "cuerpo": "El Senado de la Nación tenía previsto tratar este martes, desde las 12, el ARTI, el acuerdo comercial y de inversiones que impulsaron Javier Milei y Donald Trump. Sin embargo, el oficialismo no consiguió los senadores necesarios para dar quórum y la sesión quedó postergada.\n\nSegún fuentes parlamentarias citadas por La Nación, el conteo arrojaba 35 senadores y, en el mejor escenario, 37, que es el mínimo reglamentario. Entre los que no bajaron al recinto aparecen los radicales Maximiliano Abad y Flavio Fama, Alejandra Vigo (Provincias Unidas) y Flavia Royón. El oficialismo justificó la postergación con un motivo político y otro climático, por las tormentas que habrían impedido llegar a algunos legisladores.\n\nDesde el Gobierno nacional, según la Cancillería, Estados Unidos eliminaría aranceles para 1.675 productos argentinos, lo que permitiría recuperar exportaciones por unos 1.013 millones de dólares, y se ampliaría el acceso de la carne vacuna con una cuota de hasta 100.000 toneladas. Del lado crítico, el Centro de Economía Política Argentina (CEPA) señala que los compromisos argentinos se mantienen pese a los cambios en las concesiones estadounidenses, y hay preocupación por el impacto sobre la producción nacional.\n\nLa vicepresidenta Victoria Villarruel también cuestionó el apuro por tratar el tema, y afirmó que hay senadores que no lo leyeron ni estudiaron. Según La Nación, parte del bloque oficialista pensaba dejar el debate para febrero, ante dudas de aliados sobre la compatibilidad del acuerdo con el pacto entre la Unión Europea y el Mercosur.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/el-senado-tratara-el-acuerdo-con-estados-unidos-las-voces-a-favor-y-en-contra-del-arti_1797891349"
+   },
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/el-gobierno-debio-postergar-en-el-senado-el-tratamiento-del-acuerdo-entre-la-argentina-y-estados-nid22122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-22T17:48:17.806117-03:00"
+ },
+ {
+  "id": "e14d2f3e58",
+  "region": "sanjuan",
+  "titulo": "El Gobierno activó un plan B para pagar la deuda de 2027 y bajar el riesgo país",
+  "resumen": "Según el ministro Luis Caputo, el programa financiero de 2027 está garantizado aunque no se logre refinanciar deuda en el mercado local, tras descartarse la emisión de bonos por USD 5.000 millones. El plan combina desembolsos del swap con China, la renovación del swap con…",
+  "cuerpo": "El Gobierno nacional puso en marcha una estrategia alternativa para pagar los vencimientos de deuda previstos para 2027. Según informó el ministro de Economía, Luis Caputo, el programa financiero del próximo año está garantizado, incluso si no se logra refinanciar deuda en el mercado local.\n\nEl plan original preveía colocar nuevos bonos por USD 5.000 millones en el mercado local. Pero el riesgo país superó los 1.000 puntos básicos y encareció el financiamiento, por lo que esa emisión se volvió inviable en el contexto preelectoral. Ante eso, el equipo económico armó un plan B con distintas patas.\n\nLa primera es el swap de monedas con China: ya se activaron USD 1.788 millones y la Argentina pidió usar unos USD 5.000 millones, en desembolsos escalonados: USD 1.800 millones ahora, una cifra similar en junio y el resto después. Según Caputo, el escalonamiento responde a costos, porque los intereses empiezan a correr una vez activado cada tramo.\n\nLa segunda es la renovación del acuerdo con el Tesoro de Estados Unidos por USD 20.000 millones, negociado con Scott Bessent. Según el ministro, estos fondos funcionarían como respaldo ante tensiones cambiarias. Además, el Gobierno analiza una recompra de bonos soberanos, todavía bajo estudio y sin un monto definido.\n\nEn lo inmediato, el Estado tiene vencimientos por unos USD 4.400 millones el 9 de enero, entre capital e intereses. Para eso cuenta con un crédito de liquidez de la CAF por USD 250 millones, con desembolso previsto para el 28 de diciembre. El riesgo país llegó a perforar los 800 puntos, según las notas de prensa consultadas.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/el-gobierno-activo-su-plan-b-para-garantizar-el-pago-de-la-deuda-en-2027-y-bajar-el-riesgo-pais_1797934681"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/argentina/el-gobierno-nacional-activo-un-plan-alternativo-afrontar-la-deuda-2027-n6591771"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-22T17:48:17.806117-03:00"
+ },
+ {
+  "id": "eccc908373",
+  "region": "sanjuan",
+  "titulo": "Pocito: un corte de luz afecta a Villa Aberastain y otros sectores; Naturgy trabaja en la…",
+  "resumen": "Vecinos de Villa Aberastain y de distintos sectores de Pocito se quedaron sin luz este martes, minutos antes de las 13, tras la salida de servicio de un distribuidor de la Estación Transformadora Pocito. Según confirmó Naturgy, las causas del problema aún están bajo…",
+  "cuerpo": "Un corte de energía dejó sin luz a vecinos de Villa Aberastain y de otros puntos de Pocito este martes. Según confirmó Naturgy, la interrupción se registró minutos antes de las 13, cuando uno de los distribuidores de la Estación Transformadora Pocito dejó de funcionar.\n\nAl momento, la empresa no tiene una determinación oficial sobre qué originó el corte. Algunos vecinos comentaron que la falla podría estar vinculada a un foco ígneo en una estación transformadora cercana a calle 12 y Aberastain, pero eso todavía no fue confirmado por la distribuidora. Ese dato será clave para saber si se trata de un hecho aislado o de un problema que afectó más de una zona de la red.\n\nMientras tanto, personal técnico de Naturgy está trabajando sobre el distribuidor afectado para resolver la falla y volver a dar servicio en el menor tiempo posible.\n\nLa empresa indicó que irá publicando novedades por sus canales oficiales sobre el avance de las reparaciones y el tiempo estimado para recuperar el suministro en su totalidad.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/pocito-luz-personal-naturgy-trabaja-restablecer-el-servicio-una-falla-la-estacion-transformadora-n6591836"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-22T17:48:17.806117-03:00"
+ },
+ {
+  "id": "e6b4c29704",
+  "region": "cuyo",
+  "titulo": "Mendoza suspende las PASO y adelanta las elecciones generales de 2027",
+  "resumen": "Según El Sol de Mendoza, el Senado dio media sanción a un proyecto que suspende las PASO en la provincia y que, si Diputados lo aprueba, regiría desde el próximo proceso electoral. La nueva fecha fija las municipales desdobladas para el 1 de agosto de 2027 y las provinciales…",
+  "cuerpo": "El Senado de Mendoza dio media sanción a un proyecto que suspende las PASO en la provincia. Si Diputados lo aprueba en la sesión de este miércoles, la norma se aplicaría al próximo proceso electoral.\n\nEl texto también reordena el calendario. Las elecciones municipales desdobladas pasarían al domingo 1 de agosto de 2027 y las provinciales al 5 de septiembre, con 35 días entre una instancia y otra. Según la nota, el Gobierno todavía tiene que decidir si unifica las fechas con las nacionales, lo que obligaría a votar ese mismo domingo para gobernador y presidente.\n\nDesde el oficialismo sostienen que sin las primarias habría espacio para separar las votaciones y que cada una tenga su propia agenda. El presidente de la Cámara de Diputados, Andrés Lombardi, explicó que con las PASO no alcanzaba el tiempo entre una elección y otra.\n\nAntes, la Ley 8.619 preveía PASO municipales desdobladas el 25 de abril de 2027 y PASO provinciales el 13 de junio, con generales municipales el 5 de septiembre y provinciales el 26 de ese mes. Con el proyecto se eliminan las primarias, la elección provincial queda tres semanas antes de lo previsto y la municipal se adelanta algo más de un mes.\n\nLombardi también advirtió que, si el sistema se mantenía, podía haber siete elecciones en un solo año, lo que genera cansancio en la gente. Según la nota, el oficialismo plantea así reducir la cantidad de jornadas electorales.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/la-ingenieria-electoral-de-cornejo-con-las-nuevas-fechas-de-votacion-en-mendoza/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-22T17:48:17.806117-03:00"
+ },
+ {
+  "id": "4082b8a866",
+  "region": "pais",
+  "titulo": "El Senado postergó la sesión sobre el acuerdo comercial con Estados Unidos",
+  "resumen": "El Senado postergó este martes el debate del acuerdo comercial con Estados Unidos por falta de quórum. Según El Sol, bloques dialoguistas no participaron; Diario de Cuyo indica que el oficialismo no llegó a los 37 senadores, y Patricia Bullrich citó razones políticas y tormentas.",
+  "cuerpo": "Con la sesión caída, el Senado no pudo tratar este martes el acuerdo comercial que negocia el Gobierno nacional con Estados Unidos. Según Diario de Cuyo, el oficialismo de La Libertad Avanza no reunió los 37 legisladores necesarios para dar quórum. Es un revés para la Casa Rosada, que quería aprobarlo antes de que termine el año.\n\nEl Sol informó que la postergación se decidió esta mañana, cuando se supo que bloques dialoguistas como radicales, salteños, misioneros, santacruceños, tucumanos y Convicción Federal no iban a participar. Los extractos no coinciden del todo: uno pone el foco en la falta de apoyo de los aliados y el otro en la cantidad de presentes, y ninguno lo aclara por completo.\n\nLa jefa del bloque oficialista, Patricia Bullrich, explicó que la decisión respondió a motivos políticos, por el poco debate que hubo sobre el convenio, y a las tormentas que impidieron llegar a algunos senadores. Dijo que el tema va a seguir trabajándose con más espacios de diálogo y consenso.\n\nDel lado opositor, José Mayans sostuvo que el acuerdo podría comprometer la posición argentina en el Mercosur. El convenio fue firmado el 5 de febrero de 2026 en Washington y prevé beneficios arancelarios para 1.675 productos argentinos; el 14 de octubre se sumó un protocolo que modificó sus condiciones originales.\n\nOtro punto abierto es la cuota de exportación de carne, que vence el 1 de enero y se había ampliado de 20 mil a 100 mil toneladas. Ojo que, por ahora, no hay una nueva fecha confirmada para tratar el acuerdo.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/no-hubo-quorum-en-el-senado-para-debatir-el-acuerdo-con-estados-unidos/"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/politica/el-senado-postergo-el-debate-del-acuerdo-comercial-estados-unidos-n6591815"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-22T17:48:17.806117-03:00"
+ },
+ {
+  "id": "6c46ffcf70",
+  "region": "pais",
+  "titulo": "Diputados sancionó el Presupuesto 2027 y el Súper RIGI con los cambios del Senado",
+  "resumen": "La Cámara de Diputados dio sanción definitiva al Presupuesto 2027 y al Súper RIGI, ratificando los cambios introducidos por el Senado. También dictaminó cinco tratados internacionales vinculados a la alianza estratégica con Estados Unidos.",
+  "cuerpo": "Diputados dio sanción definitiva al Presupuesto 2027 y al Súper RIGI en una sesión de este martes. Según Diario de Cuyo, la ley de leyes obtuvo 144 votos a favor, 6 en contra y 85 abstenciones, después de que el bloque peronista anunciara que se abstendría. El Súper RIGI se aprobó luego, también con las modificaciones del Senado ratificadas.\n\nEn el presupuesto, el cambio más importante fue la partida para las universidades nacionales. Diputados la había elevado a 11 billones de pesos, pero tras un acuerdo con los rectores del CIN, el Senado la fijó en 9,3 billones. Además, se asignaron 45.000 millones al Enard y el jefe de Gabinete, Diego Santilli, quedó habilitado para reasignar fondos a las provincias afectadas por El Niño.\n\nEl Súper RIGI prevé beneficios impositivos, arancelarios y cambiarios durante 30 años para grandes inversiones en emprendimientos tecnológicos. Entre los ajustes del Senado figura la obligación de destinar al menos el 20% de la inversión a bienes de industria nacional, y se subieron las multas por incumplimiento con proveedores locales.\n\nEn paralelo, la Comisión de Relaciones Exteriores dictaminó cinco tratados internacionales de propiedad intelectual, que forman parte del proyecto de fortalecimiento de la alianza con Estados Unidos. Según La Nación, el temario también incluía cabotaje, un mercado de carbono y una iniciativa contra el juego ilegal, y el debate seguía con la ley de cabotaje al momento de la nota.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-busca-convertir-en-ley-el-presupuesto-2027-y-el-super-rigi-en-una-sesion-con-nid22122026/"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/politica/en-vivo-el-gobierno-consiguio-la-sancion-definitiva-del-presupuesto-2027-y-el-super-rigi-diputados-n6591830"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-22T17:48:17.806117-03:00"
+ },
+ {
   "id": "6f4815e042",
   "region": "pais",
   "titulo": "Tenembaum, Sietecase e Iglesias dejan Radio Con Vos tras el despido de Bercovich",
-  "resumen": "Ernesto Tenembaum, Reynaldo Sietecase y Diego Iglesias anunciaron que dejarán Radio Con Vos en solidaridad con Alejandro Bercovich, que fue desvinculado de Pasaron Cosas. Según elDiarioAR, Tenembaum terminará su contrato el 28 de febrero, mientras que Bercovich atribuyó su…",
-  "cuerpo": "Los periodistas Ernesto Tenembaum, Reynaldo Sietecase y Diego Iglesias anunciaron que dejarán Radio Con Vos después de que la emisora desvinculara a Alejandro Bercovich, conductor de Pasaron Cosas, que se emitía de 14 a 17.\n\nBercovich denunció que lo estaban \"persiguiendo ideológicamente\" y que las autoridades le explicaron que había cruzado \"dos líneas rojas\": un homenaje al exjefe del ERP Mario Roberto Santucho y sus críticas a Luis Majul. Él también mencionó la cobertura sobre Gaza como un posible factor, pero según los textos, la decisión fue tomada por Gabriel Hochbaum, dueño del 70% de la radio desde fines de 2024.\n\nTenembaum, que conduce Y ahora quién podrá ayudarnos, dijo que terminará su contrato el 28 de febrero y que ese día se desvinculará de la emisora. Sietecase, a cargo de La inmensa minoría, comunicó el final de su programa. Iglesias, que conduce Vamo a calmarno, expresó su total desacuerdo con los motivos y la fecha de la decisión.\n\nSegún elDiarioAR, Tenembaum y Sietecase ya evaluaban otro destino para febrero, aunque el despido de Bercovich habría acelerado la decisión, según una fuente. Los textos no aclaran del todo si esa versión es completa, y las dos notas tienen algunas diferencias en los detalles de fechas y programas.",
+  "resumen": "Ernesto Tenembaum, Reynaldo Sietecase y Diego Iglesias anunciaron que dejan Radio Con Vos en solidaridad con Alejandro Bercovich, cuyo programa Pasaron Cosas fue levantado por las autoridades de la emisora. Según elDiarioAR, Tenembaum terminará su contrato el 28 de febrero, y…",
+  "cuerpo": "Los periodistas Ernesto Tenembaum, Reynaldo Sietecase y Diego Iglesias anunciaron que dejarán Radio Con Vos, la FM 89.9 de Buenos Aires, después del despido de Alejandro Bercovich, conductor de Pasaron Cosas. Según los extractos, Bercovich denunció que lo estaban persiguiendo ideológicamente y que la decisión fue tomada por el dueño de la radio, Gabriel Hochbaum.\n\nTenembaum dijo que terminará su contrato el 28 de febrero y que ese día se desvincula de la emisora. Sietecase comunicó el final de La inmensa minoría, e Iglesias anunció que Vamo a calmarno también termina, y expresó su desacuerdo con los motivos y con la fecha de la decisión.\n\nSegún elDiarioAR, las autoridades le explicaron a Bercovich que había cruzado \"dos líneas rojas\": un homenaje a Mario Roberto Santucho y sus cuestionamientos a Luis Majul. El periodista también señaló como factor las informaciones sobre Gaza en su programa, aunque la radio no lo confirmó en los textos.\n\nEl medio aclara que la salida de Tenembaum y Sietecase no tendría los mismos motivos que el despido de Bercovich, ya que, según una fuente, ambos evaluaban otro destino desde febrero y el despido aceleró la decisión. Ese mismo medio indica que Diego Iglesias y Alejandro Rebossio también se irían, pero los textos no informan si Rebossio ya confirmó su salida.",
   "categoria": "sociedad",
   "fuentes": [
    {
