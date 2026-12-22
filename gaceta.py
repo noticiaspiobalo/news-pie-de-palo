@@ -642,7 +642,8 @@ def main():
     elegidos = elegir(agrupar(todas))
     notas = armar_notas(elegidos, a.ia, a.modelo, avisos)
     guardar_memoria()
-    retenidas = [n for n in notas if n.get("retenida")] if a.automatico else []
+    # En automático no sale nada sensible ni ningún texto copiado del medio (si la IA falló, se espera).
+    retenidas = [n for n in notas if n.get("retenida") or not n["resumen_con_ia"]] if a.automatico else []
     publicables = [n for n in notas if n not in retenidas]
     for i, n in enumerate(publicables, 1):
         n["n"] = i
@@ -664,7 +665,7 @@ def main():
         print(f"Página web lista en {destino} (revisala antes de subirla).")
 
     if retenidas:
-        print(f"{len(retenidas)} notas sensibles quedaron sin publicar, para revisar a mano.")
+        print(f"{len(retenidas)} notas quedaron sin publicar (sensibles o sin resumen propio), para revisar a mano.")
     alertas = sum(1 for n in notas if n["revisar"])
     print(f"Listo: {len(todas)} noticias leídas, {len(notas)} elegidas, {alertas} con algo para revisar.")
     print(f"Abrí {carpeta / 'revision.html'} para revisar antes de publicar.")
