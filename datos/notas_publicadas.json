@@ -1,5 +1,51 @@
 [
  {
+  "id": "ea2de2863f",
+  "region": "sanjuan",
+  "titulo": "Circunvalación: abren en forma provisoria el anillo interno hasta Scalabrini Ortiz desde…",
+  "resumen": "Vialidad informó que el martes 22, de tarde y noche, se habilita en forma provisoria el anillo interno hasta Scalabrini Ortiz. Siguen cortados Scalabrini Ortiz–Tucumán en el interno y Paula Albarracín de Sarmiento–España en el externo.",
+  "cuerpo": "Desde este martes 22 de diciembre, por la tarde y por la noche, los vehículos podrán usar el sector del anillo interno de Circunvalación que llega a la salida de Scalabrini Ortiz. Según informó la Dirección Provincial de Vialidad, se trata de una apertura transitoria dentro de los trabajos de repavimentación que se hacen en el corredor.\n\nLa razón, según Vialidad, es técnica: ya se colocó una primera capa de asfalto, el carpetín, sobre la base de hormigón. Esa capa necesita que pasen autos para compactarse y asentarse antes de que se instale la geogrilla y, después, el pavimento definitivo.\n\nPese a la habilitación parcial, siguen dos cortes. En el anillo interno, el tramo entre Scalabrini Ortiz y Tucumán permanece cerrado, y se puede volver a entrar a la Circunvalación una vez pasada la calle Tucumán. En el anillo externo, la circulación sigue interrumpida desde Paula Albarracín de Sarmiento hasta España.\n\nVialidad pidió a quienes pasen por la zona que bajen la velocidad y respeten la señalización temporaria. La fecha de habilitación completa dependerá del avance del asentamiento y de la pavimentación final, así que por ahora no hay un día confirmado.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/circunvalacion-habilitan-forma-provisoria-un-tramo-del-anillo-interno-y-detallan-que-cortes-siguen-vigentes-n6591841"
+   },
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/habilitan-un-nuevo-tramo-del-anillo-interno-de-avenida-de-circunvalacion_1797968662"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-22T18:28:09.545193-03:00"
+ },
+ {
+  "id": "cee079cb49",
+  "region": "sanjuan",
+  "titulo": "Diputados aprobó los cambios al Presupuesto 2027 en partidas universitarias",
+  "resumen": "La Cámara de Diputados convirtió en ley el Presupuesto 2027 tras los cambios del Senado, con 144 votos a favor, 6 en contra y 85 abstenciones. Según las notas, las partidas para universidades quedaron en 9,3 billones de pesos, aunque los medios difieren en la cifra previa: uno…",
+  "cuerpo": "Diputados convirtió en ley el Presupuesto 2027 después de los cambios que introdujo el Senado. La votación registró 144 votos a favor, 6 en contra y 85 abstenciones, según informó El Sol de Mendoza.\n\nEl punto central de la modificación es el financiamiento de las universidades nacionales. Según el dictamen de mayoría, el monto total para el sistema universitario sería de 9,3 billones de pesos, producto de un acuerdo entre el Gobierno nacional y los rectores del Consejo Interuniversitario Nacional. De esa suma, 90% iría a salarios de docentes y no docentes y 10% a gastos de funcionamiento.\n\nLas notas no coinciden en todos los números. Tiempo de San Juan señala que el ajuste pasó de 11 a 9,3 billones, mientras que El Sol habla de 7,4 billones previstos originalmente más un refuerzo de 1,9 billones. Tampoco queda claro en los textos cómo se llega exactamente a cada cifra.\n\nTambién se incluyó la prórroga de la reducción de aportes patronales para el sector, que según El Sol sumaría unos 400.000 millones de pesos y elevaría el financiamiento global a cerca de 9,7 billones. Además, según Tiempo de San Juan, se aprobaron partidas para el ENARD vinculadas a los preolímpicos de 2027, aunque el medio aclara que la oposición pidió un aumento de 45.000 millones.\n\nEn el debate, el diputado Maximiliano Ferraro (Coalición Cívica) cuestionó la política del Gobierno hacia las universidades, mientras que Agustín Rossi (Unión por la Patria) criticó la actitud del bloque libertario.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/diputados-avalo-los-cambios-en-las-partidas-universitarias-del-presupuesto-2027_1797892517"
+   },
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/diputados-convirtio-en-ley-el-presupuesto-2027-tras-los-cambios-en-el-senado/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-22T18:28:09.545193-03:00"
+ },
+ {
   "id": "69edde92e6",
   "region": "sanjuan",
   "titulo": "El Súper RIGI es ley tras la aprobación final en Diputados con 134 votos a favor",
