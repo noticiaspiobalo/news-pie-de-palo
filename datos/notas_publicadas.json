@@ -1,5 +1,72 @@
 [
  {
+  "id": "9ccdcdaf4c",
+  "region": "sanjuan",
+  "titulo": "Acuerdo con Estados Unidos (ARTI): reportan que el Senado suspendió la sesión",
+  "resumen": "El Sol de Mendoza informó que el Senado suspendió la sesión sobre el acuerdo con Estados Unidos porque bloques aliados no dieron quórum. Tiempo de San Juan lo daba como previsto para este martes 22 de diciembre, así que los extractos se contradicen.",
+  "cuerpo": "El Senado tenía previsto tratar el ARTI, el acuerdo comercial firmado por Javier Milei y Donald Trump, este martes 22 de diciembre desde las 12, según informó Tiempo de San Juan. Sin embargo, El Sol de Mendoza cuenta que la sesión se suspendió porque los aliados no dieron quórum, así que todavía no queda del todo claro qué pasó finalmente.\n\nDesde el Gobierno defienden el convenio. Según la Cancillería, Estados Unidos eliminaría los aranceles para 1.675 productos argentinos, lo que permitiría recuperar exportaciones por unos 1.013 millones de dólares. También prevé ampliar la cuota de carne vacuna hasta 100.000 toneladas y, según el mismo organismo, ya hay más de 330 empresas estadounidenses operando en el país.\n\nDel otro lado hay críticas. El Centro de Economía Política Argentina (CEPA) advierte que el entendimiento es desigual, porque los compromisos argentinos se mantienen aunque cambiaron las concesiones de Estados Unidos. Además, hay preocupación por el impacto en la producción nacional y por el posible límite a la autonomía económica y regulatoria del país.\n\nLa senadora Carolina Moisés, de Convicción Federal, sostuvo que la relación que plantea el tratado es asimétrica y deja al país desprotegido en varios aspectos. Por su parte, Patricia Bullrich, jefa del bloque de La Libertad Avanza, atribuyó la postergación a motivos políticos, por el poco margen de debate, y a las tormentas que impidieron llegar a algunos senadores.\n\nBullrich afirmó que el debate va a seguir con los distintos sectores y con los senadores que los acompañaron durante el año. Todavía no hay una fecha confirmada para tratar el acuerdo, y la cuota de carne vence el 1 de enero, un punto que sigue abierto.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/el-senado-tratara-el-acuerdo-con-estados-unidos-las-voces-a-favor-y-en-contra-del-arti_1797891349"
+   },
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/no-hubo-quorum-en-el-senado-para-debatir-el-acuerdo-con-estados-unidos/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-22T19:28:41.176570-03:00"
+ },
+ {
+  "id": "3fc08376e8",
+  "region": "cuyo",
+  "titulo": "Inauguraron en Tunuyán el Polo Cívico Judicial del Valle de Uco",
+  "resumen": "En Tunuyán se inauguró el Polo Cívico Judicial del Valle de Uco, que funciona en avenida San Martín 1900 donde estaba el ex Centro Cívico Carlos Ponce y dará servicio a los tres departamentos de la Cuarta Circunscripción Judicial. Según la información publicada, la obra costó…",
+  "cuerpo": "El Polo Cívico Judicial ya abrió sus puertas en Tunuyán. Está ubicado en avenida San Martín 1900, en el predio del ex Centro Cívico Carlos Ponce, y va a atender a los tres departamentos de la Cuarta Circunscripción Judicial del Valle de Uco.\n\nLa inversión superó los $18.000.000.000, según el reporte. La obra arrancó en enero de 2025 y tardó 540 días corridos. Con este edificio se juntan en un solo lugar oficinas que antes funcionaban en inmuebles separados.\n\nEl predio tiene diez salas de oralidad y una sala de Juicios por Jurados, todas con equipamiento para audiencias presenciales y virtuales. La obra fue ejecutada por Stonini SA y Constructora San José SRL. Ojo que el material recibido también incluye fragmentos sobre fallos de créditos hipotecarios UVA que no forman parte de esta noticia.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/el-valle-de-uco-estreno-su-polo-civico-judicial-como-es-la-obra-de-18-000-millones/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, o frase igual al medio)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-22T19:28:41.176570-03:00"
+ },
+ {
+  "id": "e16a73492c",
+  "region": "cuyo",
+  "titulo": "La Corte dejó firmes cinco fallos de Mendoza que readecuan cuotas de créditos UVA",
+  "resumen": "La Corte Suprema rechazó recursos de bancos en unas 20 causas por créditos hipotecarios UVA, entre ellas cinco de Mendoza, y así quedaron en pie fallos que ordenaron readecuar las cuotas. Según el medio, la decisión se basó en un argumento formal: los recursos no cumplían con el…",
+  "cuerpo": "La Corte Suprema dejó sin efecto los recursos de los bancos en unas 20 causas de deudores de créditos hipotecarios UVA, y con eso confirmó las decisiones que mandaban readecuar las cuotas. Cinco de esos expedientes son de Mendoza. La firma es de Horacio Rosatti, Carlos Rosenkrantz y Ricardo Lorenzetti.\n\nEl motivo, según el medio, fue formal: los recursos extraordinarios de las entidades no fundamentaban de manera autónoma lo que pedían. El máximo tribunal no entró en si los créditos UVA son válidos. Al rechazar las apelaciones, quedaron vigentes las resoluciones de la Cámara Federal de Mendoza.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/la-corte-dejo-firmes-cinco-fallos-de-mendoza-que-bajan-las-cuotas-de-los-uva/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, o frase igual al medio)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-22T19:28:41.176570-03:00"
+ },
+ {
   "id": "316c74085c",
   "region": "cuyo",
   "titulo": "Mendoza aprobó el Código Unificado de Edificación con 29 votos a favor y 8 en contra",
@@ -140,9 +207,9 @@
  {
   "id": "e14d2f3e58",
   "region": "sanjuan",
-  "titulo": "El Gobierno activó un plan B para pagar la deuda de 2027 y bajar el riesgo país",
-  "resumen": "Según el ministro Luis Caputo, el programa financiero de 2027 está garantizado aunque no se logre refinanciar deuda en el mercado local, tras descartarse la emisión de bonos por USD 5.000 millones. El plan combina desembolsos del swap con China, la renovación del swap con…",
-  "cuerpo": "El Gobierno nacional puso en marcha una estrategia alternativa para pagar los vencimientos de deuda previstos para 2027. Según informó el ministro de Economía, Luis Caputo, el programa financiero del próximo año está garantizado, incluso si no se logra refinanciar deuda en el mercado local.\n\nEl plan original preveía colocar nuevos bonos por USD 5.000 millones en el mercado local. Pero el riesgo país superó los 1.000 puntos básicos y encareció el financiamiento, por lo que esa emisión se volvió inviable en el contexto preelectoral. Ante eso, el equipo económico armó un plan B con distintas patas.\n\nLa primera es el swap de monedas con China: ya se activaron USD 1.788 millones y la Argentina pidió usar unos USD 5.000 millones, en desembolsos escalonados: USD 1.800 millones ahora, una cifra similar en junio y el resto después. Según Caputo, el escalonamiento responde a costos, porque los intereses empiezan a correr una vez activado cada tramo.\n\nLa segunda es la renovación del acuerdo con el Tesoro de Estados Unidos por USD 20.000 millones, negociado con Scott Bessent. Según el ministro, estos fondos funcionarían como respaldo ante tensiones cambiarias. Además, el Gobierno analiza una recompra de bonos soberanos, todavía bajo estudio y sin un monto definido.\n\nEn lo inmediato, el Estado tiene vencimientos por unos USD 4.400 millones el 9 de enero, entre capital e intereses. Para eso cuenta con un crédito de liquidez de la CAF por USD 250 millones, con desembolso previsto para el 28 de diciembre. El riesgo país llegó a perforar los 800 puntos, según las notas de prensa consultadas.",
+  "titulo": "El Gobierno dice tener cubierto el pago de deuda de 2027 mientras baja el riesgo país",
+  "resumen": "Según Caputo, el programa financiero de 2027 está garantizado aunque no haya refinanciación en el mercado local. El plan suma el swap con China y un acuerdo de USD 20.000 millones con Estados Unidos, además de una posible recompra de bonos.",
+  "cuerpo": "El ministro de Economía, Luis Caputo, aseguró que el programa financiero de 2027 está cubierto, incluso si el Gobierno no logra refinanciar sus vencimientos colocando deuda en el mercado local. La idea original era emitir bonos por unos USD 5.000 millones, pero cuando el riesgo país superó los 1.000 puntos esa colocación se volvió inviable, en medio del proceso preelectoral.\n\nEl plan B se apoya en tres patas. Del swap con China ya se activaron 1.788 millones de dólares, y la Argentina pidió usar unos USD 5.000 millones en tramos: 1.800 millones ahora, un monto similar en junio y el resto después. Se escalona porque los intereses empiezan a correr desde que se activa cada tramo. Además, se renueva el acuerdo por USD 20.000 millones con el Tesoro de Estados Unidos, negociado con Scott Bessent. Sobre ese fondo hay versiones distintas: una nota dice que serviría ante presiones cambiarias, y otra que Caputo aclaró que no se usaría para recomprar deuda.\n\nEn lo inmediato, el Gobierno tiene vencimientos por unos USD 4.400 millones el 9 de enero, entre capital e intereses. Para cubrirlos también cuenta con un crédito de liquidez de la CAF por USD 250 millones, cuyo desembolso está previsto para el 28 de diciembre.\n\nOtra herramienta bajo análisis es la recompra de bonos soberanos, que Caputo confirmó que está en estudio, aunque todavía no hay una decisión ni un monto definido. Según el ministro, algunos títulos se negocian entre 60 y 65 centavos por cada dólar de valor nominal. Durante las conversaciones se mencionaron cifras de entre USD 4.000 millones y USD 8.000 millones como referencia.",
   "categoria": "economía",
   "fuentes": [
    {
@@ -252,8 +319,8 @@
   "id": "6f4815e042",
   "region": "pais",
   "titulo": "Tenembaum, Sietecase e Iglesias dejan Radio Con Vos tras el despido de Bercovich",
-  "resumen": "Ernesto Tenembaum, Reynaldo Sietecase y Diego Iglesias anunciaron que dejan Radio Con Vos en solidaridad con Alejandro Bercovich, cuyo programa Pasaron Cosas fue levantado por las autoridades de la emisora. Según elDiarioAR, Tenembaum terminará su contrato el 28 de febrero, y…",
-  "cuerpo": "Los periodistas Ernesto Tenembaum, Reynaldo Sietecase y Diego Iglesias anunciaron que dejarán Radio Con Vos, la FM 89.9 de Buenos Aires, después del despido de Alejandro Bercovich, conductor de Pasaron Cosas. Según los extractos, Bercovich denunció que lo estaban persiguiendo ideológicamente y que la decisión fue tomada por el dueño de la radio, Gabriel Hochbaum.\n\nTenembaum dijo que terminará su contrato el 28 de febrero y que ese día se desvincula de la emisora. Sietecase comunicó el final de La inmensa minoría, e Iglesias anunció que Vamo a calmarno también termina, y expresó su desacuerdo con los motivos y con la fecha de la decisión.\n\nSegún elDiarioAR, las autoridades le explicaron a Bercovich que había cruzado \"dos líneas rojas\": un homenaje a Mario Roberto Santucho y sus cuestionamientos a Luis Majul. El periodista también señaló como factor las informaciones sobre Gaza en su programa, aunque la radio no lo confirmó en los textos.\n\nEl medio aclara que la salida de Tenembaum y Sietecase no tendría los mismos motivos que el despido de Bercovich, ya que, según una fuente, ambos evaluaban otro destino desde febrero y el despido aceleró la decisión. Ese mismo medio indica que Diego Iglesias y Alejandro Rebossio también se irían, pero los textos no informan si Rebossio ya confirmó su salida.",
+  "resumen": "Ernesto Tenembaum, Reynaldo Sietecase y Diego Iglesias anunciaron que dejan Radio Con Vos después del despido de Alejandro Bercovich, según informaron los medios. Tenembaum dijo que terminará su contrato el 28 de febrero, mientras que la salida de Sietecase y de Iglesias aparece…",
+  "cuerpo": "Los periodistas Ernesto Tenembaum, Reynaldo Sietecase y Diego Iglesias confirmaron que dejarán Radio Con Vos, en solidaridad con Alejandro Bercovich, cuyo programa \"Pasaron Cosas\" fue levantado por las autoridades de la emisora. Según Perfil, Bercovich denunció que lo estaban \"persiguiendo ideológicamente\".\n\nTenembaum, conductor de \"Y ahora quién podrá ayudarnos\", dijo que terminará su contrato el 28 de febrero y que ese día se desvincula de la radio. Iglesias, que conduce \"Vamo a calmarno\" de 6 a 8, expresó su desacuerdo con los motivos y con la fecha de la decisión. Sietecase anunció el final de \"La inmensa minoría\".\n\nSegún elDiarioAR, las autoridades de la radio le explicaron a Bercovich que había cruzado \"dos líneas rojas\": un homenaje a Mario Roberto Santucho y sus cuestionamientos a Luis Majul. El periodista también señaló como factor las informaciones sobre Gaza y Cisjordania, algo que no está confirmado por la radio.\n\nLa decisión de despedir a Bercovich fue tomada por Gabriel Hochbaum, dueño del 70% de la emisora desde fines de 2024. Las notas difieren sobre si la salida de Tenembaum y Sietecase responde al mismo motivo: una fuente citada por elDiarioAR dijo que ambos ya evaluaban otro destino antes del despido, que habría acelerado la decisión.",
   "categoria": "sociedad",
   "fuentes": [
    {
