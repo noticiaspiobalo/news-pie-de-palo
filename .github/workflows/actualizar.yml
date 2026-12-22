@@ -1,0 +1,37 @@
+
+name: Actualizar Noticias Pie de Palo
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-gaceta
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    if: false  # APAGADO: borrá esta línea para activar la actualización automática
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar lo necesario
+        run: pip install anthropic pillow
+      - name: Juntar, resumir y armar la web
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python gaceta.py --ia claude --modelo claude-haiku-5-5 --web --automatico --salida salida
+      - name: Guardar los cambios (Vercel publica solo)
+        run: |
+          git config user.name "Noticias Pie de Palo (automático)"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sitio datos
+          git diff --cached --quiet || (git commit -m "Actualización automática" && git push)
