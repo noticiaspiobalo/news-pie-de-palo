@@ -7,7 +7,7 @@ Qué hace, en orden:
   2. Se queda con las noticias de las últimas N horas.
   3. Agrupa la misma noticia contada por varios medios.
   4. Elige las más importantes por región (San Juan, Cuyo, país).
-  5. Escribe un resumen corto, neutral y con la fuente citada.
+  5. Escribe la nota con palabras propias (título, resumen y texto completo), con los medios citados.
   6. Marca lo que conviene revisar a mano (palabras cargadas, una sola fuente, temas sensibles).
   7. Deja todo listo en salida/<fecha>/: página de revisión, textos por red y placas (imágenes).
 
@@ -25,6 +25,7 @@ Uso rápido:
 import argparse
 import datetime as dt
 import email.utils
+import hashlib
 import html
 import json
 import os
@@ -32,13 +33,17 @@ import re
 import sys
 import textwrap
 import unicodedata
+import urllib.error
 import urllib.request
+import urllib.robotparser
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from urllib.parse import urlsplit
 
 AQUI = Path(__file__).resolve().parent
 ZONA = dt.timezone(dt.timedelta(hours=-3))  # Argentina
-UA = "CuyoEnClaroBot/0.1 (lector de RSS)"
+UA_NOMBRE = "PieDePaloBot"
+UA = UA_NOMBRE + "/0.2 (lector de noticias)"
 
 REGIONES = {"sanjuan": "San Juan", "cuyo": "Cuyo", "pais": "País"}
 CUPO = {"sanjuan": 5, "cuyo": 2, "pais": 3}
@@ -225,16 +230,91 @@ def elegir(grupos):
     return elegidos
 
 
+# ---------------------------------------------------------------- texto de la nota original
+
+_robots = {}
+
+
+def permitido(url):
+    """Solo entra a una nota si el robots.txt del medio lo permite. Si no se puede leer, no entra."""
+    p = urlsplit(url)
+    if p.scheme not in ("http", "https") or not p.netloc:
+        return False
+    base = f"{p.scheme}://{p.netloc}"
+    if base not in _robots:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            req = urllib.request.Request(base + "/robots.txt", headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=10) as r:
+                rp.parse(r.read(200_000).decode("utf-8", "replace").splitlines())
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403):
+                rp.disallow_all = True
+            else:
+                rp.allow_all = True  # sin robots.txt: se puede
+        except Exception:
+            rp.disallow_all = True
+        _robots[base] = rp
+    return _robots[base].can_fetch(UA_NOMBRE, url)
+
+
+def texto_articulo(url, maximo=4000):
+    """Párrafos de la nota original, solo para que la IA tenga los hechos. Nunca se publica tal cual."""
+    if not permitido(url):
+        return ""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            if "html" not in (r.headers.get("Content-Type") or "html"):
+                return ""
+            crudo = r.read(2_000_000).decode("utf-8", "replace")
+    except Exception:
+        return ""
+    crudo = re.sub(r"(?is)<(script|style|noscript|figure|aside|nav|footer|header)[^>]*>.*?</\1>", " ", crudo)
+    partes, total = [], 0
+    for m in re.finditer(r"(?is)<p[^>]*>(.*?)</p>", crudo):
+        t = limpiar_html(m.group(1))
+        if len(t) < 60 or t in partes:
+            continue
+        partes.append(t)
+        total += len(t)
+        if total >= maximo:
+            break
+    return recortar(" ".join(partes), maximo)
+
+
 # ---------------------------------------------------------------- revisión automática
 
 def _numeros(texto):
     return {re.sub(r"[.,]", "", m) for m in re.findall(r"\d+(?:[.,]\d+)*", texto or "")}
 
 
+def _texto_fuente(g):
+    return " ".join(n["titulo"] + " " + (n.get("extracto") or "") + " " + (n.get("texto") or "")
+                    for n in g["notas"] if not n.get("radar"))
+
+
+def _texto_propio(r):
+    return " ".join([r.get("titulo", ""), r.get("resumen", ""), r.get("cuerpo", "")])
+
+
 def cifras_sin_fuente(r, g):
-    """Números del título o resumen que no aparecen en lo que publicaron los medios (posible invento)."""
-    fuente = " ".join(n["titulo"] + " " + (n.get("extracto") or "") for n in g["notas"] if not n.get("radar"))
-    return sorted(_numeros(r.get("titulo", "") + " " + r.get("resumen", "")) - _numeros(fuente))
+    """Números de la nota que no aparecen en lo que publicaron los medios (posible invento)."""
+    return sorted(_numeros(_texto_propio(r)) - _numeros(_texto_fuente(g)))
+
+
+def copia_textual(r, g, largo=10):
+    """Devuelve un pedazo si el resumen o el texto repiten 10 palabras seguidas del medio (copió en vez de
+    reescribir). El título no cuenta: dos títulos sobre el mismo hecho pueden coincidir sin querer."""
+    def pal(t):
+        return re.findall(r"\w+", sin_tildes((t or "").lower()))
+    fuente = pal(_texto_fuente(g))
+    vistos = {tuple(fuente[i:i + largo]) for i in range(len(fuente) - largo + 1)}
+    propio = pal(r.get("resumen", "") + " " + r.get("cuerpo", ""))
+    for i in range(len(propio) - largo + 1):
+        if tuple(propio[i:i + largo]) in vistos:
+            return " ".join(propio[i:i + largo])
+    return ""
 
 
 def marcas(titulo, resumen, fuentes):
@@ -262,6 +342,12 @@ Con los datos de una noticia (título y extractos de uno o más medios) escribí
 - resumen: 2 oraciones, máximo 280 caracteres, con tus palabras (no copies frases del medio).
   Atribuí las afirmaciones ("según...", "informó...") cuando no son hechos comprobados.
   No agregues datos que no estén en el texto. Mantené cifras y nombres exactos.
+- cuerpo: la nota completa contada por nosotros, de 3 a 5 párrafos cortos (máximo 1500 caracteres en total),
+  separados por una línea en blanco. Empezá por lo más importante y armá tu propio orden: no sigas la estructura
+  del medio ni copies sus frases (nunca más de 5 palabras seguidas iguales). Solo hechos que estén en los textos,
+  con las cifras y los nombres exactos, y atribuidos ("según el Gobierno", "informó la Policía"). Si hace falta una
+  cita, como mucho una, corta, entre comillas y con quién la dijo. Si algo no está claro en los textos, decilo.
+  No repitas el resumen palabra por palabra y no cierres con opinión.
 - categoria: una de política, economía, sociedad, policiales, deportes, cultura, minería, salud, educación, clima, otros.
 Tono: cercano y juvenil, bien sanjuanino, como se lo contarías a un amigo de acá. Voseo rioplatense y algún
 giro local cuando salga natural (por ejemplo "al toque", "re", "la siesta", "ojo que"). Nada de malas palabras,
@@ -274,24 +360,27 @@ ESQUEMA = {
     "properties": {
         "titulo": {"type": "string"},
         "resumen": {"type": "string"},
+        "cuerpo": {"type": "string"},
         "categoria": {"type": "string"},
     },
-    "required": ["titulo", "resumen", "categoria"],
+    "required": ["titulo", "resumen", "cuerpo", "categoria"],
     "additionalProperties": False,
 }
 
 
 def datos_para_ia(g):
     partes = [f"Región: {REGIONES[g['region']]}"]
-    for n in [x for x in g["notas"] if not x.get("radar")][:4]:
+    for n in [x for x in g["notas"] if not x.get("radar")][:3]:
         partes.append(f"- Medio: {n['fuente']}\n  Título: {n['titulo']}\n  Extracto: {recortar(n['extracto'], 700)}")
+        if n.get("texto"):
+            partes.append(f"  Texto de la nota: {recortar(n['texto'], 3500)}")
     return "\n".join(partes)
 
 
 def resumen_simple(g):
     n = next(x for x in g["notas"] if not x.get("radar"))
     base = primeras_oraciones(n["extracto"]) or n["titulo"]
-    return {"titulo": recortar(n["titulo"], 90), "resumen": recortar(base, 280), "categoria": "otros"}
+    return {"titulo": recortar(n["titulo"], 90), "resumen": recortar(base, 280), "cuerpo": "", "categoria": "otros"}
 
 
 def resumen_ollama(g, modelo):
@@ -316,7 +405,7 @@ def resumen_claude(g, modelo):
         _cliente = anthropic.Anthropic()  # usa ANTHROPIC_API_KEY o `ant auth login`
     pedido = dict(
         model=modelo,
-        max_tokens=4000,
+        max_tokens=6000,
         system=INSTRUCCIONES,
         output_config={"effort": "low", "format": {"type": "json_schema", "schema": ESQUEMA}},
         messages=[{"role": "user", "content": datos_para_ia(g)}],
@@ -366,10 +455,21 @@ def guardar_memoria(dias=3):
     RESUMENES.write_text(json.dumps(vigentes, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def limpiar_cuerpo(texto, maximo=1800):
+    parrafos = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", texto or "")]
+    salida, total = [], 0
+    for p in [p for p in parrafos if p][:6]:
+        if total + len(p) > maximo:
+            break
+        salida.append(p)
+        total += len(p)
+    return "\n\n".join(salida)
+
+
 def resumir(g, modo, modelo, avisos):
     if modo in ("ollama", "claude"):
         guardado = memoria().get(clave_grupo(g))
-        if guardado:
+        if guardado and guardado["resumen"].get("cuerpo"):  # los viejos (sin texto completo) se rehacen una vez
             return dict(guardado["resumen"]), True
     if modo == "ollama":
         fn = lambda: resumen_ollama(g, modelo or "qwen3.5:4b")
@@ -377,10 +477,14 @@ def resumir(g, modo, modelo, avisos):
         fn = lambda: resumen_claude(g, modelo or "claude-haiku-5-5")
     else:
         return resumen_simple(g), False
+    for n in [x for x in g["notas"] if not x.get("radar")][:3]:
+        if "texto" not in n:
+            n["texto"] = texto_articulo(n["link"])
     try:
         r = fn()
         r["titulo"] = recortar(r["titulo"].strip(), 90)
         r["resumen"] = recortar(r["resumen"].strip(), 280)
+        r["cuerpo"] = limpiar_cuerpo(r.get("cuerpo", ""))
         memoria()[clave_grupo(g)] = {"resumen": r, "cuando": dt.datetime.now(ZONA).isoformat()}
         return r, True
     except Exception as e:
@@ -401,7 +505,9 @@ def armar_notas(elegidos, modo, modelo, avisos):
             if n["fuente"] not in [f["nombre"] for f in fuentes]:
                 fuentes.append({"nombre": n["fuente"], "link": n["link"]})
         notas.append({
-            "n": i, "region": g["region"], "titulo": r["titulo"], "resumen": r["resumen"],
+            "n": i, "id": hashlib.sha1(clave_grupo(g).encode()).hexdigest()[:10],
+            "region": g["region"], "titulo": r["titulo"], "resumen": r["resumen"],
+            "cuerpo": r.get("cuerpo", "") if con_ia else "",
             "categoria": r.get("categoria", "otros"), "fuentes": fuentes,
             "resumen_con_ia": con_ia,
             "copia_extracto_del_medio": not con_ia,
@@ -411,43 +517,62 @@ def armar_notas(elegidos, modo, modelo, avisos):
         dudosas = cifras_sin_fuente(n, g) if n["resumen_con_ia"] else []
         if dudosas:
             n["revisar"].append("Cifra que no está en la fuente: " + ", ".join(dudosas))
-        n["retenida"] = any(x.startswith(("Tema sensible", "Palabras cargadas", "Cifra que no"))
+        copiado = copia_textual(n, g) if n["resumen_con_ia"] else ""
+        if copiado:
+            n["revisar"].append(f"Frase copiada del medio: «{copiado}»")
+        if n["resumen_con_ia"] and not n["cuerpo"]:
+            n["revisar"].append("Sin texto completo propio")
+        n["retenida"] = any(x.startswith(("Tema sensible", "Palabras cargadas", "Cifra que no",
+                                          "Frase copiada", "Sin texto completo"))
                             for x in n["revisar"])
     return notas
 
 
-def linea_fuentes(nota):
-    return "Fuente: " + ", ".join(f["nombre"] for f in nota["fuentes"])
+def credito(nota):
+    nombres = [f["nombre"] for f in nota.get("fuentes", [])]
+    if not nombres:
+        return ""
+    lista = nombres[0] if len(nombres) == 1 else ", ".join(nombres[:-1]) + " y " + nombres[-1]
+    return f"Con datos de {lista}."
 
 
-def textos_por_red(notas, marca, hoy):
+linea_fuentes = credito  # nombre viejo, por si algo lo usa
+
+
+def url_nota(nota, dominio):
+    return f"{dominio.rstrip('/')}/nota-{nota['id']}.html" if dominio and nota.get("id") else ""
+
+
+def textos_por_red(notas, marca, hoy, dominio=""):
     fecha_txt = hoy.strftime("%d/%m/%Y")
     por_region = {r: [n for n in notas if n["region"] == r] for r in REGIONES}
 
     # WhatsApp (canal): un solo mensaje resumen del día, con links.
-    wa = [f"*{marca} · {fecha_txt}*", "Lo que pasó hoy, contado al toque y con su fuente.", ""]
+    wa = [f"*{marca} · {fecha_txt}*", "Lo que pasó hoy, contado al toque por nosotros.", ""]
     for r, nombre in REGIONES.items():
         if por_region[r]:
             wa.append(f"*{nombre.upper()}*")
             for n in por_region[r]:
                 wa.append(f"• {n['titulo']}")
                 wa.append(f"  {n['resumen']}")
-                wa.append(f"  {linea_fuentes(n)}: {n['fuentes'][0]['link']}")
+                enlace = url_nota(n, dominio)
+                wa.append(f"  {credito(n)}" + (f" Leela completa: {enlace}" if enlace else ""))
             wa.append("")
     wa.append("¿Viste algo mal? Escribinos y lo corregimos al toque.")
 
     # Instagram: un carrusel (placas) + este texto.
     ig = [f"{marca} · {fecha_txt}", "Lo que tenés que saber hoy de San Juan, Cuyo y el país. Deslizá →", ""]
     for n in notas:
-        ig.append(f"{n['n']}. {n['titulo']} ({linea_fuentes(n)})")
-    ig += ["", "Los links a cada nota original están en nuestro canal de WhatsApp y en Facebook.",
+        ig.append(f"{n['n']}. {n['titulo']} ({credito(n).rstrip('.')})")
+    ig += ["", "Todas las notas completas están en nuestra página (link en la bio).",
            "#SanJuan #Cuyo #Argentina #Noticias #PieDePalo"]
 
-    # Facebook: un post por nota, con link a la fuente original.
+    # Facebook: un post por nota, con link a la nota completa en nuestra página.
     fb = []
     for n in notas:
+        enlace = url_nota(n, dominio)
         fb.append(f"[{REGIONES[n['region']]}] {n['titulo']}\n\n{n['resumen']}\n\n"
-                  f"{linea_fuentes(n)}. Nota completa: {n['fuentes'][0]['link']}")
+                  f"{credito(n)}" + (f"\nLeela completa: {enlace}" if enlace else ""))
 
     # TikTok: guion de ~45 segundos para leer o para voz sintética sobre las placas verticales.
     tt = [f"Guion TikTok · {marca} · {fecha_txt} (unos 45 segundos)", "",
@@ -455,9 +580,9 @@ def textos_por_red(notas, marca, hoy):
     seg = 3
     for n in notas[:5]:
         tt.append(f"[{seg}-{seg + 8} s] {n['titulo'].rstrip('.…')}. {primeras_oraciones(n['resumen'], 160)} "
-                  f"Lo informó {n['fuentes'][0]['nombre']}.")
+                  f"Con datos de {n['fuentes'][0]['nombre']}.")
         seg += 8
-    tt += ["", f"[{seg}-{seg + 4} s] Seguinos que mañana hay más. Las fuentes están en la descripción."]
+    tt += ["", f"[{seg}-{seg + 4} s] Seguinos que mañana hay más. Las notas completas, en nuestra página."]
 
     return {
         "whatsapp.txt": "\n".join(wa),
@@ -476,8 +601,9 @@ def pagina_revision(notas, avisos, marca, hoy):
                          for f in n["fuentes"])
         aviso_copia = ("<p class=warn>Resumen sin IA: es el extracto del medio. "
                        "Reescribilo con tus palabras antes de publicar.</p>") if n["copia_extracto_del_medio"] else ""
+        cuerpo = "".join(f"<p class=cuerpo>{esc(x)}</p>" for x in n.get("cuerpo", "").split("\n\n") if x)
         filas.append(f"""<article><span class=tag>{esc(REGIONES[n['region']])} · {esc(n['categoria'])}</span>
-<h2>{n['n']}. {esc(n['titulo'])}</h2><p>{esc(n['resumen'])}</p>{aviso_copia}
+<h2>{n['n']}. {esc(n['titulo'])}</h2><p>{esc(n['resumen'])}</p>{cuerpo}{aviso_copia}
 <p class=src>Fuentes: {fts}</p><ul>{rev}</ul></article>""")
     av = "".join(f"<li>{esc(a)}</li>" for a in avisos) or "<li>Ninguno</li>"
     return f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
@@ -485,7 +611,7 @@ def pagina_revision(notas, avisos, marca, hoy):
 <style>body{{font-family:system-ui,sans-serif;max-width:760px;margin:auto;padding:16px;background:#f6f4ef;color:#1b2430}}
 article{{background:#fff;border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 1px 3px #0002}}
 h1{{font-size:1.4rem}}h2{{font-size:1.1rem;margin:.4em 0}}.tag{{font-size:.8rem;color:#b5651d;font-weight:600;text-transform:uppercase}}
-.src{{font-size:.9rem;color:#555}}ul{{font-size:.9rem;color:#a33}}.ok{{color:#287a3e}}.warn{{color:#8a5a00;font-size:.9rem}}</style></head>
+.src{{font-size:.9rem;color:#555}}ul{{font-size:.9rem;color:#a33}}.ok{{color:#287a3e}}.warn{{color:#8a5a00;font-size:.9rem}}.cuerpo{{font-size:.95rem;color:#333}}</style></head>
 <body><h1>{esc(marca)} · revisión del {hoy.strftime('%d/%m/%Y %H:%M')}</h1>
 <p>Leé cada nota, abrí la fuente si algo te hace ruido y corregí en los .txt antes de publicar.</p>
 {''.join(filas)}<h3>Avisos de la corrida</h3><ul>{av}</ul></body></html>"""
@@ -602,6 +728,32 @@ def placas(notas, carpeta, marca, hoy, avisos):
         placa(n, 1080, 1920, f"placas/{n['n']:02d}_vertical.png")   # TikTok, historias y estados
 
 
+# ---------------------------------------------------------------- archivo de notas publicadas
+
+PUBLICADAS = AQUI / "datos" / "notas_publicadas.json"
+
+
+def archivar(publicables, hoy, dias=7):
+    """Guarda las notas que salieron en la web unos días, para que su página siga andando
+    aunque ya no estén en la portada (por ejemplo si alguien llega desde un posteo de ayer)."""
+    try:
+        viejas = json.loads(PUBLICADAS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        viejas = []
+    por_id = {n["id"]: n for n in viejas if n.get("id")}
+    for n in publicables:
+        if n.get("id") and n.get("cuerpo"):
+            previa = por_id.get(n["id"], {})
+            por_id[n["id"]] = {**{k: v for k, v in n.items() if k != "n"},
+                               "publicada": previa.get("publicada", hoy.isoformat())}
+    limite = (hoy - dt.timedelta(days=dias)).isoformat()
+    vigentes = sorted((n for n in por_id.values() if n.get("publicada", "") >= limite),
+                      key=lambda n: n["publicada"], reverse=True)
+    PUBLICADAS.parent.mkdir(exist_ok=True)
+    PUBLICADAS.write_text(json.dumps(vigentes, ensure_ascii=False, indent=1), encoding="utf-8")
+    return vigentes
+
+
 # ---------------------------------------------------------------- principal
 
 def main():
@@ -648,10 +800,12 @@ def main():
     for i, n in enumerate(publicables, 1):
         n["n"] = i
 
+    cfg = json.loads((AQUI / "sitio.json").read_text(encoding="utf-8"))
+    dominio = cfg.get("dominio", "")
     carpeta = Path(a.salida) / hoy.strftime("%Y-%m-%d_%H%M")
     carpeta.mkdir(parents=True, exist_ok=True)
     (carpeta / "notas.json").write_text(json.dumps(notas, ensure_ascii=False, indent=2), encoding="utf-8")
-    for nombre, contenido in textos_por_red(publicables, a.marca, hoy).items():
+    for nombre, contenido in textos_por_red(publicables, a.marca, hoy, dominio).items():
         (carpeta / nombre).write_text(contenido, encoding="utf-8")
     if not a.automatico:
         placas(publicables, carpeta, a.marca, hoy, avisos)
@@ -659,9 +813,9 @@ def main():
 
     if a.web:
         import web
-        cfg = json.loads((AQUI / "sitio.json").read_text(encoding="utf-8"))
+        archivo = archivar(publicables, hoy) if not a.demo else publicables
         destino = web.generar_sitio(publicables, AQUI / "sitio", a.marca, hoy, cfg.get("redes", {}),
-                                    config["fuentes"])
+                                    config["fuentes"], archivo=archivo, propias=web.leer_propias(AQUI / "propias", avisos))
         print(f"Página web lista en {destino} (revisala antes de subirla).")
 
     if retenidas:

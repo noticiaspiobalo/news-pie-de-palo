@@ -22,7 +22,9 @@ import sys
 import datetime as dt
 import html
 import json
+import re
 import shutil
+import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -62,6 +64,26 @@ def a_externo(url, texto):
             f'rel="noopener noreferrer nofollow">{e(texto)}</a>')
 
 
+def credito(fuentes):
+    nombres = [str(f.get("nombre")) for f in fuentes if isinstance(f, dict) and f.get("nombre")]
+    if not nombres:
+        return ""
+    lista = nombres[0] if len(nombres) == 1 else ", ".join(nombres[:-1]) + " y " + nombres[-1]
+    return f"Con datos de {lista}."
+
+
+def pagina_de(n):
+    """Nombre del archivo de la nota completa, o None si la nota no tiene texto propio."""
+    ident = str(n.get("id") or "")
+    if re.fullmatch(r"[0-9a-f]{6,16}", ident) and n.get("cuerpo"):
+        return f"nota-{ident}.html"
+    return None
+
+
+def parrafos(texto):
+    return [x.strip() for x in re.split(r"\n\s*\n", str(texto or "")) if x.strip()]
+
+
 def fecha_larga(d):
     return f"{DIAS[d.weekday()]} {d.day} de {MESES[d.month - 1]} de {d.year}"
 
@@ -71,7 +93,7 @@ LOGO = """<svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="fa
 CORTOS = {"sanjuan": "SJ", "cuyo": "CUYO", "pais": "PAÍS"}
 
 
-def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inicio", total=None):
+def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inicio", total=None, hay_propias=False):
     enlaces_redes = "".join(
         f"<li>{a_externo(url, nombre)}</li>" for nombre, url in redes.items() if link_seguro(url))
     redes_html = (f'<ul class="redes">{enlaces_redes}</ul>' if enlaces_redes
@@ -79,7 +101,7 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
     if hoy:
         partes = [f"Edición {hoy.strftime('%H:%M')}", fecha_larga(hoy)]
         if total is not None:
-            partes.append(f"{total} notas con fuente")
+            partes.append(f"{total} notas")
         barra = "".join(f"<span>{e(x)}</span>" for x in partes)
     else:
         barra = "<span>Noticias sin vueltas</span><span>San Juan · Cuyo · País</span>"
@@ -87,10 +109,12 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
         enlaces = ('<a href="#sanjuan" class="pill pill-sanjuan">San Juan</a>'
                    '<a href="#cuyo" class="pill pill-cuyo">Cuyo</a>'
                    '<a href="#pais" class="pill pill-pais">País</a>'
-                   '<a href="como-trabajamos.html" class="pill">Cómo trabajamos</a>')
+                   + ('<a href="#analisis" class="pill pill-analisis">Análisis</a>' if hay_propias else '')
+                   + '<a href="como-trabajamos.html" class="pill">Cómo trabajamos</a>')
     else:
+        marca_reglas = ' aria-current="page"' if actual == "reglas" else ""
         enlaces = ('<a href="index.html" class="pill">← Hoy</a>'
-                   '<a href="como-trabajamos.html" class="pill" aria-current="page">Cómo trabajamos</a>')
+                   f'<a href="como-trabajamos.html" class="pill"{marca_reglas}>Cómo trabajamos</a>')
     return f"""<!DOCTYPE html>
 <html lang="es-AR">
 <head>
@@ -124,7 +148,7 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
       <div><h2>Transparencia</h2><p><a href="como-trabajamos.html">Cómo trabajamos y qué fuentes leemos</a></p></div>
       <div><h2>Errores</h2><p>¿Viste uno? Avisanos y lo corregimos a la vista.</p></div>
     </div>
-    <p class="pie-marca">{LOGO}<span>{e(marca)}</span> · Cada nota es un resumen propio. La nota completa está en el medio citado.</p>
+    <p class="pie-marca">{LOGO}<span>{e(marca)}</span> · Escribimos cada nota con nuestras palabras, con datos de los medios que citamos.</p>
   </div>
 </footer>
 </body>
@@ -134,8 +158,9 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
 
 def tarjeta(n, numero, region):
     fuentes = [f for f in n.get("fuentes", []) if isinstance(f, dict)]
-    links = "".join(f"<li>{a_externo(f.get('link'), 'Leer en ' + str(f.get('nombre', 'la fuente')))}</li>"
-                    for f in fuentes)
+    destino = pagina_de(n)
+    titular = (f'<a href="{e(destino)}">{e(n.get("titulo"))}</a>' if destino else e(n.get("titulo")))
+    leer = f'<a class="leer" href="{e(destino)}">Leé la nota completa</a>' if destino else ""
     cat = n.get("categoria", "")
     chips = [f'<span class="tag tag-{e(region)}">{e(REGIONES.get(region, region))}</span>']
     if cat and cat != "otros":
@@ -145,13 +170,135 @@ def tarjeta(n, numero, region):
     return f"""<article class="ficha" id="nota-{numero}">
   <div class="ficha-ilustracion">{ilustraciones.svg(cat, region, titulo=n.get("titulo", ""))}</div>
   <div class="ficha-cabeza"><span class="num">{numero:02d}</span><div class="tags">{"".join(chips)}</div></div>
-  <h3 class="titular">{e(n.get("titulo"))}</h3>
+  <h3 class="titular">{titular}</h3>
   <p class="resumen">{e(n.get("resumen"))}</p>
-  <ul class="fuentes" aria-label="Fuentes">{links}</ul>
+  <div class="ficha-pie">{leer}<p class="credito">{e(credito(fuentes))}</p></div>
 </article>"""
 
 
-def pagina_inicio(notas, marca, hoy, redes):
+def pagina_nota(n, marca, redes, hoy):
+    fuentes = [f for f in n.get("fuentes", []) if isinstance(f, dict)]
+    region, cat = n.get("region", ""), n.get("categoria", "")
+    chips = [f'<span class="tag tag-{e(region)}">{e(REGIONES.get(region, region))}</span>']
+    if cat and cat != "otros":
+        chips.append(f'<span class="tag">{e(cat)}</span>')
+    try:
+        cuando = dt.datetime.fromisoformat(n["publicada"]) if n.get("publicada") else hoy
+    except ValueError:
+        cuando = hoy
+    texto = "".join(f"<p>{e(x)}</p>" for x in parrafos(n.get("cuerpo")))
+    cuerpo = f"""<article class="nota region-{e(region)}"><div class="ancho ancho-texto">
+<p class="volver"><a href="index.html">← Volver a la portada</a></p>
+<div class="tags tags-nota">{"".join(chips)}</div>
+<h1 class="nota-titulo">{e(n.get("titulo"))}</h1>
+<p class="nota-bajada">{e(n.get("resumen"))}</p>
+<p class="nota-fecha">{e(fecha_larga(cuando)) if cuando else ""}</p>
+<div class="nota-ilustracion">{ilustraciones.svg(cat, region, titulo=n.get("titulo", ""))}</div>
+<div class="nota-texto">{texto}</div>
+<p class="credito credito-nota">{e(credito(fuentes))}</p>
+</div></article>"""
+    return plantilla(f"{n.get('titulo')} · {marca}", marca, cuerpo, redes, n.get("resumen", ""), actual="nota")
+
+
+# ---------------------------------------------------------------- notas propias (análisis y opinión)
+
+def _sin_tildes(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+
+
+ALIAS_REGION = {"sanjuan": "sanjuan", "san juan": "sanjuan", "cuyo": "cuyo", "pais": "pais", "argentina": "pais"}
+
+
+def leer_propias(carpeta, avisos=None):
+    """Lee las notas propias de la carpeta propias/. Solo salen las que dicen «estado: publicar»."""
+    carpeta = Path(carpeta)
+    salida = []
+    if not carpeta.is_dir():
+        return salida
+    for ruta in sorted(carpeta.glob("*.txt")):
+        if ruta.name.startswith("_"):  # _MODELO.txt y otros ayudamemoria no salen
+            continue
+        try:
+            texto = ruta.read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+        except (OSError, UnicodeDecodeError):
+            continue
+        cabeza, separador, resto = texto.partition("\n---")
+        if not separador:
+            if avisos is not None:
+                avisos.append(f"{ruta.name}: falta la línea --- entre los datos y el texto")
+            continue
+        datos = {}
+        for linea in cabeza.splitlines():
+            if ":" in linea:
+                k, v = linea.split(":", 1)
+                datos[_sin_tildes(k.strip().lower())] = v.strip()
+        if _sin_tildes(datos.get("estado", "").lower()) not in ("publicar", "publicada", "si"):
+            continue
+        cuerpo = resto.lstrip("-").strip()
+        if not datos.get("titulo") or not cuerpo:
+            if avisos is not None:
+                avisos.append(f"{ruta.name}: le falta el título o el texto")
+            continue
+        try:
+            fecha = dt.date.fromisoformat(datos.get("fecha", ""))
+        except ValueError:
+            fecha = None
+        slug = re.sub(r"[^a-z0-9]+", "-", _sin_tildes(ruta.stem.lower())).strip("-")[:60] or "nota"
+        salida.append({
+            "slug": slug,
+            "titulo": datos["titulo"][:140],
+            "bajada": datos.get("bajada", "")[:300],
+            "tipo": "Opinión" if _sin_tildes(datos.get("tipo", "").lower()).startswith("opin") else "Análisis",
+            "fecha": fecha,
+            "region": ALIAS_REGION.get(_sin_tildes(datos.get("region", "").lower()), "pais"),
+            "categoria": next((k for k in ilustraciones.DIBUJOS
+                               if _sin_tildes(k) == _sin_tildes(datos.get("categoria", "").strip().lower())), "otros"),
+            "fuentes": [x.strip() for x in datos.get("fuentes", "").split(",") if x.strip()][:12],
+            "parrafos": parrafos(cuerpo),
+        })
+    salida.sort(key=lambda x: x["fecha"] or dt.date.min, reverse=True)
+    return salida
+
+
+def tarjeta_propia(p):
+    destino = f"analisis-{p['slug']}.html"
+    fecha = f'<span class="tag">{e(p["fecha"].strftime("%d/%m"))}</span>' if p["fecha"] else ""
+    return f"""<article class="ficha ficha-propia">
+  <div class="ficha-ilustracion">{ilustraciones.svg(p["categoria"], p["region"], titulo=p["titulo"])}</div>
+  <div class="ficha-cabeza"><span class="tag tag-analisis">{e(p["tipo"])}</span><div class="tags">{fecha}</div></div>
+  <h3 class="titular"><a href="{e(destino)}">{e(p["titulo"])}</a></h3>
+  <p class="resumen">{e(p["bajada"])}</p>
+  <div class="ficha-pie"><a class="leer" href="{e(destino)}">Leé el {e(p["tipo"].lower())}</a><p class="credito">Nota propia de la redacción.</p></div>
+</article>"""
+
+
+def pagina_propia(p, marca, redes):
+    texto = []
+    for x in p["parrafos"]:
+        if x.startswith("## "):
+            texto.append(f"<h2>{e(x[3:].strip())}</h2>")
+        else:
+            texto.append(f"<p>{e(x)}</p>")
+    aviso = ("Esto es un análisis: nuestra mirada sobre el tema, separada de las noticias. "
+             "Al final contamos también qué dicen quienes piensan distinto." if p["tipo"] == "Análisis" else
+             "Esto es una opinión de la redacción, separada de las noticias.")
+    fuentes = (f'<p class="credito credito-nota">Fuentes consultadas: {e(", ".join(p["fuentes"]))}.</p>'
+               if p["fuentes"] else "")
+    fecha = e(fecha_larga(p["fecha"])) if p["fecha"] else ""
+    cuerpo = f"""<article class="nota region-analisis"><div class="ancho ancho-texto">
+<p class="volver"><a href="index.html">← Volver a la portada</a></p>
+<div class="tags tags-nota"><span class="tag tag-analisis">{e(p["tipo"])}</span><span class="tag">Nota propia</span></div>
+<h1 class="nota-titulo">{e(p["titulo"])}</h1>
+<p class="nota-bajada">{e(p["bajada"])}</p>
+<p class="nota-fecha">Por la redacción de {e(marca)}{" · " + fecha if fecha else ""}</p>
+<p class="aviso-analisis">{e(aviso)}</p>
+<div class="nota-texto">{"".join(texto)}</div>
+{fuentes}
+</div></article>"""
+    return plantilla(f"{p['titulo']} · {marca}", marca, cuerpo, redes, p["bajada"], actual="nota")
+
+
+def pagina_inicio(notas, marca, hoy, redes, propias=()):
     numeradas, bloques, resumen = [], [], []
     k = 0
     for region in REGIONES:
@@ -172,27 +319,37 @@ def pagina_inicio(notas, marca, hoy, redes):
             f'<div class="ancho"><header class="region-cabeza"><h2 id="t-{e(region)}">{e(nombre)}</h2>'
             f'<span class="cuenta">{cantidad:02d} {"nota" if cantidad == 1 else "notas"}</span></header>\n'
             f'<div class="grilla">\n{fichas}\n</div></div>\n</section>')
+    if propias:
+        fichas = "\n".join(tarjeta_propia(p) for p in list(propias)[:6])
+        bloques.append(
+            '<section class="region region-analisis" id="analisis" aria-labelledby="t-analisis">\n'
+            '<div class="ancho"><header class="region-cabeza"><h2 id="t-analisis">Análisis</h2>'
+            '<span class="cuenta">Notas propias</span></header>\n'
+            '<p class="aviso-analisis">Nuestra mirada sobre temas que te tocan. Van aparte de las noticias, '
+            'con datos y con lo que dice cada parte.</p>\n'
+            f'<div class="grilla">\n{fichas}\n</div></div>\n</section>')
     if not bloques:
         cuerpo = '<div class="ancho"><p class="vacio">Todavía no hay notas en esta edición. Volvé en un rato.</p></div>'
     else:
         cuerpo = (f'<section class="portada"><div class="ancho portada-fila">'
-                  f'<h1 class="lema">Noticias de San Juan, Cuyo y el país. <span>Sin vueltas.</span> Con fuente.</h1>'
+                  f'<h1 class="lema">Noticias de San Juan, Cuyo y el país. <span>Sin vueltas.</span> Contadas por nosotros.</h1>'
                   f'<div class="briefing"><p class="briefing-titulo">Lo que tenés que saber hoy</p>'
                   f'<ol>{"".join(resumen)}</ol></div>'
                   f'</div></section>\n' + "\n".join(bloques))
     return plantilla(f"{marca} · Noticias de San Juan, Cuyo y el país", marca, cuerpo, redes,
-                     "Resumen diario y objetivo de las noticias de San Juan, Cuyo y Argentina, siempre con la fuente.",
-                     hoy=hoy, actual="inicio", total=len(numeradas))
+                     "Las noticias de San Juan, Cuyo y Argentina, contadas con nuestras palabras y sin vueltas.",
+                     hoy=hoy, actual="inicio", total=len(numeradas), hay_propias=bool(propias))
 
 
 def pagina_como_trabajamos(marca, fuentes, redes):
     fuentes = [f for f in fuentes if f.get("activo", True) and f.get("tipo") != "radar"]  # solo medios que se leen hoy
     lista = "".join(f"<li>{e(n)}</li>" for n in sorted({f["nombre"] for f in fuentes}))
     reglas = [
-        ("Resúmenes propios", "Cortos, con nuestras palabras y en sanjuanino. No copiamos notas ni usamos fotos de otros medios: las imágenes son ilustraciones propias."),
-        ("Todo con fuente", "Cada nota dice qué medio la publicó, con el link para leerla completa."),
+        ("Notas propias", "Contamos cada noticia de nuevo, con nuestras palabras y en sanjuanino. No copiamos notas ni usamos fotos de otros medios: las imágenes son ilustraciones propias."),
+        ("Siempre decimos de dónde", "Cada nota dice de qué medios sacamos los datos."),
         ("Lo no comprobado, atribuido", "Usamos “según” o “informó” cuando algo no está confirmado."),
-        ("Sin opinión", "Nada de adjetivos de opinión ni títulos gancho."),
+        ("Noticias sin opinión", "En las noticias, nada de adjetivos de opinión ni títulos gancho."),
+        ("Análisis, aparte", "Cuando damos nuestra mirada, va marcada como Análisis u Opinión, separada de las noticias y con lo que dice cada parte."),
         ("Dos medios mejor que uno", "Preferimos noticias que confirman dos medios o una fuente oficial."),
         ("Un programa y una persona", "Un programa junta, ordena y resume las noticias. Lo sensible no sale hasta que una persona lo revisa."),
         ("Cuidado con lo sensible", "Menores, víctimas y policiales siempre pasan por revisión, y ahí no hay chiste que valga."),
@@ -202,7 +359,7 @@ def pagina_como_trabajamos(marca, fuentes, redes):
                     for i, (t, d) in enumerate(reglas, 1))
     cuerpo = f"""<section class="portada"><div class="ancho">
 <h1 class="lema">Cómo <span>trabajamos.</span></h1>
-<p class="bajada">{e(marca)} resume lo más importante de San Juan, Cuyo y el país. No opinamos: te contamos lo que pasó, al toque y sin vueltas, y siempre te decimos quién lo publicó.</p>
+<p class="bajada">{e(marca)} resume lo más importante de San Juan, Cuyo y el país. Te contamos lo que pasó, con nuestras palabras, al toque y sin vueltas, y siempre te decimos de dónde sacamos los datos. Cuando damos nuestra mirada, la marcamos como Análisis.</p>
 </div></section>
 <section class="region"><div class="ancho">
 <header class="region-cabeza"><h2>Reglas</h2><span class="cuenta">{len(reglas):02d}</span></header>
@@ -307,10 +464,36 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .tag-ok{background:var(--lima);color:#0e0e10;border-color:#0e0e10}
 .titular{margin:0 0 var(--s3);font-family:var(--display);font-size:1.5rem;line-height:1.08;font-weight:800;letter-spacing:0}
 .resumen{margin:0 0 var(--s5);color:var(--gris);max-width:65ch}
-.fuentes{list-style:none;margin:auto 0 0;padding:0;display:flex;flex-wrap:wrap;gap:var(--s2)}
-.fuentes a{display:inline-block;font-weight:800;font-size:.8125rem;text-decoration:none;padding:6px var(--s3);border:var(--linea) solid var(--borde);background:var(--papel);transition:background var(--t)}
-.fuentes a::after{content:" →"}
-.fuentes a:hover{background:var(--acento,var(--lima));color:#0e0e10}
+.titular a{text-decoration:none}
+.titular a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.ficha-pie{margin-top:auto;display:grid;gap:var(--s2);justify-items:start}
+.leer{display:inline-block;font-weight:800;font-size:.875rem;text-decoration:none;padding:6px var(--s3);border:var(--linea) solid var(--borde);background:var(--papel);transition:background var(--t)}
+.leer::after{content:" →"}
+.leer:hover{background:var(--acento,var(--lima));color:#0e0e10}
+.credito{margin:0;font-size:.6875rem;line-height:1.3;letter-spacing:.02em;color:var(--gris)}
+
+/* Página de cada nota */
+.nota{padding:var(--s6) 0 var(--s8);border-bottom:var(--linea) solid var(--borde)}
+.ancho-texto{max-width:760px}
+.volver{margin:0 0 var(--s5);font-weight:800}
+.volver a{text-decoration:none}
+.volver a:hover{text-decoration:underline}
+.tags-nota{justify-content:flex-start;margin-bottom:var(--s4)}
+.nota-titulo{margin:0 0 var(--s4);font-family:var(--display);font-size:2.5rem;line-height:.98;font-weight:900;letter-spacing:-.005em}
+@media (min-width:700px){.nota-titulo{font-size:3.5rem}}
+.nota-bajada{margin:0 0 var(--s3);font-size:1.25rem;line-height:1.45;font-weight:600}
+.nota-fecha{margin:0 0 var(--s5);font-size:.875rem;color:var(--gris)}
+.nota-ilustracion{border:var(--linea) solid var(--borde);box-shadow:var(--sombra);line-height:0;margin:0 0 var(--s6)}
+.nota-texto{font-size:1.125rem;line-height:1.7}
+.nota-texto p{margin:0 0 var(--s5)}
+.nota-texto h2{font-family:var(--display);font-size:1.75rem;line-height:1.05;font-weight:900;text-transform:uppercase;margin:var(--s6) 0 var(--s3)}
+.credito-nota{margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid var(--borde)}
+
+/* Análisis y opinión (notas propias) */
+.region-analisis{--acento:var(--lima)}
+.pill-analisis{background:var(--lima);color:#0e0e10}
+.tag-analisis{background:var(--lima);color:#0e0e10;border-color:#0e0e10}
+.aviso-analisis{margin:0 0 var(--s5);padding:var(--s3) var(--s4);border:var(--linea) dashed var(--borde);font-weight:600;max-width:65ch}
 .vacio{padding:var(--s9) 0;font-family:var(--display);font-size:2.25rem;font-weight:800}
 
 /* Página de reglas */
@@ -367,12 +550,23 @@ VERCEL = {
 }
 
 
-def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes):
+def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, propias=None):
     carpeta = Path(carpeta)
+    if propias is None:
+        propias = leer_propias(AQUI / "propias")
     if carpeta.exists():
         shutil.rmtree(carpeta)
     carpeta.mkdir(parents=True)
-    (carpeta / "index.html").write_text(pagina_inicio(notas, marca, hoy, redes), encoding="utf-8")
+    (carpeta / "index.html").write_text(pagina_inicio(notas, marca, hoy, redes, propias), encoding="utf-8")
+    # Una página por nota: las de hoy y las de los últimos días (así siguen andando los links viejos).
+    con_pagina = {}
+    for n in list(archivo or []) + list(notas):
+        if pagina_de(n):
+            con_pagina[pagina_de(n)] = {**con_pagina.get(pagina_de(n), {}), **n}
+    for nombre, n in con_pagina.items():
+        (carpeta / nombre).write_text(pagina_nota(n, marca, redes, hoy), encoding="utf-8")
+    for p in propias:
+        (carpeta / f"analisis-{p['slug']}.html").write_text(pagina_propia(p, marca, redes), encoding="utf-8")
     (carpeta / "como-trabajamos.html").write_text(pagina_como_trabajamos(marca, fuentes, redes), encoding="utf-8")
     (carpeta / "estilos.css").write_text(ESTILOS, encoding="utf-8")
     (carpeta / "icono.svg").write_text(ICONO, encoding="utf-8")

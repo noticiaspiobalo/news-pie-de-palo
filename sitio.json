@@ -1,6 +1,7 @@
 {
-  "_nota": "Datos de la página web. Completá cada red con la dirección https de tu cuenta cuando la crees; si queda vacía, no se muestra.",
+  "_nota": "Datos de la página web. Completá cada red con la dirección https de tu cuenta cuando la crees; si queda vacía, no se muestra. En dominio va la dirección de la página, para que los posteos lleven a cada nota completa.",
   "marca": "Noticias Pie de Palo",
+  "dominio": "https://www.piedepalo.com",
   "redes": {
     "Instagram": "",
     "Facebook": "",
