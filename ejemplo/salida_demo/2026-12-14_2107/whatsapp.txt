@@ -1,0 +1,40 @@
+*Cuyo en Claro · 14/12/2026*
+Las noticias del día, en corto y con su fuente.
+
+*SAN JUAN*
+• [EJEMPLO] El Ministerio de Educación confirmó el calendario escolar 2027 en San Juan
+  [EJEMPLO] Las clases comenzarán el 1 de marzo y terminarán el 11 de diciembre, informó el ministerio. El receso invernal será del 13 al 24 de julio.
+  Fuente: Medio Ejemplo A, Medio Ejemplo B: https://ejemplo.invalid/a1
+• [EJEMPLO] Una empresa minera presentó el informe de impacto ambiental para un proyecto en…
+  [EJEMPLO] El documento será evaluado por la Secretaría de Gestión Ambiental, que abrirá una consulta pública en febrero.
+  Fuente: Medio Ejemplo B: https://ejemplo.invalid/b2
+• [EJEMPLO] Escandaloso aumento del boleto de colectivo: cuánto costará desde enero
+  [EJEMPLO] La tarifa pasará de 1.200 a 1.450 pesos a partir del 5 de enero, según la resolución publicada en el Boletín Oficial.
+  Fuente: Medio Ejemplo A: https://ejemplo.invalid/a2
+• [EJEMPLO] Detuvieron a un hombre acusado de robar en una escuela de Rawson
+  [EJEMPLO] La policía informó que el detenido fue encontrado con elementos sustraídos. Quedó a disposición de la fiscalía.
+  Fuente: Medio Ejemplo A: https://ejemplo.invalid/a3
+• [EJEMPLO] ¿Lloverá este fin de semana en San Juan?
+  [EJEMPLO] El pronóstico indica cielo parcialmente nublado y máximas de 34 grados.
+  Fuente: Medio Ejemplo A: https://ejemplo.invalid/a4
+
+*CUYO*
+• [EJEMPLO] Mendoza y San Juan firmaron un acuerdo para el uso compartido del agua del río
+  [EJEMPLO] Los gobernadores acordaron crear una comisión técnica conjunta que se reunirá cada tres meses.
+  Fuente: Prensa Oficial Ejemplo: https://ejemplo.invalid/c1
+• [EJEMPLO] San Luis abrió la inscripción a becas universitarias
+  [EJEMPLO] La inscripción estará abierta hasta el 20 de enero en la web oficial de la provincia.
+  Fuente: Prensa Oficial Ejemplo: https://ejemplo.invalid/c2
+
+*PAÍS*
+• [EJEMPLO] El INDEC informó que la inflación de noviembre fue de 2,1%
+  [EJEMPLO] El índice de precios al consumidor acumuló 28,4% en lo que va del año, según el organismo.
+  Fuente: Diario Nacional Ejemplo: https://ejemplo.invalid/d1
+• [EJEMPLO] No vas a creer lo que dijo un ministro sobre las jubilaciones
+  [EJEMPLO] El funcionario habló en una entrevista radial sobre la movilidad jubilatoria.
+  Fuente: Diario Nacional Ejemplo: https://ejemplo.invalid/d3
+• [EJEMPLO] El Senado aprobó en general el proyecto de presupuesto 2027
+  [EJEMPLO] La votación terminó con 40 votos a favor y 30 en contra. El tratamiento en particular sigue mañana.
+  Fuente: Diario Nacional Ejemplo: https://ejemplo.invalid/d2
+
+¿Viste un error? Respondé y lo corregimos.

@@ -1,0 +1,9 @@
+{
+  "_nota": "Fuentes de prueba con noticias INVENTADAS, solo para probar el programa sin internet.",
+  "fuentes": [
+    {"nombre": "Medio Ejemplo A", "region": "sanjuan", "url": "feed_a.xml", "activo": true},
+    {"nombre": "Medio Ejemplo B", "region": "sanjuan", "url": "feed_b.xml", "activo": true},
+    {"nombre": "Prensa Oficial Ejemplo", "region": "cuyo", "url": "feed_c.xml", "activo": true, "oficial": true},
+    {"nombre": "Diario Nacional Ejemplo", "region": "pais", "url": "feed_d.xml", "activo": true}
+  ]
+}

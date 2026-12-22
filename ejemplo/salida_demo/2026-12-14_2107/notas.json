@@ -1,0 +1,188 @@
+[
+  {
+    "n": 1,
+    "region": "sanjuan",
+    "titulo": "[EJEMPLO] El Ministerio de Educación confirmó el calendario escolar 2027 en San Juan",
+    "resumen": "[EJEMPLO] Las clases comenzarán el 1 de marzo y terminarán el 11 de diciembre, informó el ministerio. El receso invernal será del 13 al 24 de julio.",
+    "categoria": "otros",
+    "fuentes": [
+      {
+        "nombre": "Medio Ejemplo A",
+        "link": "https://ejemplo.invalid/a1"
+      },
+      {
+        "nombre": "Medio Ejemplo B",
+        "link": "https://ejemplo.invalid/b1"
+      }
+    ],
+    "resumen_con_ia": false,
+    "copia_extracto_del_medio": true,
+    "revisar": []
+  },
+  {
+    "n": 2,
+    "region": "sanjuan",
+    "titulo": "[EJEMPLO] Una empresa minera presentó el informe de impacto ambiental para un proyecto en…",
+    "resumen": "[EJEMPLO] El documento será evaluado por la Secretaría de Gestión Ambiental, que abrirá una consulta pública en febrero.",
+    "categoria": "otros",
+    "fuentes": [
+      {
+        "nombre": "Medio Ejemplo B",
+        "link": "https://ejemplo.invalid/b2"
+      }
+    ],
+    "resumen_con_ia": false,
+    "copia_extracto_del_medio": true,
+    "revisar": [
+      "Una sola fuente: verificar antes de publicar"
+    ]
+  },
+  {
+    "n": 3,
+    "region": "sanjuan",
+    "titulo": "[EJEMPLO] Escandaloso aumento del boleto de colectivo: cuánto costará desde enero",
+    "resumen": "[EJEMPLO] La tarifa pasará de 1.200 a 1.450 pesos a partir del 5 de enero, según la resolución publicada en el Boletín Oficial.",
+    "categoria": "otros",
+    "fuentes": [
+      {
+        "nombre": "Medio Ejemplo A",
+        "link": "https://ejemplo.invalid/a2"
+      }
+    ],
+    "resumen_con_ia": false,
+    "copia_extracto_del_medio": true,
+    "revisar": [
+      "Palabras cargadas: escandaloso",
+      "Una sola fuente: verificar antes de publicar"
+    ]
+  },
+  {
+    "n": 4,
+    "region": "sanjuan",
+    "titulo": "[EJEMPLO] Detuvieron a un hombre acusado de robar en una escuela de Rawson",
+    "resumen": "[EJEMPLO] La policía informó que el detenido fue encontrado con elementos sustraídos. Quedó a disposición de la fiscalía.",
+    "categoria": "otros",
+    "fuentes": [
+      {
+        "nombre": "Medio Ejemplo A",
+        "link": "https://ejemplo.invalid/a3"
+      }
+    ],
+    "resumen_con_ia": false,
+    "copia_extracto_del_medio": true,
+    "revisar": [
+      "Tema sensible (acusado, detenido): revisar nombres, menores y víctimas",
+      "Una sola fuente: verificar antes de publicar"
+    ]
+  },
+  {
+    "n": 5,
+    "region": "sanjuan",
+    "titulo": "[EJEMPLO] ¿Lloverá este fin de semana en San Juan?",
+    "resumen": "[EJEMPLO] El pronóstico indica cielo parcialmente nublado y máximas de 34 grados.",
+    "categoria": "otros",
+    "fuentes": [
+      {
+        "nombre": "Medio Ejemplo A",
+        "link": "https://ejemplo.invalid/a4"
+      }
+    ],
+    "resumen_con_ia": false,
+    "copia_extracto_del_medio": true,
+    "revisar": [
+      "Título con gancho, conviene reescribirlo",
+      "Una sola fuente: verificar antes de publicar"
+    ]
+  },
+  {
+    "n": 6,
+    "region": "cuyo",
+    "titulo": "[EJEMPLO] Mendoza y San Juan firmaron un acuerdo para el uso compartido del agua del río",
+    "resumen": "[EJEMPLO] Los gobernadores acordaron crear una comisión técnica conjunta que se reunirá cada tres meses.",
+    "categoria": "otros",
+    "fuentes": [
+      {
+        "nombre": "Prensa Oficial Ejemplo",
+        "link": "https://ejemplo.invalid/c1"
+      }
+    ],
+    "resumen_con_ia": false,
+    "copia_extracto_del_medio": true,
+    "revisar": [
+      "Una sola fuente: verificar antes de publicar"
+    ]
+  },
+  {
+    "n": 7,
+    "region": "cuyo",
+    "titulo": "[EJEMPLO] San Luis abrió la inscripción a becas universitarias",
+    "resumen": "[EJEMPLO] La inscripción estará abierta hasta el 20 de enero en la web oficial de la provincia.",
+    "categoria": "otros",
+    "fuentes": [
+      {
+        "nombre": "Prensa Oficial Ejemplo",
+        "link": "https://ejemplo.invalid/c2"
+      }
+    ],
+    "resumen_con_ia": false,
+    "copia_extracto_del_medio": true,
+    "revisar": [
+      "Una sola fuente: verificar antes de publicar"
+    ]
+  },
+  {
+    "n": 8,
+    "region": "pais",
+    "titulo": "[EJEMPLO] El INDEC informó que la inflación de noviembre fue de 2,1%",
+    "resumen": "[EJEMPLO] El índice de precios al consumidor acumuló 28,4% en lo que va del año, según el organismo.",
+    "categoria": "otros",
+    "fuentes": [
+      {
+        "nombre": "Diario Nacional Ejemplo",
+        "link": "https://ejemplo.invalid/d1"
+      }
+    ],
+    "resumen_con_ia": false,
+    "copia_extracto_del_medio": true,
+    "revisar": [
+      "Una sola fuente: verificar antes de publicar"
+    ]
+  },
+  {
+    "n": 9,
+    "region": "pais",
+    "titulo": "[EJEMPLO] No vas a creer lo que dijo un ministro sobre las jubilaciones",
+    "resumen": "[EJEMPLO] El funcionario habló en una entrevista radial sobre la movilidad jubilatoria.",
+    "categoria": "otros",
+    "fuentes": [
+      {
+        "nombre": "Diario Nacional Ejemplo",
+        "link": "https://ejemplo.invalid/d3"
+      }
+    ],
+    "resumen_con_ia": false,
+    "copia_extracto_del_medio": true,
+    "revisar": [
+      "Título con gancho, conviene reescribirlo",
+      "Una sola fuente: verificar antes de publicar"
+    ]
+  },
+  {
+    "n": 10,
+    "region": "pais",
+    "titulo": "[EJEMPLO] El Senado aprobó en general el proyecto de presupuesto 2027",
+    "resumen": "[EJEMPLO] La votación terminó con 40 votos a favor y 30 en contra. El tratamiento en particular sigue mañana.",
+    "categoria": "otros",
+    "fuentes": [
+      {
+        "nombre": "Diario Nacional Ejemplo",
+        "link": "https://ejemplo.invalid/d2"
+      }
+    ],
+    "resumen_con_ia": false,
+    "copia_extracto_del_medio": true,
+    "revisar": [
+      "Una sola fuente: verificar antes de publicar"
+    ]
+  }
+]

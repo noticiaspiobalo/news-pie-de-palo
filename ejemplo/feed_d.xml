@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"><channel><title>Diario Nacional Ejemplo</title><link>https://ejemplo.invalid</link><description>Feed de prueba</description>
+<item><title>[EJEMPLO] El INDEC informó que la inflación de noviembre fue de 2,1%</title><link>https://ejemplo.invalid/d1</link><description><![CDATA[<p>[EJEMPLO] El índice de precios al consumidor acumuló 28,4% en lo que va del año, según el organismo.</p>]]></description><pubDate>Mon, 14 Dec 2026 16:00:00 -0300</pubDate></item>
+<item><title>[EJEMPLO] El Senado aprobó en general el proyecto de presupuesto 2027</title><link>https://ejemplo.invalid/d2</link><description><![CDATA[<p>[EJEMPLO] La votación terminó con 40 votos a favor y 30 en contra. El tratamiento en particular sigue mañana.</p>]]></description><pubDate>Mon, 14 Dec 2026 02:00:00 -0300</pubDate></item>
+<item><title>[EJEMPLO] No vas a creer lo que dijo un ministro sobre las jubilaciones</title><link>https://ejemplo.invalid/d3</link><description><![CDATA[<p>[EJEMPLO] El funcionario habló en una entrevista radial sobre la movilidad jubilatoria.</p>]]></description><pubDate>Mon, 14 Dec 2026 15:00:00 -0300</pubDate></item>
+</channel></rss>

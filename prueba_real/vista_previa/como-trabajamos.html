@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<title>Cómo trabajamos · Noticias Pie de Palo</title>
+<meta name="claude:search" content="Noticias Pie de Palo vista previa gaceta San Juan">
+<meta name="description" content="Las reglas editoriales y las fuentes de Noticias Pie de Palo.">
+<style>
+/* Noticias Pie de Palo. Estilo directo: bordes gruesos, sombras duras, color por región. Sin recursos externos. */
+@font-face{font-family:"Big Shoulders";src:url("fuentes/bigshoulders.woff2") format("woff2");font-weight:600 900;font-style:normal;font-display:swap}
+:root{
+  --tinta:#0e0e10;--papel:#f3f0e8;--sup:#ffffff;--gris:#5a5a63;--borde:#0e0e10;
+  --sol:#ff5a36;--violeta:#8b7bff;--cielo:#2fb8ff;--lima:#c6ff3d;
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;
+  --linea:2px;--sombra:6px 6px 0 var(--borde);--sombra-chica:3px 3px 0 var(--borde);
+  --sans:"Inter","Helvetica Neue",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --display:"Big Shoulders","Arial Narrow","Helvetica Neue",system-ui,sans-serif;
+  --t:150ms ease;
+}
+@media (prefers-color-scheme:dark){
+  :root{--tinta:#f3f0e8;--papel:#0e0e10;--sup:#17171b;--gris:#a7a7b0;--borde:#f3f0e8}
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:1rem;line-height:1.55;background:var(--papel);color:var(--tinta)}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.ancho{width:100%;max-width:1200px;margin:0 auto;padding:0 var(--s4)}
+@media (min-width:700px){.ancho{padding:0 var(--s6)}}
+.saltar{position:absolute;left:var(--s2);top:-100px;background:var(--lima);color:#0e0e10;padding:var(--s2) var(--s4);font-weight:800;z-index:10;border:var(--linea) solid #0e0e10}
+.saltar:focus{top:var(--s2)}
+
+/* Barra superior tipo ticker */
+.ticker{background:#0e0e10;color:var(--lima);font-family:var(--display);font-size:.9375rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.ticker .ancho{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s5);padding-top:var(--s2);padding-bottom:var(--s2)}
+.ticker span::before{content:"● ";color:var(--sol)}
+
+/* Tope: marca + secciones */
+.tope{background:var(--papel);border-bottom:var(--linea) solid var(--borde)}
+@media (min-width:700px){.tope{position:sticky;top:0;z-index:5}.secciones{flex:none;flex-wrap:nowrap}}
+.tope-fila{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s3);padding-top:var(--s3);padding-bottom:var(--s3)}
+.marca{font-family:var(--display);display:inline-flex;align-items:center;gap:var(--s2);text-decoration:none;font-weight:900;text-transform:uppercase;letter-spacing:.01em;font-size:1.625rem;line-height:1;white-space:nowrap}
+.logo{width:36px;height:36px;flex:none;border:var(--linea) solid var(--borde)}
+.secciones{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.pill{font-family:var(--display);display:inline-block;white-space:nowrap;padding:6px var(--s3);border:var(--linea) solid var(--borde);background:var(--sup);font-weight:800;font-size:1rem;text-decoration:none;text-transform:uppercase;letter-spacing:.05em;box-shadow:var(--sombra-chica);transition:transform var(--t),box-shadow var(--t)}
+.pill:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--borde)}
+.pill:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--borde)}
+.pill-sanjuan{background:var(--sol);color:#0e0e10}
+.pill-cuyo{background:var(--violeta);color:#0e0e10}
+.pill-pais{background:var(--cielo);color:#0e0e10}
+.pill[aria-current="page"]{background:var(--lima);color:#0e0e10}
+
+/* Portada: frase grande + resumen del día */
+.portada{border-bottom:var(--linea) solid var(--borde);padding:var(--s7) 0}
+.portada-fila{display:grid;gap:var(--s6)}
+@media (min-width:1024px){.portada-fila{grid-template-columns:1.25fr 1fr;align-items:end}}
+.lema{margin:0;font-family:var(--display);font-size:3rem;line-height:.92;font-weight:900;letter-spacing:-.01em;text-transform:uppercase;max-width:14ch}
+@media (max-width:379px){.lema{font-size:2.5rem}}
+@media (min-width:700px){.lema{font-size:5rem}}
+@media (min-width:1024px){.lema{font-size:6.5rem}}
+.lema span{background:var(--lima);color:#0e0e10;padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.bajada{font-size:1.25rem;max-width:52ch;margin:var(--s5) 0 0;color:var(--gris)}
+.briefing{background:var(--sup);border:var(--linea) solid var(--borde);box-shadow:var(--sombra);padding:var(--s5)}
+.briefing-titulo{margin:0 0 var(--s3);font-family:var(--display);font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--gris)}
+.briefing ol{list-style:none;margin:0;padding:0;display:grid;gap:var(--s3)}
+.briefing li+li{border-top:1px dashed var(--borde);padding-top:var(--s3)}
+.briefing a{display:grid;gap:var(--s1);text-decoration:none}
+.briefing a:hover .linea{text-decoration:underline;text-underline-offset:3px}
+.linea{font-family:var(--display);font-size:1.25rem;font-weight:700;line-height:1.15}
+.briefing .tag{justify-self:start}
+
+/* Regiones */
+.region{padding:var(--s7) 0;border-bottom:var(--linea) solid var(--borde);scroll-margin-top:72px}
+.region-cabeza{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s3);margin-bottom:var(--s5)}
+.region-cabeza h2{margin:0;white-space:nowrap;font-family:var(--display);font-size:3.25rem;line-height:.9;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+@media (min-width:700px){.region-cabeza h2{font-size:5.5rem}}
+.cuenta{font-family:var(--display);font-size:1rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:var(--linea) solid var(--borde);padding:2px var(--s2);background:var(--sup)}
+.region-sanjuan{--acento:var(--sol)}
+.region-cuyo{--acento:var(--violeta)}
+.region-pais{--acento:var(--cielo)}
+.region-cabeza h2::after{content:"";display:block;height:10px;margin-top:var(--s2);background:var(--acento,var(--lima));border:var(--linea) solid var(--borde)}
+
+/* Grilla de fichas: 1, 2 o 3 columnas */
+.grilla{display:grid;grid-template-columns:1fr;gap:var(--s5);margin:0;padding:0;list-style:none}
+@media (min-width:700px){.grilla{grid-template-columns:1fr 1fr}}
+@media (min-width:1024px){.grilla{grid-template-columns:1fr 1fr 1fr}}
+.ficha{display:flex;flex-direction:column;background:var(--sup);border:var(--linea) solid var(--borde);box-shadow:var(--sombra);padding:var(--s5);transition:transform var(--t),box-shadow var(--t)}
+.ficha:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--acento,var(--borde))}
+.ficha-ilustracion{margin:calc(-1 * var(--s5)) calc(-1 * var(--s5)) var(--s4);border-bottom:var(--linea) solid var(--borde);line-height:0}
+.il{display:block;width:100%;height:auto}
+.ficha-cabeza{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);margin-bottom:var(--s4)}
+.num{font-family:var(--display);font-weight:900;font-size:2.75rem;line-height:.9;color:var(--tinta)}
+.tags{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:var(--s1)}
+.tag{display:inline-block;font-family:var(--display);font-size:.875rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:2px 6px;border:1.5px solid var(--borde);background:var(--papel);color:var(--tinta)}
+.tag-sanjuan{background:var(--sol);color:#0e0e10;border-color:#0e0e10}
+.tag-cuyo{background:var(--violeta);color:#0e0e10;border-color:#0e0e10}
+.tag-pais{background:var(--cielo);color:#0e0e10;border-color:#0e0e10}
+.tag-ok{background:var(--lima);color:#0e0e10;border-color:#0e0e10}
+.titular{margin:0 0 var(--s3);font-family:var(--display);font-size:1.5rem;line-height:1.08;font-weight:800;letter-spacing:0}
+.resumen{margin:0 0 var(--s5);color:var(--gris);max-width:65ch}
+.fuentes{list-style:none;margin:auto 0 0;padding:0;display:flex;flex-wrap:wrap;gap:var(--s2)}
+.fuentes a{display:inline-block;font-weight:800;font-size:.8125rem;text-decoration:none;padding:6px var(--s3);border:var(--linea) solid var(--borde);background:var(--papel);transition:background var(--t)}
+.fuentes a::after{content:" →"}
+.fuentes a:hover{background:var(--acento,var(--lima));color:#0e0e10}
+.vacio{padding:var(--s9) 0;font-family:var(--display);font-size:2.25rem;font-weight:800}
+
+/* Página de reglas */
+.reglas .ficha{display:grid;grid-template-columns:auto 1fr;column-gap:var(--s4);align-items:start}
+.reglas .num{grid-row:span 2;font-size:3rem;color:var(--sol)}
+.reglas strong{font-family:var(--display);font-size:1.375rem;font-weight:800;line-height:1.1}
+.regla-texto{color:var(--gris)}
+.nota-aparte{margin:var(--s6) 0 var(--s7);font-weight:700}
+.lista-fuentes{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--s2)}
+.lista-fuentes li{border:var(--linea) solid var(--borde);background:var(--sup);padding:6px var(--s3);font-weight:700;box-shadow:var(--sombra-chica)}
+
+/* Pie */
+.pie{background:#0e0e10;color:#f3f0e8;padding:var(--s8) 0 var(--s6)}
+.pie-frase{margin:0 0 var(--s7);font-family:var(--display);font-size:3rem;line-height:.92;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+@media (min-width:700px){.pie-frase{font-size:5rem}}
+.pie-frase span{color:var(--lima)}
+.pie-grilla{display:grid;gap:var(--s5);padding:var(--s5) 0;border-top:var(--linea) solid #f3f0e8;border-bottom:var(--linea) solid #f3f0e8}
+@media (min-width:700px){.pie-grilla{grid-template-columns:1fr 1fr 1fr}}
+.pie h2{font-family:var(--display);font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#a7a7b0;margin:0 0 var(--s2)}
+.pie p{margin:0}
+.pie a{color:var(--lima)}
+.pronto{color:var(--lima)}
+.redes{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4)}
+.pie-marca{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2);margin-top:var(--s5)!important;font-size:.8125rem;color:#a7a7b0}
+.pie-marca span{font-family:var(--display);font-size:1.125rem;font-weight:900;text-transform:uppercase;color:#f3f0e8}
+.pie-marca .logo{width:24px;height:24px;border-color:#f3f0e8}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.ficha:hover,.pill:hover{transform:none}}
+
+.aviso-ejemplo{background:#c6ff3d;color:#0e0e10;padding:8px 16px;margin:0;text-align:center;font-weight:800;font-size:.8125rem;border-bottom:2px solid #0e0e10}
+</style>
+</head>
+<body>
+<p class="aviso-ejemplo">Prueba privada con noticias reales del 21 de diciembre e ilustraciones propias. Todavía no está publicada.</p>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div class="ticker"><div class="ancho"><span>Noticias sin vueltas</span><span>San Juan · Cuyo · País</span></div></div>
+<header class="tope">
+  <div class="ancho tope-fila">
+    <a class="marca" href="index.html" aria-label="Noticias Pie de Palo, inicio"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" fill="#0e0e10"/><circle cx="31" cy="19" r="8" fill="#ff5a36"/><polygon points="4,38 13,25 19,29 27,17 35,26 44,38" fill="#f3f0e8"/><rect x="4" y="38" width="40" height="4" fill="#c6ff3d"/></svg><span>Noticias Pie de Palo</span></a>
+    <nav class="secciones" aria-label="Secciones"><a href="index.html" class="pill">← Hoy</a><a href="como-trabajamos.html" class="pill" aria-current="page">Cómo trabajamos</a></nav>
+  </div>
+</header>
+<main id="contenido">
+<section class="portada"><div class="ancho">
+<h1 class="lema">Cómo <span>trabajamos.</span></h1>
+<p class="bajada">Noticias Pie de Palo resume lo más importante de San Juan, Cuyo y el país. No opinamos: te contamos lo que pasó, al toque y sin vueltas, y siempre te decimos quién lo publicó.</p>
+</div></section>
+<section class="region"><div class="ancho">
+<header class="region-cabeza"><h2>Reglas</h2><span class="cuenta">08</span></header>
+<ol class="grilla reglas"><li class="ficha"><span class="num">01</span><strong>Resúmenes propios</strong><span class="regla-texto">Cortos, con nuestras palabras y en sanjuanino. No copiamos notas ni usamos fotos de otros medios: las imágenes son ilustraciones propias.</span></li><li class="ficha"><span class="num">02</span><strong>Todo con fuente</strong><span class="regla-texto">Cada nota dice qué medio la publicó, con el link para leerla completa.</span></li><li class="ficha"><span class="num">03</span><strong>Lo no comprobado, atribuido</strong><span class="regla-texto">Usamos “según” o “informó” cuando algo no está confirmado.</span></li><li class="ficha"><span class="num">04</span><strong>Sin opinión</strong><span class="regla-texto">Nada de adjetivos de opinión ni títulos gancho.</span></li><li class="ficha"><span class="num">05</span><strong>Dos medios mejor que uno</strong><span class="regla-texto">Preferimos noticias que confirman dos medios o una fuente oficial.</span></li><li class="ficha"><span class="num">06</span><strong>Un programa y una persona</strong><span class="regla-texto">Un programa junta, ordena y resume las noticias. Lo sensible no sale hasta que una persona lo revisa.</span></li><li class="ficha"><span class="num">07</span><strong>Cuidado con lo sensible</strong><span class="regla-texto">Menores, víctimas y policiales siempre pasan por revisión, y ahí no hay chiste que valga.</span></li><li class="ficha"><span class="num">08</span><strong>Errores a la vista</strong><span class="regla-texto">Si nos equivocamos, corregimos y decimos qué cambió.</span></li></ol>
+<p class="nota-aparte">La publicidad, si la hay, va marcada y nunca decide qué noticias contamos.</p>
+<header class="region-cabeza"><h2>Fuentes</h2><span class="cuenta">06</span></header>
+<ul class="lista-fuentes"><li>Diario de Cuyo</li><li>El Sol (Mendoza)</li><li>La Nación</li><li>Perfil</li><li>Tiempo de San Juan</li><li>elDiarioAR</li></ul>
+</div></section>
+</main>
+<footer class="pie">
+  <div class="ancho">
+    <p class="pie-frase">Lo que pasó.<br>Quién lo dijo.<br><span>Sin vueltas.</span></p>
+    <div class="pie-grilla">
+      <div><h2>Seguinos</h2><p class="pronto">Muy pronto nos vas a encontrar en Instagram, Facebook, WhatsApp y TikTok.</p></div>
+      <div><h2>Transparencia</h2><p><a href="como-trabajamos.html">Cómo trabajamos y qué fuentes leemos</a></p></div>
+      <div><h2>Errores</h2><p>¿Viste uno? Avisanos y lo corregimos a la vista.</p></div>
+    </div>
+    <p class="pie-marca"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" fill="#0e0e10"/><circle cx="31" cy="19" r="8" fill="#ff5a36"/><polygon points="4,38 13,25 19,29 27,17 35,26 44,38" fill="#f3f0e8"/><rect x="4" y="38" width="40" height="4" fill="#c6ff3d"/></svg><span>Noticias Pie de Palo</span> · Cada nota es un resumen propio. La nota completa está en el medio citado.</p>
+  </div>
+</footer>
+</body>
+</html>

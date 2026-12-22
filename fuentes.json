@@ -1,0 +1,154 @@
+{
+  "_nota": "Fuentes de la gaceta. region: sanjuan | cuyo | pais. 'verificado' = se leyó el feed y funcionaba el 15/12/2026. 'solo_links_con' = del feed general del medio, se queda solo con las notas cuya dirección tiene esa sección. 'activo': false = fuente que fallaba el 15/12/2026; se deja anotada por si vuelve. Probar con: python3 gaceta.py --probar 'tipo': 'radar' = canal de streaming (Gelatina, Carajo, etc.): sirve para saber de qué se habla, pero nunca es la fuente de un dato ni aparece citado; una nota siempre necesita un medio con noticias escritas.",
+  "fuentes": [
+    {
+      "nombre": "Diario de Cuyo",
+      "region": "sanjuan",
+      "url": "https://www.diariodecuyo.com.ar/rss/pages/san-juan.xml",
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Tiempo de San Juan",
+      "region": "sanjuan",
+      "url": "https://www.tiempodesanjuan.com/rss/san-juan.xml",
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Tiempo de San Juan",
+      "region": "sanjuan",
+      "url": "https://www.tiempodesanjuan.com/rss/politica.xml",
+      "verificado": false,
+      "activo": true
+    },
+    {
+      "nombre": "Tiempo de San Juan",
+      "region": "sanjuan",
+      "url": "https://www.tiempodesanjuan.com/rss/economia.xml",
+      "verificado": false,
+      "activo": true
+    },
+    {
+      "nombre": "Tiempo de San Juan",
+      "region": "sanjuan",
+      "url": "https://www.tiempodesanjuan.com/rss/mineria.xml",
+      "verificado": false,
+      "activo": true
+    },
+    {
+      "nombre": "El Sol (Mendoza)",
+      "region": "cuyo",
+      "url": "https://www.elsol.com.ar/feed/",
+      "solo_links_con": [
+        "/mendoza/",
+        "/departamentales/"
+      ],
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "La Nación",
+      "region": "pais",
+      "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml",
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Diario de Cuyo",
+      "region": "pais",
+      "url": "https://www.diariodecuyo.com.ar/rss/pages/argentina.xml",
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Tiempo de San Juan",
+      "region": "pais",
+      "url": "https://www.tiempodesanjuan.com/rss/el-pais.xml",
+      "verificado": false,
+      "activo": true
+    },
+    {
+      "nombre": "Perfil",
+      "region": "pais",
+      "url": "https://www.perfil.com/feed",
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "El Sol (Mendoza)",
+      "region": "pais",
+      "url": "https://www.elsol.com.ar/feed/",
+      "solo_links_con": [
+        "/el-pais/"
+      ],
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Diario de Cuyo",
+      "region": "pais",
+      "url": "https://www.diariodecuyo.com.ar/rss/pages/politica.xml",
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "elDiarioAR",
+      "region": "pais",
+      "url": "https://www.eldiarioar.com/rss/",
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Los Andes (Mendoza)",
+      "region": "cuyo",
+      "url": "https://www.losandes.com.ar/arc/outboundfeeds/rss/?outputType=xml",
+      "verificado": false,
+      "activo": false,
+      "motivo": "el sitio devuelve error"
+    },
+    {
+      "nombre": "Prensa Gobierno de Mendoza",
+      "region": "cuyo",
+      "url": "https://www.mendoza.gov.ar/prensa/feed/",
+      "verificado": false,
+      "activo": false,
+      "oficial": true,
+      "motivo": "sin notas nuevas desde septiembre de 2025"
+    },
+    {
+      "nombre": "Infobae",
+      "region": "pais",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
+      "verificado": false,
+      "activo": false,
+      "motivo": "el feed solo trae noticias internacionales"
+    },
+    {
+      "nombre": "Página/12",
+      "region": "pais",
+      "url": "https://www.pagina12.com.ar/rss/portada",
+      "verificado": false,
+      "activo": false,
+      "motivo": "el sitio devuelve error"
+    },
+    {
+      "nombre": "Gelatina (streaming)",
+      "region": "pais",
+      "tipo": "radar",
+      "url": "",
+      "verificado": false,
+      "activo": false,
+      "motivo": "falta la dirección del canal de YouTube; el feed es https://www.youtube.com/feeds/videos.xml?channel_id=<ID del canal>"
+    },
+    {
+      "nombre": "Carajo (streaming)",
+      "region": "pais",
+      "tipo": "radar",
+      "url": "",
+      "verificado": false,
+      "activo": false,
+      "motivo": "falta la dirección del canal de YouTube; se suma para equilibrar a Gelatina"
+    }
+  ]
+}

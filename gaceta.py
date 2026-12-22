@@ -1,0 +1,676 @@
+#!/usr/bin/env python3
+"""
+Noticias Pie de Palo: prototipo de gaceta automática (San Juan, Cuyo y el país).
+
+Qué hace, en orden:
+  1. Lee los feeds RSS de fuentes.json.
+  2. Se queda con las noticias de las últimas N horas.
+  3. Agrupa la misma noticia contada por varios medios.
+  4. Elige las más importantes por región (San Juan, Cuyo, país).
+  5. Escribe un resumen corto, neutral y con la fuente citada.
+  6. Marca lo que conviene revisar a mano (palabras cargadas, una sola fuente, temas sensibles).
+  7. Deja todo listo en salida/<fecha>/: página de revisión, textos por red y placas (imágenes).
+
+No publica nada. Publicar es un paso aparte, después de que una persona revise.
+
+Uso rápido:
+  python3 gaceta.py --demo                 # prueba sin internet con noticias de ejemplo
+  python3 gaceta.py --probar               # prueba qué feeds responden
+  python3 gaceta.py                        # corrida real, resumen simple (sin IA)
+  python3 gaceta.py --ia ollama            # resumen con un modelo local (Ollama)
+  python3 gaceta.py --ia claude            # resumen con la API de Claude
+  python3 gaceta.py --web                  # además arma la página web en sitio/
+"""
+
+import argparse
+import datetime as dt
+import email.utils
+import html
+import json
+import os
+import re
+import sys
+import textwrap
+import unicodedata
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+ZONA = dt.timezone(dt.timedelta(hours=-3))  # Argentina
+UA = "CuyoEnClaroBot/0.1 (lector de RSS)"
+
+REGIONES = {"sanjuan": "San Juan", "cuyo": "Cuyo", "pais": "País"}
+CUPO = {"sanjuan": 5, "cuyo": 2, "pais": 3}
+
+# Palabras que suelen meter opinión o exagerar. No se borran solas: se marcan para revisar.
+CARGADAS = [
+    "escandalo", "escandaloso", "brutal", "polemico", "polemica", "insolito", "increible",
+    "vergonzoso", "vergüenza", "feroz", "durisimo", "explosivo", "tremendo", "impactante",
+    "batacazo", "lapidario", "furia", "estallo", "estalla", "repudio", "humillante",
+    "catastrofe", "caos", "historico", "terrible", "indignante", "bochorno", "picante",
+]
+GANCHO = [
+    r"no vas a creer", r"lo que (tenes|tenés) que saber", r"esto es lo que", r"enterate",
+    r"mira (el|la|lo)", r"mirá", r"te contamos", r"\?$", r"^(video|fotos?)\s*[:|-]",
+]
+SENSIBLES = [
+    "menor", "menores", "nene", "nena", "abuso", "violacion", "femicidio", "suicidio",
+    "victima", "victimas", "asesinato", "homicidio", "muerte", "murio", "fallecio",
+    "violencia de genero", "detenido", "imputado", "acusado",
+]
+VACIAS = set("""a al algo ante bajo cada como con contra cual de del desde donde dos el ella
+en entre era es esa ese esta este esto fue ha han hasta hay la las le les lo los mas muy
+no nos o para pero por que se sera sin sobre son su sus tras un una uno unos y ya tras
+san juan mendoza argentina nacional provincia provincial gobierno""".split())
+
+
+# ---------------------------------------------------------------- utilidades de texto
+
+def sin_tildes(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+
+
+def limpiar_html(s):
+    s = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", s or "", flags=re.S | re.I)
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = html.unescape(s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def palabras(titulo):
+    t = sin_tildes(titulo.lower())
+    return {w for w in re.findall(r"[a-z0-9]{3,}", t) if w not in VACIAS}
+
+
+def recortar(texto, maximo):
+    if len(texto) <= maximo:
+        return texto
+    corte = texto[:maximo].rsplit(" ", 1)[0]
+    return corte.rstrip(",;:") + "…"
+
+
+def primeras_oraciones(texto, maximo=260):
+    oraciones = re.split(r"(?<=[.!?])\s+", texto)
+    salida = ""
+    for o in oraciones:
+        if len(salida) + len(o) > maximo:
+            break
+        salida = (salida + " " + o).strip()
+    return salida or recortar(texto, maximo)
+
+
+# ---------------------------------------------------------------- lectura de feeds
+
+def descargar(url, base):
+    if url.startswith(("http://", "https://")):
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.read()
+    return (base / url).read_bytes()  # archivo local (modo demo)
+
+
+def fecha(texto):
+    if not texto:
+        return None
+    texto = texto.strip()
+    try:
+        d = email.utils.parsedate_to_datetime(texto)
+    except (TypeError, ValueError):
+        try:
+            d = dt.datetime.fromisoformat(texto.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=ZONA)
+    return d
+
+
+def leer_feed(datos, fuente):
+    raiz = ET.fromstring(datos)
+    notas = []
+    atom = "{http://www.w3.org/2005/Atom}"
+    items = raiz.findall(".//item") or raiz.findall(f".//{atom}entry")
+    for it in items:
+        def campo(*nombres):
+            for n in nombres:
+                el = it.find(n)
+                if el is not None:
+                    if el.text and el.text.strip():
+                        return el.text
+                    if el.get("href"):
+                        return el.get("href")
+            return ""
+        titulo = limpiar_html(campo("title", f"{atom}title"))
+        link = campo("link", f"{atom}link").strip()
+        desc = limpiar_html(campo("description", f"{atom}summary", f"{atom}content"))
+        cuando = fecha(campo("pubDate", f"{atom}updated", f"{atom}published",
+                             "{http://purl.org/dc/elements/1.1/}date"))
+        filtro = fuente.get("solo_links_con")  # ej. ["/mendoza/"]: feeds generales de un medio
+        if filtro and not any(x in link for x in filtro):
+            continue
+        if titulo and link:
+            notas.append({
+                "titulo": titulo, "link": link, "extracto": desc, "fecha": cuando,
+                "fuente": fuente["nombre"], "region": fuente["region"],
+                "oficial": bool(fuente.get("oficial")),
+            })
+    return notas
+
+
+def juntar(config, base, horas, avisos):
+    limite = dt.datetime.now(ZONA) - dt.timedelta(hours=horas)
+    todas = []
+    for f in config["fuentes"]:
+        if not f.get("activo", True):
+            continue
+        try:
+            notas = leer_feed(descargar(f["url"], base), f)
+        except Exception as e:  # una fuente caída no frena al resto
+            avisos.append(f"No pude leer {f['nombre']} ({f['url']}): {e.__class__.__name__}")
+            continue
+        notas = [n for n in notas if n["fecha"] is None or n["fecha"] >= limite]
+        for n in notas:
+            n["radar"] = f.get("tipo") == "radar"
+        todas.extend(notas)
+    return todas
+
+
+# ---------------------------------------------------------------- agrupar y elegir
+
+def agrupar(notas, umbral=0.34):
+    grupos = []
+    for n in notas:
+        p = palabras(n["titulo"])
+        mejor, valor = None, 0.0
+        for g in grupos:
+            if g["region"] != n["region"] and not (
+                    {g["region"], n["region"]} == {"sanjuan", "pais"} and len(p & g["palabras"]) >= 3):
+                continue
+            union = p | g["palabras"]
+            j = len(p & g["palabras"]) / len(union) if union else 0
+            if j > valor:
+                mejor, valor = g, j
+        if mejor and valor >= umbral:
+            mejor["notas"].append(n)
+            mejor["palabras"] |= p
+        else:
+            grupos.append({"region": n["region"], "palabras": set(p), "notas": [n]})
+    return grupos
+
+
+def puntaje(g, ahora):
+    fuentes = {n["fuente"] for n in g["notas"]}
+    fechas = [n["fecha"] for n in g["notas"] if n["fecha"]]
+    horas = (ahora - max(fechas)).total_seconds() / 3600 if fechas else 12
+    fuentes = {n["fuente"] for n in g["notas"] if not n.get("radar")}
+    p = 3 * len(fuentes) + (2 if any(n["oficial"] for n in g["notas"]) else 0)
+    if any(n.get("radar") for n in g["notas"]):
+        p += 2  # lo están comentando en los streamings
+
+    p += max(0, 6 - horas / 4)
+    if any(re.search(x, sin_tildes(n["titulo"].lower())) for n in g["notas"] for x in GANCHO):
+        p -= 3
+    return p
+
+
+def elegir(grupos):
+    ahora = dt.datetime.now(ZONA)
+    elegidos = []
+    for region, cupo in CUPO.items():
+        candidatos = sorted((g for g in grupos if g["region"] == region
+                             and any(not n.get("radar") for n in g["notas"])),
+                            key=lambda g: puntaje(g, ahora), reverse=True)
+        elegidos.extend(candidatos[:cupo])
+    return elegidos
+
+
+# ---------------------------------------------------------------- revisión automática
+
+def _numeros(texto):
+    return {re.sub(r"[.,]", "", m) for m in re.findall(r"\d+(?:[.,]\d+)*", texto or "")}
+
+
+def cifras_sin_fuente(r, g):
+    """Números del título o resumen que no aparecen en lo que publicaron los medios (posible invento)."""
+    fuente = " ".join(n["titulo"] + " " + (n.get("extracto") or "") for n in g["notas"] if not n.get("radar"))
+    return sorted(_numeros(r.get("titulo", "") + " " + r.get("resumen", "")) - _numeros(fuente))
+
+
+def marcas(titulo, resumen, fuentes):
+    t = " " + sin_tildes((titulo + " " + resumen).lower()) + " "
+    tit = sin_tildes(titulo.lower()).strip()
+    salida = []
+    c = sorted({w for w in CARGADAS if re.search(rf"\b{sin_tildes(w)}\b", t)})
+    if c:
+        salida.append("Palabras cargadas: " + ", ".join(c))
+    if any(re.search(x, tit) for x in GANCHO):
+        salida.append("Título con gancho, conviene reescribirlo")
+    s = sorted({w for w in SENSIBLES if re.search(rf"\b{w}\b", t)})
+    if s:
+        salida.append("Tema sensible (" + ", ".join(s) + "): revisar nombres, menores y víctimas")
+    if len(fuentes) < 2:
+        salida.append("Una sola fuente: verificar antes de publicar")
+    return salida
+
+
+# ---------------------------------------------------------------- resumir
+
+INSTRUCCIONES = """Sos editor de Noticias Pie de Palo, una gaceta de noticias objetiva de San Juan, Argentina.
+Con los datos de una noticia (título y extractos de uno o más medios) escribí:
+- titulo: máximo 90 caracteres, informativo, sin adjetivos de opinión, sin signos de pregunta ni gancho.
+- resumen: 2 oraciones, máximo 280 caracteres, con tus palabras (no copies frases del medio).
+  Atribuí las afirmaciones ("según...", "informó...") cuando no son hechos comprobados.
+  No agregues datos que no estén en el texto. Mantené cifras y nombres exactos.
+- categoria: una de política, economía, sociedad, policiales, deportes, cultura, minería, salud, educación, clima, otros.
+Tono: cercano y juvenil, bien sanjuanino, como se lo contarías a un amigo de acá. Voseo rioplatense y algún
+giro local cuando salga natural (por ejemplo "al toque", "re", "la siesta", "ojo que"). Nada de malas palabras,
+groserías ni burlas. El tono nunca cambia los hechos, no agrega opinión ni exagera. En temas sensibles
+(muertes, delitos, víctimas, menores, salud grave) usá un tono sobrio, sin giros ni humor.
+Si los extractos se contradicen, decilo en el resumen."""
+
+ESQUEMA = {
+    "type": "object",
+    "properties": {
+        "titulo": {"type": "string"},
+        "resumen": {"type": "string"},
+        "categoria": {"type": "string"},
+    },
+    "required": ["titulo", "resumen", "categoria"],
+    "additionalProperties": False,
+}
+
+
+def datos_para_ia(g):
+    partes = [f"Región: {REGIONES[g['region']]}"]
+    for n in [x for x in g["notas"] if not x.get("radar")][:4]:
+        partes.append(f"- Medio: {n['fuente']}\n  Título: {n['titulo']}\n  Extracto: {recortar(n['extracto'], 700)}")
+    return "\n".join(partes)
+
+
+def resumen_simple(g):
+    n = next(x for x in g["notas"] if not x.get("radar"))
+    base = primeras_oraciones(n["extracto"]) or n["titulo"]
+    return {"titulo": recortar(n["titulo"], 90), "resumen": recortar(base, 280), "categoria": "otros"}
+
+
+def resumen_ollama(g, modelo):
+    cuerpo = json.dumps({
+        "model": modelo, "stream": False, "format": ESQUEMA,
+        "system": INSTRUCCIONES, "prompt": datos_para_ia(g),
+        "options": {"temperature": 0.2},
+    }).encode()
+    req = urllib.request.Request("http://localhost:11434/api/generate", data=cuerpo,
+                                 headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=180) as r:
+        return json.loads(json.loads(r.read())["response"])
+
+
+_cliente = None
+
+
+def resumen_claude(g, modelo):
+    global _cliente
+    import anthropic  # pip install anthropic
+    if _cliente is None:
+        _cliente = anthropic.Anthropic()  # usa ANTHROPIC_API_KEY o `ant auth login`
+    pedido = dict(
+        model=modelo,
+        max_tokens=4000,
+        system=INSTRUCCIONES,
+        output_config={"effort": "low", "format": {"type": "json_schema", "schema": ESQUEMA}},
+        messages=[{"role": "user", "content": datos_para_ia(g)}],
+    )
+    if modelo.startswith("claude-haiku"):
+        # Haiku no tiene modelo de respaldo del lado del servidor: pedido simple.
+        resp = _cliente.messages.create(**pedido)
+    else:
+        resp = _cliente.beta.messages.create(
+            **pedido,
+            betas=["server-side-fallback-2026-07-01"],
+            fallbacks="default",  # si el modelo declina, la API prueba con otro modelo
+        )
+    if resp.stop_reason == "refusal":
+        raise RuntimeError("el modelo no quiso resumir esta nota")
+    if resp.stop_reason == "schema_enforcement_failed":
+        raise RuntimeError("la respuesta no salió con el formato pedido")
+    texto = next(b.text for b in resp.content if b.type == "text")
+    return json.loads(texto)
+
+
+RESUMENES = AQUI / "datos" / "resumenes.json"
+_memoria = None
+
+
+def clave_grupo(g):
+    return "|".join(sorted(n["link"] for n in g["notas"] if not n.get("radar")))
+
+
+def memoria():
+    global _memoria
+    if _memoria is None:
+        try:
+            _memoria = json.loads(RESUMENES.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _memoria = {}
+    return _memoria
+
+
+def guardar_memoria(dias=3):
+    """Guarda los resúmenes ya hechos (y borra los de más de unos días) para no pagar dos veces."""
+    if _memoria is None:
+        return
+    limite = (dt.datetime.now(ZONA) - dt.timedelta(days=dias)).isoformat()
+    vigentes = {k: v for k, v in _memoria.items() if v.get("cuando", "") >= limite}
+    RESUMENES.parent.mkdir(exist_ok=True)
+    RESUMENES.write_text(json.dumps(vigentes, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def resumir(g, modo, modelo, avisos):
+    if modo in ("ollama", "claude"):
+        guardado = memoria().get(clave_grupo(g))
+        if guardado:
+            return dict(guardado["resumen"]), True
+    if modo == "ollama":
+        fn = lambda: resumen_ollama(g, modelo or "qwen3.5:4b")
+    elif modo == "claude":
+        fn = lambda: resumen_claude(g, modelo or "claude-haiku-5-5")
+    else:
+        return resumen_simple(g), False
+    try:
+        r = fn()
+        r["titulo"] = recortar(r["titulo"].strip(), 90)
+        r["resumen"] = recortar(r["resumen"].strip(), 280)
+        memoria()[clave_grupo(g)] = {"resumen": r, "cuando": dt.datetime.now(ZONA).isoformat()}
+        return r, True
+    except Exception as e:
+        avisos.append(f"IA falló en «{g['notas'][0]['titulo'][:50]}»: {e}. Usé el resumen simple.")
+        return resumen_simple(g), False
+
+
+# ---------------------------------------------------------------- salidas
+
+def armar_notas(elegidos, modo, modelo, avisos):
+    notas = []
+    for i, g in enumerate(elegidos, 1):
+        r, con_ia = resumir(g, modo, modelo, avisos)
+        fuentes = []
+        for n in g["notas"]:
+            if n.get("radar"):
+                continue
+            if n["fuente"] not in [f["nombre"] for f in fuentes]:
+                fuentes.append({"nombre": n["fuente"], "link": n["link"]})
+        notas.append({
+            "n": i, "region": g["region"], "titulo": r["titulo"], "resumen": r["resumen"],
+            "categoria": r.get("categoria", "otros"), "fuentes": fuentes,
+            "resumen_con_ia": con_ia,
+            "copia_extracto_del_medio": not con_ia,
+            "revisar": marcas(r["titulo"], r["resumen"], fuentes),
+        })
+    for n, g in zip(notas, elegidos):
+        dudosas = cifras_sin_fuente(n, g) if n["resumen_con_ia"] else []
+        if dudosas:
+            n["revisar"].append("Cifra que no está en la fuente: " + ", ".join(dudosas))
+        n["retenida"] = any(x.startswith(("Tema sensible", "Palabras cargadas", "Cifra que no"))
+                            for x in n["revisar"])
+    return notas
+
+
+def linea_fuentes(nota):
+    return "Fuente: " + ", ".join(f["nombre"] for f in nota["fuentes"])
+
+
+def textos_por_red(notas, marca, hoy):
+    fecha_txt = hoy.strftime("%d/%m/%Y")
+    por_region = {r: [n for n in notas if n["region"] == r] for r in REGIONES}
+
+    # WhatsApp (canal): un solo mensaje resumen del día, con links.
+    wa = [f"*{marca} · {fecha_txt}*", "Lo que pasó hoy, contado al toque y con su fuente.", ""]
+    for r, nombre in REGIONES.items():
+        if por_region[r]:
+            wa.append(f"*{nombre.upper()}*")
+            for n in por_region[r]:
+                wa.append(f"• {n['titulo']}")
+                wa.append(f"  {n['resumen']}")
+                wa.append(f"  {linea_fuentes(n)}: {n['fuentes'][0]['link']}")
+            wa.append("")
+    wa.append("¿Viste algo mal? Escribinos y lo corregimos al toque.")
+
+    # Instagram: un carrusel (placas) + este texto.
+    ig = [f"{marca} · {fecha_txt}", "Lo que tenés que saber hoy de San Juan, Cuyo y el país. Deslizá →", ""]
+    for n in notas:
+        ig.append(f"{n['n']}. {n['titulo']} ({linea_fuentes(n)})")
+    ig += ["", "Los links a cada nota original están en nuestro canal de WhatsApp y en Facebook.",
+           "#SanJuan #Cuyo #Argentina #Noticias #PieDePalo"]
+
+    # Facebook: un post por nota, con link a la fuente original.
+    fb = []
+    for n in notas:
+        fb.append(f"[{REGIONES[n['region']]}] {n['titulo']}\n\n{n['resumen']}\n\n"
+                  f"{linea_fuentes(n)}. Nota completa: {n['fuentes'][0]['link']}")
+
+    # TikTok: guion de ~45 segundos para leer o para voz sintética sobre las placas verticales.
+    tt = [f"Guion TikTok · {marca} · {fecha_txt} (unos 45 segundos)", "",
+          f"[0-3 s] ¿Qué pasó hoy? Te lo contamos al toque: San Juan, Cuyo y el país.", ""]
+    seg = 3
+    for n in notas[:5]:
+        tt.append(f"[{seg}-{seg + 8} s] {n['titulo'].rstrip('.…')}. {primeras_oraciones(n['resumen'], 160)} "
+                  f"Lo informó {n['fuentes'][0]['nombre']}.")
+        seg += 8
+    tt += ["", f"[{seg}-{seg + 4} s] Seguinos que mañana hay más. Las fuentes están en la descripción."]
+
+    return {
+        "whatsapp.txt": "\n".join(wa),
+        "instagram.txt": "\n".join(ig),
+        "facebook.txt": "\n\n-----\n\n".join(fb),
+        "tiktok.txt": "\n".join(tt),
+    }
+
+
+def pagina_revision(notas, avisos, marca, hoy):
+    esc = html.escape
+    filas = []
+    for n in notas:
+        rev = "".join(f"<li>{esc(x)}</li>" for x in n["revisar"]) or "<li class=ok>Sin alertas</li>"
+        fts = " · ".join(f'<a href="{esc(f["link"])}" target="_blank" rel="noopener">{esc(f["nombre"])}</a>'
+                         for f in n["fuentes"])
+        aviso_copia = ("<p class=warn>Resumen sin IA: es el extracto del medio. "
+                       "Reescribilo con tus palabras antes de publicar.</p>") if n["copia_extracto_del_medio"] else ""
+        filas.append(f"""<article><span class=tag>{esc(REGIONES[n['region']])} · {esc(n['categoria'])}</span>
+<h2>{n['n']}. {esc(n['titulo'])}</h2><p>{esc(n['resumen'])}</p>{aviso_copia}
+<p class=src>Fuentes: {fts}</p><ul>{rev}</ul></article>""")
+    av = "".join(f"<li>{esc(a)}</li>" for a in avisos) or "<li>Ninguno</li>"
+    return f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Revisión {esc(marca)}</title>
+<style>body{{font-family:system-ui,sans-serif;max-width:760px;margin:auto;padding:16px;background:#f6f4ef;color:#1b2430}}
+article{{background:#fff;border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 1px 3px #0002}}
+h1{{font-size:1.4rem}}h2{{font-size:1.1rem;margin:.4em 0}}.tag{{font-size:.8rem;color:#b5651d;font-weight:600;text-transform:uppercase}}
+.src{{font-size:.9rem;color:#555}}ul{{font-size:.9rem;color:#a33}}.ok{{color:#287a3e}}.warn{{color:#8a5a00;font-size:.9rem}}</style></head>
+<body><h1>{esc(marca)} · revisión del {hoy.strftime('%d/%m/%Y %H:%M')}</h1>
+<p>Leé cada nota, abrí la fuente si algo te hace ruido y corregí en los .txt antes de publicar.</p>
+{''.join(filas)}<h3>Avisos de la corrida</h3><ul>{av}</ul></body></html>"""
+
+
+def placas_html(notas, carpeta, marca, hoy, avisos):
+    """Placas con el diseño de la web e ilustraciones propias (necesita: pip install weasyprint pypdfium2).
+    Devuelve False si faltan esas librerías, para usar las placas simples."""
+    try:
+        import weasyprint, pypdfium2
+        from weasyprint.text.fonts import FontConfiguration
+    except ImportError:
+        return False
+    import ilustraciones
+    fuente = (AQUI / "recursos" / "fuentes" / "bigshoulders.woff2").as_uri()
+    colores = ilustraciones.COLORES_REGION
+
+    def pagina(nota, alto):
+        e = html.escape
+        color = colores.get(nota["region"], "#c6ff3d")
+        pie = ("Resumen propio. Nota completa en el medio citado." if nota["resumen_con_ia"]
+               else "Nota completa en el medio citado.")
+        grande = alto > 1500
+        return f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face{{font-family:"BS";src:url("{fuente}") format("woff2");font-weight:600 900}}
+@page{{size:1080px {alto}px;margin:0}}
+body{{margin:0;width:1080px;height:{alto}px;background:#f3f0e8;color:#0e0e10;font-family:"DejaVu Sans",Arial,sans-serif;position:relative}}
+.tope{{background:#0e0e10;color:#c6ff3d;font-family:"BS";font-weight:800;font-size:40px;letter-spacing:2px;text-transform:uppercase;padding:34px 70px}}
+.tope span{{color:#f3f0e8;float:right;font-weight:700}}
+.dibujo{{border-bottom:6px solid #0e0e10;line-height:0;background:{color}}} .dibujo svg{{width:1080px;height:{540 if grande else 420}px;display:block}}
+.cuerpo{{padding:{70 if grande else 46}px 70px 0}}
+.tag{{display:inline-block;font-family:"BS";font-weight:800;font-size:34px;text-transform:uppercase;letter-spacing:2px;padding:6px 18px;border:4px solid #0e0e10;background:{color};margin-right:12px}}
+.tag2{{background:#fff}}
+h1{{font-family:"BS";font-weight:900;font-size:{92 if grande else 66}px;line-height:.95;text-transform:uppercase;margin:{40 if grande else 28}px 0 {30 if grande else 20}px}}
+p{{font-size:{36 if grande else 29}px;line-height:1.4;margin:0}}
+.pie{{position:absolute;left:70px;right:70px;bottom:{56 if grande else 40}px;border-top:4px solid #0e0e10;padding-top:22px;font-size:27px;color:#3a3a40}}
+.pie b{{color:#0e0e10}}
+</style></head><body>
+<div class="tope">{e(marca)}<span>{hoy.strftime("%d/%m/%Y")}</span></div>
+<div class="dibujo">{ilustraciones.svg(nota.get("categoria"), nota["region"], titulo=nota["titulo"])}</div>
+<div class="cuerpo"><span class="tag">{e(REGIONES[nota["region"]])}</span>{f'<span class="tag tag2">{e(nota["categoria"])}</span>' if nota.get("categoria") not in (None, "", "otros") else ""}
+<h1>{e(nota["titulo"])}</h1><p>{e(nota["resumen"])}</p></div>
+<div class="pie"><b>{e(linea_fuentes(nota))}</b><br>{pie} Ilustración propia.</div>
+</body></html>"""
+
+    (carpeta / "placas").mkdir(exist_ok=True)
+    fc = FontConfiguration()
+    for n in notas:
+        for alto, sufijo in ((1350, "cuadrada"), (1920, "vertical")):
+            pdf = weasyprint.HTML(string=pagina(n, alto), base_url=str(AQUI)).write_pdf(font_config=fc)
+            doc = pypdfium2.PdfDocument(pdf)
+            imagen = doc[0].render(scale=96 / 72).to_pil().convert("RGB")
+            imagen = imagen.resize((1080, alto))
+            imagen.save(carpeta / f"placas/{n['n']:02d}_{sufijo}.png", "PNG")
+    return True
+
+
+def placas(notas, carpeta, marca, hoy, avisos):
+    if placas_html(notas, carpeta, marca, hoy, avisos):
+        return
+    avisos.append("Placas simples (sin ilustración): para el diseño completo instalá weasyprint y pypdfium2.")
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:
+        avisos.append("No hice placas: falta Pillow (pip install pillow).")
+        return
+    fuentes_ttf = [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "C:/Windows/Fonts/arialbd.ttf", "C:/Windows/Fonts/arial.ttf",
+    ]
+
+    def ttf(negrita, tam):
+        for ruta in (fuentes_ttf[0::2] if negrita else fuentes_ttf[1::2]):
+            if os.path.exists(ruta):
+                return ImageFont.truetype(ruta, tam)
+        return ImageFont.load_default()
+
+    fondo, texto, sol, gris = (14, 14, 16), (243, 240, 232), (198, 255, 61), (167, 167, 176)
+
+    def placa(nota, ancho, alto, nombre):
+        im = Image.new("RGB", (ancho, alto), fondo)
+        d = ImageDraw.Draw(im)
+        m = 80
+        d.rectangle([0, 0, ancho, 14], fill=sol)
+        d.text((m, 70), marca.upper(), font=ttf(True, 40), fill=sol)
+        d.text((m, 125), hoy.strftime("%d/%m/%Y"), font=ttf(False, 30), fill=gris)
+        etiqueta = REGIONES[nota["region"]].upper()
+        f_tag = ttf(True, 30)
+        w = d.textlength(etiqueta, font=f_tag)
+        y = 240 if alto < 1500 else 420
+        d.rounded_rectangle([m, y, m + w + 40, y + 56], radius=28, fill=sol)
+        d.text((m + 20, y + 10), etiqueta, font=f_tag, fill=fondo)
+        y += 100
+        f_tit = ttf(True, 64)
+        for linea in textwrap.wrap(nota["titulo"], 26):
+            d.text((m, y), linea, font=f_tit, fill=texto)
+            y += 80
+        y += 30
+        f_res = ttf(False, 38)
+        for linea in textwrap.wrap(nota["resumen"], 44):
+            d.text((m, y), linea, font=f_res, fill=texto)
+            y += 52
+        d.line([m, alto - 170, ancho - m, alto - 170], fill=gris, width=2)
+        d.text((m, alto - 140), linea_fuentes(nota), font=ttf(False, 32), fill=gris)
+        pie = ("Resumen propio. Nota completa en el medio citado." if nota["resumen_con_ia"]
+               else "Nota completa en el medio citado.")
+        d.text((m, alto - 90), pie, font=ttf(False, 26), fill=gris)
+        im.save(carpeta / nombre, "PNG")
+
+    (carpeta / "placas").mkdir(exist_ok=True)
+    for n in notas:
+        placa(n, 1080, 1350, f"placas/{n['n']:02d}_cuadrada.png")   # Instagram y Facebook (4:5)
+        placa(n, 1080, 1920, f"placas/{n['n']:02d}_vertical.png")   # TikTok, historias y estados
+
+
+# ---------------------------------------------------------------- principal
+
+def main():
+    ap = argparse.ArgumentParser(description="Prototipo de gaceta automática Noticias Pie de Palo")
+    ap.add_argument("--fuentes", default=str(AQUI / "fuentes.json"))
+    ap.add_argument("--horas", type=int, default=24, help="antigüedad máxima de las noticias")
+    ap.add_argument("--ia", choices=["simple", "ollama", "claude"], default="simple")
+    ap.add_argument("--modelo", help="modelo para --ia (ej. qwen3.5:4b, gemma4:e4b, claude-opus-5-6)")
+    ap.add_argument("--marca", default="Noticias Pie de Palo")
+    ap.add_argument("--salida", default=str(AQUI / "salida"))
+    ap.add_argument("--demo", action="store_true", help="usa ejemplo/fuentes_demo.json, sin internet")
+    ap.add_argument("--probar", action="store_true", help="solo prueba qué feeds responden")
+    ap.add_argument("--web", action="store_true", help="también arma la página web en sitio/")
+    ap.add_argument("--automatico", action="store_true",
+                    help="para la actualización sola: lo sensible no se publica y queda para revisar")
+    a = ap.parse_args()
+
+    ruta = Path(AQUI / "ejemplo" / "fuentes_demo.json" if a.demo else a.fuentes)
+    config = json.loads(ruta.read_text(encoding="utf-8"))
+    if a.demo:
+        a.horas = 24 * 365 * 50
+
+    if a.probar:
+        for f in config["fuentes"]:
+            try:
+                n = len(leer_feed(descargar(f["url"], ruta.parent), f))
+                print(f"OK   {n:3d} notas  {f['nombre']:28s} {f['url']}")
+            except Exception as e:
+                print(f"FALLA          {f['nombre']:28s} {f['url']}  ({e.__class__.__name__})")
+        return
+
+    avisos = []
+    hoy = dt.datetime.now(ZONA)
+    todas = juntar(config, ruta.parent, a.horas, avisos)
+    if not todas:
+        print("No encontré noticias. Avisos:\n  " + "\n  ".join(avisos))
+        sys.exit(1)
+    elegidos = elegir(agrupar(todas))
+    notas = armar_notas(elegidos, a.ia, a.modelo, avisos)
+    guardar_memoria()
+    retenidas = [n for n in notas if n.get("retenida")] if a.automatico else []
+    publicables = [n for n in notas if n not in retenidas]
+    for i, n in enumerate(publicables, 1):
+        n["n"] = i
+
+    carpeta = Path(a.salida) / hoy.strftime("%Y-%m-%d_%H%M")
+    carpeta.mkdir(parents=True, exist_ok=True)
+    (carpeta / "notas.json").write_text(json.dumps(notas, ensure_ascii=False, indent=2), encoding="utf-8")
+    for nombre, contenido in textos_por_red(publicables, a.marca, hoy).items():
+        (carpeta / nombre).write_text(contenido, encoding="utf-8")
+    if not a.automatico:
+        placas(publicables, carpeta, a.marca, hoy, avisos)
+    (carpeta / "revision.html").write_text(pagina_revision(notas, avisos, a.marca, hoy), encoding="utf-8")
+
+    if a.web:
+        import web
+        cfg = json.loads((AQUI / "sitio.json").read_text(encoding="utf-8"))
+        destino = web.generar_sitio(publicables, AQUI / "sitio", a.marca, hoy, cfg.get("redes", {}),
+                                    config["fuentes"])
+        print(f"Página web lista en {destino} (revisala antes de subirla).")
+
+    if retenidas:
+        print(f"{len(retenidas)} notas sensibles quedaron sin publicar, para revisar a mano.")
+    alertas = sum(1 for n in notas if n["revisar"])
+    print(f"Listo: {len(todas)} noticias leídas, {len(notas)} elegidas, {alertas} con algo para revisar.")
+    print(f"Abrí {carpeta / 'revision.html'} para revisar antes de publicar.")
+    for x in avisos:
+        print("Aviso:", x)
+
+
+if __name__ == "__main__":
+    main()
