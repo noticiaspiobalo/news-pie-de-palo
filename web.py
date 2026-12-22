@@ -93,7 +93,69 @@ LOGO = """<svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="fa
 CORTOS = {"sanjuan": "SJ", "cuyo": "CUYO", "pais": "PAÍS"}
 
 
-def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inicio", total=None, hay_propias=False):
+# ---------------------------------------------------------------- para Google (mapa del sitio y datos de cada nota)
+
+SITIO = {"dominio": "", "verificacion_google": ""}  # se completa en generar_sitio con sitio.json
+
+
+def url_absoluta(ruta):
+    dominio = SITIO.get("dominio", "")
+    if not link_seguro(dominio):
+        return ""
+    return dominio.rstrip("/") + "/" + ("" if ruta == "index.html" else ruta)
+
+
+def json_ld(datos):
+    """Datos estructurados para buscadores. Es un bloque de datos: el navegador no lo ejecuta."""
+    if not datos:
+        return ""
+    texto = json.dumps(datos, ensure_ascii=False, separators=(",", ":"))
+    texto = texto.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+    return f'<script type="application/ld+json">{texto}</script>\n'
+
+
+def organizacion(marca):
+    org = {"@type": "NewsMediaOrganization", "name": marca}
+    if url_absoluta("index.html"):
+        org["url"] = url_absoluta("index.html")
+        org["publishingPrinciples"] = url_absoluta("como-trabajamos.html")
+    return org
+
+
+def datos_articulo(tipo, titulo, descripcion, ruta, cuando, marca, seccion=""):
+    datos = {
+        "@context": "https://schema.org", "@type": tipo,
+        "headline": str(titulo or "")[:110], "description": str(descripcion or "")[:300],
+        "inLanguage": "es-AR", "author": organizacion(marca), "publisher": organizacion(marca),
+    }
+    if cuando:
+        datos["datePublished"] = datos["dateModified"] = (cuando.isoformat(timespec="seconds")
+                                                          if isinstance(cuando, dt.datetime) else cuando.isoformat())
+    if seccion:
+        datos["articleSection"] = seccion
+    if url_absoluta(ruta):
+        datos["mainEntityOfPage"] = datos["url"] = url_absoluta(ruta)
+    return datos
+
+
+def cabecera_google(titulo, descripcion, ruta, datos, tipo_og="website"):
+    partes = []
+    canonica = url_absoluta(ruta) if ruta else ""
+    if canonica:
+        partes.append(f'<link rel="canonical" href="{e(canonica)}">')
+        partes.append(f'<meta property="og:url" content="{e(canonica)}">')
+    partes.append(f'<meta property="og:type" content="{e(tipo_og)}">')
+    partes.append(f'<meta property="og:title" content="{e(titulo)}">')
+    partes.append(f'<meta property="og:description" content="{e(descripcion)}">')
+    partes.append('<meta property="og:locale" content="es_AR">')
+    verif = str(SITIO.get("verificacion_google") or "")
+    if ruta == "index.html" and re.fullmatch(r"[A-Za-z0-9_-]{10,100}", verif):
+        partes.append(f'<meta name="google-site-verification" content="{e(verif)}">')
+    return "\n".join(partes) + "\n" + json_ld(datos)
+
+
+def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inicio", total=None, hay_propias=False,
+              ruta="", datos=None, tipo_og="website"):
     enlaces_redes = "".join(
         f"<li>{a_externo(url, nombre)}</li>" for nombre, url in redes.items() if link_seguro(url))
     redes_html = (f'<ul class="redes">{enlaces_redes}</ul>' if enlaces_redes
@@ -125,7 +187,7 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
 <meta name="color-scheme" content="light dark">
 <title>{e(titulo)}</title>
 <meta name="description" content="{e(descripcion)}">
-<link rel="stylesheet" href="estilos.css">
+{cabecera_google(titulo, descripcion, ruta, datos, tipo_og)}<link rel="stylesheet" href="estilos.css">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 </head>
 <body>
@@ -197,7 +259,11 @@ def pagina_nota(n, marca, redes, hoy):
 <div class="nota-texto">{texto}</div>
 <p class="credito credito-nota">{e(credito(fuentes))}</p>
 </div></article>"""
-    return plantilla(f"{n.get('titulo')} · {marca}", marca, cuerpo, redes, n.get("resumen", ""), actual="nota")
+    ruta = pagina_de(n) or ""
+    datos = datos_articulo("NewsArticle", n.get("titulo"), n.get("resumen"), ruta, cuando, marca,
+                           REGIONES.get(region, ""))
+    return plantilla(f"{n.get('titulo')} · {marca}", marca, cuerpo, redes, n.get("resumen", ""), actual="nota",
+                     ruta=ruta, datos=datos, tipo_og="article")
 
 
 # ---------------------------------------------------------------- notas propias (análisis y opinión)
@@ -295,7 +361,36 @@ def pagina_propia(p, marca, redes):
 <div class="nota-texto">{"".join(texto)}</div>
 {fuentes}
 </div></article>"""
-    return plantilla(f"{p['titulo']} · {marca}", marca, cuerpo, redes, p["bajada"], actual="nota")
+    ruta = f"analisis-{p['slug']}.html"
+    tipo = "OpinionNewsArticle" if p["tipo"] == "Opinión" else "AnalysisNewsArticle"
+    cuando = (dt.datetime.combine(p["fecha"], dt.time(8, 0), dt.timezone(dt.timedelta(hours=-3)))
+              if p["fecha"] else None)
+    datos = datos_articulo(tipo, p["titulo"], p["bajada"], ruta, cuando, marca, "Análisis")
+    return plantilla(f"{p['titulo']} · {marca}", marca, cuerpo, redes, p["bajada"], actual="nota",
+                     ruta=ruta, datos=datos, tipo_og="article")
+
+
+def datos_portada(marca):
+    datos = {"@context": "https://schema.org", "@graph": [organizacion(marca)]}
+    if url_absoluta("index.html"):
+        datos["@graph"].append({"@type": "WebSite", "name": marca, "url": url_absoluta("index.html"),
+                                "inLanguage": "es-AR"})
+    return datos
+
+
+def mapa_del_sitio(paginas):
+    """sitemap.xml: le dice a Google qué páginas hay y de cuándo es cada una. paginas = [(ruta, fecha)]."""
+    filas = []
+    for ruta, cuando in paginas:
+        url = url_absoluta(ruta)
+        if not url:
+            continue
+        fila = f"  <url><loc>{e(url)}</loc>"
+        if cuando:
+            fila += f"<lastmod>{e(cuando.isoformat(timespec='seconds') if isinstance(cuando, dt.datetime) else cuando.isoformat())}</lastmod>"
+        filas.append(fila + "</url>")
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(filas) + "\n</urlset>\n")
 
 
 def pagina_inicio(notas, marca, hoy, redes, propias=()):
@@ -338,7 +433,8 @@ def pagina_inicio(notas, marca, hoy, redes, propias=()):
                   f'</div></section>\n' + "\n".join(bloques))
     return plantilla(f"{marca} · Noticias de San Juan, Cuyo y el país", marca, cuerpo, redes,
                      "Las noticias de San Juan, Cuyo y Argentina, contadas con nuestras palabras y sin vueltas.",
-                     hoy=hoy, actual="inicio", total=len(numeradas), hay_propias=bool(propias))
+                     hoy=hoy, actual="inicio", total=len(numeradas), hay_propias=bool(propias),
+                     ruta="index.html", datos=datos_portada(marca))
 
 
 def pagina_como_trabajamos(marca, fuentes, redes):
@@ -369,7 +465,8 @@ def pagina_como_trabajamos(marca, fuentes, redes):
 <ul class="lista-fuentes">{lista}</ul>
 </div></section>"""
     return plantilla(f"Cómo trabajamos · {marca}", marca, cuerpo, redes,
-                     f"Las reglas editoriales y las fuentes de {marca}.", actual="reglas")
+                     f"Las reglas editoriales y las fuentes de {marca}.", actual="reglas",
+                     ruta="como-trabajamos.html")
 
 
 ESTILOS = """/* Noticias Pie de Palo. Estilo directo: bordes gruesos, sombras duras, color por región. Sin recursos externos. */
@@ -550,8 +647,15 @@ VERCEL = {
 }
 
 
-def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, propias=None):
+def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, propias=None, config=None):
     carpeta = Path(carpeta)
+    if config is None:
+        try:
+            config = json.loads((AQUI / "sitio.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            config = {}
+    SITIO["dominio"] = config.get("dominio", "")
+    SITIO["verificacion_google"] = config.get("verificacion_google", "")
     if propias is None:
         propias = leer_propias(AQUI / "propias")
     if carpeta.exists():
@@ -563,10 +667,17 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
     for n in list(archivo or []) + list(notas):
         if pagina_de(n):
             con_pagina[pagina_de(n)] = {**con_pagina.get(pagina_de(n), {}), **n}
+    mapa = [("index.html", hoy), ("como-trabajamos.html", None)]
     for nombre, n in con_pagina.items():
         (carpeta / nombre).write_text(pagina_nota(n, marca, redes, hoy), encoding="utf-8")
+        try:
+            cuando = dt.datetime.fromisoformat(n["publicada"]) if n.get("publicada") else hoy
+        except ValueError:
+            cuando = hoy
+        mapa.append((nombre, cuando))
     for p in propias:
         (carpeta / f"analisis-{p['slug']}.html").write_text(pagina_propia(p, marca, redes), encoding="utf-8")
+        mapa.append((f"analisis-{p['slug']}.html", p["fecha"]))
     (carpeta / "como-trabajamos.html").write_text(pagina_como_trabajamos(marca, fuentes, redes), encoding="utf-8")
     (carpeta / "estilos.css").write_text(ESTILOS, encoding="utf-8")
     (carpeta / "icono.svg").write_text(ICONO, encoding="utf-8")
@@ -574,7 +685,11 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
     (carpeta / "fuentes").mkdir()
     for archivo in (AQUI / "recursos" / "fuentes").iterdir():
         shutil.copy(archivo, carpeta / "fuentes" / archivo.name)
-    (carpeta / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
+    robots = "User-agent: *\nAllow: /\n"
+    if url_absoluta("index.html"):
+        (carpeta / "sitemap.xml").write_text(mapa_del_sitio(mapa), encoding="utf-8")
+        robots += f"\nSitemap: {url_absoluta('sitemap.xml')}\n"
+    (carpeta / "robots.txt").write_text(robots, encoding="utf-8")
     (carpeta / "vercel.json").write_text(json.dumps(VERCEL, indent=2), encoding="utf-8")
     return carpeta
 
