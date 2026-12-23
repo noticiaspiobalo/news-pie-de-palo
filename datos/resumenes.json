@@ -565,5 +565,31 @@
   },
   "cuando": "2026-12-23T00:42:49.338120-03:00",
   "v": 5
+ },
+ "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/": {
+  "resumen": {
+   "titulo": "La Corte frenó una nueva reelección de Insfrán en Formosa y él respondió",
+   "resumen": "La Corte Suprema declaró inconstitucional la cláusula que permitía a Gildo Insfrán buscar un noveno mandato consecutivo en Formosa, y el fallo también alcanza al vicegobernador Eber Solís. El gobernador contestó con un comunicado en el que prioriza la asistencia por el fenómeno…",
+   "cuerpo": "Desde San Juan el impacto directo es, por ahora, nulo, pero es un caso de política nacional que vale la pena seguir de cerca. Según el máximo tribunal, la cláusula transitoria de la Constitución formoseña era un recurso para esquivar un fallo de 2024 que ya había invalidado la reelección indefinida en esa provincia.\n\nInsfrán respondió con un comunicado dirigido a los habitantes de la provincia. Dijo que su prioridad ahora es asistir a las familias afectadas por el fenómeno hídrico que golpea la región, y que las cuestiones electorales se discutirán el año que viene. También cuestionó que el fallo tenga, según él, argumentos políticos discutibles, y afirmó que sienta un precedente peligroso para el federalismo.\n\nEn el mensaje también reivindicó su trayectoria con la frase \"nunca me doblegué ante los poderosos\" y defendió el llamado Modelo Formoseño. Criticó además al poder central de Buenos Aires por haber decidido durante mucho tiempo sobre la provincia desde lejos.\n\nLo que viene es la discusión electoral de 2027 en Formosa, que el propio gobernador dice que se va a definir en las urnas.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-23T01:44:38.329685-03:00",
+  "v": 5
+ },
+ "https://www.lanacion.com.ar/espectaculos/personajes/clint-eastwood-el-ultimo-gran-exponente-de-un-hollywood-que-ya-no-existe-nid23122026/": {
+  "resumen": {
+   "titulo": "Murió Clint Eastwood a los 96 años en Carmel, California",
+   "resumen": "Clint Eastwood falleció a los 96 años en Carmel, California, dos años después de retirarse de la actividad sin anuncio público. Su obra, de la tradición clásica de Hollywood, incluyó una etapa final más humanista.",
+   "cuerpo": "Según informó la prensa cinematográfica, el actor y director murió a los 96 años en Carmel, el enclave de California donde vivía y donde llegó a ser alcalde en algún momento.\n\nSe supo que Eastwood se había retirado de la actividad dos años antes, sin un anuncio público, en línea con su perfil discreto de los últimos años.\n\nSe destaca que su última etapa como realizador tuvo un tono más humanista, cerrada en 2024 con Jurado n° 2, un film que, según se comentó, tuvo poca promoción por parte de Warner, el estudio con el que trabajó casi toda su vida.\n\nEntre sus títulos más recordados también aparece 15.17: Tren a París, con víctimas reales de un atentado actuando en la recreación del hecho. Hay lecturas distintas sobre su figura política, que incluyó su apoyo al Partido Republicano, pero se remarca que su obra no se puede reducir a una sola mirada.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-23T01:44:41.198304-03:00",
+  "v": 5
  }
 }

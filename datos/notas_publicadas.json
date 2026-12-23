@@ -1,5 +1,27 @@
 [
  {
+  "id": "38119f7617",
+  "region": "pais",
+  "titulo": "La Corte frenó una nueva reelección de Insfrán en Formosa y él respondió",
+  "resumen": "La Corte Suprema declaró inconstitucional la cláusula que permitía a Gildo Insfrán buscar un noveno mandato consecutivo en Formosa, y el fallo también alcanza al vicegobernador Eber Solís. El gobernador contestó con un comunicado en el que prioriza la asistencia por el fenómeno…",
+  "cuerpo": "Desde San Juan el impacto directo es, por ahora, nulo, pero es un caso de política nacional que vale la pena seguir de cerca. Según el máximo tribunal, la cláusula transitoria de la Constitución formoseña era un recurso para esquivar un fallo de 2024 que ya había invalidado la reelección indefinida en esa provincia.\n\nInsfrán respondió con un comunicado dirigido a los habitantes de la provincia. Dijo que su prioridad ahora es asistir a las familias afectadas por el fenómeno hídrico que golpea la región, y que las cuestiones electorales se discutirán el año que viene. También cuestionó que el fallo tenga, según él, argumentos políticos discutibles, y afirmó que sienta un precedente peligroso para el federalismo.\n\nEn el mensaje también reivindicó su trayectoria con la frase \"nunca me doblegué ante los poderosos\" y defendió el llamado Modelo Formoseño. Criticó además al poder central de Buenos Aires por haber decidido durante mucho tiempo sobre la provincia desde lejos.\n\nLo que viene es la discusión electoral de 2027 en Formosa, que el propio gobernador dice que se va a definir en las urnas.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T01:44:20.168861-03:00"
+ },
+ {
   "id": "519c5959dc",
   "region": "sanjuan",
   "titulo": "Milei frenó su camioneta en Vicente López y abrazó a Martín Palermo en plena calle",
