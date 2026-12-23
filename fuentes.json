@@ -1,5 +1,5 @@
 {
-  "_nota": "Fuentes de la gaceta. region: sanjuan | cuyo | pais. 'verificado' = se leyó el feed y funcionaba el 15/12/2026. 'solo_links_con' = del feed general del medio, se queda solo con las notas cuya dirección tiene esa sección. 'activo': false = fuente que fallaba el 15/12/2026; se deja anotada por si vuelve. Probar con: python3 gaceta.py --probar 'tipo': 'radar' = canal de streaming (Gelatina, Carajo, etc.): sirve para saber de qué se habla, pero nunca es la fuente de un dato ni aparece citado; una nota siempre necesita un medio con noticias escritas.",
+  "_nota": "Fuentes de la gaceta. region: sanjuan | cuyo | pais. 'verificado' = se leyó el feed y funcionaba el 15/12/2026. 'solo_links_con' = del feed general del medio, se queda solo con las notas cuya dirección tiene esa sección. 'activo': false = fuente que fallaba el 15/12/2026; se deja anotada por si vuelve. Probar con: python3 gaceta.py --probar 'tipo': 'radar' = canal de streaming (Gelatina, Carajo, etc.): sirve para saber de qué se habla, pero nunca es la fuente de un dato ni aparece citado; una nota siempre necesita un medio con noticias escritas. region 'provincias' = medios de otras provincias, con 'provincia' para mostrar de dónde es la nota; va como mucho una nota por provincia. 'solo_si_menciona' = el feed mezcla noticias del país: se queda solo con las que nombran la provincia o sus ciudades. Los medios de provincias se leyeron y funcionaban el 23/12/2026.",
   "fuentes": [
     {
       "nombre": "Diario de Cuyo",
@@ -96,6 +96,198 @@
       "nombre": "elDiarioAR",
       "region": "pais",
       "url": "https://www.eldiarioar.com/rss/",
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Cba24n",
+      "provincia": "Córdoba",
+      "region": "provincias",
+      "url": "https://www.cba24n.com.ar/rss.xml",
+      "solo_si_menciona": [
+        "cordoba",
+        "cordobes",
+        "cordobesa",
+        "cordobeses",
+        "carlos paz",
+        "rio cuarto",
+        "villa maria",
+        "llaryora",
+        "passerini"
+      ],
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "UNO Santa Fe",
+      "provincia": "Santa Fe",
+      "region": "provincias",
+      "url": "https://www.unosantafe.com.ar/rss/pages/santa-fe.xml",
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "La Gaceta (Tucumán)",
+      "provincia": "Tucumán",
+      "region": "provincias",
+      "url": "https://feeds.feedburner.com/LaGaceta-General",
+      "solo_si_menciona": [
+        "tucuman",
+        "tucumano",
+        "tucumana",
+        "tucumanos",
+        "yerba buena",
+        "tafi",
+        "jaldo"
+      ],
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Todo Jujuy",
+      "provincia": "Jujuy",
+      "region": "provincias",
+      "url": "https://www.todojujuy.com/rss/pages/jujuy.xml",
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Diario Panorama",
+      "provincia": "Santiago del Estero",
+      "region": "provincias",
+      "url": "https://www.diariopanorama.com/rss",
+      "solo_si_menciona": [
+        "santiago del estero",
+        "santiagueno",
+        "santiaguena",
+        "santiaguenos",
+        "la banda",
+        "termas de rio hondo"
+      ],
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "El Ancasti",
+      "provincia": "Catamarca",
+      "region": "provincias",
+      "url": "https://www.elancasti.com.ar/rss/pages/home.xml",
+      "solo_si_menciona": [
+        "catamarca",
+        "catamarqueno",
+        "catamarquena",
+        "catamarquenos",
+        "jalil"
+      ],
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "LM Neuquén",
+      "provincia": "Neuquén",
+      "region": "provincias",
+      "url": "https://www.lmneuquen.com/rss/pages/neuquen.xml",
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Diario Río Negro",
+      "provincia": "Río Negro",
+      "region": "provincias",
+      "url": "https://www.rionegro.com.ar/feed",
+      "solo_si_menciona": [
+        "rio negro",
+        "rionegrino",
+        "rionegrina",
+        "bariloche",
+        "viedma",
+        "cipolletti",
+        "general roca",
+        "alto valle",
+        "las grutas",
+        "weretilneck"
+      ],
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "El Día (La Plata)",
+      "provincia": "Buenos Aires",
+      "region": "provincias",
+      "url": "https://www.eldia.com/.rss",
+      "solo_si_menciona": [
+        "la plata",
+        "platense",
+        "platenses",
+        "bonaerense",
+        "bonaerenses",
+        "provincia de buenos aires",
+        "kicillof",
+        "conurbano",
+        "mar del plata"
+      ],
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Primera Edición",
+      "provincia": "Misiones",
+      "region": "provincias",
+      "url": "https://www.primeraedicion.com.ar/feed/",
+      "solo_si_menciona": [
+        "misiones",
+        "misionero",
+        "misionera",
+        "misioneros",
+        "posadas",
+        "obera",
+        "iguazu",
+        "eldorado",
+        "passalacqua"
+      ],
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Diario Norte",
+      "provincia": "Chaco",
+      "region": "provincias",
+      "url": "https://www.diarionorte.com/rss",
+      "solo_si_menciona": [
+        "chaco",
+        "chaqueno",
+        "chaquena",
+        "chaquenos",
+        "resistencia",
+        "saenz pena",
+        "zdero"
+      ],
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Diario Época",
+      "provincia": "Corrientes",
+      "region": "provincias",
+      "url": "https://www.diarioepoca.com/rss",
+      "solo_si_menciona": [
+        "corrientes",
+        "correntino",
+        "correntina",
+        "correntinos",
+        "goya",
+        "paso de los libres",
+        "valdes"
+      ],
+      "verificado": true,
+      "activo": true
+    },
+    {
+      "nombre": "Agencia de Noticias San Luis",
+      "provincia": "San Luis",
+      "region": "cuyo",
+      "url": "https://agenciasanluis.com/feed/",
+      "oficial": true,
       "verificado": true,
       "activo": true
     },
