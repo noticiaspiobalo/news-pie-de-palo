@@ -1,5 +1,49 @@
 [
  {
+  "id": "88eb88cc5d",
+  "region": "sanjuan",
+  "titulo": "Ruta 40 Sur: San Juan prepara licitación de tres tramos y apunta a arrancar en enero",
+  "resumen": "Según San Juan al Mundo, el Gobierno provincial prepara una licitación única para los tres tramos de la Ruta 40 Sur, con una empresa distinta por sector y dos años de ejecución. El llamado se concretaría en 15 días y los trabajos apuntan a arrancar a fines de enero de 2027.",
+  "cuerpo": "La Provincia de San Juan se prepara para licitar la obra de los tres tramos de la Ruta 40 Sur, entre el límite con Mendoza y Pocito. Según San Juan al Mundo, el llamado se haría en los próximos 15 días, y la idea es que los trabajos empiecen a fines de enero de 2027.\n\nLa licitación sería una sola para los tres sectores, pero cada uno tendría una constructora diferente. Según lo informado, la intención es hacer todo en paralelo y no por etapas, para acortar los tiempos. El plazo estimado de ejecución es de dos años.\n\nEl primer tramo va desde el límite con Mendoza hasta Tres Esquinas, en Sarmiento. El segundo une Tres Esquinas con el acceso a Cochagual, y el tercero llega desde ahí hasta calle 8, en Pocito.\n\nEn cuanto al financiamiento, la Provincia tiene un crédito de 160 millones de dólares de la Corporación Andina de Fomento (CAF) para los tramos primero y tercero. El tramo intermedio cuenta con fondos nacionales comprometidos. El texto habla de una inversión millonaria, pero no informa el monto total.\n\nLa Ruta 40 Sur es clave para conectar San Juan con Mendoza y para mover la producción. El plan oficial también prevé generar puestos de trabajo ligados a la construcción.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/ruta-40-sur-san-juan-prepara-la-licitacion-de-los-tres-tramos-y-apunta-a-arrancar-en-enero_1797992543"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-22T23:43:06.813827-03:00"
+ },
+ {
+  "id": "7de9117089",
+  "region": "pais",
+  "titulo": "Imputan por evasión a Manuel Adorni y a su esposa Bettina Angeletti",
+  "resumen": "La fiscal Gabriela Ruiz Morales imputó por evasión al exjefe de Gabinete Manuel Adorni y a su esposa, y pidió que ARCA determine la deuda tributaria de ambos. La causa pasó a la Justicia en lo Penal Económico, a cargo del juez Javier López Biscayart, porque la investigación por…",
+  "cuerpo": "La fiscal federal Gabriela Ruiz Morales formalizó la imputación por evasión contra Manuel Adorni, exjefe de Gabinete, y también contra su esposa, Bettina Angeletti. El expediente venía de Comodoro Py, donde el juez Ariel Lijo lo envió a la Justicia en lo Penal Económico a pedido del fiscal Gerardo Pollicita. Con ese traslado, la causa dejó de tramitarse como un caso de corrupción.\n\nEl cambio se dio porque la Justicia federal consideró suficiente la explicación de Adorni sobre el crecimiento de su patrimonio, de más de medio millón de dólares. Según su versión, el dinero provenía de ahorros no declarados y de ganancias en criptomonedas. Según los medios, Adorni dijo que su único error había sido no declararlo ante el fisco, y se comprometió a pagar impuestos, multas e intereses.\n\nRuiz Morales sostuvo en su dictamen que no hubo un error sino un ocultamiento deliberado, porque los contribuyentes habrían presentado datos falsos para no pagar tributos. Pidió que ARCA inicie el procedimiento para determinar la deuda y que, si corresponde, ambos sean citados a indagatoria. Según los textos, el delito de evasión puede extinguirse si se acepta la deuda y se paga el total de impuestos, intereses y un adicional del 50%.\n\nLos extractos coinciden en los hechos centrales, aunque uno de ellos menciona que la fiscalía dio por justificado el origen del incremento patrimonial frente a posibles delitos de corrupción. Todavía no está definido qué impuestos y períodos están comprometidos, ni cuánto se habría evadido.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/formalizaron-la-acusacion-contra-manuel-adorni-por-evasion-nid22122026/"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/politica/manuel-adorni-y-esposa-imputados-evasion-los-detalles-n6591838"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-22T23:43:06.813827-03:00"
+ },
+ {
   "id": "519c5959dc",
   "region": "sanjuan",
   "titulo": "Milei se bajó de su camioneta y abrazó a Martín Palermo en Vicente López",
