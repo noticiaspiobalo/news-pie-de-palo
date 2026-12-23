@@ -1,0 +1,46 @@
+titulo: Ciberataques a Coto y La Anónima: lo que las cadenas no contaron y lo que conviene hacer
+bajada: Dos cadenas de supermercados muy conocidas del país sufrieron incidentes informáticos en la semana de Navidad. Ninguna confirmó robo de datos, pero tampoco explicaron qué pasó. En San Juan, la estafa con tarjetas ya es el delito informático más común.
+tipo: Análisis
+region: Argentina
+categoria: Ciberseguridad
+fecha: 2026-12-23
+estado: publicar
+fuentes: Infobae, 21/12/2026; BAE Negocios, 21/12/2026; MDZ, 21/12/2026; La Nación, 22/12/2026; Perfil, 22/12/2026; Mario Vadillo (abogado, columna en su sitio), 22/12/2026; iProUP, 23/12/2026; Diario de Cuyo, 11/11/2026; Tiempo de San Juan, 14/11/2026
+---
+Qué pasó
+Coto, una de las grandes cadenas de supermercados del país, apagó su tienda online, Coto Digital, a pocos días de Nochebuena. Según la mayoría de las coberturas, los problemas empezaron el sábado 19 (Infobae y BAE Negocios, 21/12); La Nación ubica la suspensión en la noche del domingo 20 (22/12). En su comunicado, la empresa habló de "actividades inusuales" que podían afectar su seguridad informática y dijo que cortó el servicio de forma preventiva (Infobae y BAE Negocios, 21/12). Las sucursales siguieron abiertas y la cadena prometió entregar los pedidos ya hechos (La Nación, 22/12). Las versiones sobre la vuelta no coinciden: el martes 22 La Nación informaba que el sitio seguía caído, y el miércoles 23 iProUP reportó que el servicio se había reactivado (iProUP, 23/12).
+
+El mismo fin de semana trascendió un segundo caso. La Anónima, la cadena de la familia Braun con fuerte presencia en la Patagonia, detectó el viernes 18 un intento de ataque sobre algunos equipos, los aisló y reforzó su seguridad (La Nación, 22/12). Según fuentes del sector, los atacantes llegaron a una computadora de un frigorífico (Infobae, 21/12). No se precisó si fue la planta de Salto, en Buenos Aires, o la de Speluzzi, en La Pampa (Perfil, 22/12). La empresa aseguró que su rápida reacción evitó cualquier impacto en la operación, y su tienda online siguió funcionando (La Nación, 22/12; iProUP, 23/12).
+
+Qué implica
+Lo más importante es lo que todavía no se sabe. Ninguna de las dos cadenas informó una filtración de datos de clientes, y hasta ahora no hay evidencia de que la haya habido (iProUP, 23/12). Pero Coto tampoco explicó qué tipo de incidente sufrió, qué parte de su plataforma quedó comprometida ni hasta dónde llegó el daño (Infobae, 21/12; La Nación, 22/12). Su comunicado, además, evitó usar la palabra ciberataque (Perfil, 22/12).
+
+El momento no es casual. Según el INDEC, las ventas de supermercados de diciembre del año pasado fueron 24,3% más altas que las de noviembre (Infobae y BAE Negocios, 21/12). El experto en ciberseguridad Segundo Carranza explicó que las fiestas combinan picos de compras con equipos técnicos reducidos, y que elegir esa fecha "no es casualidad" (iProUP, 23/12).
+
+Lo que juega en contra
+El problema de fondo es la información. El abogado Mario Vadillo recordó que la Ley de Defensa del Consumidor obliga a las empresas a informar a sus clientes de manera clara, y planteó que miles de compradores siguen sin saber si sus datos quedaron expuestos (Vadillo, 22/12). Hasta el martes, las coberturas no mencionaban ninguna denuncia judicial ni la intervención de un organismo oficial (La Nación, 22/12).
+
+Sobre las tarjetas, los especialistas no dicen lo mismo. El especialista Julio López, consultado por TN, señaló que las tiendas online suelen derivar el cobro a pasarelas de pago externas, por lo que muchas veces no guardan el número completo ni el código de seguridad, aunque aclaró que no se puede descartar nada sin datos oficiales (MDZ, 21/12). iProUP, en cambio, advierte que los supermercados suelen guardar el número de la tarjeta, pero no el código del dorso, que se escribe en cada compra (iProUP, 23/12).
+
+El riesgo más inmediato quizás no sea el ataque en sí, sino lo que viene después: mensajes falsos que usan el nombre de la empresa. La recomendación de los especialistas es desconfiar de correos, SMS o WhatsApp que ofrezcan reintegros, cupones o "reprogramar" un pedido; revisar los movimientos de la tarjeta usada para comprar online; cambiar la contraseña de la cuenta del supermercado y de cualquier otro servicio con la misma clave, y activar la verificación en dos pasos donde se pueda (iProUP, 23/12).
+
+Cómo toca a San Juan
+El caso pasó lejos, pero el tipo de estafa que más se teme después de un hackeo es justamente la que más se denuncia acá. Una investigación de la Escuela de Seguridad de la Universidad Católica de Cuyo encontró que los casos más frecuentes en la provincia son el fraude con tarjetas (34%), el acceso sin permiso a cuentas personales (cerca de 33%) y la suplantación de identidad (20%). El 83,2% de los encuestados dijo que nunca recibió una capacitación para prevenir estos delitos (Tiempo de San Juan, 14/11).
+
+Las cifras oficiales también crecen. La fiscalía especializada en delitos informáticos y estafas, creada en febrero de 2024, registró más de 5.300 casos en su primer año, cuando las proyecciones hablaban de 2.700 a 2.800 (Tiempo de San Juan, 14/11; Diario de Cuyo, 11/11). El secretario de Seguridad, Enrique Delgado, habló de 200 a 250 hechos por mes (Tiempo de San Juan, 14/11). La misma universidad presentó un anteproyecto de ley de prevención, con educación digital en las escuelas y una línea gratuita para víctimas, que está en estudio en Diputados (Diario de Cuyo, 11/11).
+
+La otra mirada
+También se puede leer lo que hicieron las empresas como una señal de que los controles funcionaron. Coto prefirió perder ventas en su semana más fuerte antes que arriesgar los datos de sus clientes, y La Anónima dice que frenó el intento antes de que hiciera daño (La Nación, 22/12). Julio López recordó que las grandes cadenas invierten fuerte en infraestructura y que, aun así, ninguna empresa es inmune a delincuentes que perfeccionan sus métodos (MDZ, 21/12). Desde esa mirada, no dar detalles mientras se investiga puede ser prudencia y no ocultamiento. La pregunta que queda abierta es cuánto tiempo puede durar ese silencio sin que los clientes pierdan la confianza.
+
+Acá te podés sacar más dudas:
+- Infobae, ciberataques a Coto y La Anónima y ventas de supermercados, 21/12/2026
+- BAE Negocios, comunicado de Coto y contexto de ventas navideñas, 21/12/2026
+- MDZ, qué puede pasar con los datos de los clientes (Julio López), 21/12/2026
+- La Nación, qué se sabe de los ciberataques a Coto y La Anónima, 22/12/2026
+- Perfil, los dos supermercados atacados y los frigoríficos de La Anónima, 22/12/2026
+- Mario Vadillo, qué pueden reclamar los clientes de Coto, 22/12/2026
+- iProUP, alerta por datos y tarjetas, especialistas y recomendaciones, 23/12/2026
+- Diario de Cuyo, ciberdelito en San Juan y proyecto de ley de la UCCuyo, 11/11/2026
+- Tiempo de San Juan, los casos de ciberdelito más frecuentes en San Juan, 14/11/2026
+
+(Análisis de Noticias Pie de Palo. Los datos están citados con su fuente; las interpretaciones son de la redacción.)
