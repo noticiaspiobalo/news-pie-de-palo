@@ -644,5 +644,33 @@
   },
   "cuando": "2026-12-23T03:49:22.200520-03:00",
   "v": 5
+ },
+ "https://www.perfil.com/internacional/eastwood-politico-libertario-mas-que-republicano-y-alcalde-de-un-pequeno-paraiso-junto-al-mar-aZXQs5Q0SdIw": {
+  "resumen": {
+   "titulo": "Murió Clint Eastwood a los 96 años: el lado político del actor que fue alcalde de…",
+   "resumen": "Clint Eastwood murió el martes 22 de diciembre a los 96 años en Carmel-by-the-Sea, California, donde había sido alcalde entre 1986 y 1988. Se lo recuerda por su perfil político atípico dentro del Partido Republicano, con posturas liberales en temas sociales.",
+   "cuerpo": "El actor y director, famoso por sus papeles de pistolero y policía duro en películas como \"Por un puñado de dólares\" y \"Harry el Sucio\", falleció en la localidad costera de Carmel-by-the-Sea, al sur de San Francisco, donde vivió la mayor parte de su vida.\n\nEn lo político, era un conservador atípico. Según se informó, en sus últimos años se describía a sí mismo como libertario más que republicano. Apoyaba el matrimonio homosexual, el derecho al aborto y el control de armas, y tenía posturas ateas que chocaban con parte de la derecha.\n\nSu momento más recordado fue en 2012, cuando apareció como invitado sorpresa en una convención republicana en apoyo a Mitt Romney y cuestionó a Barack Obama con un discurso dirigido a una silla vacía. En 2016 tuvo otra polémica por decir que votaría por Donald Trump antes que por Hillary Clinton, y en 2020 respaldó a Michael Bloomberg en la interna demócrata.\n\nEntre 1986 y 1988 fue alcalde de Carmel-by-the-Sea, una ciudad de menos de 5.000 habitantes. Se recuerda que en ese cargo impulsó un segundo juego de baños públicos y flexibilizó normas antiguas, como la prohibición de vender conos de helado.\n\nEl texto recibido queda incompleto en su parte final, por lo que no se pueden precisar otros detalles de su gestión municipal.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: partido"
+   ]
+  },
+  "cuando": "2026-12-23T04:57:30.070607-03:00",
+  "v": 5
+ },
+ "https://www.lanacion.com.ar/estados-unidos/migraciones/es-mexicano-y-pago-una-fianza-de-us15000-tras-ser-detenido-por-el-ice-en-un-aeropuerto-pero-su-hija-nid22122026/": {
+  "resumen": {
+   "titulo": "Un mexicano pagó fianza tras ser detenido por el ICE en Seattle, pero su hija siguió bajo…",
+   "resumen": "Una jueza federal ordenó liberar a Sofía Larrondo Hernández Mejía, de 25 años, arrestada por el ICE en el aeropuerto de Seattle, cinco días después de que su padre obtuvo una fianza de US$15.000. La decisión llega después de un hábeas corpus que cuestionó la detención sin…",
+   "cuerpo": "La joven, de 25 años, fue detenida el 21 de noviembre junto a su padre, Ricardo Larrondo Mendoza, de 56, en una pasarela de embarque del aeropuerto de Seattle cuando iban a un bautismo en California. El episodio quedó registrado en video.\n\nLa jueza federal Kymberly Evanson resolvió el hábeas corpus y describió a la joven como una persona sin antecedentes penales, con autorización de trabajo vigente, casada con un ciudadano estadounidense y con un trámite migratorio en curso. Recordó que miles de fallos consideraron inconstitucional mantener detenidas a personas de esa forma.\n\nSobre el aviso previo hay versiones distintas: la aerolínea dijo que no recibió notificación, y el Puerto de Seattle reconoció que la TSA dio un aviso limitado, por lo que sus comisionados pidieron una investigación independiente. La representante demócrata Pramila Jayapal anunció que pediría los videos de las cámaras corporales de los agentes.\n\nEl asilo del padre sigue pendiente y la investigación sobre el operativo todavía no tiene resultado.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-23T04:57:46.176410-03:00",
+  "v": 5
  }
 }
