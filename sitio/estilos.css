@@ -115,6 +115,22 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .nota-texto h2{font-family:var(--display);font-size:1.75rem;line-height:1.05;font-weight:900;text-transform:uppercase;margin:var(--s6) 0 var(--s3)}
 .credito-nota{margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid var(--borde)}
 
+/* Fotos ilustrativas */
+.con-foto{position:relative}
+.foto{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.foto-aviso{position:absolute;left:8px;bottom:8px;background:rgba(14,14,16,.78);color:#f3f0e8;font-size:.6875rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 6px;line-height:1.4}
+
+/* Compartir */
+.compartir{margin:var(--s6) 0 0;padding:var(--s4);border:var(--linea) solid var(--borde);background:var(--sup);box-shadow:var(--sombra-chica)}
+.compartir-titulo{margin:0 0 var(--s3);font-family:var(--display);font-size:1.25rem;font-weight:900;text-transform:uppercase;letter-spacing:.04em}
+.compartir-fila{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.compartir-fila button{font-family:var(--display);font-size:1.0625rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:8px var(--s4);border:var(--linea) solid var(--borde);background:var(--lima);color:#0e0e10;cursor:pointer;box-shadow:var(--sombra-chica);margin-bottom:var(--s3)}
+.compartir-fila button.compartir-copiar{background:var(--papel);color:var(--tinta)}
+.compartir-fila button[hidden]{display:none}
+.compartir-redes{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--s2)}
+.compartir-red{display:inline-block;font-weight:800;font-size:.875rem;text-decoration:none;padding:6px var(--s3);border:var(--linea) solid var(--borde);background:var(--papel);color:var(--tinta)}
+.compartir-red:hover{background:var(--acento,var(--lima));color:#0e0e10}
+
 /* Análisis y opinión (notas propias) */
 .region-analisis{--acento:var(--lima)}
 .pill-analisis{background:var(--lima);color:#0e0e10}
