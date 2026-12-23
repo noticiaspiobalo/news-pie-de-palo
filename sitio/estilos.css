@@ -69,6 +69,7 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .cuenta{font-family:var(--display);font-size:1rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:var(--linea) solid var(--borde);padding:2px var(--s2);background:var(--sup)}
 .region-sanjuan{--acento:var(--sol)}
 .region-cuyo{--acento:var(--violeta)}
+.region-provincias{--acento:var(--lima)}
 .region-pais{--acento:var(--cielo)}
 .region-cabeza h2::after{content:"";display:block;height:10px;margin-top:var(--s2);background:var(--acento,var(--lima));border:var(--linea) solid var(--borde)}
 
@@ -86,6 +87,7 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .tag{display:inline-block;font-family:var(--display);font-size:.875rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:2px 6px;border:1.5px solid var(--borde);background:var(--papel);color:var(--tinta)}
 .tag-sanjuan{background:var(--sol);color:#0e0e10;border-color:#0e0e10}
 .tag-cuyo{background:var(--violeta);color:#0e0e10;border-color:#0e0e10}
+.tag-provincias{background:var(--lima);color:#0e0e10;border-color:#0e0e10}
 .tag-pais{background:var(--cielo);color:#0e0e10;border-color:#0e0e10}
 .tag-ok{background:var(--lima);color:#0e0e10;border-color:#0e0e10}
 .titular{margin:0 0 var(--s3);font-family:var(--display);font-size:1.5rem;line-height:1.08;font-weight:800;letter-spacing:0}

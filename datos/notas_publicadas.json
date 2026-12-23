@@ -1,10 +1,11 @@
 [
  {
-  "id": "03044ef268",
+  "id": "d8df397a18",
   "region": "sanjuan",
-  "titulo": "Milei habló del plan de alfabetización lanzado en San Juan y de sus resultados",
-  "resumen": "En una entrevista con Pedro Rosemblat, Milei recordó el lanzamiento del plan de alfabetización en la Casa Natal de Sarmiento y dijo que Lengua mejoró dos años después. Matemática, según él, quedó estable y ahora toca reforzarla.",
-  "cuerpo": "El Presidente Javier Milei mencionó a San Juan durante la entrevista que mantuvo en la Casa Rosada. Según relató, el Plan Nacional de Alfabetización se lanzó en la provincia, en la Casa Natal de Domingo Faustino Sarmiento, y lo vinculó con resultados que se vieron dos años después.\n\nDe acuerdo con lo que sostuvo Milei, las evaluaciones posteriores mostraron avances en Lengua en todas las jurisdicciones, con subas de hasta el 70%, y las provincias que partían de una situación más postergada fueron las que más progresaron. En Matemática, en cambio, dijo que los resultados se mantuvieron estables y que el próximo objetivo es reforzar esa área.\n\nHay un punto para aclarar: el Presidente dijo que el lanzamiento fue en el Día del Maestro, pero el acto al que se refirió fue el 4 de julio de 2024, cuando presentó el plan en esa casa junto a funcionarios nacionales y autoridades educativas provinciales. El Día del Maestro se conmemora cada 11 de septiembre, en homenaje a Sarmiento.\n\nPara San Juan, el dato tiene peso porque la provincia quedó ligada a la política de alfabetización del Gobierno nacional. Los textos disponibles no detallan cómo se aplicó el plan en las escuelas sanjuaninas.\n\nEl tramo educativo fue solo una parte de una entrevista de unas dos horas y veinte minutos, que también pasó por la situación de los jubilados y por distintos temas de la economía.",
+  "provincia": "",
+  "titulo": "Milei volvió a nombrar a San Juan por el plan de alfabetización y los resultados en Lengua",
+  "resumen": "En una entrevista con Pedro Rosemblat, el presidente Javier Milei recordó el Plan Nacional de Alfabetización que se presentó en San Juan en julio de 2024. Según dijo, las evaluaciones posteriores mostraron mejoras en Lengua y en Matemática los resultados se mantuvieron estables.",
+  "cuerpo": "El lanzamiento del plan fue el 4 de julio de 2024, en la Casa Natal de Domingo Faustino Sarmiento, en la ciudad de San Juan. Milei estuvo ahí con funcionarios nacionales y autoridades educativas provinciales, y habló de la crisis educativa y de la necesidad de reforzar la alfabetización.\n\nDurante la entrevista, Milei afirmó que dos años después del inicio las pruebas mostraron mejoras en Lengua en todas las jurisdicciones, con subas de hasta 70%. También sostuvo que las provincias que partían de peor situación fueron las que más avanzaron.\n\nEn cambio, sobre Matemática dijo que los resultados se mantuvieron estables y que el próximo paso es reforzar esa materia.\n\nHay un detalle que conviene aclarar: el mandatario mencionó que el lanzamiento fue en el Día del Maestro, pero la presentación no se hizo en esa fecha, que se conmemora el 11 de septiembre. Lo que sí quedó claro es que el acto fue en la casa natal de Sarmiento, en San Juan.\n\nPara los chicos y las familias de acá, el tema pasa por cómo se miden los avances en lectura y escritura en las escuelas de la provincia, y eso se va a ver en las próximas evaluaciones.",
   "categoria": "educación",
   "fuentes": [
    {
@@ -13,26 +14,184 @@
    },
    {
     "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/javier-milei-defendio-su-gestion-en-una-tensa-entrevista-con-pedro-rosemblat-nid23122026/"
+    "link": "https://www.lanacion.com.ar/politica/entrevista-de-javier-milei-y-pedro-rosemblat-en-vivo-hora-temas-y-donde-verla-nid23122026/"
    },
    {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/entretenimiento/asi-comenzo-la-entrevista-en-vivo-de-pedro-rosemblat-a-javier-milei-en-la-casa-rosada-aa4iT3W2J3o3"
-   },
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/politica/javier-milei-dara-entrevista-mano-mano-pedro-rosemblat-casa-rosada-prohibio-temas-n6591872"
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/mas-de-dos-horas-la-entrevista-completa-de-javier-milei-con-pedro-rosemblat/"
    }
   ],
   "resumen_con_ia": true,
   "copia_extracto_del_medio": false,
   "revisar": [],
   "retenida": false,
-  "publicada": "2026-12-23T19:07:15.945356-03:00"
+  "publicada": "2026-12-23T19:33:29.725178-03:00"
+ },
+ {
+  "id": "5d750dad2d",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "Las Lagunas (San Luis) suma obras para que el agua del río no vuelva a inundar el pueblo",
+  "resumen": "En San Luis, el gobernador Claudio Poggi inauguró en Las Lagunas las obras para ordenar el cauce del río y reducir el riesgo de inundaciones tras las lluvias fuertes de los últimos meses. Los trabajos incluyen gaviones, limpieza de un canal y un badén rediseñado para que el agua…",
+  "cuerpo": "Según informó el Gobierno de San Luis, las obras forman parte del Plan Maestro del Agua y del Proyecto Integral de Adecuación y Mitigación del Riesgo Hídrico. La idea es mejorar el drenaje y la salida del agua de lluvia en la zona urbana y periurbana de la localidad, que pertenece al departamento San Martín.\n\nEl presidente de San Luis Agua, Hugo Guzmán, explicó que se levantaron 350 metros de gaviones de un metro veinte de alto y un metro de ancho. Su función es contener el agua si el canal, ya limpio, llega a desbordarse, para que no llegue a la plaza, al pueblo ni al centro de salud.\n\nEn el badén, que antes dejaba acumular agua por infiltración, se colocaron dos caños de un metro de diámetro. Con eso, el agua de las calles laterales y la que llega del canal puede pasar por debajo, y en una lluvia común la circulación no debería cortarse. Solo cuando la crecida supere ese nivel el agua pasaría por encima.\n\nDesde Planificación de San Luis, el gerente Mauricio López señaló que la capacidad de evacuación de las cañerías supera lo calculado para crecidas con un período de recurrencia de entre 20 y 25 años. Las obras se inauguraron el mismo día que el CAPS de la localidad, y se hicieron en poco tiempo por la época de lluvias.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/23/1246783-el-gobierno-inauguro-las-obras-de-reencauzamiento-y-recuperacion-del-cauce-del-rio-en-las-lagunas/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T19:33:29.725178-03:00"
+ },
+ {
+  "id": "2d983c2bc0",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "Fiestas en San Luis: qué servicios de salud estarán abiertos en Navidad y Año Nuevo",
+  "resumen": "El sistema sanitario provincial de San Luis mantendrá el esquema de fin de semana y feriado durante Navidad y Año Nuevo. Los CAPS cierran esos días, pero las guardias de hospitales y demás dependencias seguirán funcionando.",
+  "cuerpo": "Según informó el Ministerio de Salud de San Luis, los CAPS van a estar cerrados el 24, 25 y 31 de diciembre de 2026, y también el 1° de enero de 2027.\n\nEn cambio, los hospitales, DOSEP, Salud Mental y el resto de las dependencias del sistema sanitario provincial mantendrán sus servicios de guardia activos durante esas cuatro jornadas, para atender urgencias y emergencias.\n\nDesde la misma cartera recordaron que, ante una crisis emocional, se puede pedir asistencia llamando al 911. La atención es gratuita, confidencial y disponible las 24 horas.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/23/1246447-como-funcionaran-los-servicios-de-salud-durante-las-fiestas-de-fin-de-ano/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T19:33:29.725178-03:00"
+ },
+ {
+  "id": "08430ab498",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "Corrientes arma operativo de tránsito y seguridad para Navidad y Año Nuevo",
+  "resumen": "En Corrientes, la Municipalidad va a sumarse a un operativo especial de tránsito y seguridad durante las fiestas de fin de año. La idea es ordenar la circulación, prevenir accidentes y cuidar a los vecinos que salgan a festejar.",
+  "cuerpo": "Para las celebraciones de Navidad y Año Nuevo, en la capital correntina se va a poner en marcha un dispositivo especial de tránsito y seguridad, y la Municipalidad va a ser parte de él.\n\nEl objetivo principal es que haya más orden en las calles, bajar la chance de siniestros viales y dar tranquilidad a quienes participen de los festejos.\n\nAunque la información disponible no detalla horarios, zonas ni cantidad de efectivos, sí queda claro que el operativo busca cubrir justamente los días de mayor movimiento de fin de año.\n\nPara los sanjuaninos que tengan planes con familia o amigos en Corrientes, conviene estar atentos a los cortes y cambios de circulación que se anuncien en las próximas horas.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398329-la-municipalidad-cooperara-en-el-operativo-de-transito-y-seguridad-por-las-fiestas"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T19:33:29.725178-03:00"
+ },
+ {
+  "id": "4169c2d397",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "Jujuy y Salta reclaman a Nación por los cortes de luz del NOA en diciembre",
+  "resumen": "Los gobiernos de Jujuy y Salta pidieron la intervención del Gobierno nacional tras los apagones del 17 y 23 de diciembre en el norte. Denuncian fallas en la red de TRANSENER y un recorte del 25% en las inversiones previstas.",
+  "cuerpo": "Según la presentación, los episodios del 17 y 23 de diciembre se originaron en estaciones transformadoras de la red de extra alta tensión que opera TRANSENER S.A.: El Bracho (Tucumán), Cobos (Salta) y San Juancito (Jujuy). El corte del 23 provocó una caída súbita de 1.974 megavatios y dejó sin suministro al 90% de los usuarios de Jujuy, al 98% de Salta, al 73% de Tucumán y al 42% de Catamarca.\n\nLos gobiernos sostienen que el calor y la demanda no alcanzan para explicar la magnitud de los cortes, y que hay problemas estructurales, falta de inversión y debilidades en la seguridad operativa del corredor eléctrico del norte. También cuestionan la reducción del 25% de las obligaciones de inversión de TRANSENER para 2025-2030, equivalente a $186.319 millones, sin una baja compensatoria de las tarifas.\n\nPor último, pidieron la intervención urgente de los organismos nacionales para garantizar seguridad, continuidad y calidad del servicio, y se reservaron el derecho de iniciar acciones administrativas y judiciales en defensa de los usuarios y de las autonomías provinciales.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/jujuy/jujuy-y-salta-denuncian-nacion-las-fallas-del-sistema-transporte-electrico-y-exigen-medidas-urgentes-n300579"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T19:33:29.725178-03:00"
+ },
+ {
+  "id": "32a0b77163",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "En Río Negro, el STJ marca atraso en las audiencias de Bariloche durante concursos de…",
+  "resumen": "En Río Negro, el presidente del Superior Tribunal de Justicia, Ricardo Apcarian, cuestionó durante las entrevistas a postulantes a juez de Garantías que la agenda de audiencias en Bariloche está muy atrasada. Es la Circunscripción más demorada en ese punto, según sus palabras, y…",
+  "cuerpo": "El horario de los magistrados y funcionarios del Poder Judicial rionegrino volvió a quedar en el centro de la escena durante las entrevistas del Consejo de la Magistratura de la Tercera Circunscripción, que se hicieron el martes en Bariloche.\n\nLa discusión salió cuando el fiscal Inti Isla, uno de los postulantes, fue consultado sobre su horario de ingreso. Él respondió que no lo consideraba un problema y que siempre entró a las 7.30. Apcarian le marcó que hay jueces que piden que no les asignen audiencias a las 8 y que gran parte de las audiencias se concentran después de las 10 en días hábiles. Al mismo planteo se sumó Alejandro Iwanow, otro postulante que trabaja como secretario penal en el Juzgado Federal de Bariloche.\n\nSegún Apcarian, la agenda de audiencias de esa circunscripción está atrasada y necesita reducirse. Afirmó que se trata de un problema con el que conviven desde hace tiempo y que intentan revertir.\n\nEl Consejo designó a Isla como juez de Garantías. Apcarian fue el único que votó por Iwanow, con el argumento de evitar que el Ministerio Público Fiscal se vacíe, ya que deberá cubrir la vacante que deja Isla.\n\nDesde el entorno judicial indicaron que el tema se revisa para optimizar los tiempos de las audiencias, aunque reconocieron que a veces se programan audiencias que después se suspenden.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/justicia/reclamo-de-apcarian-el-presidente-del-stj-a-jueces-por-el-atraso-con-las-audiencias-en-bariloche-4847227/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T19:33:29.725178-03:00"
+ },
+ {
+  "id": "58b457458c",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Benfica renovó a Gianluca Prestianni hasta 2031 y subió su cláusula a 110 millones de…",
+  "resumen": "El club portugués extendió el contrato del delantero argentino de 20 años por dos temporadas más, hasta junio de 2031. La cláusula de rescisión quedó fijada en 110 millones de euros, en un momento en que clubes como PSG y Bayern Munich siguen de cerca al jugador.",
+  "cuerpo": "La cláusula de rescisión quedó en 110 millones de euros, desde los 100 millones anteriores. Esa cifra funciona como freno para los interesados: cualquier club que quiera llevárselo tendrá que pagarla.\n\nLa renovación llega en un momento clave, porque se supo que en los últimos meses hubo fuertes intereses por el jugador de clubes como Bayern Munich, Arsenal y PSG. Hay versiones distintas sobre si el París Saint-Germain llegó a hacer una oferta formal, ya que algunas fuentes hablan de un interés reactivado sin propuesta concreta.\n\nEn lo deportivo, Prestianni suma 15 goles y ocho asistencias en 27 partidos de la temporada bajo la conducción de Marco Silva, según los datos citados. Desde Benfica señalaron que el jugador llegó desde Vélez en 2024.\n\nEl nivel también lo mantiene en el radar de la Selección Argentina, donde Lionel Scaloni lo tiene en cuenta en este período de renovación del plantel.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/futbol/benfica-le-prolongo-el-contrato-a-gianluca-prestianni-hasta-2031-nid23122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/deportes/benfica-blindo-a-gianluca-prestianni-renovo-hasta-2031-con-una-clausula-millonaria-azx9V4X2G0q2"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T19:33:29.725178-03:00"
+ },
+ {
+  "id": "7e171b0c60",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "La desigualdad del ingreso subió en el tercer trimestre y el decil más rico gana 15 veces…",
+  "resumen": "Según el Indec, el coeficiente de Gini llegó a 0,435 en el tercer trimestre, por encima del mismo período de 2025 y del trimestre anterior. La brecha entre el 10% más rico y el 10% más pobre quedó en 15 veces, en un contexto de recesión técnica y desempleo de 8,3%.",
+  "cuerpo": "Arranquemos por lo principal: la desigualdad en el ingreso per cápita se profundizó entre julio y septiembre, según los datos publicados por el Indec sobre 31 aglomerados urbanos. El coeficiente de Gini, que mide qué tan parejo se reparten los ingresos, subió a 0,435, contra 0,428 del trimestre anterior y 0,431 de un año atrás.\n\nLa distancia entre los extremos también creció. La mediana del ingreso per cápita familiar del decil más rico fue de $2.240.000 mensuales, mientras que el decil más pobre llegó a $150.000. El 10% más rico concentró el 24,4% de la masa total de ingresos y el 10% con menos recursos apenas el 3,1%.\n\nEn cuanto al trabajo, el ingreso promedio de la población ocupada fue de $1.225.035, pero la mediana quedó en $1.000.000, o sea que la mitad de los trabajadores cobró ese monto o menos. Los ingresos laborales explicaron el 78,6% de los recursos de los hogares, y los no laborales, como jubilaciones y alquileres, pesan mucho más en los deciles bajos.\n\nEl cuadro económico acompaña ese deterioro: según el Indec, el PIB cayó 1,6% frente al trimestre anterior, lo que configura una recesión técnica, y la desocupación llegó a 8,3%, el nivel más alto desde mediados de 2021. También hay una brecha de género: en la ocupación principal, los hombres ganaron en promedio $1.408.109 y las mujeres $994.956.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/economia/ingreso-per-capita-el-10-mas-rico-gana-15-veces-mas-que-el-sector-mas-pobre-n6591939"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/economia/la-desigualdad-aumento-en-el-tercer-trimestre-aXfhj9T1AlKS"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-23T19:33:29.725178-03:00"
  },
  {
   "id": "a399bcde75",
   "region": "sanjuan",
+  "provincia": "",
   "titulo": "Rechazaron el jury a la jueza De Marinis, pero el fallo de fondo sigue revocado",
   "resumen": "Los consejeros porteños descartaron por unanimidad un jury contra la jueza Laura De Marinis, que en septiembre frenó la aplicación de la baja de la edad de imputabilidad. La Cámara ya había revocado ese fallo, así que la ley de 14 años sigue vigente.",
   "cuerpo": "Lo que se decidió: la Comisión de Disciplina y Acusación de la Ciudad rechazó el pedido del Gobierno porteño para someter a la jueza a un jury. Los consejeros entendieron que no hubo una falta que justifique removerla, y que mientras una resolución pueda recurrirse no corresponde controlar lo que dice. La definición se tomó el 22 de diciembre y se conoció al día siguiente.\n\nEl caso de fondo: en septiembre, De Marinis declaró inconstitucional la aplicación del artículo 1 de la Ley 27.801 a un adolescente de 14 años acusado de tentativa de robo, y lo sobreseyó. El chico era uno de cuatro imputados, pero fue el único que quedó afuera. Después, el juzgado aclaró que esa decisión valía solo para ese expediente y no anulaba la ley nacional.\n\nPor qué no cambia la ley: el 25 de septiembre, la Sala III de la Cámara de Casación Penal Juvenil porteña dio lugar al recurso del Ministerio Público Fiscal, revocó el fallo y apartó a la jueza de la causa. Según los camaristas, no se había demostrado que la norma fuera incompatible con la Constitución ni con los tratados de derechos humanos. Entonces, el rechazo del jury no revive ni tumba la baja de la edad.\n\nPara San Juan: la ley rige desde el 5 de septiembre y alcanza a adolescentes de 14 a 17 años imputados por un delito, con foco en educación, reinserción y responsabilidad. Se supo que acá ya se abrió un debate sobre los ajustes procesales que hacen falta para aplicarla.",
@@ -56,6 +215,7 @@
  {
   "id": "a4c8e76196",
   "region": "sanjuan",
+  "provincia": "",
   "titulo": "Mesa navideña sanjuanina: ideas frescas con productos de la huerta y la tierra local",
   "resumen": "La jardinera Maru Bustos propuso reinventar la mesa de Navidad y Año Nuevo con ensaladas, picadas y postres que usen productos regionales, pensados para las altas temperaturas de la provincia. La idea es mantener el asado y el vitel toné, sumando sabores frescos de acá.",
   "cuerpo": "Pan dulce, garrapiñadas y turrones llegaron con la tradición europea, pero en San Juan las fiestas caen en pleno verano, con temperaturas cercanas a los 40 grados. Por eso, según explicó Bustos en su columna de jardinería, conviene adaptar la mesa a lo que se cultiva en la huerta y a lo que produce la tierra local.\n\nLa propuesta incluye ensaladas que combinan pera con rúcula, frutos secos para acompañar carnes, y preparaciones con cítricos, palta y hierbas aromáticas. Para las carnes de cerdo, Bustos recomendó una combinación de sabores dulces y salados.\n\nPara la picada, sugirió una salsa de yogur griego con ciboulette y tostadas, y sales saborizadas con romero o tomillo. También mencionó usar hierbas para condimentar carnes.\n\nEn los postres, propuso el melón de Sarmiento, reinventar el vigilante con dulce de membrillo o de batata con queso de cabra, o agregar granada a la ensalada de frutas. Hasta las bebidas pueden sumar, como una limonada con burro.\n\nLa invitación es animarse a probar sabores nuevos y armar una mesa que muestre el clima y la producción de San Juan.",
@@ -100,6 +260,7 @@
  {
   "id": "97713a743c",
   "region": "pais",
+  "provincia": "",
   "titulo": "Casco de la FIA en la entrevista a Milei y el debate en redes sobre el reportaje",
   "resumen": "Un casco miniatura de la FIA que apareció detrás del presidente durante su entrevista con Pedro Rosemblat reavivó el interés por el regreso de la Fórmula 1 al país. La charla también despertó una fuerte discusión en redes, con elogios y críticas al entrevistador.",
   "cuerpo": "Lo que más llamó la atención del reportaje fue un detalle de fondo: detrás de Javier Milei, apoyado sobre unos libros, había un casco en miniatura azul oscuro con las siglas FIA, la Federación Internacional del Automóvil. Muchos usuarios lo leyeron como una señal de la estrategia oficial para traer de vuelta el Gran Premio de Argentina al calendario internacional.\n\nPara que eso pase hay trabas técnicas y políticas. Según lo informado, el Gobierno nacional no participa de las negociaciones comerciales con Liberty Media: esas tratativas están en manos del Gobierno de la Ciudad de Buenos Aires y del promotor local, el Grupo OSD. La FIA homologa circuitos, pero no arma el calendario ni firma derechos. Además, el autódromo porteño necesita obras para llegar al Grado 1, y ese punto es clave en el proceso.\n\nEn redes, la entrevista se dividió. Desde el oficialismo celebraron el desempeño del Presidente y cuestionaron al conductor por no repreguntar. Desde el lado opositor y el ámbito periodístico también hubo críticas y defensas del entrevistador, sobre todo por el tramo dedicado a las jubilaciones y los datos económicos, con discusiones sobre si faltó preparación o réplica.",
@@ -595,6 +756,7 @@
  {
   "id": "6c366db078",
   "region": "sanjuan",
+  "provincia": "",
   "titulo": "Gustavo Fernández fue reelecto al frente de Dignidad Ciudadana hasta 2030",
   "resumen": "El ministro de Producción de San Juan, Gustavo Fernández, fue reelecto como presidente del partido Dignidad Ciudadana para el período 2026-2030. El partido, que en febrero cumple 25 años, ya anunció que sus actividades conmemorativas se darán a conocer más adelante.",
   "cuerpo": "La proclamación de las nuevas autoridades se hizo la noche del martes 22 de diciembre, en un encuentro de cierre de año en la sede partidaria de avenida Córdoba 136 oeste.\n\nFernández encabezó la lista \"Celeste y Blanca\". Lo acompañan Mónica Lobos, concejal de la Ciudad de San Juan, como vicepresidenta primera, y Ricardo Marún, secretario legislativo del Concejo Deliberante capitalino, como vicepresidente segundo.\n\nSegún la carta orgánica del partido, los mandatos duran cuatro años y se puede reelegir. Fernández, al asumir, dijo que para Dignidad Ciudadana es una responsabilidad integrar el frente que lidera el gobernador Marcelo Orrego, y renovó el compromiso de trabajar por el desarrollo de San Juan.\n\nCon esto, el partido dio por cerrada su actividad de 2026. En febrero de 2027 cumple 25 años de trayectoria política en la provincia, y la nueva Comisión Directiva anunciará pronto qué actividades va a organizar para celebrarlo.",
@@ -787,6 +949,7 @@
  {
   "id": "04a9915e14",
   "region": "sanjuan",
+  "provincia": "",
   "titulo": "Bullrich publicó un video con truco y mensaje para 2027 que reavivó las especulaciones…",
   "resumen": "La senadora Patricia Bullrich subió a X un video en el que juega truco desde el Senado y termina ingresando a la Casa Rosada, con una placa que marca el 10 de diciembre de 2027. Desde su entorno evitaron confirmar si es un lanzamiento electoral.",
   "cuerpo": "La senadora nacional Patricia Bullrich, jefa del bloque de La Libertad Avanza en el Senado, publicó en su cuenta de X un video en el que aparece jugando una partida de truco desde su despacho. El clip va con la canción \"Ganar\", del disco Bom de Lali Espósito y Miranda, y tiene el título \"Quiero, vale cuatro\".\n\nDesde el entorno de la senadora dijeron que prefieren mantener la ambigüedad y no precisar si se trata de un lanzamiento electoral. Según trascendió, el presidente Javier Milei pretende que Bullrich lo acompañe como candidata a vicepresidenta, algo que todavía no tiene una definición formal.\n\nEl gesto se suma a un momento de tensión entre la Casa Rosada y la jefa del bloque libertario, después de que se frustrara en el Senado la sesión para tratar el Acuerdo sobre Comercio e Inversión Recíprocos (ARTI). Hay versiones distintas sobre la relación entre ambos y sobre el alcance real de la postulación.\n\nPara San Juan, por ahora no hay un efecto concreto en lo inmediato. Lo que sí queda claro es que La Libertad Avanza no oficializó su fórmula para 2027 y que las negociaciones siguen abiertas.",
