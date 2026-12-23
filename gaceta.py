@@ -110,6 +110,29 @@ def titulo_entero(texto, maximo=110):
     return " ".join(palabras)
 
 
+def bajada_entera(texto, maximo=240):
+    """La bajada son oraciones completas: nunca termina cortada ni en "...". Si es larga, quedan las primeras
+    oraciones que entran; si la primera sola no entra, se corta en una pausa y se cierra con punto."""
+    texto = re.sub(r"\s+", " ", str(texto or "")).strip()
+    if texto.endswith("…"):
+        texto = texto[:-1].rstrip()
+    if len(texto) <= maximo:
+        return texto
+    salida = ""
+    for o in re.split(r"(?<=[.!?])\s+", texto):
+        if len(salida) + len(o) + 1 > maximo:
+            break
+        salida = (salida + " " + o).strip()
+    if salida:
+        return salida
+    corte = max(texto.rfind(x, 0, maximo) for x in (", ", "; ", " y ", " que "))
+    base = texto[:corte] if corte >= 60 else texto[:texto.rfind(" ", 0, maximo)]
+    palabras = base.rstrip(" ,:;—-").split()
+    while palabras and palabras[-1].lower() in CONECTORES_FINALES:
+        palabras.pop()
+    return " ".join(palabras) + "."
+
+
 def recortar(texto, maximo):
     if len(texto) <= maximo:
         return texto
@@ -581,7 +604,8 @@ Campos:
 - titulo: completo y que se entienda solo, de hasta 80 caracteres (nunca más de 100), informativo, sin signos
   de pregunta ni gancho. En palabras simples, sin jerga técnica (por ejemplo decil, coeficiente de Gini,
   interanual, IPC): decilo como lo diría cualquiera ("los que más ganan cobran 15 veces más que los que menos").
-- resumen: 2 oraciones, máximo 280 caracteres.
+- resumen (la bajada): 1 o 2 oraciones cortas y completas, de hasta 180 caracteres en total (nunca más de 220).
+  Solo lo esencial: qué pasó y por qué importa. Los detalles y las cifras de más van en el cuerpo.
 - cuerpo: de 3 a 5 párrafos cortos (máximo 1500 caracteres en total), separados por una línea en blanco.
   No repitas el resumen palabra por palabra y no cierres con opinión.
 - categoria: una de política, economía, sociedad, policiales, deportes, cultura, minería, salud, educación, clima, otros.
@@ -633,7 +657,7 @@ def datos_para_ia(g):
 def resumen_simple(g):
     n = next(x for x in g["notas"] if not x.get("radar"))
     base = primeras_oraciones(n["extracto"]) or n["titulo"]
-    return {"titulo": titulo_entero(n["titulo"]), "resumen": recortar(base, 280), "cuerpo": "", "categoria": "otros",
+    return {"titulo": titulo_entero(n["titulo"]), "resumen": bajada_entera(base), "cuerpo": "", "categoria": "otros",
             "exclusiva": False}
 
 
@@ -720,12 +744,12 @@ def limpiar_cuerpo(texto, maximo=1800):
     return "\n\n".join(salida)
 
 
-VERSION_MEMORIA = 6  # 6: títulos enteros y sin jerga. Sube cuando cambia cómo se revisa; lo guardado con otra versión se rehace una vez
+VERSION_MEMORIA = 7  # 7: bajadas cortas y enteras (6: títulos enteros y sin jerga). Sube cuando cambia cómo se revisa; lo guardado con otra versión se rehace una vez
 
 
 def _normalizar(r):
     r["titulo"] = titulo_entero(r.get("titulo", ""))
-    r["resumen"] = recortar(str(r.get("resumen", "")).strip(), 280)
+    r["resumen"] = bajada_entera(r.get("resumen", ""))
     r["cuerpo"] = limpiar_cuerpo(r.get("cuerpo", ""))
     return r
 
