@@ -1,5 +1,26 @@
 [
  {
+  "id": "1e95cdf4e6",
+  "region": "pais",
+  "titulo": "Quienes quieran la ciudadanía de EE.UU. tendrán que declarar sus redes sociales desde 2027",
+  "resumen": "Desde el 19 de enero de 2027, el Uscis pedirá los nombres de usuario de redes sociales a quienes buscan la naturalización. Un abogado de inmigración recomienda declarar todas las cuentas y cuidar lo que se publica.",
+  "cuerpo": "El Servicio de Ciudadanía e Inmigración de Estados Unidos (Uscis) actualizó el Formulario N-400, el que se usa para pedir la ciudadanía. Ahora, quienes tienen green card y quieren naturalizarse deben informar los nombres de usuario que usaron en los últimos cinco años en Facebook, X e Instagram. Según el organismo, la medida busca reforzar las investigaciones de seguridad nacional y detectar posibles fraudes.\n\nLas fechas son clave. A partir del 19 de enero de 2027, el Uscis solo va a aceptar la edición del 30 de enero de 2026 del formulario, que se publicó el 16 de diciembre pasado. Las versiones anteriores se rechazan si se presentan de forma electrónica o si el sello postal tiene esa fecha o una posterior.\n\nDesde esa misma fecha, no habrá rechazo automático si alguien no informa su usuario de redes, pero sí hay que completar todo con información precisa. Lo que falte puede demorar el trámite, pedir una revisión extra o llevar a otra acción del organismo. El Uscis aclaró que sus oficiales solo miran contenido de acceso público y que quienes hicieron la capacitación requerida son los habilitados para evaluarlo.\n\nUn abogado de inmigración, Martín Quiroz, habló sobre el tema y aconseja declarar todas las cuentas y usar las redes con cuidado. Según su mirada, conviene prestar atención a publicaciones sobre comunismo, al apoyo a países con políticas distintas a las de Estados Unidos, como Corea del Norte, y a críticas muy duras al pueblo de Israel.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/martin-quiroz-abogado-de-inmigracion-sobre-el-nuevo-requisito-del-uscis-hay-que-manejar-las-redes-nid20122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T03:48:57.220600-03:00"
+ },
+ {
   "id": "15187deaac",
   "region": "pais",
   "titulo": "Milei anunció estabilidad para 2027 y habló de un año de crecimiento en cadena nacional",
