@@ -1,0 +1,40 @@
+titulo: Reservas récord y recesión: la economía de dos velocidades que Milei admitió
+bajada: El Banco Central tiene más dólares que en cualquier momento desde 2019, pero el PBI cayó dos trimestres seguidos y el desempleo llegó a 8,3%. San Juan aparece mejor parada, con un dato que hay que mirar con cuidado.
+tipo: Análisis
+region: Argentina
+categoria: Economía
+fecha: 2026-12-23
+estado: publicar
+fuentes: INDEC, Mercado de trabajo EPH 3er trimestre 2026 (informe del 18/12/2026); El Sol, 16/12/2026; Chequeado, 18/12/2026; La Nación, 19/12/2026; Ámbito (columna de Christian Buteler), 20/12/2026; Ámbito, 21/12/2026; Perfil, 21/12/2026; Conclusión, 21/12/2026; Página 12, 21/12/2026
+---
+Qué pasó
+En una misma semana de diciembre se juntaron dos fotos que parecen de países distintos. Por un lado, las reservas brutas del Banco Central pasaron los 51.000 millones de dólares, el nivel más alto desde 2019, después de un desembolso del FMI de 900 millones y de la renovación del swap con el Tesoro de Estados Unidos por 20.000 millones (Ámbito, 20/12). Por el otro, el INDEC confirmó que el PBI cayó 1,6% en el tercer trimestre frente al segundo, que ya había bajado: dos trimestres seguidos en rojo es lo que los economistas llaman recesión técnica (El Sol, 16/12). Dos días después, el mismo organismo informó que la desocupación subió a 8,3%, contra 6,6% un año antes. Es el valor más alto desde 2021 (Chequeado, 18/12; La Nación, 19/12).
+
+El presidente Javier Milei reconoció el cuadro en una entrevista del domingo 21: dijo que el país "creció menos de lo esperado" y que 2026 "fue un año muy duro", aunque defendió el rumbo y sostuvo que sin sus medidas el golpe habría sido mayor (Perfil y Conclusión, 21/12). También anticipó una cadena nacional para hacer el balance del año (Ámbito, 21/12).
+
+Qué implica
+Los datos muestran una economía partida. Lo financiero y lo exportador van bien: en noviembre el comercio exterior dejó un superávit de 3.259 millones de dólares, empujado por combustibles y energía (Ámbito, 20/12), y la minería creció 10,3% interanual en el trimestre (El Sol, 16/12). Lo que depende del mercado interno va mal: la inversión se hundió 11,3% interanual, la compra de maquinaria cayó 16,1% y la industria manufacturera retrocedió 3,7% (El Sol, 16/12). Esos son, justamente, los sectores que más empleo generan.
+
+El mecanismo del desempleo es simple: la cantidad de gente que quiere trabajar casi no cambió, pero hay menos puestos (Chequeado, 18/12). Entre los jóvenes el golpe es más fuerte: la desocupación de mujeres de 18 a 29 años pasó de 12,7% a 17,5% (La Nación, 19/12). Y casi un tercio de los desocupados busca trabajo desde hace más de un año.
+
+Lo que juega en contra
+Para la economía de todos los días, unas reservas altas no se traducen solas en trabajo ni en salario. El índice de salarios de octubre subió 1,6% en un mes en que la inflación fue 2,2% (Ámbito, 20/12), o sea que el sueldo perdió contra los precios. Economistas consultados por La Nación coinciden en que sin inversión no hay recuperación rápida del empleo, y algunos señalan como freno la tasa de interés alta y un peso caro, que abarata importar y encarece producir acá (La Nación, 19/12). Página 12 suma datos de consumo y actividad en caída para describir el momento (21/12).
+
+Cómo toca a San Juan
+El informe del INDEC trae un dato que pocos medios explicaron: en el Gran San Juan la desocupación del tercer trimestre fue de 4,5%, casi la mitad del promedio nacional, y por debajo del 6,4% de la región Cuyo. La tasa de empleo local (45,6%) también está algo por encima de la del país (44,6%) (INDEC, 18/12). Es razonable pensar que la minería, el sector que más creció, explica parte de esa diferencia, aunque el informe no lo dice. Hay una advertencia importante: el propio INDEC aclara que el dato de San Juan tiene un margen de error alto (coeficiente de variación de 20%), así que conviene tomarlo como una tendencia y no como una cifra exacta. Además, el informe no trae la comparación con el año anterior para la provincia.
+
+La otra mirada
+Desde el Gobierno, el argumento es que la estabilización tiene costos de corto plazo y que lo más difícil ya pasó. Milei afirmó que la inflación sigue bajando, que al bajar van a recuperarse salarios y jubilaciones, y prometió más desregulación y apertura comercial para 2027 (Perfil y Conclusión, 21/12). Los analistas que releva el Banco Central esperan un rebote de 1,5% en el cuarto trimestre (El Sol, 16/12). Quienes defienden el programa ven en las reservas récord la base para que, con menos riesgo de una crisis cambiaria, vuelva la inversión. La duda que dejan abierta los datos es cuánto tiempo puede sostenerse esa espera con el desempleo en subida.
+
+Acá te podés sacar más dudas:
+- INDEC, mercado de trabajo, tercer trimestre 2026, 18/12/2026
+- El Sol, caída del PBI y recesión técnica, 16/12/2026
+- Chequeado, suba de la desocupación, 18/12/2026
+- La Nación, desempleo y opinión de economistas, 19/12/2026
+- Ámbito, reservas, comercio exterior y salarios (columna de Christian Buteler), 20/12/2026
+- Ámbito, anuncio de cadena nacional, 21/12/2026
+- Perfil, entrevista a Javier Milei, 21/12/2026
+- Conclusión, entrevista a Javier Milei, 21/12/2026
+- Página 12, consumo y actividad, 21/12/2026
+
+(Análisis de Noticias Pie de Palo. Los datos están citados con su fuente; las interpretaciones son de la redacción.)
