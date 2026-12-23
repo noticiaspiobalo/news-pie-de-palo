@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Noticias Pie de Palo: prototipo de gaceta automática (San Juan, Cuyo y el país).
+Noticias Pie de Palo: prototipo de gaceta automática (San Juan, Cuyo y todo el país).
 
 Qué hace, en orden:
   1. Lee los feeds RSS de fuentes.json.
@@ -45,8 +45,9 @@ ZONA = dt.timezone(dt.timedelta(hours=-3))  # Argentina
 UA_NOMBRE = "PieDePaloBot"
 UA = UA_NOMBRE + "/0.2 (lector de noticias)"
 
-REGIONES = {"sanjuan": "San Juan", "cuyo": "Cuyo", "pais": "País"}
-CUPO = {"sanjuan": 5, "cuyo": 2, "pais": 3}
+REGIONES = {"sanjuan": "San Juan", "cuyo": "Cuyo", "provincias": "Provincias", "pais": "País"}
+# San Juan sigue primero y con más lugar. De las otras provincias va como mucho una nota por provincia.
+CUPO = {"sanjuan": 5, "cuyo": 2, "provincias": 4, "pais": 3}
 
 # Palabras que suelen meter opinión o exagerar. No se borran solas: se marcan para revisar.
 CARGADAS = [
@@ -158,10 +159,17 @@ def leer_feed(datos, fuente):
         filtro = fuente.get("solo_links_con")  # ej. ["/mendoza/"]: feeds generales de un medio
         if filtro and not any(x in link for x in filtro):
             continue
+        # Feeds que mezclan noticias del país: solo las que nombran la provincia o sus ciudades.
+        menciona = fuente.get("solo_si_menciona")
+        if menciona:
+            texto = " " + re.sub(r"[^a-z0-9]+", " ", sin_tildes(f"{titulo} {desc}".lower())) + " "
+            if not any(f" {sin_tildes(m.lower())}" in texto for m in menciona):
+                continue
         if titulo and link:
             notas.append({
                 "titulo": titulo, "link": link, "extracto": desc, "fecha": cuando,
                 "fuente": fuente["nombre"], "region": fuente["region"],
+                "provincia": fuente.get("provincia", ""),
                 "oficial": bool(fuente.get("oficial")),
             })
     return notas
@@ -204,7 +212,7 @@ def agrupar(notas, umbral=0.34):
             mejor["notas"].append(n)
             mejor["palabras"] |= p
         else:
-            grupos.append({"region": n["region"], "palabras": set(p), "notas": [n]})
+            grupos.append({"region": n["region"], "provincia": n.get("provincia", ""), "palabras": set(p), "notas": [n]})
     return grupos
 
 
@@ -230,6 +238,13 @@ def elegir(grupos):
         candidatos = sorted((g for g in grupos if g["region"] == region
                              and any(not n.get("radar") for n in g["notas"])),
                             key=lambda g: puntaje(g, ahora), reverse=True)
+        if region == "provincias":  # una por provincia, para que vaya rotando por todo el país
+            vistas, unicos = set(), []
+            for g in candidatos:
+                if g.get("provincia", "") not in vistas:
+                    vistas.add(g.get("provincia", ""))
+                    unicos.append(g)
+            candidatos = unicos
         elegidos.extend(candidatos[:cupo])
     return elegidos
 
@@ -526,6 +541,8 @@ Cómo armarla:
 - Juntá lo que dicen todas las fuentes y contalo desde el lado de la gente de acá: qué cambia, a quién le toca,
   qué tiene que hacer o saber (si el hecho es de San Juan o de Cuyo, o si tiene un efecto claro acá). Si no hay
   un efecto real para San Juan, no lo inventes: contá el hecho y por qué importa.
+- Si te dicen en qué provincia pasó, nombrala al principio (por ejemplo "En Córdoba..."), así nadie piensa que
+  pasó en San Juan. Si se parece a algo de acá, podés decirlo solo si las fuentes lo cuentan.
 - Armá tu propia estructura: arrancá por lo que más le importa al lector, no por donde arranca la fuente, y no
   sigas su orden de párrafos. Usá tus palabras y tus frases: nunca copies más de 5 palabras seguidas de una fuente.
 - Título tuyo, distinto de los de las fuentes.
@@ -580,6 +597,8 @@ def _dato(texto):
 
 def datos_para_ia(g):
     partes = [f"Región: {REGIONES[g['region']]}"]
+    if g.get("provincia"):
+        partes.append(f"Provincia donde pasó: {g['provincia']}")
     for i, n in enumerate([x for x in g["notas"] if not x.get("radar")][:3], 1):
         partes.append(f"- Fuente {i}\n<<<TEXTO DEL MEDIO\nTítulo: {_dato(n['titulo'])}\n"
                       f"Extracto: {_dato(recortar(n['extracto'], 700))}")
@@ -751,7 +770,7 @@ def armar_notas(elegidos, modo, modelo, avisos):
                 fuentes.append({"nombre": n["fuente"], "link": n["link"]})
         notas.append({
             "n": i, "id": hashlib.sha1(clave_grupo(g).encode()).hexdigest()[:10],
-            "region": g["region"], "titulo": r["titulo"], "resumen": r["resumen"],
+            "region": g["region"], "provincia": g.get("provincia", ""), "titulo": r["titulo"], "resumen": r["resumen"],
             "cuerpo": r.get("cuerpo", "") if con_ia else "",
             "categoria": r.get("categoria", "otros"), "fuentes": fuentes,
             "resumen_con_ia": con_ia,
@@ -801,7 +820,7 @@ def textos_por_red(notas, marca, hoy, dominio=""):
     wa.append("¿Viste algo mal? Escribinos y lo corregimos al toque.")
 
     # Instagram: un carrusel (placas) + este texto.
-    ig = [f"{marca} · {fecha_txt}", "Lo que tenés que saber hoy de San Juan, Cuyo y el país. Deslizá →", ""]
+    ig = [f"{marca} · {fecha_txt}", "Lo que tenés que saber hoy de San Juan, Cuyo y todo el país. Deslizá →", ""]
     for n in notas:
         ig.append(f"{n['n']}. {n['titulo']}")
     ig += ["", "Todas las notas completas están en nuestra página (link en la bio).",
@@ -816,7 +835,7 @@ def textos_por_red(notas, marca, hoy, dominio=""):
 
     # TikTok: guion de ~45 segundos para leer o para voz sintética sobre las placas verticales.
     tt = [f"Guion TikTok · {marca} · {fecha_txt} (unos 45 segundos)", "",
-          f"[0-3 s] ¿Qué pasó hoy? Te lo contamos al toque: San Juan, Cuyo y el país.", ""]
+          f"[0-3 s] ¿Qué pasó hoy? Te lo contamos al toque: San Juan, Cuyo y todo el país.", ""]
     seg = 3
     for n in notas[:5]:
         tt.append(f"[{seg}-{seg + 8} s] {n['titulo'].rstrip('.…')}. {primeras_oraciones(n['resumen'], 160)}")
