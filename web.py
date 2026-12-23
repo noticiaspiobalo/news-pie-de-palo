@@ -29,7 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ilustraciones  # dibujos propios por tema
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 AQUI = Path(__file__).resolve().parent
 REGIONES = {"sanjuan": "San Juan", "cuyo": "Cuyo", "pais": "País"}
@@ -138,6 +138,280 @@ def datos_articulo(tipo, titulo, descripcion, ruta, cuando, marca, seccion=""):
     return datos
 
 
+# ---------------------------------------------------------------- compartir en redes
+
+REDES_COMPARTIR = [
+    # (nombre, dirección para compartir). Son links comunes: no cargan nada de esas redes en la página.
+    ("WhatsApp", "https://wa.me/?text={texto_y_url}"),
+    ("Facebook", "https://www.facebook.com/sharer/sharer.php?u={url}"),
+    ("X", "https://x.com/intent/post?text={texto}&url={url}"),
+    ("Telegram", "https://t.me/share/url?url={url}&text={texto}"),
+    ("LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url={url}"),
+    ("Mail", "mailto:?subject={texto}&body={texto_y_url}"),
+]
+
+COMPARTIR_JS = """// Noticias Pie de Palo: botones de compartir. Archivo propio, sin nada de terceros ni rastreo.
+(function () {
+  var cajas = document.querySelectorAll(".compartir");
+  for (var i = 0; i < cajas.length; i++) {
+    (function (caja) {
+      var url = caja.getAttribute("data-url"), titulo = caja.getAttribute("data-titulo");
+      var nativo = caja.querySelector(".compartir-nativo");
+      if (nativo && navigator.share) {
+        nativo.hidden = false;
+        nativo.addEventListener("click", function () {
+          navigator.share({ title: titulo, text: titulo, url: url }).catch(function () {});
+        });
+      }
+      var copiar = caja.querySelector(".compartir-copiar");
+      if (copiar && navigator.clipboard) {
+        copiar.hidden = false;
+        copiar.addEventListener("click", function () {
+          navigator.clipboard.writeText(url).then(function () {
+            copiar.textContent = "¡Copiado!";
+            setTimeout(function () { copiar.textContent = "Copiar enlace"; }, 2000);
+          });
+        });
+      }
+    })(cajas[i]);
+  }
+})();
+"""
+
+
+# ---------------------------------------------------------------- fotos libres por tema
+
+# Banco propio de fotos libres (licencia de Unsplash: uso gratis, comercial incluido, sin pedir permiso ni dar
+# crédito obligatorio). Se bajan una sola vez a datos/fotos/ y quedan guardadas en el repositorio.
+# Son fotos ilustrativas: la página las marca así, porque no muestran el hecho puntual.
+# Para sumar una foto: agregá una línea con el código de la foto en Unsplash (lo que sigue a "photo-" en la
+# dirección de la imagen), las categorías y las palabras que la llaman. Nunca fotos de medios ni de buscadores.
+BANCO_FOTOS = [
+    # archivo, código de imagen, página en Unsplash, autor, categorías, palabras clave, descripción
+    ("mineria-1", "1616694906857-2c938fe630bf", "https://unsplash.com/photos/hv2aH0nQFPo", "Aedrian Salazar",
+     {"minería"}, ["mina", "mineria", "minero", "minera", "cobre", "oro", "litio", "veladero", "josemaria", "pachon"],
+     "Mina a cielo abierto"),
+    ("mineria-2", "1709489662983-3674d790b224", "https://unsplash.com/photos/YG0qc-e6hgg", "MiningWatch Portugal",
+     {"minería"}, ["mina", "mineria", "minera", "yacimiento", "extraccion", "cantera"], "Camión en una cantera a cielo abierto"),
+    ("educacion-1", "1740635341299-3b8e3490f546", "https://unsplash.com/photos/Qw6wa96IvvQ", "Nathan Cima",
+     {"educación"}, ["escuela", "escuelas", "clases", "aula", "alumnos", "docentes", "inscripcion", "grado",
+                     "secundaria", "primaria", "egresados", "ciclo lectivo"], "Aula de una escuela"),
+    ("educacion-2", "1757193714692-44cdf07a5377", "https://unsplash.com/photos/rkH8YVmjQ4w", "Allen Y",
+     {"educación"}, ["escuela", "aula", "clases", "universidad", "estudiantes", "docentes"], "Aula vacía con pupitres"),
+    ("salud-1", "1777269749032-d8d458ae594d", "https://unsplash.com/photos/Pk-KuizxQv8", "Tasha Kostyuk",
+     {"salud"}, ["hospital", "salud", "guardia", "medicos", "centro de salud", "vacuna", "pacientes"],
+     "Pasillo de un hospital"),
+    ("sanjuan-1", "1584455870291-1e708d8b9260", "https://unsplash.com/photos/q4bQ6mHZcDQ", "Mario Rodriguez",
+     {"cultura", "sociedad", "otros", "clima"}, ["turismo", "parque nacional", "san guillermo", "iglesia", "calingasta",
+                                                 "ruta", "cordillera", "montana", "aniversario"],
+     "Camino de montaña en el Parque Nacional San Guillermo, San Juan"),
+    ("montana-1", "1711841005113-29588daba72c", "https://unsplash.com/photos/v1sgBA68n9I", "Nicolás Flor",
+     {"cultura", "sociedad", "otros"}, ["turismo", "desierto", "montana", "paisaje", "valle"],
+     "Paisaje de desierto y montañas en Argentina"),
+    ("vino-1", "1765850257843-aa029ab7769c", "https://unsplash.com/photos/Sx15E8AtZh0", "Joao Vitor Marcilio",
+     {"economía"}, ["vino", "vinos", "bodega", "bodegas", "vendimia", "vitivinicola", "uvas", "mosto"],
+     "Botellas de vino en una bodega"),
+    ("dolar-1", "1593672755342-741a7f868732", "https://unsplash.com/photos/BRl69uNXr7g", "Giorgio Trovato",
+     {"economía"}, ["dolar", "dolares", "divisas", "reservas", "deuda", "bonos", "riesgo pais", "fmi", "swap",
+                    "tipo de cambio"], "Billetes de dólar"),
+    ("precios-1", "1578916171728-46686eac8d58", "https://unsplash.com/photos/rWMIbqmOxrY", "Nathália Rosa",
+     {"economía"}, ["precios", "inflacion", "supermercado", "consumo", "canasta", "alimentos", "ventas", "ipc"],
+     "Góndola de supermercado"),
+    ("precios-2", "1685640206182-c51b8aa9b686", "https://unsplash.com/photos/CZtK_E89omo", "Karsten Winegeart",
+     {"economía"}, ["compras", "consumo", "ventas", "comercio", "comercios", "navidad", "fiestas", "promociones"],
+     "Carrito de compras"),
+    ("calor-1", "1594315590298-329f49c8dcb9", "https://unsplash.com/photos/i4QIqfcTkN8", "Rajiv Bajaj",
+     {"clima"}, ["calor", "temperatura", "temperaturas", "maxima", "ola de calor", "pronostico", "sol"],
+     "Sol fuerte en el cielo"),
+    ("tormenta-1", "1560928863-e140ee0fc733", "https://unsplash.com/photos/AtxeOe04PQ8", "Paul Zoetemeijer",
+     {"clima"}, ["tormenta", "tormentas", "lluvia", "lluvias", "granizo", "alerta", "nubes", "temporal"],
+     "Nubes de tormenta"),
+    ("congreso-1", "1589909634237-717751180967", "https://unsplash.com/photos/i3A-_KjB1Io", "Nestor Barbitta",
+     {"política"}, ["congreso", "diputados", "senado", "senadores", "sesion", "media sancion", "presupuesto"],
+     "Edificio del Congreso de la Nación, en Buenos Aires"),
+    ("futbol-1", "1629217855633-79a6925d6c47", "https://unsplash.com/photos/hQBIJsBtyBw", "Krzysztof Dubiel",
+     {"deportes"}, ["futbol", "partido", "torneo", "club", "estadio", "liga", "copa", "hinchas"],
+     "Estadio de fútbol con público"),
+    ("recital-1", "1729553199933-c897fea4f41f", "https://unsplash.com/photos/9lUGIJsf9iw", "Bennie Bates",
+     {"cultura"}, ["recital", "show", "festival", "musica", "concierto", "fiesta", "escenario", "banda"],
+     "Público en un recital"),
+    ("obras-1", "1503708928676-1cb796a0891e", "https://unsplash.com/photos/ZgmGq_eFmUs", "Jamar Penny",
+     {"sociedad", "economía", "política"}, ["obra", "obras", "pavimento", "pavimentacion", "construccion", "viviendas",
+                                            "doble via", "ruta", "rutas", "licitacion"], "Máquina en una obra"),
+]
+CARPETA_FOTOS = AQUI / "datos" / "fotos"
+CATEGORIAS_FUERTES = {"educación", "salud", "minería", "deportes"}  # ahí la categoría sola alcanza
+
+
+def preparar_fotos():
+    """Baja (una sola vez) las fotos del banco que falten. Solo desde images.unsplash.com. Si algo falla,
+    esa foto no se usa y la nota lleva su ilustración propia."""
+    try:
+        from PIL import Image, ImageOps
+    except ImportError:
+        return {}
+    import io
+    import urllib.request
+    CARPETA_FOTOS.mkdir(parents=True, exist_ok=True)
+    listas = {}
+    for nombre, codigo, pagina, autor, cats, palabras, desc in BANCO_FOTOS:
+        destino = CARPETA_FOTOS / f"{nombre}.jpg"
+        if not destino.exists() and re.fullmatch(r"[0-9]{10,16}-[0-9a-f]{8,16}", codigo):
+            url = f"https://images.unsplash.com/photo-{codigo}?fm=jpg&q=80&w=1400"
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "PieDePaloBot/0.2"})
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    datos = r.read(8_000_000)
+                img = Image.open(io.BytesIO(datos))
+                img.verify()
+                img = Image.open(io.BytesIO(datos)).convert("RGB")
+                img = ImageOps.fit(img, (1200, 675), method=Image.LANCZOS)
+                img.save(destino, "JPEG", quality=78, optimize=True, progressive=True)
+            except Exception:
+                continue
+        if destino.exists():
+            listas[nombre] = destino
+    if listas:
+        filas = [f"{n}.jpg · {desc} · Foto de {autor} en Unsplash · {pagina} · Licencia de Unsplash"
+                 for n, c, pagina, autor, cats, pal, desc in BANCO_FOTOS if n in listas]
+        (CARPETA_FOTOS / "LICENCIAS.txt").write_text(
+            "Fotos libres usadas por la gaceta (licencia de Unsplash: https://unsplash.com/license).\n"
+            + "\n".join(filas) + "\n", encoding="utf-8")
+    return listas
+
+
+def _texto_busqueda(texto):
+    return " " + re.sub(r"[^a-z0-9 ]+", " ", _sin_tildes((texto or "").lower())) + " "
+
+
+def _aciertos(palabras, texto):
+    """Cuántas palabras distintas del banco aparecen (obra y obras cuentan como una)."""
+    return len({w.rstrip("s") for w in palabras if f" {w} " in texto or f" {w}s " in texto})
+
+
+def elegir_foto(n, disponibles, usadas):
+    """La foto que mejor encaja con la nota, o None (entonces va la ilustración). No repite en la misma portada."""
+    cat = n.get("categoria", "")
+    if cat == "policiales" or not disponibles:
+        return None
+    titulo, resumen = _texto_busqueda(n.get("titulo")), _texto_busqueda(n.get("resumen"))
+    mejor, puntos_mejor = None, 0
+    for nombre, codigo, pagina, autor, cats, palabras, desc in BANCO_FOTOS:
+        if nombre not in disponibles or nombre in usadas:
+            continue
+        # Una palabra en el título alcanza; en el resumen pesa menos, para no elegir por una mención al pasar.
+        puntos = _aciertos(palabras, titulo) * 3 + _aciertos(palabras, resumen) + (1 if cat in cats else 0)
+        if cat in cats and cat in CATEGORIAS_FUERTES:
+            puntos += 2
+        if n.get("region") == "sanjuan" and nombre.startswith("sanjuan"):
+            puntos += 1
+        if puntos > puntos_mejor:
+            mejor, puntos_mejor = nombre, puntos
+    if puntos_mejor < 3:  # sin una palabra que la llame (o una categoría clara), mejor la ilustración
+        return None
+    usadas.add(mejor)
+    return mejor
+
+
+def imagen_nota(n, cat, region, clase_contenedor):
+    """HTML de la imagen de una nota: la foto elegida (marcada como ilustrativa) o la ilustración propia."""
+    foto = SITIO.get("fotos", {}).get(pagina_de(n) or "") or SITIO.get("fotos_portada", {}).get(n.get("id", ""))
+    if foto:
+        desc = next((d for x, c, pg, a, cs, pal, d in BANCO_FOTOS if x == foto), "Foto ilustrativa")
+        return (f'<div class="{clase_contenedor} con-foto"><img class="foto" src="fotos/{e(foto)}.jpg" '
+                f'alt="{e(desc)}" width="1200" height="675" loading="lazy">'
+                f'<span class="foto-aviso">Foto ilustrativa</span></div>')
+    return f'<div class="{clase_contenedor}">{ilustraciones.svg(cat, region, titulo=n.get("titulo", ""))}</div>'
+
+
+def barra_compartir(titulo, ruta):
+    """Botones para compartir. En el celu aparece «Compartir», que abre el menú del teléfono
+    (ahí están Instagram, TikTok y todas las apps que tenga la persona). Los links andan aunque no haya JavaScript."""
+    url = url_absoluta(ruta)
+    if not url:
+        return ""
+    datos = {"url": quote(url, safe=""), "texto": quote(titulo, safe=""),
+             "texto_y_url": quote(f"{titulo} {url}", safe="")}
+    enlaces = "".join(
+        f'<li><a class="compartir-red" href="{e(molde.format(**datos))}" target="_blank" '
+        f'rel="noopener noreferrer nofollow">{e(nombre)}</a></li>' for nombre, molde in REDES_COMPARTIR)
+    return f"""<section class="compartir" aria-label="Compartir esta nota" data-url="{e(url)}" data-titulo="{e(titulo)}">
+<p class="compartir-titulo">Compartila</p>
+<div class="compartir-fila"><button type="button" class="compartir-nativo" hidden>Compartir</button>
+<button type="button" class="compartir-copiar" hidden>Copiar enlace</button></div>
+<ul class="compartir-redes">{enlaces}</ul>
+</section>"""
+
+
+def imagen_compartir(titulo, region, marca, destino, etiqueta=""):
+    """Imagen de 1200x630 que muestran WhatsApp, Facebook y X al compartir. Dibujo propio, sin fotos de nadie."""
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:
+        return False
+    colores = {"sanjuan": "#ff5a36", "cuyo": "#8b7bff", "pais": "#2fb8ff", "analisis": "#c6ff3d"}
+    acento = colores.get(region, "#c6ff3d")
+    fuente = AQUI / "recursos" / "fuentes" / "bigshoulders.woff2"
+
+    def letra(tam):
+        try:
+            f = ImageFont.truetype(str(fuente), tam)
+            try:
+                f.set_variation_by_axes([800])
+            except Exception:
+                pass
+            return f
+        except Exception:
+            try:
+                return ImageFont.load_default(tam)
+            except TypeError:
+                return ImageFont.load_default()
+
+    img = Image.new("RGB", (1200, 630), "#f3f0e8")
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, 1199, 629], outline="#0e0e10", width=12)
+    d.rectangle([0, 0, 1199, 110], fill="#0e0e10")
+    # logo: sol, montaña y base, como en la página
+    d.rectangle([48, 25, 108, 85], fill="#0e0e10", outline="#f3f0e8", width=3)
+    d.ellipse([84, 37, 104, 57], fill="#ff5a36")
+    d.polygon([(53, 75), (64, 59), (72, 64), (82, 50), (92, 61), (103, 75)], fill="#f3f0e8")
+    d.rectangle([53, 75, 103, 80], fill="#c6ff3d")
+    d.text((128, 55), marca.upper(), font=letra(54), fill="#f3f0e8", anchor="lm")
+    if etiqueta:
+        caja = d.textbbox((0, 0), etiqueta.upper(), font=letra(34))
+        ancho = caja[2] - caja[0] + 36
+        d.rectangle([60, 150, 60 + ancho, 205], fill=acento, outline="#0e0e10", width=4)
+        d.text((78, 178), etiqueta.upper(), font=letra(34), fill="#0e0e10", anchor="lm")
+    # título en hasta 4 renglones
+    tam = 74
+    palabras_t = str(titulo or "").split()
+    while True:
+        f = letra(tam)
+        renglones, actual = [], ""
+        for w in palabras_t:
+            prueba = (actual + " " + w).strip()
+            if d.textlength(prueba, font=f) <= 1060:
+                actual = prueba
+            else:
+                renglones.append(actual)
+                actual = w
+        if actual:
+            renglones.append(actual)
+        if len(renglones) <= 4 or tam <= 44:
+            break
+        tam -= 6
+    renglones = renglones[:4]
+    y = 240
+    for r in renglones:
+        d.text((60, y), r, font=f, fill="#0e0e10")
+        y += int(tam * 1.05)
+    d.rectangle([0, 590, 1199, 629], fill=acento)
+    d.rectangle([0, 586, 1199, 590], fill="#0e0e10")
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    img.save(destino, "PNG", optimize=True)
+    return True
+
+
 def cabecera_google(titulo, descripcion, ruta, datos, tipo_og="website"):
     partes = []
     canonica = url_absoluta(ruta) if ruta else ""
@@ -148,6 +422,18 @@ def cabecera_google(titulo, descripcion, ruta, datos, tipo_og="website"):
     partes.append(f'<meta property="og:title" content="{e(titulo)}">')
     partes.append(f'<meta property="og:description" content="{e(descripcion)}">')
     partes.append('<meta property="og:locale" content="es_AR">')
+    partes.append(f'<meta property="og:site_name" content="{e(SITIO.get("marca", ""))}">')
+    imagen = SITIO.get("imagenes", {}).get(ruta) or SITIO.get("imagenes", {}).get("index.html")
+    if imagen and url_absoluta(imagen):
+        partes.append(f'<meta property="og:image" content="{e(url_absoluta(imagen))}">')
+        partes.append('<meta property="og:image:width" content="1200">')
+        partes.append('<meta property="og:image:height" content="630">')
+        partes.append('<meta name="twitter:card" content="summary_large_image">')
+        partes.append(f'<meta name="twitter:image" content="{e(url_absoluta(imagen))}">')
+    else:
+        partes.append('<meta name="twitter:card" content="summary">')
+    partes.append(f'<meta name="twitter:title" content="{e(titulo)}">')
+    partes.append(f'<meta name="twitter:description" content="{e(descripcion)}">')
     verif = str(SITIO.get("verificacion_google") or "")
     if ruta == "index.html" and re.fullmatch(r"[A-Za-z0-9_-]{10,100}", verif):
         partes.append(f'<meta name="google-site-verification" content="{e(verif)}">')
@@ -155,7 +441,7 @@ def cabecera_google(titulo, descripcion, ruta, datos, tipo_og="website"):
 
 
 def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inicio", total=None, hay_propias=False,
-              ruta="", datos=None, tipo_og="website"):
+              ruta="", datos=None, tipo_og="website", con_script=False):
     enlaces_redes = "".join(
         f"<li>{a_externo(url, nombre)}</li>" for nombre, url in redes.items() if link_seguro(url))
     redes_html = (f'<ul class="redes">{enlaces_redes}</ul>' if enlaces_redes
@@ -182,13 +468,14 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light dark">
 <title>{e(titulo)}</title>
 <meta name="description" content="{e(descripcion)}">
 {cabecera_google(titulo, descripcion, ruta, datos, tipo_og)}<link rel="stylesheet" href="estilos.css">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
+{'<script src="compartir.js" defer></script>' if con_script else ''}
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -210,7 +497,7 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
       <div><h2>Transparencia</h2><p><a href="como-trabajamos.html">Cómo trabajamos y qué fuentes leemos</a></p></div>
       <div><h2>Errores</h2><p>¿Viste uno? Avisanos y lo corregimos a la vista.</p></div>
     </div>
-    <p class="pie-marca">{LOGO}<span>{e(marca)}</span> · Escribimos cada nota con nuestras palabras, con datos de los medios que citamos.</p>
+    <p class="pie-marca">{LOGO}<span>{e(marca)}</span> · Escribimos cada nota con nuestras palabras, con información de medios y organismos públicos.</p>
   </div>
 </footer>
 </body>
@@ -230,11 +517,11 @@ def tarjeta(n, numero, region):
     if len(fuentes) > 1:
         chips.append(f'<span class="tag tag-ok">✓ {len(fuentes)} medios</span>')
     return f"""<article class="ficha" id="nota-{numero}">
-  <div class="ficha-ilustracion">{ilustraciones.svg(cat, region, titulo=n.get("titulo", ""))}</div>
+  {imagen_nota(n, cat, region, "ficha-ilustracion")}
   <div class="ficha-cabeza"><span class="num">{numero:02d}</span><div class="tags">{"".join(chips)}</div></div>
   <h3 class="titular">{titular}</h3>
   <p class="resumen">{e(n.get("resumen"))}</p>
-  <div class="ficha-pie">{leer}<p class="credito">{e(credito(fuentes))}</p></div>
+  <div class="ficha-pie">{leer}</div>
 </article>"""
 
 
@@ -255,15 +542,16 @@ def pagina_nota(n, marca, redes, hoy):
 <h1 class="nota-titulo">{e(n.get("titulo"))}</h1>
 <p class="nota-bajada">{e(n.get("resumen"))}</p>
 <p class="nota-fecha">{e(fecha_larga(cuando)) if cuando else ""}</p>
-<div class="nota-ilustracion">{ilustraciones.svg(cat, region, titulo=n.get("titulo", ""))}</div>
+{imagen_nota(n, cat, region, "nota-ilustracion")}
 <div class="nota-texto">{texto}</div>
-<p class="credito credito-nota">{e(credito(fuentes))}</p>
+{barra_compartir(n.get("titulo", ""), pagina_de(n) or "")}
+<p class="credito credito-nota">Nota de la redacción, con información de medios y organismos públicos. <a href="como-trabajamos.html#fuentes">Qué fuentes leemos</a>.</p>
 </div></article>"""
     ruta = pagina_de(n) or ""
     datos = datos_articulo("NewsArticle", n.get("titulo"), n.get("resumen"), ruta, cuando, marca,
                            REGIONES.get(region, ""))
     return plantilla(f"{n.get('titulo')} · {marca}", marca, cuerpo, redes, n.get("resumen", ""), actual="nota",
-                     ruta=ruta, datos=datos, tipo_og="article")
+                     ruta=ruta, datos=datos, tipo_og="article", con_script=True)
 
 
 # ---------------------------------------------------------------- notas propias (análisis y opinión)
@@ -359,6 +647,7 @@ def pagina_propia(p, marca, redes):
 <p class="nota-fecha">Por la redacción de {e(marca)}{" · " + fecha if fecha else ""}</p>
 <p class="aviso-analisis">{e(aviso)}</p>
 <div class="nota-texto">{"".join(texto)}</div>
+{barra_compartir(p["titulo"], f"analisis-{p['slug']}.html")}
 {fuentes}
 </div></article>"""
     ruta = f"analisis-{p['slug']}.html"
@@ -367,7 +656,7 @@ def pagina_propia(p, marca, redes):
               if p["fecha"] else None)
     datos = datos_articulo(tipo, p["titulo"], p["bajada"], ruta, cuando, marca, "Análisis")
     return plantilla(f"{p['titulo']} · {marca}", marca, cuerpo, redes, p["bajada"], actual="nota",
-                     ruta=ruta, datos=datos, tipo_og="article")
+                     ruta=ruta, datos=datos, tipo_og="article", con_script=True)
 
 
 def datos_portada(marca):
@@ -441,8 +730,9 @@ def pagina_como_trabajamos(marca, fuentes, redes):
     fuentes = [f for f in fuentes if f.get("activo", True) and f.get("tipo") != "radar"]  # solo medios que se leen hoy
     lista = "".join(f"<li>{e(n)}</li>" for n in sorted({f["nombre"] for f in fuentes}))
     reglas = [
-        ("Notas propias", "Contamos cada noticia de nuevo, con nuestras palabras y en sanjuanino. No copiamos notas ni usamos fotos de otros medios: las imágenes son ilustraciones propias."),
-        ("Siempre decimos de dónde", "Cada nota dice de qué medios sacamos los datos."),
+        ("Notas propias", "Contamos cada noticia de nuevo, con nuestras palabras y en sanjuanino. No copiamos notas ni usamos fotos de otros medios."),
+        ("Fotos ilustrativas", "Las fotos son de bancos de fotos libres y van marcadas como ilustrativas, porque no muestran el hecho puntual. Cuando ninguna encaja, usamos un dibujo propio."),
+        ("Cada dato, con su dueño", "En cada nota contamos quién dio el dato: un ministerio, la Policía, un juzgado o el protagonista. Los medios que leemos para armar las notas están en la lista de abajo."),
         ("Lo no comprobado, atribuido", "Usamos “según” o “informó” cuando algo no está confirmado."),
         ("Noticias sin opinión", "En las noticias, nada de adjetivos de opinión ni títulos gancho."),
         ("Análisis, aparte", "Cuando damos nuestra mirada, va marcada como Análisis u Opinión, separada de las noticias y con lo que dice cada parte."),
@@ -455,13 +745,13 @@ def pagina_como_trabajamos(marca, fuentes, redes):
                     for i, (t, d) in enumerate(reglas, 1))
     cuerpo = f"""<section class="portada"><div class="ancho">
 <h1 class="lema">Cómo <span>trabajamos.</span></h1>
-<p class="bajada">{e(marca)} resume lo más importante de San Juan, Cuyo y el país. Te contamos lo que pasó, con nuestras palabras, al toque y sin vueltas, y siempre te decimos de dónde sacamos los datos. Cuando damos nuestra mirada, la marcamos como Análisis.</p>
+<p class="bajada">{e(marca)} resume lo más importante de San Juan, Cuyo y el país. Te contamos lo que pasó, con nuestras palabras, al toque y sin vueltas, y te decimos quién dio cada dato. Cuando damos nuestra mirada, la marcamos como Análisis.</p>
 </div></section>
 <section class="region"><div class="ancho">
 <header class="region-cabeza"><h2>Reglas</h2><span class="cuenta">{len(reglas):02d}</span></header>
 <ol class="grilla reglas">{items}</ol>
 <p class="nota-aparte">La publicidad, si la hay, va marcada y nunca decide qué noticias contamos.</p>
-<header class="region-cabeza"><h2>Fuentes</h2><span class="cuenta">{len(set(f["nombre"] for f in fuentes)):02d}</span></header>
+<header class="region-cabeza" id="fuentes"><h2>Fuentes</h2><span class="cuenta">{len(set(f["nombre"] for f in fuentes)):02d}</span></header>
 <ul class="lista-fuentes">{lista}</ul>
 </div></section>"""
     return plantilla(f"Cómo trabajamos · {marca}", marca, cuerpo, redes,
@@ -586,6 +876,22 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .nota-texto h2{font-family:var(--display);font-size:1.75rem;line-height:1.05;font-weight:900;text-transform:uppercase;margin:var(--s6) 0 var(--s3)}
 .credito-nota{margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid var(--borde)}
 
+/* Fotos ilustrativas */
+.con-foto{position:relative}
+.foto{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.foto-aviso{position:absolute;left:8px;bottom:8px;background:rgba(14,14,16,.78);color:#f3f0e8;font-size:.6875rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 6px;line-height:1.4}
+
+/* Compartir */
+.compartir{margin:var(--s6) 0 0;padding:var(--s4);border:var(--linea) solid var(--borde);background:var(--sup);box-shadow:var(--sombra-chica)}
+.compartir-titulo{margin:0 0 var(--s3);font-family:var(--display);font-size:1.25rem;font-weight:900;text-transform:uppercase;letter-spacing:.04em}
+.compartir-fila{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.compartir-fila button{font-family:var(--display);font-size:1.0625rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:8px var(--s4);border:var(--linea) solid var(--borde);background:var(--lima);color:#0e0e10;cursor:pointer;box-shadow:var(--sombra-chica);margin-bottom:var(--s3)}
+.compartir-fila button.compartir-copiar{background:var(--papel);color:var(--tinta)}
+.compartir-fila button[hidden]{display:none}
+.compartir-redes{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--s2)}
+.compartir-red{display:inline-block;font-weight:800;font-size:.875rem;text-decoration:none;padding:6px var(--s3);border:var(--linea) solid var(--borde);background:var(--papel);color:var(--tinta)}
+.compartir-red:hover{background:var(--acento,var(--lima));color:#0e0e10}
+
 /* Análisis y opinión (notas propias) */
 .region-analisis{--acento:var(--lima)}
 .pill-analisis{background:var(--lima);color:#0e0e10}
@@ -632,7 +938,8 @@ VERCEL = {
         "source": "/(.*)",
         "headers": [
             {"key": "Content-Security-Policy", "value":
-                "default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; "
+                "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; "
+                "base-uri 'none'; object-src 'none'; "
                 "form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"},
             {"key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains"},
             {"key": "X-Content-Type-Options", "value": "nosniff"},
@@ -661,12 +968,44 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
     if carpeta.exists():
         shutil.rmtree(carpeta)
     carpeta.mkdir(parents=True)
-    (carpeta / "index.html").write_text(pagina_inicio(notas, marca, hoy, redes, propias), encoding="utf-8")
+    SITIO["marca"] = marca
     # Una página por nota: las de hoy y las de los últimos días (así siguen andando los links viejos).
     con_pagina = {}
     for n in list(archivo or []) + list(notas):
         if pagina_de(n):
             con_pagina[pagina_de(n)] = {**con_pagina.get(pagina_de(n), {}), **n}
+    # Fotos libres: primero las notas de la portada (sin repetir entre ellas), después las de días anteriores.
+    disponibles = preparar_fotos()
+    SITIO["fotos"], SITIO["fotos_portada"] = {}, {}
+    usadas = set()
+    for n in notas:
+        elegida = elegir_foto(n, disponibles, usadas)
+        if elegida:
+            SITIO["fotos_portada"][n.get("id", "")] = elegida
+            if pagina_de(n):
+                SITIO["fotos"][pagina_de(n)] = elegida
+    for nombre, n in con_pagina.items():
+        if nombre not in SITIO["fotos"]:
+            elegida = elegir_foto(n, disponibles, set())
+            if elegida:
+                SITIO["fotos"][nombre] = elegida
+    en_uso = set(SITIO["fotos"].values()) | set(SITIO["fotos_portada"].values())
+    if en_uso:
+        (carpeta / "fotos").mkdir()
+        for nombre in en_uso:
+            shutil.copy(disponibles[nombre], carpeta / "fotos" / f"{nombre}.jpg")
+    # Imágenes para cuando se comparte en redes (solo si hay dominio, porque las redes piden la dirección completa).
+    SITIO["imagenes"] = {}
+    if url_absoluta("index.html"):
+        piezas = [("index.html", "Noticias de San Juan, Cuyo y el país, contadas sin vueltas", "analisis", "")]
+        piezas += [(nombre, n.get("titulo", ""), n.get("region", ""), REGIONES.get(n.get("region", ""), ""))
+                   for nombre, n in con_pagina.items()]
+        piezas += [(f"analisis-{x['slug']}.html", x["titulo"], "analisis", x["tipo"]) for x in propias]
+        for ruta, titulo, region, etiqueta in piezas:
+            archivo_img = "compartir/" + ruta.replace(".html", ".png")
+            if imagen_compartir(titulo, region, marca, carpeta / archivo_img, etiqueta):
+                SITIO["imagenes"][ruta] = archivo_img
+    (carpeta / "index.html").write_text(pagina_inicio(notas, marca, hoy, redes, propias), encoding="utf-8")
     mapa = [("index.html", hoy), ("como-trabajamos.html", None)]
     for nombre, n in con_pagina.items():
         (carpeta / nombre).write_text(pagina_nota(n, marca, redes, hoy), encoding="utf-8")
@@ -681,6 +1020,7 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
     (carpeta / "como-trabajamos.html").write_text(pagina_como_trabajamos(marca, fuentes, redes), encoding="utf-8")
     (carpeta / "estilos.css").write_text(ESTILOS, encoding="utf-8")
     (carpeta / "icono.svg").write_text(ICONO, encoding="utf-8")
+    (carpeta / "compartir.js").write_text(COMPARTIR_JS, encoding="utf-8")
     # Fuente propia (Big Shoulders, licencia libre OFL): servida desde el mismo sitio, sin terceros.
     (carpeta / "fuentes").mkdir()
     for archivo in (AQUI / "recursos" / "fuentes").iterdir():
