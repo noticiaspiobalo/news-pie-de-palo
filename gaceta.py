@@ -93,6 +93,23 @@ def palabras(titulo):
     return {w for w in re.findall(r"[a-z0-9]{3,}", t) if w not in VACIAS}
 
 
+CORTES_TITULO = (": ", " — ", ", ", " y ", " que ", " en ")
+CONECTORES_FINALES = {"y", "e", "o", "de", "del", "la", "el", "los", "las", "en", "que", "con", "a", "al", "por", "para", "un", "una"}
+
+
+def titulo_entero(texto, maximo=110):
+    """Un título nunca termina en "...": si es largo, se corta en una pausa natural y sin palabras colgando."""
+    texto = re.sub(r"\s+", " ", str(texto or "")).strip().rstrip(".…")
+    if len(texto) <= maximo:
+        return texto
+    corte = max(texto.rfind(x, 0, maximo) for x in CORTES_TITULO)
+    base = texto[:corte] if corte >= 40 else texto[:texto.rfind(" ", 0, maximo)]
+    palabras = base.rstrip(" ,:;—-").split()
+    while palabras and palabras[-1].lower() in CONECTORES_FINALES:
+        palabras.pop()
+    return " ".join(palabras)
+
+
 def recortar(texto, maximo):
     if len(texto) <= maximo:
         return texto
@@ -541,6 +558,9 @@ Cómo armarla:
 - Juntá lo que dicen todas las fuentes y contalo desde el lado de la gente de acá: qué cambia, a quién le toca,
   qué tiene que hacer o saber (si el hecho es de San Juan o de Cuyo, o si tiene un efecto claro acá). Si no hay
   un efecto real para San Juan, no lo inventes: contá el hecho y por qué importa.
+- Palabras comunes en título, resumen y cuerpo: nada de jerga técnica o de economistas (decil, coeficiente de
+  Gini, interanual, IPC, superávit primario). Decilo como lo entendería cualquiera, por ejemplo "el 10% que más
+  gana cobra 15 veces más que el 10% que menos gana". Si un término técnico es la noticia, explicalo en la misma frase.
 - Si te dicen en qué provincia pasó, nombrala al principio (por ejemplo "En Córdoba..."), así nadie piensa que
   pasó en San Juan. Si se parece a algo de acá, podés decirlo solo si las fuentes lo cuentan.
 - Armá tu propia estructura: arrancá por lo que más le importa al lector, no por donde arranca la fuente, y no
@@ -558,7 +578,9 @@ Cómo armarla:
 - Solo hechos que estén en los textos, con cifras y nombres exactos. Nada de opinión ni adjetivos cargados.
   Si las fuentes se contradicen, decilo sin nombrarlas ("hay versiones distintas sobre...").
 Campos:
-- titulo: máximo 90 caracteres, informativo, sin signos de pregunta ni gancho.
+- titulo: completo y que se entienda solo, de hasta 80 caracteres (nunca más de 100), informativo, sin signos
+  de pregunta ni gancho. En palabras simples, sin jerga técnica (por ejemplo decil, coeficiente de Gini,
+  interanual, IPC): decilo como lo diría cualquiera ("los que más ganan cobran 15 veces más que los que menos").
 - resumen: 2 oraciones, máximo 280 caracteres.
 - cuerpo: de 3 a 5 párrafos cortos (máximo 1500 caracteres en total), separados por una línea en blanco.
   No repitas el resumen palabra por palabra y no cierres con opinión.
@@ -611,7 +633,7 @@ def datos_para_ia(g):
 def resumen_simple(g):
     n = next(x for x in g["notas"] if not x.get("radar"))
     base = primeras_oraciones(n["extracto"]) or n["titulo"]
-    return {"titulo": recortar(n["titulo"], 90), "resumen": recortar(base, 280), "cuerpo": "", "categoria": "otros",
+    return {"titulo": titulo_entero(n["titulo"]), "resumen": recortar(base, 280), "cuerpo": "", "categoria": "otros",
             "exclusiva": False}
 
 
@@ -698,11 +720,11 @@ def limpiar_cuerpo(texto, maximo=1800):
     return "\n\n".join(salida)
 
 
-VERSION_MEMORIA = 5  # sube cuando cambia cómo se revisa; lo guardado con otra versión se rehace una vez
+VERSION_MEMORIA = 6  # 6: títulos enteros y sin jerga. Sube cuando cambia cómo se revisa; lo guardado con otra versión se rehace una vez
 
 
 def _normalizar(r):
-    r["titulo"] = recortar(str(r.get("titulo", "")).strip(), 90)
+    r["titulo"] = titulo_entero(r.get("titulo", ""))
     r["resumen"] = recortar(str(r.get("resumen", "")).strip(), 280)
     r["cuerpo"] = limpiar_cuerpo(r.get("cuerpo", ""))
     return r
