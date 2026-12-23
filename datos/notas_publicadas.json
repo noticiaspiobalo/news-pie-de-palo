@@ -1,5 +1,26 @@
 [
  {
+  "id": "15187deaac",
+  "region": "pais",
+  "titulo": "Milei anunció estabilidad para 2027 y habló de un año de crecimiento en cadena nacional",
+  "resumen": "En cadena nacional, el Presidente agradeció el esfuerzo de la gente en 2026 y prometió estabilidad económica para el próximo año. También dijo que tiene US$120.000 millones para enfrentar intentos desestabilizadores de la oposición.",
+  "cuerpo": "Lo más importante es que el Gobierno anunció que 2027 va a ser, según el Presidente, un año de crecimiento. Milei lo dijo en la cadena nacional de este martes, flanqueado por su Gabinete, y agradeció a la gente por el esfuerzo que hizo durante 2026.\n\nEn ese mismo discurso reconoció que el año que termina no fue bueno para la economía ni para los argentinos, algo que no había admitido con tanta claridad hasta ahora. También habló del \"mayor ajuste de la historia de la humanidad\" y de los sacrificios que pidió a la población.\n\nEl mandatario sostuvo que cuenta con US$120.000 millones para responder a cualquier intento de desestabilización de parte de la oposición. Además, recordó que en 2027 irá por la reelección, y que los votantes decidirán si extienden un mandato más el contrato de confianza firmado en 2023.\n\nPor el lado legislativo, se supo que el Gobierno avanzó con una ley para combatir el juego ilegal, que complementa la nueva ley de ludopatía. Se informó también sobre proyectos de reforma de cabotaje y marina mercante y un marco regulatorio para el mercado de carbono, en línea con los aliados del oficialismo.\n\nTodo esto llega después de la sanción del Presupuesto 2027 y del Súper RIGI. Para San Juan, lo que se viene es seguir de cerca las medidas económicas, sobre todo las que tocan minería y el mercado de carbono, porque ahí es donde más se nota el impacto.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/las-medidas-de-javier-milei-en-vivo-el-presidente-dijo-que-2027-sera-un-ano-de-crecimiento-nid23122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T02:41:36.515838-03:00"
+ },
+ {
   "id": "38119f7617",
   "region": "pais",
   "titulo": "La Corte frenó una nueva reelección de Insfrán en Formosa y él respondió",

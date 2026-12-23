@@ -591,5 +591,32 @@
   },
   "cuando": "2026-12-23T01:44:41.198304-03:00",
   "v": 5
+ },
+ "https://www.perfil.com/internacional/estados-unidos-hundio-a-otra-presunta-narcolancha-en-el-mar-caribe-dos-muertos-aZGqc9y8ZLDA": {
+  "resumen": {
+   "titulo": "Estados Unidos hundió otra presunta narcolancha en el Caribe y mató a dos personas",
+   "resumen": "El Comando Sur de Estados Unidos informó un nuevo ataque letal contra una embarcación rápida en el Caribe, con dos ocupantes muertos. Es una de las más de 80 operaciones de este tipo que se realizaron en la región y el Pacífico oriental.",
+   "cuerpo": "Junto con el comunicado difundieron un video del impacto sobre la embarcación. La operación se hizo el 22 de diciembre, según el mismo mensaje oficial.\n\nTambién se recordó un ataque anterior, del 17 de diciembre, en el que murieron tres personas, según el mismo organismo militar.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: comando",
+    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-23T02:41:48.150705-03:00",
+  "v": 5
+ },
+ "https://www.lanacion.com.ar/politica/las-medidas-de-javier-milei-en-vivo-el-presidente-dijo-que-2027-sera-un-ano-de-crecimiento-nid23122026/": {
+  "resumen": {
+   "titulo": "Milei anunció estabilidad para 2027 y habló de un año de crecimiento en cadena nacional",
+   "resumen": "En cadena nacional, el Presidente agradeció el esfuerzo de la gente en 2026 y prometió estabilidad económica para el próximo año. También dijo que tiene US$120.000 millones para enfrentar intentos desestabilizadores de la oposición.",
+   "cuerpo": "Lo más importante es que el Gobierno anunció que 2027 va a ser, según el Presidente, un año de crecimiento. Milei lo dijo en la cadena nacional de este martes, flanqueado por su Gabinete, y agradeció a la gente por el esfuerzo que hizo durante 2026.\n\nEn ese mismo discurso reconoció que el año que termina no fue bueno para la economía ni para los argentinos, algo que no había admitido con tanta claridad hasta ahora. También habló del \"mayor ajuste de la historia de la humanidad\" y de los sacrificios que pidió a la población.\n\nEl mandatario sostuvo que cuenta con US$120.000 millones para responder a cualquier intento de desestabilización de parte de la oposición. Además, recordó que en 2027 irá por la reelección, y que los votantes decidirán si extienden un mandato más el contrato de confianza firmado en 2023.\n\nPor el lado legislativo, se supo que el Gobierno avanzó con una ley para combatir el juego ilegal, que complementa la nueva ley de ludopatía. Se informó también sobre proyectos de reforma de cabotaje y marina mercante y un marco regulatorio para el mercado de carbono, en línea con los aliados del oficialismo.\n\nTodo esto llega después de la sanción del Presupuesto 2027 y del Súper RIGI. Para San Juan, lo que se viene es seguir de cerca las medidas económicas, sobre todo las que tocan minería y el mercado de carbono, porque ahí es donde más se nota el impacto.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-23T02:42:01.738828-03:00",
+  "v": 5
  }
 }
