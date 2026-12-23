@@ -1,5 +1,91 @@
 [
  {
+  "id": "1707a8ae1e",
+  "region": "sanjuan",
+  "titulo": "Miércoles 23 de diciembre en San Juan: día caluroso, con máxima de 38 grados y sin lluvia",
+  "resumen": "Según el Servicio Meteorológico Nacional, el miércoles 23 de diciembre va a estar muy caluroso en San Juan, con 38 grados de máxima por la tarde. No se esperan lluvias y el cielo va a estar parcialmente nublado casi todo el día.",
+  "cuerpo": "Si vas a salir mañana, hidratate bien y evitá el sol de la tarde, que es cuando más pega. El SMN calcula que la mañana arranca con algo de nubes y unos 32 grados, y que recién después del mediodía el termómetro llega a su punto más alto.\n\nEl viento va a rotar hacia el sudeste durante la tarde, con ráfagas suaves de entre 13 y 22 km/h, y no se anuncian ráfagas fuertes. La noche baja a unos 32 grados, con el mismo viento y cielo parcialmente nublado.\n\nLa probabilidad de precipitaciones es del 0% en todas las franjas horarias, así que no hay chances de lluvia según el pronóstico oficial.\n\nDato para tener en cuenta: San Juan tiene clima desértico, con lluvias escasas y mucha amplitud térmica, así que en verano es normal que el calor sea fuerte. Las máximas pueden superar los 39 grados en enero, y el pronóstico de esta semana sigue esa tendencia.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/el-pronostico-del-tiempo-san-juan-este-miercoles-23-diciembre-indica-que-continua-el-calor-agobiante-n6591870"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T07:41:10.018874-03:00"
+ },
+ {
+  "id": "976680a023",
+  "region": "cuyo",
+  "titulo": "Mendoza reformuló el acuerdo por Potasio Río Colorado y pone plazo a marzo de 2027",
+  "resumen": "Por el Decreto 2913, el Gobierno de Mendoza ajustó el convenio con Compañía Minera Aguilar Potasio y subió la inversión a US$1.132,6 millones. Todo depende de un aporte de US$10 millones y de que la planta piloto produzca para vender antes del 31 de marzo de 2027.",
+  "cuerpo": "La cartera de Energía y Ambiente de la Provincia firmó con la compañía responsable del proyecto una adenda que cambia los números y los tiempos de la reactivación. Según el decreto, firmado el 22 de diciembre, la inversión comprometida pasó a US$1.132.651.000, con una capacidad nominal de 1,05 millones de toneladas por año de cloruro de potasio.\n\nLa empresa tendrá que depositar US$10 millones en efectivo y sin devolución dentro de los 10 días corridos posteriores a la aprobación de la Legislatura, que todavía no se dio. A cambio, podrá liberar acciones que hoy garantizan el proyecto, hasta llegar al 51% del capital, aunque la Provincia conserva sus derechos y puede pedir que vuelvan si el acuerdo pierde validez.\n\nLa otra condición grande es la fecha del 31 de marzo de 2027. Para ese día la planta piloto de flotación tiene que estar produciendo de manera comercial, con al menos un despacho facturado a un tercero sin relación con la empresa. Terminar obras o hacer pruebas no alcanza. Si no se cumple, la adenda se cae sola y vuelve a regir el acuerdo original.\n\nLos nuevos números salen de estudios de ingeniería FEL 3 y de un plan maestro hechos por la consultora Hatch, con auditoría del consultor técnico de la Provincia. Hay versiones distintas sobre cuánto puede cambiar la situación si el proyecto no llega a esa prueba, así que conviene seguir de cerca lo que diga la Legislatura.",
+  "categoria": "minería",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/mendoza-renegocio-potasio-rio-colorado-y-fijo-una-prueba-clave-para-marzo-de-2027/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T07:41:10.018874-03:00"
+ },
+ {
+  "id": "27cc1d8a2f",
+  "region": "cuyo",
+  "titulo": "Mendoza aporta $757.846,12 para agua en la obra del Metrotranvía hacia Las Heras",
+  "resumen": "El Gobierno de Mendoza aprobó un aporte de capital a la Sociedad de Transporte de Mendoza para perforaciones y obras de agua en el barrio Cirsubdoz. El dinero se libera después de firmar un convenio y según la disponibilidad de la Tesorería.",
+  "cuerpo": "Por decreto publicado en el Boletín Oficial, la Provincia habilitó un aporte de capital de $757.846,12 a favor de la Sociedad de Transporte de Mendoza, STM, para pagar perforaciones y obras complementarias de agua potable en el barrio Cirsubdoz.\n\nLa plata corresponde al certificado N° 13 y forma parte de la ampliación del Metrotranvía en sus etapas III y IV, el tramo que el proyecto prevé llevar hacia el Aeropuerto. Según el texto oficial, el abastecimiento de agua en esa zona es clave para que los frentes de trabajo de la traza sigan avanzando.\n\nEl pedido salió del presidente de STM, Daniel Vilches, y se encuadra en los controles contables y presupuestarios del ejercicio 2026.\n\nAntes de que el dinero llegue, el Ministerio de Gobierno, Infraestructura y Desarrollo Territorial tiene que firmar un convenio con la empresa estatal. Ahí se fijarán los tiempos y la modalidad de la capitalización, y el desembolso depende de que haya fondos disponibles en la Tesorería General.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/mendoza-destina-fondos-para-agua-potable-en-la-ampliacion-del-metrotranvia-a-las-heras/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T07:41:10.018874-03:00"
+ },
+ {
+  "id": "94c5f870c7",
+  "region": "pais",
+  "titulo": "Dólar hoy miércoles 23 de diciembre: cómo cotizan el oficial y el blue",
+  "resumen": "El dólar oficial en el Banco Nación cerró el martes 22 de diciembre a $1655 para la venta y $1605 para la compra, según la cotización informada. El blue se ubicó en $1705, y las cifras varían levemente según el medio consultado.",
+  "cuerpo": "Para arrancar, el dólar oficial en el Banco Nación cerró el martes 22 de diciembre con un precio de venta de $1655 y de compra de $1605.\n\nEn el mercado paralelo, el dólar blue cerró en $1705 para la misma operación. Hay que tener en cuenta que el blue no sigue horarios bancarios: se opera todos los días, incluso fines de semana y feriados cambiarios.\n\nTambién se supo que el blue se accede a través de plataformas de exchange, donde se compran otras divisas y monedas estables, las llamadas stablecoins, que tienen paridad con el dólar.\n\nAlgunas fuentes informaron cifras algo distintas para el oficial en el Banco Nación, por lo que conviene chequear la cotización en la sucursal o en la app del banco antes de operar.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid23122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-a-cuanto-cotiza-este-miercoles-23-de-diciembre-apelH3q5LlbM"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-23T07:41:10.018874-03:00"
+ },
+ {
   "id": "a4c3a0d474",
   "region": "cuyo",
   "titulo": "Mendoza: jornada calurosa, tormentas al este y alerta amarilla por viento Zonda",
