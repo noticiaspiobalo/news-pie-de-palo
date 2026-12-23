@@ -1,5 +1,30 @@
 [
  {
+  "id": "900757f9f3",
+  "region": "pais",
+  "titulo": "Milei recibe a Pedro Rosemblat en Casa Rosada: a qué hora arranca la entrevista",
+  "resumen": "El presidente Javier Milei se reúne hoy con el streamer Pedro Rosemblat en la Casa Rosada, a partir de las 16, en una charla que se transmite en vivo por internet. La invitación se dio tras cruces públicos entre ambos a lo largo del año.",
+  "cuerpo": "Si hoy estás pensando en prender la pantalla, el dato clave es la hora: la entrevista está pautada para las 16 de este miércoles 23 de diciembre, en la Casa de Gobierno, y se va a ver en vivo por YouTube.\n\nEl encuentro salió de una especie de desafío. El 17 de diciembre, Rosemblat le pidió públicamente al Presidente que concretara una entrevista, en referencia a un video generado con inteligencia artificial en el que Milei aparecía recibiendo piedras de distintos periodistas. Esa misma fecha, Milei respondió por X y anunció que su equipo lo llamaría para coordinar la producción a su regreso de Estados Unidos.\n\nEn el Gobierno interpretan la elección de Rosemblat como una forma de llegar a públicos que no siguen al Presidente. Rosemblat es militante kirchnerista y pareja de Lali Espósito, a quien Milei criticó en más de una ocasión.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/a-que-hora-es-la-entrevista-de-javier-milei-con-pedro-rosemblat-hoy-nid23122026/"
+   },
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/en-vivo-segui-la-entrevista-de-javier-milei-con-pedro-rosemblat/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T16:22:00.047926-03:00"
+ },
+ {
   "id": "49a6b1a5cc",
   "region": "sanjuan",
   "titulo": "Bullrich subió un video de truco con guiño a 2027 y se abrió otra especulación electoral",

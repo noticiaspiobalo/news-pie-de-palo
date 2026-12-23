@@ -1565,5 +1565,48 @@
   },
   "cuando": "2026-12-23T15:40:46.194733-03:00",
   "v": 5
+ },
+ "https://www.tiempodesanjuan.com/politica/fuerte-malestar-oficialista-con-bullrich-por-el-nuevo-video-y-la-caida-de-la-sesion-en-el-senado_1798050979": {
+  "resumen": {
+   "titulo": "Tensión en el oficialismo tras la caída de la sesión del Senado y el nuevo video de…",
+   "resumen": "Dentro del Gobierno nacional crecen los reproches a Patricia Bullrich por la sesión del Senado que no alcanzó quórum para tratar el acuerdo comercial con Estados Unidos. Además, el nuevo video de la senadora sobre 2027 aumentó la incomodidad en la Casa Rosada.",
+   "cuerpo": "Lo que más pesa para la gente de acá es que el Gobierno nacional quedó con un problema de conducción interna justo cuando buscaba cerrar un acuerdo con Estados Unidos. Varios sectores de la mesa política le atribuyen a Bullrich la responsabilidad por el traspié, y le reprochan haber dado por seguro un escenario que no lo era.\n\nDesde el entorno de la senadora responden que había advertido de antemano al jefe de Gabinete, Diego Santilli, sobre la falta de votos para sesionar, y que fue la mesa política la que decidió arriesgarse. Según esa versión, nadie se opuso a avanzar pese a las dificultades.\n\nLa tensión subió al día siguiente, cuando Bullrich publicó en sus redes un video donde volvió a confirmar que quiere pelear por la candidatura presidencial de 2027. En el entorno de Karina Milei tomaron con frialdad el mensaje y señalaron que repetir este tipo de contenidos le quita efecto a la estrategia.\n\nPese a los roces, el Gobierno evita un choque abierto. En el oficialismo consideran que la senadora retiene votantes críticos con los modos de Javier Milei y funciona como un freno para que crezcan opciones opositoras. Del lado de Bullrich, en cambio, saben que salir por fuera de la estructura oficialista reduciría mucho sus chances.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: casa, rosada"
+   ]
+  },
+  "cuando": "2026-12-23T16:22:13.442217-03:00",
+  "v": 5
+ },
+ "https://www.tiempodesanjuan.com/politica/rechazaron-el-jury-contra-la-jueza-que-declaro-inconstitucional-la-baja-de-la-edad-de-imputabilidad_1798052015": {
+  "resumen": {
+   "titulo": "Rechazaron el jury contra la jueza De Marinis: qué significa para la baja de imputabilidad",
+   "resumen": "El Consejo de la Magistratura porteño descartó por unanimidad el pedido de jury contra la jueza que frenó la aplicación del nuevo Régimen Penal Juvenil en un caso de un chico de 14 años. Aunque la magistrada conserva el cargo, el fallo original ya fue revocado y la baja de la…",
+   "cuerpo": "",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 3 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)",
+    "Sin texto completo propio: sale solo el resumen"
+   ]
+  },
+  "cuando": "2026-12-23T16:22:26.014046-03:00",
+  "v": 5
+ },
+ "https://www.elsol.com.ar/el-pais/en-vivo-segui-la-entrevista-de-javier-milei-con-pedro-rosemblat/|https://www.lanacion.com.ar/politica/a-que-hora-es-la-entrevista-de-javier-milei-con-pedro-rosemblat-hoy-nid23122026/": {
+  "resumen": {
+   "titulo": "Milei recibe a Pedro Rosemblat en Casa Rosada: a qué hora arranca la entrevista",
+   "resumen": "El presidente Javier Milei se reúne hoy con el streamer Pedro Rosemblat en la Casa Rosada, a partir de las 16, en una charla que se transmite en vivo por internet. La invitación se dio tras cruces públicos entre ambos a lo largo del año.",
+   "cuerpo": "Si hoy estás pensando en prender la pantalla, el dato clave es la hora: la entrevista está pautada para las 16 de este miércoles 23 de diciembre, en la Casa de Gobierno, y se va a ver en vivo por YouTube.\n\nEl encuentro salió de una especie de desafío. El 17 de diciembre, Rosemblat le pidió públicamente al Presidente que concretara una entrevista, en referencia a un video generado con inteligencia artificial en el que Milei aparecía recibiendo piedras de distintos periodistas. Esa misma fecha, Milei respondió por X y anunció que su equipo lo llamaría para coordinar la producción a su regreso de Estados Unidos.\n\nEn el Gobierno interpretan la elección de Rosemblat como una forma de llegar a públicos que no siguen al Presidente. Rosemblat es militante kirchnerista y pareja de Lali Espósito, a quien Milei criticó en más de una ocasión.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-23T16:22:34.130194-03:00",
+  "v": 5
  }
 }
