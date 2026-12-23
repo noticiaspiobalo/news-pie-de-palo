@@ -32,7 +32,7 @@ import ilustraciones  # dibujos propios por tema
 from urllib.parse import quote, urlsplit
 
 AQUI = Path(__file__).resolve().parent
-REGIONES = {"sanjuan": "San Juan", "cuyo": "Cuyo", "pais": "País"}
+REGIONES = {"sanjuan": "San Juan", "cuyo": "Cuyo", "provincias": "Provincias", "pais": "País"}
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
          "septiembre", "octubre", "noviembre", "diciembre"]
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
@@ -505,13 +505,20 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
 """
 
 
+def etiqueta_region(n, region):
+    """En las notas de otras provincias se ve el nombre de la provincia (Córdoba, Jujuy...)."""
+    if region == "provincias" and n.get("provincia"):
+        return n["provincia"]
+    return REGIONES.get(region, region)
+
+
 def tarjeta(n, numero, region):
     fuentes = [f for f in n.get("fuentes", []) if isinstance(f, dict)]
     destino = pagina_de(n)
     titular = (f'<a href="{e(destino)}">{e(n.get("titulo"))}</a>' if destino else e(n.get("titulo")))
     leer = f'<a class="leer" href="{e(destino)}">Leé la nota completa</a>' if destino else ""
     cat = n.get("categoria", "")
-    chips = [f'<span class="tag tag-{e(region)}">{e(REGIONES.get(region, region))}</span>']
+    chips = [f'<span class="tag tag-{e(region)}">{e(etiqueta_region(n, region))}</span>']
     if cat and cat != "otros":
         chips.append(f'<span class="tag">{e(cat)}</span>')
     if len(fuentes) > 1:
@@ -528,7 +535,7 @@ def tarjeta(n, numero, region):
 def pagina_nota(n, marca, redes, hoy):
     fuentes = [f for f in n.get("fuentes", []) if isinstance(f, dict)]
     region, cat = n.get("region", ""), n.get("categoria", "")
-    chips = [f'<span class="tag tag-{e(region)}">{e(REGIONES.get(region, region))}</span>']
+    chips = [f'<span class="tag tag-{e(region)}">{e(etiqueta_region(n, region))}</span>']
     if cat and cat != "otros":
         chips.append(f'<span class="tag">{e(cat)}</span>')
     try:
@@ -549,7 +556,7 @@ def pagina_nota(n, marca, redes, hoy):
 </div></article>"""
     ruta = pagina_de(n) or ""
     datos = datos_articulo("NewsArticle", n.get("titulo"), n.get("resumen"), ruta, cuando, marca,
-                           REGIONES.get(region, ""))
+                           etiqueta_region(n, region))
     return plantilla(f"{n.get('titulo')} · {marca}", marca, cuerpo, redes, n.get("resumen", ""), actual="nota",
                      ruta=ruta, datos=datos, tipo_og="article", con_script=True)
 
@@ -560,7 +567,8 @@ def _sin_tildes(s):
     return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
 
 
-ALIAS_REGION = {"sanjuan": "sanjuan", "san juan": "sanjuan", "cuyo": "cuyo", "pais": "pais", "argentina": "pais"}
+ALIAS_REGION = {"sanjuan": "sanjuan", "san juan": "sanjuan", "cuyo": "cuyo", "provincias": "provincias",
+                "pais": "pais", "argentina": "pais"}
 
 
 def leer_propias(carpeta, avisos=None):
@@ -716,11 +724,11 @@ def pagina_inicio(notas, marca, hoy, redes, propias=()):
         cuerpo = '<div class="ancho"><p class="vacio">Todavía no hay notas en esta edición. Volvé en un rato.</p></div>'
     else:
         cuerpo = (f'<section class="portada"><div class="ancho portada-fila">'
-                  f'<h1 class="lema">Noticias de San Juan, Cuyo y el país. <span>Sin vueltas.</span> Contadas por nosotros.</h1>'
+                  f'<h1 class="lema">Noticias de San Juan, Cuyo y todo el país. <span>Sin vueltas.</span> Contadas por nosotros.</h1>'
                   f'<div class="briefing"><p class="briefing-titulo">Lo que tenés que saber hoy</p>'
                   f'<ol>{"".join(resumen)}</ol></div>'
                   f'</div></section>\n' + "\n".join(bloques))
-    return plantilla(f"{marca} · Noticias de San Juan, Cuyo y el país", marca, cuerpo, redes,
+    return plantilla(f"{marca} · Noticias de San Juan, Cuyo y todo el país", marca, cuerpo, redes,
                      "Las noticias de San Juan, Cuyo y Argentina, contadas con nuestras palabras y sin vueltas.",
                      hoy=hoy, actual="inicio", total=len(numeradas), hay_propias=bool(propias),
                      ruta="index.html", datos=datos_portada(marca))
@@ -745,7 +753,7 @@ def pagina_como_trabajamos(marca, fuentes, redes):
                     for i, (t, d) in enumerate(reglas, 1))
     cuerpo = f"""<section class="portada"><div class="ancho">
 <h1 class="lema">Cómo <span>trabajamos.</span></h1>
-<p class="bajada">{e(marca)} resume lo más importante de San Juan, Cuyo y el país. Te contamos lo que pasó, con nuestras palabras, al toque y sin vueltas, y te decimos quién dio cada dato. Cuando damos nuestra mirada, la marcamos como Análisis.</p>
+<p class="bajada">{e(marca)} resume lo más importante de San Juan, Cuyo y todo el país. Te contamos lo que pasó, con nuestras palabras, al toque y sin vueltas, y te decimos quién dio cada dato. Cuando damos nuestra mirada, la marcamos como Análisis.</p>
 </div></section>
 <section class="region"><div class="ancho">
 <header class="region-cabeza"><h2>Reglas</h2><span class="cuenta">{len(reglas):02d}</span></header>
@@ -830,6 +838,7 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .cuenta{font-family:var(--display);font-size:1rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:var(--linea) solid var(--borde);padding:2px var(--s2);background:var(--sup)}
 .region-sanjuan{--acento:var(--sol)}
 .region-cuyo{--acento:var(--violeta)}
+.region-provincias{--acento:var(--lima)}
 .region-pais{--acento:var(--cielo)}
 .region-cabeza h2::after{content:"";display:block;height:10px;margin-top:var(--s2);background:var(--acento,var(--lima));border:var(--linea) solid var(--borde)}
 
@@ -847,6 +856,7 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .tag{display:inline-block;font-family:var(--display);font-size:.875rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:2px 6px;border:1.5px solid var(--borde);background:var(--papel);color:var(--tinta)}
 .tag-sanjuan{background:var(--sol);color:#0e0e10;border-color:#0e0e10}
 .tag-cuyo{background:var(--violeta);color:#0e0e10;border-color:#0e0e10}
+.tag-provincias{background:var(--lima);color:#0e0e10;border-color:#0e0e10}
 .tag-pais{background:var(--cielo);color:#0e0e10;border-color:#0e0e10}
 .tag-ok{background:var(--lima);color:#0e0e10;border-color:#0e0e10}
 .titular{margin:0 0 var(--s3);font-family:var(--display);font-size:1.5rem;line-height:1.08;font-weight:800;letter-spacing:0}
@@ -997,8 +1007,8 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
     # Imágenes para cuando se comparte en redes (solo si hay dominio, porque las redes piden la dirección completa).
     SITIO["imagenes"] = {}
     if url_absoluta("index.html"):
-        piezas = [("index.html", "Noticias de San Juan, Cuyo y el país, contadas sin vueltas", "analisis", "")]
-        piezas += [(nombre, n.get("titulo", ""), n.get("region", ""), REGIONES.get(n.get("region", ""), ""))
+        piezas = [("index.html", "Noticias de San Juan, Cuyo y todo el país, contadas sin vueltas", "analisis", "")]
+        piezas += [(nombre, n.get("titulo", ""), n.get("region", ""), etiqueta_region(n, n.get("region", "")))
                    for nombre, n in con_pagina.items()]
         piezas += [(f"analisis-{x['slug']}.html", x["titulo"], "analisis", x["tipo"]) for x in propias]
         for ruta, titulo, region, etiqueta in piezas:
