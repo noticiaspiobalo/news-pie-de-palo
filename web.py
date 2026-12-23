@@ -195,7 +195,7 @@ BANCO_FOTOS = [
      {"minería"}, ["mina", "mineria", "minera", "yacimiento", "extraccion", "cantera"], "Camión en una cantera a cielo abierto"),
     ("educacion-1", "1740635341299-3b8e3490f546", "https://unsplash.com/photos/Qw6wa96IvvQ", "Nathan Cima",
      {"educación"}, ["escuela", "escuelas", "clases", "aula", "alumnos", "docentes", "inscripcion", "grado",
-                     "secundaria", "primaria", "egresados", "ciclo lectivo"], "Aula de una escuela"),
+                     "secundaria", "primaria", "egresados", "ciclo lectivo", "alfabetizacion"], "Aula de una escuela"),
     ("educacion-2", "1757193714692-44cdf07a5377", "https://unsplash.com/photos/rkH8YVmjQ4w", "Allen Y",
      {"educación"}, ["escuela", "aula", "clases", "universidad", "estudiantes", "docentes"], "Aula vacía con pupitres"),
     ("salud-1", "1777269749032-d8d458ae594d", "https://unsplash.com/photos/Pk-KuizxQv8", "Tasha Kostyuk",
@@ -240,7 +240,6 @@ BANCO_FOTOS = [
                                             "doble via", "ruta", "rutas", "licitacion"], "Máquina en una obra"),
 ]
 CARPETA_FOTOS = AQUI / "datos" / "fotos"
-CATEGORIAS_FUERTES = {"educación", "salud", "minería", "deportes"}  # ahí la categoría sola alcanza
 
 
 def preparar_fotos():
@@ -302,9 +301,10 @@ def elegir_foto(n, disponibles, usadas):
         if nombre not in disponibles or nombre in usadas or cat not in cats:
             continue
         # Una palabra en el título alcanza; en el resumen pesa menos, para no elegir por una mención al pasar.
-        puntos = _aciertos(palabras, titulo) * 3 + _aciertos(palabras, resumen) + (1 if cat in cats else 0)
-        if cat in cats and cat in CATEGORIAS_FUERTES:
-            puntos += 2
+        en_titulo, en_resumen = _aciertos(palabras, titulo), _aciertos(palabras, resumen)
+        if not en_titulo and not en_resumen:
+            continue  # sin una palabra que la llame, el tema solo no alcanza: va el dibujo
+        puntos = en_titulo * 3 + en_resumen + 1
         if n.get("region") == "sanjuan" and nombre.startswith("sanjuan"):
             puntos += 1
         if puntos > puntos_mejor:
@@ -505,6 +505,14 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
 </body>
 </html>
 """
+
+
+def _sin_puntos_suspensivos(texto):
+    texto = (texto or "").strip()
+    if not texto.endswith("…"):
+        return texto
+    corte = texto.rfind(". ")
+    return texto[:corte + 1] if corte > 40 else texto[:-1].rstrip(" ,;:") + "."
 
 
 def etiqueta_region(n, region):
@@ -973,6 +981,8 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
             config = json.loads((AQUI / "sitio.json").read_text(encoding="utf-8"))
         except (OSError, ValueError):
             config = {}
+    # Notas guardadas de antes del arreglo: la bajada queda en sus oraciones completas, sin "..." al final.
+    archivo = [dict(n, resumen=_sin_puntos_suspensivos(n.get("resumen", ""))) for n in (archivo or [])]
     SITIO["dominio"] = config.get("dominio", "")
     SITIO["verificacion_google"] = config.get("verificacion_google", "")
     if propias is None:
@@ -996,8 +1006,9 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
             SITIO["fotos_portada"][n.get("id", "")] = elegida
             if pagina_de(n):
                 SITIO["fotos"][pagina_de(n)] = elegida
+    en_portada = {pagina_de(n) for n in notas}
     for nombre, n in con_pagina.items():
-        if nombre not in SITIO["fotos"]:
+        if nombre not in SITIO["fotos"] and nombre not in en_portada:  # en la portada, nunca repetida
             elegida = elegir_foto(n, disponibles, set())
             if elegida:
                 SITIO["fotos"][nombre] = elegida
