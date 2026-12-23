@@ -218,7 +218,7 @@ BANCO_FOTOS = [
      {"economía"}, ["precios", "inflacion", "supermercado", "consumo", "canasta", "alimentos", "ventas", "ipc"],
      "Góndola de supermercado"),
     ("precios-2", "1685640206182-c51b8aa9b686", "https://unsplash.com/photos/CZtK_E89omo", "Karsten Winegeart",
-     {"economía"}, ["compras", "consumo", "ventas", "comercio", "comercios", "navidad", "juguetes", "regalos", "promociones"],
+     {"economía"}, ["compras", "consumo", "ventas", "comercio", "comercios", "juguetes", "jugueterias", "promociones"],
      "Carrito de compras"),
     ("calor-1", "1594315590298-329f49c8dcb9", "https://unsplash.com/photos/i4QIqfcTkN8", "Rajiv Bajaj",
      {"clima"}, ["calor", "temperatura", "temperaturas", "maxima", "ola de calor", "pronostico", "sol"],
@@ -227,7 +227,7 @@ BANCO_FOTOS = [
      {"clima"}, ["tormenta", "tormentas", "lluvia", "lluvias", "granizo", "alerta", "nubes", "temporal"],
      "Nubes de tormenta"),
     ("congreso-1", "1589909634237-717751180967", "https://unsplash.com/photos/i3A-_KjB1Io", "Nestor Barbitta",
-     {"política"}, ["congreso", "diputados", "senado", "senadores", "sesion", "media sancion", "presupuesto"],
+     {"política", "economía"}, ["congreso", "diputados", "senado", "senadores", "sesion", "media sancion", "presupuesto"],
      "Edificio del Congreso de la Nación, en Buenos Aires"),
     ("futbol-1", "1629217855633-79a6925d6c47", "https://unsplash.com/photos/hQBIJsBtyBw", "Krzysztof Dubiel",
      {"deportes"}, ["futbol", "partido", "torneo", "club", "estadio", "liga", "copa", "hinchas"],
@@ -297,7 +297,9 @@ def elegir_foto(n, disponibles, usadas):
     titulo, resumen = _texto_busqueda(n.get("titulo")), _texto_busqueda(n.get("resumen"))
     mejor, puntos_mejor = None, 0
     for nombre, codigo, pagina, autor, cats, palabras, desc in BANCO_FOTOS:
-        if nombre not in disponibles or nombre in usadas:
+        # La foto tiene que ser del mismo tema que la nota: una nota de tránsito que nombra la Navidad
+        # no lleva la foto del supermercado.
+        if nombre not in disponibles or nombre in usadas or cat not in cats:
             continue
         # Una palabra en el título alcanza; en el resumen pesa menos, para no elegir por una mención al pasar.
         puntos = _aciertos(palabras, titulo) * 3 + _aciertos(palabras, resumen) + (1 if cat in cats else 0)
