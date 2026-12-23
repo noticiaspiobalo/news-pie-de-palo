@@ -1,0 +1,39 @@
+titulo: Plata de Veladero para miradores: el fideicomiso minero que ahora paga turismo en Cuesta del Viento
+bajada: El Gobierno anunció obras por más de $3.700 millones en el perilago de Iglesia. El dato que casi no se contó es de dónde sale el dinero: el fondo que la mina aporta por sus ventas, que hasta ahora se usó sobre todo para agua.
+tipo: Análisis
+region: San Juan
+categoria: Minería
+fecha: 2026-12-23
+estado: publicar
+fuentes: Gobierno de San Juan (sisanjuan.gob.ar), anuncio del 21/12/2026; Diario de Cuyo, 18/06/2025 (fideicomisos mineros); Diario de Cuyo, 18/10/2021 (firma del fideicomiso de Veladero); Diario de Cuyo, 15/12/2026 (Gualcamayo y Carbonatos Profundos); Diario de Cuyo, 10/04/2024 (Orrego y fondos mineros); Diario de Cuyo, 09/04/2024 (obras contra la sequía con fondos de Veladero); Diario de Cuyo, 12/01/2026 (topes de contratación de obra pública 2026)
+---
+Qué es
+El domingo 21, el gobernador Marcelo Orrego anunció ocho obras turísticas en el perilago del dique Cuesta del Viento, en Iglesia, por un total de $3.726.046.320 (Gobierno de San Juan, 21/12). El paquete se hará en dos etapas e incluye iluminación, un parque solar con cocheras en Cerro Negro, una casa de seguridad náutica en Lamaral, baños públicos accesibles, cartelería y tres miradores. La obra más cara es el Mirador Isla, frente a Islas Griegas, con casi $981 millones.
+
+Lo que la mayoría de las coberturas no explicó es la fuente del dinero: el Fideicomiso Minero Fase VI de Veladero, según el propio anuncio oficial.
+
+Cómo funciona ese fondo
+Los fideicomisos mineros de San Juan se arman con un aporte de 1,5% de lo que facturan las minas en producción. La plata solo puede ir a obras de infraestructura física, y cada fondo tiene un comité integrado por el gobernador, el Ministerio de Minería y un representante de la empresa, que elige los proyectos (Diario de Cuyo, 18/06/2025). En el caso de Veladero, el acuerdo firmado en 2021 lo financia una parte de las ventas de oro y plata de la mina, y está pensado para los departamentos cercanos al yacimiento, principalmente Iglesia y Jáchal (Diario de Cuyo, 18/10/2021).
+
+Qué implica
+Es un cambio de destino que vale la pena mirar. A mediados de 2025, de las 11 obras activas con fondos mineros en la provincia, 9 eran de agua: riego, agua potable y perforaciones (Diario de Cuyo, 18/06/2025). Esta vez, el dinero va a turismo. No es ilegal ni raro: un mirador, un parque solar o una casa de seguridad náutica son infraestructura física. Pero sí muestra una decisión política sobre qué necesita Iglesia para cuando la mina ya no esté.
+
+Lo que juega en contra
+Hay tres puntos que el anuncio deja abiertos. El primero es el plazo: el comunicado oficial no dice cuándo empiezan ni cuándo terminan las obras, ni si habrá licitación pública. Para 2026, la provincia exige licitación pública en obras de más de $1.100 millones (Diario de Cuyo, 12/01/2026); el paquete completo supera ese monto, aunque algunas obras por separado quedan debajo, así que conviene ver cómo se contrata cada una. El segundo es la prioridad: en una zona donde estos mismos fondos ya se usaron para obras contra la sequía (Diario de Cuyo, 09/04/2024), cualquier peso que va a miradores es un peso que no va a agua, y es razonable que vecinos y concejales pregunten por qué este orden. El tercero es el control: los comités que eligen las obras los integran el Ejecutivo y la empresa (Diario de Cuyo, 18/06/2025). Cuando se firmó el fondo de Veladero se habló de planificar junto a intendentes y comunidades (Diario de Cuyo, 18/10/2021), pero el anuncio no dice cómo participaron los vecinos de Iglesia en esta elección.
+
+Cómo toca a San Juan
+Para Iglesia, el perilago de Cuesta del Viento es uno de sus principales atractivos. Mejorar la iluminación, los baños y la seguridad en el agua puede alargar las estadías y generar trabajo que no dependa de la mina. Para el resto de la provincia, el caso sirve para entender que la minería deja plata en los departamentos por un canal que no es la regalía ni el sueldo: estos fondos. Seguir en qué se gastan es una forma concreta de medir si el auge minero que viene, con proyectos como Carbonatos Profundos en Gualcamayo, aprobado en el RIGI por 665 millones de dólares (Diario de Cuyo, 15/12/2026), se traduce en algo que quede.
+
+La otra mirada
+Desde el Gobierno, la idea de usar fondos mineros para diversificar la economía no es nueva: Orrego ya planteaba en 2024 que el objetivo es una economía diversificada (Diario de Cuyo, 10/04/2024). Quienes defienden la decisión argumentan que Iglesia necesita actividades que sigan cuando Veladero cierre, y que el turismo es la más natural para un departamento con lagos, montaña y viento. Además, el parque solar suma energía limpia en una zona alejada. Desde esa mirada, invertir hoy en turismo es invertir en el agua de mañana: un pueblo con trabajo propio tiene más chances de sostenerse.
+
+Acá te podés sacar más dudas:
+- Gobierno de San Juan, anuncio de las obras en Cuesta del Viento, 21/12/2026
+- Diario de Cuyo, cómo funcionan los fideicomisos mineros, 18/06/2025
+- Diario de Cuyo, firma del fideicomiso de Veladero, 18/10/2021
+- Diario de Cuyo, obras contra la sequía con fondos de Veladero, 09/04/2024
+- Diario de Cuyo, Orrego y los fondos mineros, 10/04/2024
+- Diario de Cuyo, topes de contratación de obra pública 2026, 12/01/2026
+- Diario de Cuyo, Gualcamayo y Carbonatos Profundos en el RIGI, 15/12/2026
+
+(Análisis de Noticias Pie de Palo. Los datos están citados con su fuente; las interpretaciones son de la redacción.)
