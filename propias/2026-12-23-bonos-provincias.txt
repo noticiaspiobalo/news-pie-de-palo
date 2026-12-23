@@ -1,0 +1,49 @@
+titulo: Bonos de fin de año: de $2,4 millones en Santiago del Estero a $150.000 en San Juan
+bajada: Con los aguinaldos ya pagados, el mapa de los bonos para estatales muestra diferencias enormes entre provincias. Qué dice cada número sobre las decisiones de cada gobernador y dónde queda San Juan.
+tipo: Análisis
+region: Argentina
+categoria: Política
+fecha: 2026-12-23
+estado: publicar
+fuentes: Perfil, 29/09/2026; Gente de Salta, 01/10/2026; Prensa Mercosur, 12/10/2026; El Litoral (Corrientes), 09/12/2026; Diario de Cuyo, 09/12/2026; Diario Huarpe, 09/12/2026; Diario de Cuyo, 10/12/2026; Diario de Cuyo, 11/12/2026; Cadena 3, 11/12/2026; C5N, 11/12/2026; C5N, 15/12/2026; Letra P, 15/12/2026; Diario Huarpe, 17/12/2026; Bloomberg Línea, 18/12/2026
+---
+Qué pasó
+Entre el 15 y el 23 de diciembre, casi todas las provincias pagaron el aguinaldo a sus estatales. San Juan, Mendoza, Chaco, Chubut y La Rioja lo hicieron el viernes 18, y La Pampa cerró la lista este miércoles 23 (Bloomberg Línea, 18/12). Los dos datos de San Juan y La Pampa coinciden con lo que anunciaron sus gobiernos (Diario de Cuyo, 09/12; Letra P, 15/12).
+
+Lo que no se parece en nada de una provincia a otra es el bono de fin de año. Santiago del Estero tiene el más alto entre los que relevamos: $2.400.000 por empleado, en tres cuotas de $800.000 programadas para el 9 de octubre, el 10 de noviembre y el 10 de diciembre (Perfil, 29/09; Gente de Salta, 01/10). San Luis anunció $500.000 en un solo pago (El Litoral, 09/12; Prensa Mercosur, 12/10). La Pampa anunció $500.000 para el 15 de enero, más un crédito a tasa cero por otros $500.000, que se devuelve en diez cuotas de $50.000 descontadas del sueldo (C5N y Letra P, 15/12). En Corrientes se habla de $600.000 para activos y jubilados: Cadena 3 lo da por confirmado, aunque días antes El Litoral aclaraba que el gobernador Juan Pablo Valdés no había fijado el monto (Cadena 3, 11/12; El Litoral, 09/12). Jujuy armó una escala: hasta $360.000 para quienes cobran menos de $1.600.000, y $240.000 para el resto, con la primera cuota el 29 de diciembre (C5N y Cadena 3, 11/12).
+
+San Juan quedó en la parte baja. El gobernador Marcelo Orrego confirmó un bono de $150.000 para la planta permanente y los contratados, que se pagará en un solo depósito a mediados de enero (Diario de Cuyo y Diario Huarpe, 09/12). Los docentes recibirán el mismo monto, también en enero, como parte de la paritaria (Diario de Cuyo, 11/12).
+
+Qué implica
+La diferencia entre el bono más alto y el de San Juan es de 16 veces. Esa distancia no se explica solo por cuánta plata tiene cada provincia: también muestra prioridades. Un bono es una suma fija que se paga una vez, así que no queda en el sueldo del mes siguiente. Para un gobierno, es una forma de dar algo sin comprometer gastos para todo el año que viene. Para el trabajador, es un alivio puntual que no corrige un salario atrasado.
+
+También importa el cuándo. San Juan y La Pampa eligieron enero, después de las fiestas, mientras que Santiago del Estero lo repartió antes. Pagar en enero le ahorra a la provincia juntar en diciembre el aguinaldo, el sueldo y el bono, pero deja al estatal sin ese refuerzo para Navidad. Y el cómo: la escala de Jujuy da más a los sueldos bajos, y el crédito de La Pampa suma plata sin que todo salga como gasto.
+
+Lo que juega en contra
+La comparación tiene trampas. Un bono de $150.000 no dice nada del sueldo de base, que es lo que de verdad cuenta. En La Pampa, por ejemplo, el aumento acordado es de 3 puntos por encima de la inflación anual (Letra P, 15/12), y en San Juan la paritaria docente ata dos actualizaciones, la de diciembre y la de enero, a la inflación que informe el INDEC (Diario de Cuyo, 11/12). Hay además un problema con los datos: los relevamientos nacionales se contradicen. Uno daba a Jujuy $300.000 (El Litoral, 09/12) y otro todavía mostraba para San Juan $120.000, el monto del año pasado (Cadena 3, 11/12).
+
+Los municipales quedan aparte. En La Pampa, ATE pidió que el bono llegue también a los empleados de los municipios (C5N, 15/12), y el gobierno anunció que adelantará fondos para que puedan pagarlo (Letra P, 15/12). En San Juan, Orrego fue claro en que no los incluye, porque "los municipios tienen su propio dinero" (Diario Huarpe, 09/12). Al 10 de diciembre, Chimbas había confirmado $150.000 para sus contratados en diciembre, Capital había confirmado un bono sin monto, y Rivadavia y Rawson seguían evaluando (Diario de Cuyo, 10/12).
+
+Cómo toca a San Juan
+El bono sanjuanino sube 25% en pesos frente al de enero de 2026, que fue de $120.000 y llegó a 48.066 empleados. Si se mantiene esa cantidad, costaría unos $7.210 millones (Diario Huarpe, 09/12). El presupuesto provincial 2027, aprobado el 17 de diciembre con 21 votos a favor, prevé gastos por $5,3 billones (Diario Huarpe, 17/12). Hecha la cuenta, el bono representa menos del 0,2% de ese total. Es un costo chico frente al conjunto, lo que sugiere que el monto refleja más una decisión de prioridades que un límite de caja. Para saber si el estatal sanjuanino gana o pierde frente al año pasado, hay que comparar ese 25% con la inflación del año, un dato que las notas sobre el bono no incluyen.
+
+La otra mirada
+Quienes defienden un bono moderado sostienen que lo responsable es cuidar el equilibrio de las cuentas y concentrar el esfuerzo en el sueldo de todos los meses. San Juan pagó el aguinaldo el 18, antes que provincias como Buenos Aires o Jujuy (Bloomberg Línea, 18/12), y liga las subas docentes a la inflación, dos señales de previsibilidad. Además, el presupuesto 2027 proyecta un déficit de $520.557 millones, aunque el jefe del bloque oficialista sostiene que, leído según la ley de responsabilidad fiscal, da superávit (Diario Huarpe, 17/12). Desde ese lado, cualquier gasto extra se mira con lupa. En la vereda de enfrente, el gobernador pampeano Sergio Ziliotto defiende los bonos porque "suman poder adquisitivo" e impulsan el consumo (Letra P, 15/12), y en Santiago del Estero el gobierno presentó su pago como fruto de un "equilibrio financiero" propio (Perfil, 29/09). Las dos miradas coinciden en algo: el bono es una decisión política, y cada provincia eligió la suya.
+
+Acá te podés sacar más dudas:
+- Perfil, bono de $2.400.000 en Santiago del Estero, 29/09/2026
+- Gente de Salta, cuotas y fechas del bono santiagueño, 01/10/2026
+- Prensa Mercosur, bono de $500.000 en San Luis, 12/10/2026
+- El Litoral (Corrientes), qué provincias confirmaron bonos, 09/12/2026
+- Diario de Cuyo, Orrego confirmó el bono de $150.000 y el cronograma de pagos, 09/12/2026
+- Diario Huarpe, a quiénes alcanza el bono sanjuanino y cuánto cuesta, 09/12/2026
+- Diario de Cuyo, bonos y aguinaldo en los municipios del Gran San Juan, 10/12/2026
+- Diario de Cuyo, paritaria docente con aumentos por inflación y bono, 11/12/2026
+- Cadena 3, gremios y provincias con pagos extra, 11/12/2026
+- C5N, bono escalonado de Jujuy, 11/12/2026
+- C5N, bono y crédito a tasa cero en La Pampa, 15/12/2026
+- Letra P, Ziliotto y el bono pampeano, 15/12/2026
+- Diario Huarpe, aprobación del Presupuesto 2027 de San Juan, 17/12/2026
+- Bloomberg Línea, calendario del aguinaldo provincia por provincia, 18/12/2026
+
+(Análisis de Noticias Pie de Palo. Los datos están citados con su fuente; las interpretaciones son de la redacción.)
