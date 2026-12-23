@@ -550,5 +550,20 @@
   },
   "cuando": "2026-12-23T00:14:31.076657-03:00",
   "v": 5
+ },
+ "https://www.lanacion.com.ar/seguridad/allanan-un-local-comercial-en-avellaneda-por-el-presunto-intento-de-atentado-contra-ypf-nid22122026/": {
+  "resumen": {
+   "titulo": "Detienen a una persona en Avellaneda por el paquete bomba dirigido a Horacio Marín",
+   "resumen": "La Justicia federal allanó un local comercial de Avellaneda, vinculado según fuentes de la investigación a grupos anarquistas, en la causa por el explosivo hallado en el edificio de YPF. Hay una persona detenida y se investiga si el mismo autor fabricó un segundo paquete enviado…",
+   "cuerpo": "El allanamiento ocurrió cinco días después de que la Policía Federal Argentina desactivara el paquete bomba dirigido al titular de la petrolera. Desde esa fecha, el juez federal Ariel Lijo, que lleva ambas causas, avanza en determinar quiénes estuvieron detrás del envío.\n\nSegún fuentes de la investigación, las cámaras de seguridad de YPF registraron a alguien subiendo a una camioneta Peugeot Partner en el momento en que dejó el paquete, y a partir de ahí llegaron al local. Por ahora no hay más detalles públicos sobre los responsables.\n\nHoracio Marín dijo en sus redes sociales que no tiene miedo y que la empresa seguirá con su plan de transformar el potencial energético del país, con la meta de exportar más de 30.000 millones de dólares en energía para 2031.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: justicia",
+    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-23T00:42:49.338120-03:00",
+  "v": 5
  }
 }
