@@ -1,85 +1,85 @@
 {
- "hora": "2026-12-24T09:44-03:00",
+ "hora": "2026-12-24T10:51-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 27,
+   "temp": 28,
    "estado": "Despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 23,
-   "estado": "Algo nublado"
+   "temp": 24,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "San Luis",
-   "temp": 23,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Córdoba",
-   "temp": 25,
-   "estado": "Llovizna"
-  },
-  {
-   "nombre": "Santa Fe",
-   "temp": 26,
-   "estado": "Nublado"
-  },
-  {
-   "nombre": "Tucumán",
-   "temp": 30,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Jujuy",
-   "temp": 28,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Santiago del Estero",
-   "temp": 30,
-   "estado": "Nublado"
-  },
-  {
-   "nombre": "Catamarca",
-   "temp": 29,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Neuquén",
-   "temp": 19,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Viedma",
    "temp": 24,
    "estado": "Despejado"
   },
   {
-   "nombre": "La Plata",
-   "temp": 28,
-   "estado": "Nublado"
+   "nombre": "Córdoba",
+   "temp": 26,
+   "estado": "Llovizna"
   },
   {
-   "nombre": "Posadas",
+   "nombre": "Santa Fe",
+   "temp": 27,
+   "estado": "Llovizna"
+  },
+  {
+   "nombre": "Tucumán",
    "temp": 31,
-   "estado": "Nublado"
+   "estado": "Casi despejado"
   },
   {
-   "nombre": "Resistencia",
-   "temp": 33,
+   "nombre": "Jujuy",
+   "temp": 30,
    "estado": "Despejado"
   },
   {
-   "nombre": "Corrientes",
+   "nombre": "Santiago del Estero",
    "temp": 32,
    "estado": "Casi despejado"
   },
   {
+   "nombre": "Catamarca",
+   "temp": 30,
+   "estado": "Casi despejado"
+  },
+  {
+   "nombre": "Neuquén",
+   "temp": 21,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Viedma",
+   "temp": 25,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "La Plata",
+   "temp": 26,
+   "estado": "Tormenta"
+  },
+  {
+   "nombre": "Posadas",
+   "temp": 32,
+   "estado": "Nublado"
+  },
+  {
+   "nombre": "Resistencia",
+   "temp": 34,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Corrientes",
+   "temp": 34,
+   "estado": "Despejado"
+  },
+  {
    "nombre": "CABA",
-   "temp": 28,
-   "estado": "Algo nublado"
+   "temp": 29,
+   "estado": "Tormenta"
   }
  ]
 }
