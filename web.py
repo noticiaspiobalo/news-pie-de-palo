@@ -430,13 +430,19 @@ BANCO_FOTOS = [
     ("salud-1", "1777269749032-d8d458ae594d", "https://unsplash.com/photos/Pk-KuizxQv8", "Tasha Kostyuk",
      {"salud"}, ["hospital", "salud", "guardia", "medicos", "centro de salud", "vacuna", "pacientes"],
      "Pasillo de un hospital"),
-    ("sanjuan-1", "1584455870291-1e708d8b9260", "https://unsplash.com/photos/q4bQ6mHZcDQ", "Mario Rodriguez",
-     {"cultura", "sociedad", "otros", "clima"}, ["turismo", "parque nacional", "san guillermo", "iglesia", "calingasta",
-                                                 "ruta", "cordillera", "montana", "aniversario"],
-     "Camino de montaña en el Parque Nacional San Guillermo, San Juan"),
-    ("montana-1", "1711841005113-29588daba72c", "https://unsplash.com/photos/v1sgBA68n9I", "Nicolás Flor",
-     {"cultura", "sociedad", "otros"}, ["turismo", "desierto", "montana", "paisaje", "valle"],
-     "Paisaje de desierto y montañas en Argentina"),
+    ("luz-1", "id:_tFu9cL_keY", "https://unsplash.com/photos/broken-light-bulb-sits-in-a-socket-_tFu9cL_keY", "Iain",
+     {"sociedad", "economía"}, ["corte de luz", "cortes de luz", "sin luz", "apagon", "apagones", "sin energia",
+                                "suministro electrico", "servicio electrico"], "Lamparita rota en su portalámparas"),
+    ("luz-2", "id:z7jBfO-sPI8", "https://unsplash.com/photos/a-tall-metal-power-line-tower-against-a-cloudy-sky-z7jBfO-sPI8",
+     "Anna Ozola", {"sociedad", "economía"}, ["tendido electrico", "alta tension", "electricidad", "tarifa de luz",
+                                             "tarifas de luz", "distribuidora electrica", "energia electrica"],
+     "Torre de alta tensión"),
+    ("agua-1", "id:mKpjaVSueCE", "https://unsplash.com/photos/a-metal-bucket-filled-with-water-beneath-a-faucet-mKpjaVSueCE",
+     "George Lopez", {"sociedad"}, ["corte de agua", "cortes de agua", "sin agua", "agua potable", "baja presion",
+                                    "obras sanitarias"], "Balde con agua debajo de una canilla"),
+    ("agua-2", "id:Vve7XkiUq_Y", "https://unsplash.com/photos/person-opening-faucet-Vve7XkiUq_Y", "Jacek Dylag",
+     {"sociedad", "economía"}, ["consumo de agua", "tarifa de agua", "tarifas de agua", "ahorro de agua",
+                                "uso del agua"], "Persona abriendo una canilla"),
     ("vino-1", "1765850257843-aa029ab7769c", "https://unsplash.com/photos/Sx15E8AtZh0", "Joao Vitor Marcilio",
      {"economía"}, ["vino", "vinos", "bodega", "bodegas", "vendimia", "vitivinicola", "uvas", "mosto"],
      "Botellas de vino en una bodega"),
@@ -484,12 +490,19 @@ def preparar_fotos():
     listas = {}
     for nombre, codigo, pagina, autor, cats, palabras, desc in BANCO_FOTOS:
         destino = CARPETA_FOTOS / f"{nombre}.jpg"
-        if not destino.exists() and re.fullmatch(r"[0-9]{10,16}-[0-9a-f]{8,16}", codigo):
-            url = f"https://images.unsplash.com/photo-{codigo}?fm=jpg&q=80&w=1400"
+        if destino.exists():
+            pass
+        elif re.fullmatch(r"[0-9]{10,16}-[0-9a-f]{8,16}", codigo) or re.fullmatch(r"id:[A-Za-z0-9_-]{11}", codigo):
+            if codigo.startswith("id:"):  # enlace público de descarga de la foto; termina en images.unsplash.com
+                url = f"https://unsplash.com/photos/{codigo[3:]}/download?force=true&w=1400"
+            else:
+                url = f"https://images.unsplash.com/photo-{codigo}?fm=jpg&q=80&w=1400"
             try:
                 req = urllib.request.Request(url, headers={"User-Agent": "PieDePaloBot/0.2"})
                 with urllib.request.urlopen(req, timeout=20) as r:
-                    datos = r.read(8_000_000)
+                    if urlsplit(r.geturl()).hostname not in ("images.unsplash.com", "unsplash.com"):
+                        continue  # solo fotos servidas por Unsplash
+                    datos = r.read(12_000_000)
                 img = Image.open(io.BytesIO(datos))
                 img.verify()
                 img = Image.open(io.BytesIO(datos)).convert("RGB")
@@ -544,9 +557,195 @@ def elegir_foto(n, disponibles, usadas):
     return mejor
 
 
+# ---------------------------------------------------------------- fotos de las localidades
+
+# Lugares que reconocemos en las notas. Cada uno: nombre que se muestra, palabras que lo nombran (sin tildes,
+# en minúscula), artículo de Wikipedia en español, coordenadas aproximadas y dónde vale (sanjuan, cuyo o el
+# nombre de la provincia). La foto es la imagen principal de ese artículo, tomada de Wikimedia Commons solo si
+# su licencia permite el uso comercial. Si el artículo no queda cerca de esas coordenadas, no se usa.
+LUGARES = [
+    # San Juan
+    ("la ciudad de San Juan", ["ciudad de san juan", "capital sanjuanina"], "San Juan (Argentina)", -31.537, -68.536, "sanjuan"),
+    ("Rawson", ["rawson", "villa krause"], "Departamento Rawson (San Juan)", -31.60, -68.55, "sanjuan"),
+    ("Rivadavia", ["departamento rivadavia", "en rivadavia"], "Departamento Rivadavia (San Juan)", -31.53, -68.62, "sanjuan"),
+    ("Chimbas", ["chimbas"], "Departamento Chimbas", -31.49, -68.53, "sanjuan"),
+    ("Santa Lucía", ["santa lucia"], "Departamento Santa Lucía (San Juan)", -31.54, -68.48, "sanjuan"),
+    ("Pocito", ["pocito"], "Departamento Pocito", -31.68, -68.58, "sanjuan"),
+    ("Caucete", ["caucete"], "Caucete", -31.65, -68.28, "sanjuan"),
+    ("Albardón", ["albardon"], "Departamento Albardón", -31.43, -68.52, "sanjuan"),
+    ("Angaco", ["angaco"], "Departamento Angaco", -31.45, -68.40, "sanjuan"),
+    ("San Martín", ["departamento san martin"], "Departamento San Martín (San Juan)", -31.51, -68.32, "sanjuan"),
+    ("9 de Julio", ["departamento 9 de julio", "departamento nueve de julio"], "Departamento Nueve de Julio (San Juan)", -31.66, -68.39, "sanjuan"),
+    ("25 de Mayo", ["departamento 25 de mayo", "departamento veinticinco de mayo"], "Departamento Veinticinco de Mayo (San Juan)", -31.80, -67.90, "sanjuan"),
+    ("Sarmiento", ["departamento sarmiento", "media agua"], "Departamento Sarmiento (San Juan)", -31.98, -68.42, "sanjuan"),
+    ("Zonda", ["departamento zonda", "villa basilio nievas", "quebrada de zonda"], "Departamento Zonda", -31.55, -68.73, "sanjuan"),
+    ("Ullum", ["ullum"], "Departamento Ullum", -31.40, -68.75, "sanjuan"),
+    ("Calingasta", ["calingasta", "barreal"], "Departamento Calingasta", -31.33, -69.43, "sanjuan"),
+    ("Iglesia", ["departamento iglesia"], "Departamento Iglesia", -30.40, -69.20, "sanjuan"),
+    ("Jáchal", ["jachal"], "San José de Jáchal", -30.24, -68.75, "sanjuan"),
+    ("Valle Fértil", ["valle fertil", "san agustin del valle fertil"], "Departamento Valle Fértil", -30.63, -67.47, "sanjuan"),
+    ("Ischigualasto", ["ischigualasto", "valle de la luna"], "Parque provincial Ischigualasto", -30.00, -67.90, "sanjuan"),
+    # Cuyo
+    ("Mendoza", ["mendoza"], "Mendoza (Argentina)", -32.889, -68.845, "cuyo"),
+    ("San Luis", ["san luis"], "San Luis (Argentina)", -33.301, -66.338, "cuyo"),
+    ("San Luis", ["san luis"], "San Luis (Argentina)", -33.301, -66.338, "San Luis"),
+    # Otras provincias (la primera de cada provincia es su capital, la que va si la nota no nombra otro lugar)
+    ("Córdoba", ["ciudad de cordoba", "cordoba"], "Córdoba (Argentina)", -31.420, -64.188, "Córdoba"),
+    ("Villa Carlos Paz", ["carlos paz"], "Villa Carlos Paz", -31.42, -64.50, "Córdoba"),
+    ("Río Cuarto", ["rio cuarto"], "Río Cuarto", -33.12, -64.35, "Córdoba"),
+    ("Santa Fe", ["ciudad de santa fe", "santa fe"], "Santa Fe (Argentina)", -31.633, -60.700, "Santa Fe"),
+    ("Rosario", ["rosario"], "Rosario (Argentina)", -32.95, -60.65, "Santa Fe"),
+    ("San Miguel de Tucumán", ["san miguel de tucuman", "tucuman"], "San Miguel de Tucumán", -26.808, -65.218, "Tucumán"),
+    ("San Salvador de Jujuy", ["san salvador de jujuy", "jujuy"], "San Salvador de Jujuy", -24.185, -65.299, "Jujuy"),
+    ("Purmamarca", ["purmamarca"], "Purmamarca", -23.74, -65.50, "Jujuy"),
+    ("Santiago del Estero", ["santiago del estero"], "Santiago del Estero", -27.795, -64.261, "Santiago del Estero"),
+    ("Termas de Río Hondo", ["termas de rio hondo"], "Termas de Río Hondo", -27.49, -64.86, "Santiago del Estero"),
+    ("Catamarca", ["catamarca"], "San Fernando del Valle de Catamarca", -28.469, -65.779, "Catamarca"),
+    ("Neuquén", ["neuquen"], "Neuquén", -38.952, -68.059, "Neuquén"),
+    ("Viedma", ["viedma", "rio negro"], "Viedma", -40.813, -62.996, "Río Negro"),
+    ("Bariloche", ["bariloche"], "San Carlos de Bariloche", -41.13, -71.31, "Río Negro"),
+    ("La Plata", ["la plata", "provincia de buenos aires"], "La Plata", -34.921, -57.955, "Buenos Aires"),
+    ("Mar del Plata", ["mar del plata"], "Mar del Plata", -38.00, -57.55, "Buenos Aires"),
+    ("Posadas", ["posadas", "misiones"], "Posadas (Argentina)", -27.367, -55.896, "Misiones"),
+    ("Puerto Iguazú", ["iguazu"], "Puerto Iguazú", -25.60, -54.57, "Misiones"),
+    ("Resistencia", ["resistencia", "chaco"], "Resistencia (Chaco)", -27.451, -58.987, "Chaco"),
+    ("Corrientes", ["corrientes"], "Corrientes (Argentina)", -27.470, -58.834, "Corrientes"),
+]
+CARPETA_LUGARES = AQUI / "datos" / "lugares"
+REGISTRO_LUGARES = AQUI / "datos" / "lugares.json"
+LICENCIAS_LIBRES = {"cc0", "public domain", "dominio publico", "pd", "cc by 2.0", "cc by 2.5", "cc by 3.0", "cc by 4.0",
+                    "cc by-sa 2.0", "cc by-sa 2.5", "cc by-sa 3.0", "cc by-sa 4.0"}
+AGENTE_WIKI = "PieDePaloBot/0.3 (https://www.piedepalo.com)"
+
+
+def _distancia_km(a, b):
+    import math
+    la1, lo1, la2, lo2 = map(math.radians, (a[0], a[1], b[0], b[1]))
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 6371 * 2 * math.asin(math.sqrt(h))
+
+
+def _pedir_json(url):
+    import urllib.request
+    req = urllib.request.Request(url, headers={"User-Agent": AGENTE_WIKI})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read(2_000_000))
+
+
+def _bajar_foto_lugar(lugar, destino):
+    """Busca la foto principal del artículo del lugar y la baja si su licencia es libre. Devuelve los datos para
+    el crédito, o None. Todo se comprueba: que sea el lugar correcto, el dominio y la licencia."""
+    from urllib.parse import quote, urlencode
+    nombre, palabras, articulo, lat, lon, ambito = lugar
+    resumen = _pedir_json("https://es.wikipedia.org/api/rest_v1/page/summary/" + quote(articulo.replace(" ", "_")))
+    if resumen.get("type") != "standard":
+        return None
+    coord = resumen.get("coordinates") or {}
+    if not isinstance(coord.get("lat"), (int, float)) or _distancia_km((lat, lon), (coord["lat"], coord["lon"])) > 60:
+        return None  # el artículo no es de este lugar
+    fuente = (resumen.get("originalimage") or {}).get("source", "")
+    if not fuente.startswith("https://upload.wikimedia.org/"):
+        return None
+    archivo = urlsplit(fuente).path.rsplit("/", 1)[-1]
+    datos = _pedir_json("https://commons.wikimedia.org/w/api.php?" + urlencode({
+        "action": "query", "format": "json", "titles": "File:" + unquote_seguro(archivo),
+        "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": "1400"}))
+    info = next(iter(datos.get("query", {}).get("pages", {}).values()), {}).get("imageinfo", [{}])[0]
+    meta = info.get("extmetadata", {})
+    licencia = re.sub(r"<[^>]+>", "", (meta.get("LicenseShortName") or {}).get("value", "")).strip()
+    if _sin_tildes(licencia.lower()) not in LICENCIAS_LIBRES:
+        return None
+    autor = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", (meta.get("Artist") or {}).get("value", "")))).strip()[:80]
+    pagina = info.get("descriptionurl", "")
+    imagen = info.get("thumburl") or info.get("url", "")
+    if not pagina.startswith("https://commons.wikimedia.org/") or not imagen.startswith("https://upload.wikimedia.org/"):
+        return None
+    from PIL import Image, ImageOps
+    import io
+    import urllib.request
+    req = urllib.request.Request(imagen, headers={"User-Agent": AGENTE_WIKI})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        bruto = r.read(12_000_000)
+    img = Image.open(io.BytesIO(bruto))
+    img.verify()
+    img = ImageOps.fit(Image.open(io.BytesIO(bruto)).convert("RGB"), (1200, 675), method=Image.LANCZOS)
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    img.save(destino, "JPEG", quality=78, optimize=True, progressive=True)
+    return {"lugar": nombre, "autor": autor or "autor en Wikimedia Commons", "licencia": licencia, "pagina": pagina}
+
+
+def unquote_seguro(texto):
+    from urllib.parse import unquote
+    return unquote(texto)
+
+
+def clave_lugar(lugar):
+    return re.sub(r"[^a-z0-9]+", "-", _sin_tildes(f"{lugar[0]} {lugar[5]}".lower())).strip("-")
+
+
+def preparar_lugares(necesarios, hoy):
+    """Baja una sola vez la foto de cada lugar que aparece en las notas de hoy y guarda el crédito. Si no hay
+    foto libre del lugar, lo anota y vuelve a probar en una semana."""
+    try:
+        registro = json.loads(REGISTRO_LUGARES.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        registro = {}
+    cambiado = False
+    for lugar in necesarios:
+        clave = clave_lugar(lugar)
+        datos = registro.get(clave, {})
+        archivo = CARPETA_LUGARES / f"{clave}.jpg"
+        if datos.get("autor") and archivo.exists():
+            continue
+        if datos.get("sin_foto"):
+            try:
+                if hoy - dt.datetime.fromisoformat(datos["sin_foto"]) < dt.timedelta(days=7):
+                    continue
+            except (ValueError, TypeError):
+                pass
+        try:
+            credito = _bajar_foto_lugar(lugar, archivo)
+        except Exception:
+            credito = None
+        registro[clave] = credito if credito else {"sin_foto": hoy.isoformat(timespec="minutes")}
+        cambiado = True
+    if cambiado:
+        REGISTRO_LUGARES.parent.mkdir(parents=True, exist_ok=True)
+        REGISTRO_LUGARES.write_text(json.dumps(registro, ensure_ascii=False, indent=1), encoding="utf-8")
+    return {k: v for k, v in registro.items() if v.get("autor") and (CARPETA_LUGARES / f"{k}.jpg").exists()}
+
+
+def lugar_de_nota(n):
+    """El lugar que nombra la nota, solo entre los que valen para su región o provincia. Primero el título,
+    después la bajada; en las notas de otra provincia, si no nombra ninguno, va su capital. Las del país, no."""
+    region, provincia = n.get("region", ""), n.get("provincia", "")
+    if n.get("categoria") == "policiales" or region not in ("sanjuan", "cuyo", "provincias"):
+        return None
+    candidatos = [l for l in LUGARES if l[5] == region or (provincia and l[5] == provincia)]
+    for campo in ("titulo", "resumen"):
+        texto = _texto_busqueda(n.get(campo))
+        if "viento zonda" in texto:
+            texto = texto.replace("viento zonda", " ")
+        for lugar in candidatos:
+            if any(f" {p} " in texto for p in lugar[1]):
+                return lugar
+    if region == "provincias" and provincia:
+        return next((l for l in LUGARES if l[5] == provincia), None)
+    return None
+
+
 def imagen_nota(n, cat, region, clase_contenedor):
     """HTML de la imagen de una nota: la foto elegida (marcada como ilustrativa) o la ilustración propia."""
     foto = SITIO.get("fotos", {}).get(pagina_de(n) or "") or SITIO.get("fotos_portada", {}).get(n.get("id", ""))
+    if foto and foto.startswith("lugar:"):
+        clave = foto[6:]
+        c = SITIO.get("creditos_lugares", {}).get(clave, {})
+        autor, licencia, pagina = c.get("autor", ""), c.get("licencia", ""), c.get("pagina", "")
+        enlace = a_externo(pagina, "Wikimedia Commons") if pagina.startswith("https://commons.wikimedia.org/") else "Wikimedia Commons"
+        return (f'<figure class="foto-lugar"><div class="{clase_contenedor} con-foto"><img class="foto" '
+                f'src="lugares/{e(clave)}.jpg" alt="Vista de {e(c.get("lugar", ""))}" width="1200" height="675" loading="lazy">'
+                f'<span class="foto-aviso">Foto ilustrativa de {e(c.get("lugar", ""))}</span></div>'
+                f'<figcaption class="foto-credito">Foto: {e(autor)} · {e(licencia)} · {enlace}</figcaption></figure>')
     if foto:
         desc = next((d for x, c, pg, a, cs, pal, d in BANCO_FOTOS if x == foto), "Foto ilustrativa")
         return (f'<div class="{clase_contenedor} con-foto"><img class="foto" src="fotos/{e(foto)}.jpg" '
@@ -1157,6 +1356,11 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 /* Fotos ilustrativas */
 .con-foto{position:relative}
 .foto{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.foto-credito{margin:0;padding:4px 8px;font-size:.6875rem;line-height:1.4;opacity:.8}
+.foto-credito a{color:inherit}
+.foto-lugar{margin:0}
+.foto-lugar .nota-ilustracion{margin-bottom:var(--s2)}
+.foto-lugar .foto-credito{padding:0 0 var(--s4)}
 .foto-aviso{position:absolute;left:8px;bottom:8px;background:rgba(14,14,16,.78);color:#f3f0e8;font-size:.6875rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 6px;line-height:1.4}
 
 /* Compartir */
@@ -1261,7 +1465,30 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
     disponibles = preparar_fotos()
     SITIO["fotos"], SITIO["fotos_portada"] = {}, {}
     usadas = set()
+    # Primero la foto del lugar que nombra la nota (Wikimedia Commons, con licencia libre y crédito).
+    lugar_por_nota = {}
+    for n in list(notas) + list(con_pagina.values()):
+        lugar = lugar_de_nota(n)
+        if lugar:
+            lugar_por_nota[id(n)] = lugar
+    SITIO["creditos_lugares"] = preparar_lugares(list({clave_lugar(l): l for l in lugar_por_nota.values()}.values()), hoy)
+    usados_lugar = set()
     for n in notas:
+        lugar = lugar_por_nota.get(id(n))
+        clave = clave_lugar(lugar) if lugar else ""
+        if clave in SITIO["creditos_lugares"] and clave not in usados_lugar:
+            usados_lugar.add(clave)
+            SITIO["fotos_portada"][n.get("id", "")] = "lugar:" + clave
+            if pagina_de(n):
+                SITIO["fotos"][pagina_de(n)] = "lugar:" + clave
+    for nombre, n in con_pagina.items():
+        lugar = lugar_por_nota.get(id(n))
+        clave = clave_lugar(lugar) if lugar else ""
+        if nombre not in SITIO["fotos"] and nombre not in {pagina_de(x) for x in notas} and clave in SITIO["creditos_lugares"]:
+            SITIO["fotos"][nombre] = "lugar:" + clave
+    for n in notas:
+        if n.get("id", "") in SITIO["fotos_portada"]:
+            continue
         elegida = elegir_foto(n, disponibles, usadas)
         if elegida:
             SITIO["fotos_portada"][n.get("id", "")] = elegida
@@ -1273,7 +1500,12 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
             elegida = elegir_foto(n, disponibles, set())
             if elegida:
                 SITIO["fotos"][nombre] = elegida
-    en_uso = set(SITIO["fotos"].values()) | set(SITIO["fotos_portada"].values())
+    en_uso = {x for x in set(SITIO["fotos"].values()) | set(SITIO["fotos_portada"].values()) if not x.startswith("lugar:")}
+    lugares_en_uso = {x[6:] for x in set(SITIO["fotos"].values()) | set(SITIO["fotos_portada"].values()) if x.startswith("lugar:")}
+    if lugares_en_uso:
+        (carpeta / "lugares").mkdir()
+        for clave in lugares_en_uso:
+            shutil.copy(CARPETA_LUGARES / f"{clave}.jpg", carpeta / "lugares" / f"{clave}.jpg")
     if en_uso:
         (carpeta / "fotos").mkdir()
         for nombre in en_uso:
