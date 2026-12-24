@@ -1,5 +1,94 @@
 [
  {
+  "id": "efc0fef24d",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "En La Plata, detuvieron a una joven por encubrimiento de un celular robado",
+  "resumen": "Una chica de 18 años quedó aprehendida en La Plata por tener un celular que había sido robado. Por otro hecho, tres hombres fueron demorados y después quedaron libres.",
+  "cuerpo": "El primer caso ocurrió en la zona de diagonal 73 y 4, cuando efectivos del Comando de Patrullas dieron apoyo al Grupo de Unidad de Prevención durante la identificación de la joven. La sospechosa fue trasladada a la comisaría Novena y la fiscalía dispuso que siguiera detenida hasta la primera audiencia judicial.\n\nLa UFI N° 11 de La Plata intervino en ambos casos. En el segundo, dispuso que los tres recuperaran la libertad en los términos del artículo 161 del Código Procesal Penal bonaerense.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/policiales/la-plata-detuvieron-a-una-joven-de-18-anos-con-un-celular-robado-policiales_1798140663"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T16:37:35.779250-03:00"
+ },
+ {
+  "id": "4547010630",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "En Jujuy, un vecino armó un árbol de Navidad y un parque para los chicos de Finca Nación",
+  "resumen": "Franco Gutiérrez levantó un árbol navideño de casi cuatro metros en Finca Nación y sigue sumando espacios para los chicos del barrio. Pide ayuda a las autoridades para ampliar el proyecto.",
+  "cuerpo": "En Jujuy, Franco Gutiérrez, un vecino de Finca Nación, armó con su familia un árbol de Navidad de casi cuatro metros para la comunidad. Es el primero que se pone en el barrio y la idea es darles un poco de alegría a las fiestas con recursos propios.\n\nFranco es trabajador de recolección y se crio en la calle después de que lo abandonaran a los dos años. Desde hace tiempo junta juguetes, ropa y calzado para repartir entre las familias que más lo necesitan, y convirtió un terreno baldío en un espacio recreativo, con una cancha de fútbol y un quincho que ayudó a levantar el actor Gastón Pauls.\n\nEl predio, de dos hectáreas, ya tiene una cancha de fútbol 5 y se está planificando una de fútbol 11. También se prevén juegos infantiles, gimnasia urbana, un polideportivo, una plaza y espacios verdes. Algunos juegos llegaron como donaciones desde Santa Fe.\n\nDe cara al 2027, Franco pide acompañamiento de las autoridades para seguir con el proyecto y necesita herramientas como desmalezadoras y machetes para mantener el lugar. Quienes quieran colaborar pueden comunicarse al 3884849662.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/jujuy/creo-una-plaza-los-ninos-el-carmen-instalo-un-arbol-navideno-y-busca-ayuda-seguir-n300617"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T16:37:35.779250-03:00"
+ },
+ {
+  "id": "e722be938d",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Milei reconoció contradicciones sobre $LIBRA y buscan reabrir la causa",
+  "resumen": "En una entrevista, el Presidente admitió dos cosas que contradicen lo que sostuvo sobre $LIBRA. Abogados de inversores y un fiscal quieren usarlas para reabrir el caso.",
+  "cuerpo": "Milei habló en una entrevista con Pedro Rosemblat, transmitida por streaming desde la Casa Rosada. Allí dijo que se había comprometido a publicar el tuit con Hayden Mark Davis y Mauricio Novelli, los impulsores del proyecto. También reconoció que alguien le pasó el código del contrato, aunque después se enredó al explicar de dónde había salido.\n\nEso choca con lo que había dicho en febrero de 2025, cuando afirmó que encontró el proyecto en internet y que solo lo difundió. Según un peritaje de la Policía Federal incluido en el expediente, el código no era público cuando el Presidente lo publicó, y se había creado 39 minutos antes. Sin ese código de 44 dígitos no se puede comprar el criptoactivo, por eso importa saber quién lo entregó.\n\nLas pérdidas de los inversores se calculan en más de 250 millones de dólares, mientras que Davis habría ganado más de 110 millones. El fiscal Eduardo Taiano pidió cerrar la causa y sobreseer a los once imputados, y el juez Marcelo Martínez de Giorgi aceptó ese planteo. La decisión se apoyó en un informe de la Oficina Anticorrupción, un organismo del propio Gobierno.\n\nMilei nunca fue citado a indagatoria, y cuando la comisión investigadora del Congreso lo convocó, nadie del Gobierno asistió. Nicolás Oszust, abogado de inversores que fueron apartados como querellantes, anticipó que van a plantear estos dichos como un punto que faltó investigar, y lo incluirán en la queja ante Casación. Es un camino difícil, porque Casación ya rechazó dos veces revisar el sobreseimiento.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/milei-se-contradijo-sobre-libra-y-ahora-buscaran-reabrir-la-causa/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T16:37:35.779250-03:00"
+ },
+ {
+  "id": "0704c553a2",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Un argentino vive a 21 bajo cero en Laponia, la tierra de Papá Noel",
+  "resumen": "Nahuel Ríos, de 40 años y oriundo de Buenos Aires, trabaja en un hotel de Saariselkä, un pueblo finlandés donde las temperaturas bajan a 21 grados bajo cero.",
+  "cuerpo": "Nahuel Ríos tiene 40 años, es de la zona norte de Buenos Aires y hace un tiempo se fue a vivir a Saariselkä, un pueblito de unos 300 habitantes en la Laponia finlandesa, la región asociada al mito de Papá Noel. Allá las temperaturas llegan a los 21 grados bajo cero y la sensación térmica puede bajar hasta los -27.\n\nEn invierno se vive la noche polar, un fenómeno que hace que no se vea el sol durante más de un mes. Según contó Ríos, la nieve ayuda a que la oscuridad se sienta un poco menos pesada. Él trabaja en un hotel local haciendo de todo: limpieza, cocina o guiando safaris y recorridos en moto de nieve.\n\nVive en una casa rodante con calefacción a diesel, que le permite mantener unos 20 grados adentro aunque afuera haya -30. Contó que hace un par de años estuvo a -52 grados, y que su vehículo aguanta hasta -60.\n\nPor las calles de hielo, mucha gente, sobre todo los mayores, se mueve en trineos de empuje, parecidos a un monopatín. Los autos usan neumáticos con clavos para agarrar mejor el asfalto congelado. Además, los renos y alces forman parte del paisaje y de la economía local, y la cría de renos da carne y piel para ropa térmica.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/sociedad/tiene-40-anos-es-argentino-y-vive-a-21-grados-bajo-cero-en-la-tierra-de-papa-noel-nid23122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T16:37:35.779250-03:00"
+ },
+ {
   "id": "633abcab22",
   "region": "sanjuan",
   "provincia": "",
