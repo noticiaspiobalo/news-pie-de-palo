@@ -2485,5 +2485,31 @@
   },
   "cuando": "2026-12-24T04:58:30.116666-03:00",
   "v": 7
+ },
+ "https://www.eldiarioar.com/mundo/cayetana-alvarez-toledo-dirigente-raices-argentinas-asumio-presidencia-congreso-espanol_1_13757299.html|https://www.perfil.com/politica/cayetana-alvarez-de-toledo-la-hispano-argentina-que-presidira-el-congreso-espanol-aBKlx4I2VXwV": {
+  "resumen": {
+   "titulo": "Una argentina de madre y ex Buenos Aires preside el Congreso de España",
+   "resumen": "Cayetana Álvarez de Toledo, del PP, fue elegida presidenta del Congreso español con 186 votos. Es la tercera autoridad del Estado, detrás del rey y del presidente del Gobierno.",
+   "cuerpo": "La diputada del Partido Popular fue elegida este miércoles como presidenta de la Cámara baja de España, en la sesión constitutiva de la nueva legislatura, tras las elecciones generales de fines de noviembre. Consiguió 186 votos de los 350 posibles, con el apoyo del PP, de Vox y de Unión del Pueblo Navarro. La socialista Francina Armengol, que ocupaba el cargo, sumó 157.\n\nÁlvarez de Toledo nació en Madrid, es hija de madre argentina y padre francés, y tiene las nacionalidades española, argentina y francesa. Vivió en Londres hasta los siete años y después se crio en Buenos Aires hasta los 17, donde todavía conserva el acento rioplatense. Es doctora en Historia por la Universidad de Oxford y tiene 52 años.\n\nEs una de las figuras más combativas de la derecha española y se la conoce por sus choques con el independentismo catalán y con el Gobierno socialista. Su elección es el primer reparto de poder entre el PP y Vox desde los comicios de noviembre, mientras ambos partidos negocian la formación del nuevo Gobierno que quiere encabezar Alberto Núñez Feijóo.\n\nEn Argentina tuvo presencia pública: presentó un libro en Buenos Aires en 2022 y en 2023 felicitó a Javier Milei por su triunfo, aunque también le pidió que sumara a gente con experiencia de gobierno.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-24T05:53:34.268667-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/estados-unidos/alerta-invernal-en-navidad-el-nws-confirma-a-cuanto-llegarian-las-temperaturas-y-donde-caera-nieve-nid24122026/": {
+  "resumen": {
+   "titulo": "Navidad con frío, nieve y lluvias en gran parte de Estados Unidos",
+   "resumen": "El Servicio Meteorológico Nacional de EE.UU. avisa de nevadas, lluvias fuertes y temperaturas bajas durante las fiestas, justo cuando millones de personas van a viajar.",
+   "cuerpo": "Según el Servicio Meteorológico Nacional de Estados Unidos, un sistema de baja presión va a dejar fenómenos de invierno severos en buena parte del país durante las fiestas. En Pensilvania ya hay alertas por posibles inundaciones.\n\nEn casi todo el país se prevé una caída de la temperatura. La única excepción sería el noroeste del Pacífico, que recibirá la siguiente tormenta. Además, la nieve avanzaría hacia los Grandes Lagos y los Apalaches centrales, y hay alerta por ventiscas en una franja que va desde el lago Superior hasta Texas y Oklahoma.\n\nLa noticia no informa un efecto directo sobre San Juan.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-24T05:53:43.665488-03:00",
+  "v": 7
  }
 }
