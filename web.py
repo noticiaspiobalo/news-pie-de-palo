@@ -150,6 +150,235 @@ REDES_COMPARTIR = [
     ("Mail", "mailto:?subject={texto}&body={texto_y_url}"),
 ]
 
+# ---------------------------------------------------------------- el tiempo ahora y la hora
+
+# Una ciudad por cada lugar del que publicamos noticias (la capital de cada provincia, y CABA para el país).
+CIUDADES_CLIMA = [
+    ("San Juan", -31.537, -68.536), ("Mendoza", -32.889, -68.845), ("San Luis", -33.301, -66.338),
+    ("Córdoba", -31.420, -64.188), ("Santa Fe", -31.633, -60.700), ("Tucumán", -26.808, -65.218),
+    ("Jujuy", -24.185, -65.299), ("Santiago del Estero", -27.795, -64.261), ("Catamarca", -28.469, -65.779),
+    ("Neuquén", -38.952, -68.059), ("Viedma", -40.813, -62.996), ("La Plata", -34.921, -57.955),
+    ("Posadas", -27.367, -55.896), ("Resistencia", -27.451, -58.987), ("Corrientes", -27.470, -58.834),
+    ("CABA", -34.604, -58.382),
+]
+ARCHIVO_CLIMA = AQUI / "datos" / "clima.json"
+# Códigos del tiempo de la Organización Meteorológica Mundial, en palabras simples.
+ESTADOS_CIELO = [((0,), "Despejado"), ((1,), "Casi despejado"), ((2,), "Algo nublado"), ((3,), "Nublado"),
+                 ((45, 48), "Niebla"), (tuple(range(51, 58)), "Llovizna"), (tuple(range(61, 68)), "Lluvia"),
+                 ((71, 73, 75, 77, 85, 86), "Nieve"), ((80, 81, 82), "Chaparrones"), ((95, 96, 97, 99), "Tormenta")]
+
+
+def estado_cielo(codigo):
+    for codigos, texto in ESTADOS_CIELO:
+        if codigo in codigos:
+            return texto
+    return ""
+
+
+def obtener_clima(ahora):
+    """Pide la temperatura actual de todas las ciudades en un solo pedido, cuando se arma la página (cada media
+    hora). Así los lectores no se conectan con nadie de afuera. Si falla, usa lo último guardado si tiene menos
+    de 3 horas; si no, la franja no sale."""
+    import urllib.request
+    from urllib.parse import urlencode
+    consulta = urlencode({
+        "latitude": ",".join(str(c[1]) for c in CIUDADES_CLIMA),
+        "longitude": ",".join(str(c[2]) for c in CIUDADES_CLIMA),
+        "current": "temperature_2m,weather_code",
+        "timezone": "America/Argentina/Buenos_Aires",
+    })
+    try:
+        req = urllib.request.Request("https://api.open-meteo.com/v1/forecast?" + consulta,
+                                     headers={"User-Agent": "PieDePaloBot/0.2"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            datos = json.loads(r.read(500_000))
+        if isinstance(datos, dict):
+            datos = [datos]
+        ciudades = []
+        for (nombre, _, _), d in zip(CIUDADES_CLIMA, datos):
+            actual = d.get("current") or {}
+            temp, codigo = actual.get("temperature_2m"), actual.get("weather_code")
+            if isinstance(temp, (int, float)) and -40 < temp < 60:
+                ciudades.append({"nombre": nombre, "temp": round(temp),
+                                 "estado": estado_cielo(codigo) if isinstance(codigo, int) else ""})
+        if len(ciudades) < len(CIUDADES_CLIMA) // 2:
+            raise ValueError("faltan ciudades")
+        clima = {"hora": ahora.isoformat(timespec="minutes"), "ciudades": ciudades}
+        ARCHIVO_CLIMA.parent.mkdir(parents=True, exist_ok=True)
+        ARCHIVO_CLIMA.write_text(json.dumps(clima, ensure_ascii=False, indent=1), encoding="utf-8")
+        return clima
+    except Exception:
+        try:
+            clima = json.loads(ARCHIVO_CLIMA.read_text(encoding="utf-8"))
+            hora = dt.datetime.fromisoformat(clima["hora"])
+            if ahora.tzinfo and hora.tzinfo and (ahora - hora) < dt.timedelta(hours=3):
+                return clima
+        except Exception:
+            pass
+    return None
+
+
+def franja_clima(clima):
+    if not clima or not clima.get("ciudades"):
+        return ""
+    hora = dt.datetime.fromisoformat(clima["hora"]).strftime("%H:%M")
+    filas = []
+    for c in clima["ciudades"]:
+        estado = f' <span class="clima-estado">{e(c["estado"])}</span>' if c.get("estado") else ""
+        filas.append(f'<li><span class="clima-lugar">{e(c["nombre"])}</span> '
+                     f'<span class="clima-temp">{int(c["temp"])}°</span>{estado}</li>')
+    items = "".join(filas)
+    return (f'<section class="clima" aria-labelledby="t-clima"><div class="ancho">'
+            f'<h2 id="t-clima" class="clima-titulo">El tiempo ahora</h2>'
+            f'<ul class="clima-lista">{items}</ul>'
+            f'<p class="clima-fuente">Actualizado a las {hora}. Datos del tiempo de {a_externo("https://open-meteo.com/", "Open-Meteo.com")} (licencia CC BY 4.0).</p>'
+            f'</div></section>\n')
+
+
+RELOJ_JS = """// Noticias Pie de Palo: hora de Argentina en vivo. Archivo propio, no se conecta con nadie.
+(function () {
+  var el = document.getElementById("reloj");
+  if (!el || !window.Intl) return;
+  var f;
+  try {
+    f = new Intl.DateTimeFormat("es-AR", {hour: "2-digit", minute: "2-digit", hour12: false,
+                                         timeZone: "America/Argentina/Buenos_Aires"});
+  } catch (e) { return; }
+  function poner() { el.textContent = f.format(new Date()); }
+  poner();
+  setInterval(poner, 10000);
+})();
+"""
+
+
+# ---------------------------------------------------------------- fiestas en 8 bits
+
+# Letras de 5x7 pixeles, dibujadas a mano (1 = pixel prendido).
+LETRAS_PIXEL = {
+    "A": ["01110", "10001", "10001", "11111", "10001", "10001", "10001"],
+    "D": ["11110", "10001", "10001", "10001", "10001", "10001", "11110"],
+    "E": ["11111", "10000", "10000", "11110", "10000", "10000", "11111"],
+    "F": ["11111", "10000", "10000", "11110", "10000", "10000", "10000"],
+    "I": ["11111", "00100", "00100", "00100", "00100", "00100", "11111"],
+    "L": ["10000", "10000", "10000", "10000", "10000", "10000", "11111"],
+    "N": ["10001", "11001", "10101", "10011", "10001", "10001", "10001"],
+    "Ñ": ["01110", "00000", "10001", "11001", "10101", "10011", "10001"],
+    "O": ["01110", "10001", "10001", "10001", "10001", "10001", "01110"],
+    "U": ["10001", "10001", "10001", "10001", "10001", "10001", "01110"],
+    "V": ["10001", "10001", "10001", "10001", "10001", "01010", "00100"],
+    "Z": ["11111", "00001", "00010", "00100", "01000", "10000", "11111"],
+    "0": ["01110", "10001", "10011", "10101", "11001", "10001", "01110"],
+    "1": ["00100", "01100", "00100", "00100", "00100", "00100", "01110"],
+    "2": ["01110", "10001", "00001", "00010", "00100", "01000", "11111"],
+    "3": ["11110", "00001", "00001", "01110", "00001", "00001", "11110"],
+    "4": ["00010", "00110", "01010", "10010", "11111", "00010", "00010"],
+    "5": ["11111", "10000", "11110", "00001", "00001", "10001", "01110"],
+    "6": ["00110", "01000", "10000", "11110", "10001", "10001", "01110"],
+    "7": ["11111", "00001", "00010", "00100", "01000", "01000", "01000"],
+    "8": ["01110", "10001", "10001", "01110", "10001", "10001", "01110"],
+    "9": ["01110", "10001", "10001", "01111", "00001", "00010", "01100"],
+    "!": ["00100", "00100", "00100", "00100", "00100", "00000", "00100"],
+    " ": ["000", "000", "000", "000", "000", "000", "000"],
+}
+
+# Arbolito de 11x14: 1 = verde, 2 = luz (titila), 3 = estrella, 4 = tronco.
+ARBOLITO = ["00000300000", "00003330000", "00000300000", "00001110000", "00011211000", "00111111100",
+            "00012111200", "01111121110", "00112111111", "01111111211", "11211111111", "11111211111",
+            "00004440000", "00004440000"]
+
+
+COLOR_PIXEL = {"px-verde": "#2fd16b", "px-luz": "#ff5a36", "px-luz px-luz-b": "#2fb8ff", "px-estrella": "#ffd23f",
+               "px-tronco": "#8a5a2b", "px-texto": "#f3f0e8", "px-rojo": "#ff5a36", "px-amarillo": "#ffd23f",
+               "px-celeste": "#2fb8ff", "px-rosa": "#ff7ad9"}
+
+
+def _pixeles(filas, x0, y0, p, colores):
+    rects = []
+    for fy, fila in enumerate(filas):
+        for fx, c in enumerate(fila):
+            if c != "0":
+                clase = colores[c]
+                rects.append(f'<rect class="{clase}" fill="{COLOR_PIXEL[clase]}" x="{x0 + fx * p}" y="{y0 + fy * p}" '
+                             f'width="{p}" height="{p}"/>')
+    return "".join(rects)
+
+
+def texto_pixel(texto, x0, y0, p, clase):
+    rects, x = [], x0
+    for ch in texto.upper():
+        filas = LETRAS_PIXEL.get(ch)
+        if not filas:
+            continue
+        rects.append(_pixeles(filas, x, y0, p, {"1": clase}))
+        x += (len(filas[0]) + 1) * p
+    return "".join(rects), x - x0
+
+
+def _fuego(cx, cy, p, clase, demora):
+    """Fuego artificial de pixeles: un centro y 8 rayos que se abren y se apagan."""
+    puntos = [(0, 0)] + [(dx * k, dy * k) for k in (2, 3) for dx, dy in
+                         ((1, 0), (-1, 0), (0, 1), (0, -1), (1, 1), (1, -1), (-1, 1), (-1, -1))]
+    rects = "".join(f'<rect x="{cx + dx * p}" y="{cy + dy * p}" width="{p}" height="{p}"/>' for dx, dy in puntos)
+    return f'<g class="fuego {clase} demora-{demora}" fill="{COLOR_PIXEL[clase]}">{rects}</g>'
+
+
+def svg_navidad():
+    arbol = _pixeles(ARBOLITO, 6, 2, 3, {"1": "px-verde", "2": "px-luz", "3": "px-estrella", "4": "px-tronco"})
+    arbol2 = _pixeles(ARBOLITO, 286, 2, 3, {"1": "px-verde", "2": "px-luz px-luz-b", "3": "px-estrella", "4": "px-tronco"})
+    letras, ancho = texto_pixel("FELIZ NAVIDAD!", 0, 0, 3, "px-texto")
+    x = (330 - ancho) // 2
+    return (f'<svg class="fiesta-svg" viewBox="0 0 330 46" shape-rendering="crispEdges" focusable="false" aria-hidden="true">'
+            f'{arbol}<g transform="translate({x} 12)">{letras}</g>{arbol2}</svg>')
+
+
+def svg_anio_nuevo(anio):
+    letras, ancho = texto_pixel(f"FELIZ {anio}!", 0, 0, 3, "px-texto")
+    x = (330 - ancho) // 2
+    fuegos = (_fuego(24, 14, 3, "px-rojo", 1) + _fuego(60, 28, 3, "px-amarillo", 2) +
+              _fuego(272, 16, 3, "px-celeste", 3) + _fuego(306, 30, 3, "px-rosa", 1))
+    return (f'<svg class="fiesta-svg" viewBox="0 0 330 46" shape-rendering="crispEdges" focusable="false" aria-hidden="true">'
+            f'{fuegos}<g transform="translate({x} 12)">{letras}</g></svg>')
+
+
+def franja_fiestas(hoy):
+    """Las dos franjas se arman solo cerca de las fechas (del 15/12 al 2/1). Igual, el navegador mira la fecha de
+    Argentina y las muestra únicamente en su ventana: Navidad el 24 y el 25 de diciembre, Año Nuevo el 31 de
+    diciembre y el 1 de enero. Pasada la fecha se van solas, aunque la página no se haya vuelto a armar."""
+    if not ((hoy.month == 12 and hoy.day >= 15) or (hoy.month == 1 and hoy.day <= 2)):
+        return ""
+    anio = hoy.year if hoy.month == 12 else hoy.year - 1
+    ventanas = [("navidad", f"{anio}-12-24", f"{anio}-12-26", svg_navidad(), "¡Feliz Navidad!"),
+                ("anio-nuevo", f"{anio}-12-31", f"{anio + 1}-01-02", svg_anio_nuevo(anio + 1), f"¡Feliz {anio + 1}!")]
+    return "".join(
+        f'<div class="fiesta fiesta-{clave}" data-desde="{desde}" data-hasta="{hasta}" hidden>'
+        f'<p class="solo-lectores">{e(saludo)}</p>{svg}</div>\n'
+        for clave, desde, hasta, svg, saludo in ventanas)
+
+
+FIESTAS_JS = """
+// Fiestas: muestra cada franja solo en su ventana, con la fecha de Argentina.
+(function () {
+  var franjas = document.querySelectorAll(".fiesta[data-desde]");
+  if (!franjas.length || !window.Intl) return;
+  var f;
+  try {
+    f = new Intl.DateTimeFormat("en-CA", {year: "numeric", month: "2-digit", day: "2-digit",
+                                         timeZone: "America/Argentina/Buenos_Aires"});
+  } catch (e) { return; }
+  function revisar() {
+    var hoy = f.format(new Date());
+    for (var i = 0; i < franjas.length; i++) {
+      var d = franjas[i].getAttribute("data-desde"), h = franjas[i].getAttribute("data-hasta");
+      franjas[i].hidden = !(hoy >= d && hoy < h);
+    }
+  }
+  revisar();
+  setInterval(revisar, 60000);
+})();
+"""
+
+
+
 COMPARTIR_JS = """// Noticias Pie de Palo: botones de compartir. Archivo propio, sin nada de terceros ni rastreo.
 (function () {
   var cajas = document.querySelectorAll(".compartir");
@@ -454,10 +683,13 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
             partes.append(f"{total} notas")
         barra = "".join(f"<span>{e(x)}</span>" for x in partes)
     else:
-        barra = "<span>Noticias sin vueltas</span><span>San Juan · Cuyo · País</span>"
+        barra = "<span>Noticias sin vueltas</span><span>San Juan · Cuyo · Provincias · País</span>"
+    barra += (f'<span class="hora-ar">Hora de Argentina <time id="reloj">'
+              f'{e(SITIO.get("hora_armado", ""))}</time></span>')
     if actual == "inicio":
         enlaces = ('<a href="#sanjuan" class="pill pill-sanjuan">San Juan</a>'
                    '<a href="#cuyo" class="pill pill-cuyo">Cuyo</a>'
+                   '<a href="#provincias" class="pill pill-provincias">Provincias</a>'
                    '<a href="#pais" class="pill pill-pais">País</a>'
                    + ('<a href="#analisis" class="pill pill-analisis">Análisis</a>' if hay_propias else '')
                    + '<a href="como-trabajamos.html" class="pill">Cómo trabajamos</a>')
@@ -477,6 +709,7 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
 <meta name="description" content="{e(descripcion)}">
 {cabecera_google(titulo, descripcion, ruta, datos, tipo_og)}<link rel="stylesheet" href="estilos.css">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
+<script src="reloj.js" defer></script>
 {'<script src="compartir.js" defer></script>' if con_script else ''}
 </head>
 <body>
@@ -488,7 +721,7 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
     <nav class="secciones" aria-label="Secciones">{enlaces}</nav>
   </div>
 </header>
-<main id="contenido">
+{franja_fiestas(SITIO["armado"]) if SITIO.get("armado") else ""}<main id="contenido">
 {cuerpo}
 </main>
 <footer class="pie">
@@ -733,7 +966,7 @@ def pagina_inicio(notas, marca, hoy, redes, propias=()):
     if not bloques:
         cuerpo = '<div class="ancho"><p class="vacio">Todavía no hay notas en esta edición. Volvé en un rato.</p></div>'
     else:
-        cuerpo = (f'<section class="portada"><div class="ancho portada-fila">'
+        cuerpo = (franja_clima(SITIO.get("clima")) + f'<section class="portada"><div class="ancho portada-fila">'
                   f'<h1 class="lema">Noticias de San Juan, Cuyo y todo el país. <span>Sin vueltas.</span> Contadas por nosotros.</h1>'
                   f'<div class="briefing"><p class="briefing-titulo">Lo que tenés que saber hoy</p>'
                   f'<ol>{"".join(resumen)}</ol></div>'
@@ -805,6 +1038,30 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .ticker{background:#0e0e10;color:var(--lima);font-family:var(--display);font-size:.9375rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
 .ticker .ancho{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s5);padding-top:var(--s2);padding-bottom:var(--s2)}
 .ticker span::before{content:"● ";color:var(--sol)}
+.hora-ar time{font-variant-numeric:tabular-nums}
+.clima{border-bottom:var(--linea) solid var(--borde);padding:var(--s4) 0}
+.clima-titulo{margin:0 0 var(--s3);font-family:var(--display);font-size:1.5rem;font-weight:900;text-transform:uppercase;line-height:1}
+.clima-lista{list-style:none;margin:0;padding:0 0 var(--s2);display:flex;gap:var(--s2);overflow-x:auto;scroll-snap-type:x proximity}
+.clima-lista li{flex:none;scroll-snap-align:start;border:var(--linea) solid var(--borde);padding:var(--s2) var(--s3);display:flex;flex-direction:column;min-width:7.5rem}
+.clima-lugar{font-size:.8125rem;font-weight:700}
+.clima-temp{font-family:var(--display);font-size:2rem;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.clima-estado{font-size:.8125rem;opacity:.8}
+.clima-fuente{margin:var(--s2) 0 0;font-size:.75rem;opacity:.75}
+/* Fiestas en 8 bits */
+.fiesta{background:#0e0e10;border-bottom:var(--linea) solid var(--borde);padding:6px 0;line-height:0}
+.fiesta[hidden]{display:none}
+.fiesta-svg{display:block;width:100%;max-width:660px;height:auto;margin:0 auto}
+.px-verde{fill:#2fd16b}.px-tronco{fill:#8a5a2b}.px-estrella{fill:#ffd23f}.px-texto{fill:#f3f0e8}
+.px-luz{fill:#ff5a36;animation:titilar 1.2s steps(2,end) infinite}
+.px-luz-b{fill:#2fb8ff;animation-delay:.6s}
+.fuego rect{transform-box:fill-box}
+.fuego{transform-box:fill-box;transform-origin:center;animation:estallar 2.4s steps(6,end) infinite}
+.px-rojo{fill:#ff5a36}.px-amarillo{fill:#ffd23f}.px-celeste{fill:#2fb8ff}.px-rosa{fill:#ff7ad9}
+.demora-2{animation-delay:.8s}.demora-3{animation-delay:1.6s}
+@keyframes titilar{0%{opacity:1}50%{opacity:.25}100%{opacity:1}}
+@keyframes estallar{0%{transform:scale(.2);opacity:0}20%{opacity:1}70%{transform:scale(1);opacity:1}100%{transform:scale(1.1);opacity:0}}
+@media (prefers-reduced-motion:reduce){.px-luz,.fuego{animation:none}.fuego{opacity:1}}
+.solo-lectores{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
 
 /* Tope: marca + secciones */
 .tope{background:var(--papel);border-bottom:var(--linea) solid var(--borde)}
@@ -818,6 +1075,7 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .pill:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--borde)}
 .pill-sanjuan{background:var(--sol);color:#0e0e10}
 .pill-cuyo{background:var(--violeta);color:#0e0e10}
+.pill-provincias{background:var(--lima);color:#0e0e10}
 .pill-pais{background:var(--cielo);color:#0e0e10}
 .pill[aria-current="page"]{background:var(--lima);color:#0e0e10}
 
@@ -983,6 +1241,9 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
             config = {}
     # Notas guardadas de antes del arreglo: la bajada queda en sus oraciones completas, sin "..." al final.
     archivo = [dict(n, resumen=_sin_puntos_suspensivos(n.get("resumen", ""))) for n in (archivo or [])]
+    SITIO["hora_armado"] = hoy.strftime("%H:%M")
+    SITIO["armado"] = hoy
+    SITIO["clima"] = obtener_clima(hoy)
     SITIO["dominio"] = config.get("dominio", "")
     SITIO["verificacion_google"] = config.get("verificacion_google", "")
     if propias is None:
@@ -1044,6 +1305,7 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
     (carpeta / "estilos.css").write_text(ESTILOS, encoding="utf-8")
     (carpeta / "icono.svg").write_text(ICONO, encoding="utf-8")
     (carpeta / "compartir.js").write_text(COMPARTIR_JS, encoding="utf-8")
+    (carpeta / "reloj.js").write_text(RELOJ_JS + FIESTAS_JS, encoding="utf-8")
     # Fuente propia (Big Shoulders, licencia libre OFL): servida desde el mismo sitio, sin terceros.
     (carpeta / "fuentes").mkdir()
     for archivo in (AQUI / "recursos" / "fuentes").iterdir():
