@@ -3189,5 +3189,44 @@
   },
   "cuando": "2026-12-24T13:39:54.624297-03:00",
   "v": 7
+ },
+ "https://www.diarioepoca.com/1398375-un-joven-murio-tras-ser-apunalado-y-detuvieron-a-un-menor": {
+  "resumen": {
+   "titulo": "Un joven de 22 años murió apuñalado en Corrientes y detuvieron a un menor",
+   "resumen": "Un joven de 22 años murió tras ser herido con un arma blanca en San Luis del Palmar, Corrientes. Un menor quedó detenido y a disposición de la Justicia.",
+   "cuerpo": "",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)",
+    "Sin texto completo propio: sale solo el resumen"
+   ]
+  },
+  "cuando": "2026-12-24T14:34:18.407976-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/el-mundo/el-mensaje-de-meloni-a-los-italianos-para-esta-navidad-valorar-lo-que-realmente-importa-nid24122026/": {
+  "resumen": {
+   "titulo": "Meloni pidió en Nochebuena valorar lo que de verdad importa",
+   "resumen": "La primera ministra de Italia, Giorgia Meloni, mandó un mensaje de Navidad a sus compatriotas por redes sociales. Pidió dar lugar a la familia y a los afectos, y tuvo palabras para quienes están solos o trabajan en estas fechas.",
+   "cuerpo": "Meloni subió un video a sus redes sociales para desearles una feliz Navidad a los italianos. Lo grabó a horas de la Nochebuena, una fecha que, según dijo, tiene un fuerte peso para la fe, las tradiciones y la identidad del país.\n\nEn el mensaje habló de la ansiedad de las últimas compras, de las charlas familiares que a veces se hacen pesadas y de las ganas de descansar. Según la mandataria, la idea es volver a disfrutar de las cosas simples.\n\nTambién propuso aprovechar la pausa para hacer algo concreto: agradecerle a alguien que nos acompañó, dar un abrazo que venimos postergando o pedir perdón por algo que nos pesa. Remarcó que la Navidad sirve para pensar en lo que realmente importa, como la familia, los seres queridos, los amigos y el calor del hogar.\n\nPor último, Meloni mandó saludos especiales a quienes están lejos de sus familias, a quienes la pasan mal, a los que están solos, a quienes cuidan a otros y a quienes siguen trabajando para mantener los servicios esenciales, tanto en Italia como en el exterior.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-24T14:34:24.529981-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/lifestyle/elsa-pataky-referente-fitness-a-los-50-ganas-en-madurez-pero-perdes-en-vitalidad-nid24122026/": {
+  "resumen": {
+   "titulo": "Elsa Pataky, a los 50: más calma y madurez, aunque cuesta más el cuerpo",
+   "resumen": "La actriz española, que vive hace una década en Australia, habló de cómo le cambió el cuerpo al cumplir 50 años. Dice que la salud mental es lo principal.",
+   "cuerpo": "Elsa Pataky cumplió 50 años y, en una entrevista con una revista española, contó qué siente en esta etapa. Según ella, ganó tranquilidad y seguridad en sí misma, pero le cuesta más lo físico y perdió algo de vitalidad.\n\nLa actriz, que se volvió una referencia del bienestar y el fitness, vive desde hace unos diez años en Byron Bay, en Australia, con su esposo, el actor Chris Hemsworth, y sus tres hijos. Ella cuenta que allá encontró un lugar lejos del ruido de las grandes ciudades y que sus hijos crecieron en contacto con la naturaleza.\n\nPara Pataky, la disciplina física importa, pero la salud psicológica es el pilar más importante. Dijo que ir al terapeuta debería ser parte de la rutina, igual que ir al médico.\n\nTambién contó que, aunque se siente bien en Australia, extraña la energía de la gente de España y las sobremesas, y que al llegar allá vuelve a sentirse ella misma.\n\nLa nota no informa nada específico sobre San Juan ni sobre Argentina.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-24T14:34:30.435884-03:00",
+  "v": 7
  }
 }
