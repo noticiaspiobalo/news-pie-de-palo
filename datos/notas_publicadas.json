@@ -1,5 +1,149 @@
 [
  {
+  "id": "8da6b9d76d",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Milei citó a San Juan en su entrevista con Rosemblat y habló de Sarmiento",
+  "resumen": "En la entrevista con Pedro Rosemblat, el Presidente recordó el lanzamiento del Plan de Alfabetización en la Casa de Sarmiento, en San Juan. Dijo que hubo mejoras en Lengua, pero hay versiones distintas sobre lo que contó.",
+  "cuerpo": "En la entrevista que Javier Milei le dio a Pedro Rosemblat, en la Casa Rosada, el Presidente volvió a mencionar San Juan. Según dijo, el lanzamiento de las pruebas Aprender y del Plan Nacional de Alfabetización se hizo en la Casa Natal de Domingo Faustino Sarmiento, en julio de 2024.\n\nDurante la charla, Milei sostuvo que dos años después de ese lanzamiento las evaluaciones mostraron mejoras en Lengua en todas las jurisdicciones, con subas de hasta el 70%, y que las provincias más atrasadas fueron las que más avanzaron. En Matemática, en cambio, dijo que los resultados se mantuvieron estables y que el próximo paso es reforzar esa materia.\n\nHay precisiones que conviene tener en cuenta: se supo que la presentación no se hizo el Día del Maestro, como mencionó el Presidente, sino que el acto fue el 4 de julio de 2024. Esa fecha de homenaje a Sarmiento es el 11 de septiembre.",
+  "categoria": "educación",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/por-que-milei-nombro-a-san-juan-en-la-entrevista-del-momento-con-pedro-rosemblat_1798056855"
+   },
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/entrevista-de-javier-milei-y-pedro-rosemblat-en-vivo-hora-temas-y-donde-verla-nid23122026/"
+   },
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/mas-de-dos-horas-la-entrevista-completa-de-javier-milei-con-pedro-rosemblat/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T21:00:14.032709-03:00"
+ },
+ {
+  "id": "cf8da22103",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Desde Casa Rosada celebran la entrevista de Milei con Rosemblat",
+  "resumen": "El Gobierno dice que Milei salió fortalecido de la entrevista con Pedro Rosemblat, en la que el periodista terminó la nota de golpe tras una discusión por Lali Espósito.",
+  "cuerpo": "Desde el oficialismo, la primera lectura fue que la entrevista que Javier Milei le dio a Pedro Rosemblat fue una \"paliza\" para el periodista. Según esas fuentes oficiales, el Presidente se mostró tranquilo, con la voz firme y respondió cada pregunta, incluso las que tocaron el caso Libra y la causa Andis.\n\nEl momento más comentado fue cuando la charla se puso tensa por las expresiones de Milei sobre la cantante Lali Espósito. El Presidente dijo que había vendido recitales al Estado y, ante la molestia del entrevistador, ironizó sobre la cantidad de shows que dio y dijo que la economía permitió que pudieran pagar las entradas. Rosemblat respondió que el éxito es por sus canciones y su talento, y al final la nota terminó de manera abrupta.\n\nDesde el Gobierno también hubo reacciones en redes. El canciller Pablo Quirno comparó la escena con la del ex ministro Hernán Lorenzino, que se hizo famoso por decir \"me quiero ir\". El jefe de Gabinete, Diego Santilli, celebró que Milei lo haya mencionado como candidato a gobernador bonaerense para 2027. El ministro Luis Caputo dijo que no daba ni para tuitear y que no se le pega a alguien en el piso.\n\nSe supo que el asesor Santiago Caputo celebró la performance del Presidente en X mientras la entrevista seguía al aire. Hay versiones distintas sobre cómo fue el cierre, así que conviene leer el contexto antes de sacar conclusiones.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/paliza-monumental-la-lectura-de-la-casa-rosada-por-la-entrevista-de-milei_1798069704"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T21:00:14.032709-03:00"
+ },
+ {
+  "id": "f7310503dd",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "Navidad y Año Nuevo: cortes en las costaneras de Corrientes y más controles",
+  "resumen": "Para las fiestas, el Gobierno de Corrientes cierra las dos costaneras de la capital al tránsito desde las 22 y refuerza los controles. Si vas a salir, conviene planificar el recorrido.",
+  "cuerpo": "El Gobierno provincial anunció un operativo especial de seguridad para la Navidad y el Año Nuevo en toda la provincia de Corrientes.\n\nEn la capital, las costaneras Norte y Sur quedarán cerradas al tránsito de vehículos desde las 22. La medida rige durante las celebraciones, así que quienes quieran ir a esas zonas tienen que contar con desvíos.\n\nAdemás, el dispositivo suma más controles en zonas comerciales, espacios públicos y sectores que están afectados por la creciente del río.\n\nLa idea es que las fiestas pasen con normalidad y que la gente pueda disfrutar sin inconvenientes, según indicaron desde el Gobierno.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398340-navidad-y-ano-nuevo-habra-cortes-en-ambas-costaneras-y-controles-en-toda-corrientes"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T21:00:14.032709-03:00"
+ },
+ {
+  "id": "f092b204d7",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Misiones tendrá operativo especial de seguridad para Navidad y Año Nuevo",
+  "resumen": "La Policía de Misiones montó un dispositivo en toda la provincia para las fiestas, con foco en tránsito, delitos y pirotecnia. Las líneas 911 y 101 quedan activas las 24 horas.",
+  "cuerpo": "En Misiones, la Policía preparó un operativo especial de prevención para las fiestas de Navidad y Año Nuevo que va a cubrir toda la provincia. El objetivo es evitar accidentes de tránsito, delitos y situaciones que pongan en riesgo a la gente.\n\nLas 15 unidades regionales van a organizar sus propios dispositivos según las necesidades de cada localidad, con todas las guardias de prevención en funcionamiento. Se espera más circulación de autos, familias viajando a distintos puntos de la provincia y mucha gente en espacios públicos después de la medianoche.\n\nTambién habrá más patrullajes en barrios residenciales, porque muchas casas van a quedar vacías durante los festejos. Los centros de videovigilancia van a estar trabajando sin pausa para detectar riesgos y coordinar a los efectivos.\n\nUno de los ejes es la seguridad vial, con controles de alcoholemia. Desde la fuerza recomendaron dejar pensado cómo volver a casa si se va a tomar alcohol, para no manejar. Además, seguirán los controles sobre la venta de pirotecnia junto con los municipios. Según el Ministerio de Salud Pública, las lesiones por pirotecnia bajaron cerca de un 75% en Misiones desde 2010.\n\nLa Policía también pidió evitar los disparos al aire, bajar el consumo excesivo de alcohol y no poner música tan fuerte como para generar conflictos con los vecinos. Las líneas 911 y 101 van a estar disponibles las 24 horas durante ambas fiestas.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101171830/misiones-reforzara-la-seguridad-durante-las-fiestas/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T21:00:14.032709-03:00"
+ },
+ {
+  "id": "c183289993",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Cipolletti estrenó una rotonda nueva en el norte de la ciudad",
+  "resumen": "La Municipalidad inauguró un nodo vial en Santa Cruz y San Luis, con una inversión de más de mil millones de pesos. Busca ordenar el tránsito y conectar el norte con el sur de la ciudad.",
+  "cuerpo": "La obra quedó lista este miércoles en el cruce de las calles Santa Cruz y San Luis, en el norte de Cipolletti. El eje es una rotonda con sus accesos y carpeta asfáltica, y el costo fue de $1.029.844.145,77, equivalentes a unos US$622.262 según el dólar oficial al cierre del 23 de diciembre. Los trabajos los hizo la empresa Quidel.\n\nEl acto lo encabezaron el intendente Rodrigo Buteler y el gobernador Alberto Weretilneck, junto a concejales, legisladores y vecinos de los barrios cercanos. Buteler dijo que la rotonda une Mariano Moreno con Santa Cruz y que, según explicó, va a repartir el tránsito hacia Ferri, 12 de Septiembre y el centro. Weretilneck señaló que la obra fue hecha y financiada solo por el municipio, pensando en la conectividad de una ciudad que sigue creciendo.\n\nLa construcción arrancó en 2025, con la Licitación Pública 13/25. El contrato daba 180 días corridos, pero los trabajos se estiraron por varias etapas hasta llegar a la inauguración.\n\nTambién se abrieron calles nuevas en varios puntos del sector y se sumó una tercera vía de ingreso desde Mariano Moreno hacia los barrios, con la idea de achicar las filas y las esperas en los semáforos. Además, se renovó el alumbrado con tecnología LED, se pusieron cañerías de polietileno sobre San Luis, se entubó un cruce pluvial sobre Santa Cruz a la altura del paso ferroviario y se parquizaron los boulevares.\n\nPara quien maneja por la zona, la novedad es que el ingreso al norte ahora es más amplio y conviene prever un poco más de tiempo en las horas pico mientras se acostumbra la gente al nuevo esquema.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/municipales/cipolletti-inauguro-un-nuevo-nodo-vial-en-el-norte-de-la-ciudad-con-la-rotonda-de-santa-cruz-y-san-luis-4847362/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T21:00:14.032709-03:00"
+ },
+ {
+  "id": "77e29260dc",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Milei admitió que el tuit de $LIBRA fue un error y negó haber cobrado por él",
+  "resumen": "En una entrevista con Pedro Rosemblat, el Presidente reconoció que promocionar el token desde su cuenta de X no fue una buena idea. Negó haber cobrado dinero por el posteo.",
+  "cuerpo": "El Presidente negó que él o alguien de su entorno haya cobrado por el mensaje. Dijo que el caso está cerrado para él porque, según sus palabras, \"estamos sobreseídos porque estamos limpios\". También sostuvo que nadie fue estafado, y que los inversores eran gente que sabía lo que hacía.\n\nSobre quién le pasó el código del contrato, Milei no fue preciso. Primero dijo que lo recibió de Hayden Davis y Mauricio Novelli, y después se retractó y dijo que no recordaba bien lo ocurrido. Tampoco quedó claro si el caso tiene una resolución de fondo, ya que en Estados Unidos se cerró una demanda civil sin una definición sobre si hubo fraude.\n\nEn la entrevista también habló de la ausencia de Santiago Caputo en la entrevista con Jonatan Viale de febrero de 2025. Milei dijo que fue \"un error enorme\" y que se lo había dicho tanto a Caputo como a Sebastián Amerio.\n\nLa nota llega en un momento en que el caso sigue generando preguntas sobre el manejo interno del Gobierno. Por ahora, lo que queda claro es que el Presidente admite el error del tuit, pero no da detalles nuevos sobre el origen del código.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/milei-admitio-que-el-tuit-de-libra-fue-un-error-y-reconocio-un-reto-a-santiago-caputo-aWzkS8G8LjHN"
+   },
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/milei-sobre-la-causa-libra-nego-haber-cobrado-por-el-tuit-y-admitio-el-error/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T21:00:14.032709-03:00"
+ },
+ {
   "id": "a7b6193c83",
   "region": "provincias",
   "provincia": "Santiago del Estero",
