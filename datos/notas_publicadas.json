@@ -1,5 +1,94 @@
 [
  {
+  "id": "b2050e240a",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Jardines de cosecha: 48 espacios para cuidar a los chicos en enero en toda San Juan",
+  "resumen": "Desde el 4 de enero y hasta el 29, los jardines de cosecha reciben a bebés de 45 días y chicos de hasta 5 años en los 19 departamentos. Es para que papás y mamás que trabajan en la cosecha puedan laburar tranquilos.",
+  "cuerpo": "En total habrá 48 espacios. Algunos funcionan en los Centros de Desarrollo Infantil, incluso en zonas alejadas, y otros en escuelas de lugares donde hacen falta más comodidades, como Pocito, Zonda, Chimbas, 9 de Julio, Caucete y Valle Fértil.\n\nEl horario se adapta a los padres: en general abren de 8 a 16, aunque algunos arrancan a las 7 y cierran a las 18. Hay actividades lúdicas y recreativas a cargo de docentes de nivel inicial, profesores de educación física, psicólogas, trabajadoras sociales y otros profesionales, con foco en el juego, el respeto y la convivencia.\n\nLos chicos reciben desayuno, colación y almuerzo. Además, personal de salud controla peso, talla, vacunas y salud bucal. Cada municipio pone el personal de limpieza y de cocina, y la Dirección de Niñez se encarga de los honorarios y la alimentación.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/comienzan-en-enero-los-jardines-de-cosecha-en-toda-la-provincia-en-que-horarios-funcionaran_1798120730"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T11:41:59.536916-03:00"
+ },
+ {
+  "id": "077342972b",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "En Jujuy, con más de 36 grados, cómo bancar el calor y cuidarse del golpe de calor",
+  "resumen": "Jujuy vive días de calor fuerte antes de Navidad, con máximas que pasan los 35 grados. Hay recomendaciones para evitar el golpe de calor, que puede ser grave.",
+  "cuerpo": "En Jujuy, la capital superó los 36 grados en una jornada en la que además hubo un corte de luz generalizado. Mucha gente salió igual a hacer las compras de último momento para las fiestas, y en la calle se la rebuscaron como pudieron: ventilador a full, agua fresca, la pileta o el río.\n\nDesde el lado de la salud, las recomendaciones son claras: tomar agua seguido aunque no tengas sed, usar ropa liviana y de colores claros, y evitar el sol directo y el esfuerzo físico fuerte entre las 10 y las 16 horas. Si vas a estar al aire libre, usá protector solar de factor 30 o más, y volvé a ponértelo cada dos horas o después de nadar o transpirar.\n\nEl golpe de calor es el riesgo más serio. Pasa cuando el cuerpo no logra bajar su temperatura, y puede darse incluso en lugares cerrados con poca ventilación. Si sentís dolor de cabeza, mareos, náuseas o debilidad, andá a un lugar fresco y refrescate. Si aparecen confusión, temperatura muy alta o pérdida de conocimiento, pedí asistencia médica de emergencia de inmediato.\n\nLos que más cuidado necesitan son los adultos mayores, los bebés, los chicos, las embarazadas y quienes tienen enfermedades crónicas. Tampoco dejes a nadie, ni a mascotas, dentro de un auto estacionado.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/calor-extremo-jujuy-como-se-las-ingenian-los-jujenos-soportar-las-altas-temperaturas-n300597"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T11:41:59.536916-03:00"
+ },
+ {
+  "id": "e2b42519a1",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "La Iglesia le mandó una carta de Navidad a Milei y lo llamó a dialogar",
+  "resumen": "La Conferencia Episcopal Argentina le escribió a Milei una carta navideña con un pedido de diálogo, en vez de pedirle una reunión, por tercer año seguido.",
+  "cuerpo": "Los obispos de la Conferencia Episcopal Argentina mandaron una carta de Navidad al presidente Javier Milei. La firman Marcelo Colombo, presidente de la CEA, junto a Ángel Rossi, César Daniel Fernández y Raúl Pizarro. En el texto le desean felices fiestas y extienden a todo el país sus deseos de paz y esperanza para el año que viene.\n\nLa carta se apoya en una frase que pronunció el papa León XIV durante su visita a la Argentina en noviembre, en el Palacio Libertad. Según el mensaje, los pueblos crecen cuando saben convertir sus diferencias en charlas y encuentros. Los obispos piden que el diálogo sea respetuoso y que se preste atención a los sectores más vulnerables, siempre dentro del Estado de Derecho.\n\nEs la tercera Navidad seguida en la que no hay una audiencia presencial entre la cúpula de la Iglesia y el Presidente. Según se supo, los obispos decidieron no insistir con el pedido de reunión, porque ven que Milei prefiere delegar esa relación en funcionarios como Pablo Quirno, Karina Milei y Agustín Caulo.\n\nEl vínculo también viene tenso por la discusión sobre la medición de pobreza que hizo el Observatorio de la Deuda Social de la Universidad Católica Argentina. Ese informe marcó una pobreza del tercer trimestre 11 % más alta que la del Indec, y el Presidente criticó con mucha dureza a Agustín Salvia, director del Observatorio. Desde la Casa Rosada aclararon que el problema era con la metodología y no con la CEA, pero el cruce volvió a poner nerviosa la relación entre la Iglesia y el Gobierno, a poco más de un mes de la visita del Papa.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/politica/el-episcopado-envio-una-carta-navidena-milei-y-cito-leon-xiv-pedir-dialogo-n6591994"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T11:41:59.536916-03:00"
+ },
+ {
+  "id": "cacc35ca5c",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Frases para desear Feliz Navidad por WhatsApp e Instagram",
+  "resumen": "Para la Navidad del viernes 25 de diciembre de 2026, circulan listas de 200 frases para saludar por redes y apps. Son ideas para mandar a familia y amigos durante las Fiestas.",
+  "cuerpo": "La Navidad de este 2026 cae en viernes 25 de diciembre, un día para compartir con la familia y los seres queridos. Entre las tradiciones de la fecha están las cenas y almuerzos, los regalos, la llegada de Papá Noel y el saludo de Felices Fiestas a conocidos.\n\nPor eso, en esta previa se buscan mucho las frases para felicitar. Según los datos de Google Trends, que muestra lo que la gente busca en el buscador, el término \"frases de felices fiestas\" es de los que más crecen antes de la Navidad.\n\nLa nota reúne 200 opciones de mensajes para mandar por redes sociales. Sirven para WhatsApp, Instagram, stories, publicaciones o memes, según lo que prefieras para saludar a tus seres queridos.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/lifestyle/las-mejores-200-frases-para-desear-feliz-navidad-por-whatsapp-e-instagram-nid24122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T11:41:59.536916-03:00"
+ },
+ {
   "id": "4d2b246754",
   "region": "sanjuan",
   "provincia": "",
