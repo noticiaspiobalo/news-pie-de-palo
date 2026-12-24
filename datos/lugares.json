@@ -79,5 +79,14 @@
  },
  "cordoba-cordoba": {
   "sin_foto": "2026-12-24T07:45-03:00"
+ },
+ "san-miguel-de-tucuman-tucuman": {
+  "lugar": "San Miguel de Tucumán",
+  "autor": "Quilmeño89",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:SanMigueldeTucum%C3%A1nMontage.jpg"
+ },
+ "termas-de-rio-hondo-santiago-del-estero": {
+  "sin_foto": "2026-12-24T08:39-03:00"
  }
 }
