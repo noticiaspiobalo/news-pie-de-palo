@@ -26,6 +26,30 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .ticker{background:#0e0e10;color:var(--lima);font-family:var(--display);font-size:.9375rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
 .ticker .ancho{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s5);padding-top:var(--s2);padding-bottom:var(--s2)}
 .ticker span::before{content:"● ";color:var(--sol)}
+.hora-ar time{font-variant-numeric:tabular-nums}
+.clima{border-bottom:var(--linea) solid var(--borde);padding:var(--s4) 0}
+.clima-titulo{margin:0 0 var(--s3);font-family:var(--display);font-size:1.5rem;font-weight:900;text-transform:uppercase;line-height:1}
+.clima-lista{list-style:none;margin:0;padding:0 0 var(--s2);display:flex;gap:var(--s2);overflow-x:auto;scroll-snap-type:x proximity}
+.clima-lista li{flex:none;scroll-snap-align:start;border:var(--linea) solid var(--borde);padding:var(--s2) var(--s3);display:flex;flex-direction:column;min-width:7.5rem}
+.clima-lugar{font-size:.8125rem;font-weight:700}
+.clima-temp{font-family:var(--display);font-size:2rem;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.clima-estado{font-size:.8125rem;opacity:.8}
+.clima-fuente{margin:var(--s2) 0 0;font-size:.75rem;opacity:.75}
+/* Fiestas en 8 bits */
+.fiesta{background:#0e0e10;border-bottom:var(--linea) solid var(--borde);padding:6px 0;line-height:0}
+.fiesta[hidden]{display:none}
+.fiesta-svg{display:block;width:100%;max-width:660px;height:auto;margin:0 auto}
+.px-verde{fill:#2fd16b}.px-tronco{fill:#8a5a2b}.px-estrella{fill:#ffd23f}.px-texto{fill:#f3f0e8}
+.px-luz{fill:#ff5a36;animation:titilar 1.2s steps(2,end) infinite}
+.px-luz-b{fill:#2fb8ff;animation-delay:.6s}
+.fuego rect{transform-box:fill-box}
+.fuego{transform-box:fill-box;transform-origin:center;animation:estallar 2.4s steps(6,end) infinite}
+.px-rojo{fill:#ff5a36}.px-amarillo{fill:#ffd23f}.px-celeste{fill:#2fb8ff}.px-rosa{fill:#ff7ad9}
+.demora-2{animation-delay:.8s}.demora-3{animation-delay:1.6s}
+@keyframes titilar{0%{opacity:1}50%{opacity:.25}100%{opacity:1}}
+@keyframes estallar{0%{transform:scale(.2);opacity:0}20%{opacity:1}70%{transform:scale(1);opacity:1}100%{transform:scale(1.1);opacity:0}}
+@media (prefers-reduced-motion:reduce){.px-luz,.fuego{animation:none}.fuego{opacity:1}}
+.solo-lectores{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
 
 /* Tope: marca + secciones */
 .tope{background:var(--papel);border-bottom:var(--linea) solid var(--borde)}
@@ -39,6 +63,7 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .pill:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--borde)}
 .pill-sanjuan{background:var(--sol);color:#0e0e10}
 .pill-cuyo{background:var(--violeta);color:#0e0e10}
+.pill-provincias{background:var(--lima);color:#0e0e10}
 .pill-pais{background:var(--cielo);color:#0e0e10}
 .pill[aria-current="page"]{background:var(--lima);color:#0e0e10}
 
