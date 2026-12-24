@@ -1,5 +1,28 @@
 [
  {
+  "id": "13dcc874bb",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Navidad solidaria en Plaza Moreno de La Plata reunió a miles de personas",
+  "resumen": "En La Plata se hizo una cena comunitaria de Navidad en Plaza Moreno, con lugar para unas 4.000 personas. Hubo bautismos, un pesebre viviente, música y ayuda sanitaria.",
+  "cuerpo": "Según informaron los organizadores, se armaron mesas y sillas para unas 4.000 personas, además de 23 gazebos con puestos de comida, agua potable de ABSA, asistencia sanitaria de Cruz Roja y del área de Salud, espacios para los chicos, barberos solidarios y un móvil de duchas.\n\nA las 20 empezó el reparto de las bandejas de comida y el arzobispo bendijo los alimentos antes de la cena. El cierre quedó previsto para las 21.30 con una banda de cumbia, y durante toda la noche funcionó una radio abierta.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/todo-listo-para-la-cena-solidaria-de-navidad-en-plaza-moreno-esperan-a-4-000-personas-la-ciudad_1798026940"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T21:56:58.955780-03:00"
+ },
+ {
   "id": "51a0c2d1cb",
   "region": "sanjuan",
   "provincia": "",
