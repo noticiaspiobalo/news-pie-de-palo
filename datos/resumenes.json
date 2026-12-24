@@ -2431,5 +2431,44 @@
   },
   "cuando": "2026-12-24T00:43:03.871219-03:00",
   "v": 7
+ },
+ "https://www.eldia.com/informacion-general/desde-la-plata-hacia-la-costa-donde-hay-radares-en-la-ruta-2-informacion-general_1798086920": {
+  "resumen": {
+   "titulo": "Radares y drones en la ruta 2: dónde controlan rumbo a la Costa",
+   "resumen": "Para viajar a Mar del Plata y la Costa en Fiestas, habrá radares fijos y drones sobre la Autovía 2. Las multas pueden superar los 2,3 millones de pesos.",
+   "cuerpo": "Quienes salgan desde La Plata, Berisso o Ensenada rumbo a la Costa van a encontrar el primer control fijo de la ruta 2 a la altura de Lezama. Según el mapa de InfraccionesBA, del Ministerio de Transporte bonaerense, entre ese punto y el partido de Mar Chiquita hay ocho lugares con equipos que apuntan al tránsito hacia el mar.\n\nEn total, a lo largo de la autovía se registran 32 equipos fijos repartidos en doce puntos. Algunos están en Berazategui, en el kilómetro 33 y el 41,95, y solo controlan a quienes se incorporan por la avenida 520 o por la prolongación de la 44, así que conviene revisar el mapa según el camino que tomes.\n\nLos que vayan a San Bernardo o Mar de Ajó y los que sigan a Mar del Plata comparten buena parte del trayecto hasta Dolores. Desde allí, los que van a San Bernardo o Mar de Ajó pueden tomar la ruta 63, que también tiene controles. Hay radares en Lezama, Castelli, Dolores, General Guido, Maipú y Mar Chiquita.\n\nAdemás, el Ministerio informó que habrá cinco drones con inteligencia artificial vigilando las maniobras peligrosas sobre la banquina de la Autovía durante la temporada de verano. Además, hay restricciones para camiones por las Fiestas.\n\nSi vas de viaje, chequeá el mapa antes de salir, respetá los límites y manejá con cuidado, que las multas se van al toque.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-24T01:46:16.485625-03:00",
+  "v": 7
+ },
+ "https://www.diarioepoca.com/1398361-jose-el-flaco-lopez-elegido-el-mejor-de-2026": {
+  "resumen": {
+   "titulo": "José López, elegido el mejor deportista de 2026 en Corrientes",
+   "resumen": "El futbolista correntino José \"El Flaco\" López fue elegido como el deportista más destacado de 2026. La premiación tuvo buena cantidad de público.",
+   "cuerpo": "La premiación se hizo con un buen marco de público, según la información que circula.\n\nEl reconocimiento pone en primer plano a un jugador nacido en la provincia que hoy juega en el fútbol de afuera del país.",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: corrientes",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-24T01:46:18.539567-03:00",
+  "v": 7
+ },
+ "https://www.elancasti.com.ar/deportes/reconocieron-deportistas-catamarquenos-n628591": {
+  "resumen": {
+   "titulo": "Seis deportistas catamarqueños recibieron el reconocimiento Embajadores deportivos 2026",
+   "resumen": "El Gobierno de Catamarca entregó distinciones a seis deportistas de la provincia que se destacan a nivel mundial. Entre ellos hay un pádel, un tirador olímpico y un tenista que jugará en Australia.",
+   "cuerpo": "El gobernador Raúl Jalil encabezó la entrega de los reconocimientos Embajadores deportivos 2026, en un acto realizado en instalaciones de CATA. También participó la ministra de Cultura, Turismo y Deporte, Daiana Roldán, junto a otros funcionarios.\n\nEntre los premiados aparece Agustín Tapia, que figura como número uno del pádel en el mundo. Además, Julián Gutiérrez, tirador que llegó a la final olímpica, y Juan Manuel La Serna, que va a competir en el Abierto de Australia en 2027.\n\nTambién fueron reconocidos Facundo Nieva Biza, patinador con logros internacionales, y los corredores de montaña Joaquín Narváez y Anabel Oviedo Zelarayán, que tienen presencia en la competencia mundial.\n\nA Tapia le entregaron además un poncho tradicional como obsequio, y en CATA se inauguró una sala que lleva su nombre por su trayectoria internacional.",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-24T01:46:23.314743-03:00",
+  "v": 7
  }
 }

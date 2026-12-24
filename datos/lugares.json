@@ -67,5 +67,11 @@
  },
  "bariloche-rio-negro": {
   "sin_foto": "2026-12-24T00:42-03:00"
+ },
+ "mar-del-plata-buenos-aires": {
+  "lugar": "Mar del Plata",
+  "autor": "Leandro Kibisz (Loco085)",
+  "licencia": "CC BY-SA 2.5",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mar-del-plata.JPG"
  }
 }
