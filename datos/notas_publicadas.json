@@ -1,5 +1,150 @@
 [
  {
+  "id": "7682ece35a",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Milei pasará la Navidad en Olivos con un festejo íntimo y sin actos",
+  "resumen": "El Presidente Javier Milei se queda en la Residencia de Olivos para Nochebuena y el 25, lejos de actos públicos. Según el Gobierno, el gabinete tendrá días de descanso.",
+  "cuerpo": "El Presidente Javier Milei pasará la Nochebuena y el 25 de diciembre en la Residencia Presidencial de Olivos, sin actos oficiales ni apariciones públicas en la agenda. Así lo confirmaron fuentes de la Casa Rosada, que describieron un festejo a puertas cerradas.\n\nSegún esas mismas fuentes, la velada la compartirá con su secretario privado, Mario Suli, y con sus perros. Su hermana Karina Milei, secretaria general de la Presidencia, pasará las fiestas con sus padres, Norberto Milei y Alicia Lucich.\n\nDesde el Gobierno indicaron que se trata de una costumbre que Milei repite cada fin de año desde que llegó al poder: celebraciones sobrias y en familia, en la quinta presidencial.\n\nTambién se supo que el gabinete recibió permiso para descansar y que varios ministros ya tienen sus días libres. Se espera que en enero el Gobierno retome la agenda electoral y legislativa, y que el Presidente viaje al Foro Económico Mundial de Davos, su único viaje internacional confirmado para el inicio de 2027.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/navidad-presidencial-donde-y-con-quien-la-pasara-javier-milei_1798148632"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/politica/javier-milei-pasara-navidad-olivos-y-libero-al-gabinete-descansar-n6592028"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-24T20:09:17.178619-03:00"
+ },
+ {
+  "id": "21ab09f87e",
+  "region": "cuyo",
+  "provincia": "",
+  "titulo": "Alerta amarilla por viento Zonda en toda Mendoza el día de Navidad",
+  "resumen": "El Servicio Meteorológico Nacional emitió alerta amarilla para todo Mendoza el viernes 25 de diciembre, por ráfagas fuertes de Zonda y viento sur.",
+  "cuerpo": "El Servicio Meteorológico Nacional avisó que toda la provincia de Mendoza está bajo alerta amarilla durante el viernes 25 de diciembre, o sea, el día de Navidad. La alerta marca ráfagas fuertes de viento Zonda y de viento sur.\n\nDesde Contingencias Climáticas, el ente meteorológico del Gobierno de Mendoza, pronosticaron un día con poca nubosidad y temperatura en ascenso. Hacia la noche habría vientos moderados a algo fuertes del sur, Zonda en la precordillera, tormentas en el este de la provincia y precipitaciones en la cordillera. La máxima prevista es de 35 grados, de las jornadas más calurosas de lo que va de diciembre.\n\nSi pensás salir o estar al aire libre ese día, ojo con el viento y el calor, sobre todo a la tarde.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/todo-mendoza-quedo-bajo-alerta-amarilla-por-viento-zonda-para-navidad/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T20:09:17.178619-03:00"
+ },
+ {
+  "id": "135fd0f667",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "Valdés agradeció a quienes ayudan a las familias afectadas por la creciente en Corrientes",
+  "resumen": "El gobernador de Corrientes, Juan Pablo Valdés, agradeció en redes sociales a los equipos que asisten a las familias afectadas por las inundaciones en su provincia.",
+  "cuerpo": "En Corrientes, el gobernador Juan Pablo Valdés publicó un mensaje en sus redes sociales con un saludo por la Navidad. Allí agradeció el trabajo de los organismos provinciales, las fuerzas de seguridad y los vecinos que colaboran con la asistencia a las familias golpeadas por la creciente.\n\nEl mensaje no detalla cantidad de familias asistidas ni nuevas medidas. Lo que queda claro es que el operativo de ayuda sigue en marcha en la provincia.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398391-valdes-agradecio-a-quienes-trabajan-en-la-asistencia-a-familias-afectadas-por-la-creciente"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T20:09:17.178619-03:00"
+ },
+ {
+  "id": "3eeb15aa91",
+  "region": "provincias",
+  "provincia": "Catamarca",
+  "titulo": "Cómo les fue a los tres diputados catamarqueños en su primer año en el Congreso",
+  "resumen": "Los tres diputados de Catamarca que llegaron en diciembre de 2025 tuvieron asistencia perfecta, pero su trabajo fue muy distinto según cómo se mida.",
+  "cuerpo": "Claudia Palladino, Fernando Monguillot y Adrián Brizuela cumplieron su primer año en la Cámara de Diputados de la Nación con el ciento por ciento de presentismo en el recinto. Palladino fue la que más sesiones cubrió, con once de once, y Brizuela y Monguillot tuvieron doce de doce.\n\nEn cuanto a proyectos presentados como firmantes principales, Palladino encabeza la lista con seis proyectos de ley propios dentro de un total de 16 iniciativas. Monguillot aparece segundo con tres proyectos de ley de su autoría. Brizuela cerró el año sin proyectos de ley propios, algo que también se observa en otros legisladores del oficialismo que asumieron en diciembre.\n\nSi se suman todas las herramientas, como proyectos de declaración y de resolución y las cofirmas, el panorama cambia. Según datos oficiales de la Cámara Baja tomados hasta junio, Palladino tenía 94 iniciativas, Brizuela 31 y Monguillot 12.\n\nHay que tener en cuenta que los relevamientos no miden todo igual, por lo que cada conteo muestra una parte distinta del trabajo de los legisladores. Para leer el balance completo conviene mirar qué tipo de proyecto presentó cada uno.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "El Ancasti",
+    "link": "https://www.elancasti.com.ar/politica-y-economia/como-fue-el-desempeno-los-tres-diputados-catamarquenos-que-asumieron-2025-n628625"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T20:09:17.178619-03:00"
+ },
+ {
+  "id": "b3d521b4b2",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Paulón amplía el pedido de juicio político a Milei por la criptomoneda $LIBRA",
+  "resumen": "El diputado Esteban Paulón va a ampliar su pedido de juicio político a Milei tras lo que el Presidente dijo en una entrevista sobre $LIBRA. Milei reconoció que se comprometió a hacer el posteo.",
+  "cuerpo": "En la entrevista con Pedro Rosemblat, Milei admitió que se comprometió a hacer el tuit que difundió el lanzamiento y que se comunicó antes con Hayden Davis y Mauricio Novelli, impulsores del token. También dijo que no recordaba bien cómo había obtenido el código del contrato. Hasta ese momento, había sostenido que lo difundió por su interés en la tecnología.\n\nEl proyecto también pide pedir información a la Comisión Nacional de Valores y a la Unidad de Información Financiera, y sumar el informe final de la comisión investigadora parlamentaria de $LIBRA. Por otro lado, el abogado Gregorio Dalbón presentó un escrito ante la Procuraduría de Investigaciones Administrativas para que las declaraciones se incorporen a la investigación.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/el-diputado-paulon-insistira-con-el-juicio-politico-a-milei-tras-las-nuevas-declaraciones-sobre-nid24122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/esteban-paulon-ampliara-el-pedido-de-juicio-politico-contra-milei-con-sus-nuevas-declaraciones-sobre-libra-aWhsf8Y4wEV5"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T20:09:17.178619-03:00"
+ },
+ {
+  "id": "995df3a248",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Faustino Oro donará al club su estatuilla del Olimpia de Oro tras el error de la gala",
+  "resumen": "El ajedrecista de 13 años compartirá el premio con Leandro Paredes después de que el Círculo de Periodistas Deportivos admitiera un error. Él decidió regalar el trofeo a su club.",
+  "cuerpo": "El Círculo de Periodistas Deportivos reconoció que Faustino Oro también fue elegido como mejor deportista argentino de 2026, aunque en la ceremonia del lunes en Tango Porteño solo se le entregó el galardón a Leandro Paredes. La entidad habló de un \"lamentable e involuntario error\" de comunicación y dijo que le va a entregar la estatuilla en los próximos días.\n\nEl joven ajedrecista respondió con un comunicado en el que pidió aprender de los errores y puso el foco en el deporte argentino. Dijo que la esencia de los premios siempre fue ser una fiesta del deporte y que valores como la disciplina y la honestidad son compartidos por todos los deportes.\n\nOro anunció que va a donar la estatuilla a su club, el Círculo de Ajedrez Torre Blanca, donde empezó su formación, y dedicársela al deporte argentino en general. Además, dijo que este año el verdadero ganador es el deporte argentino.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/faustino-oro-rompio-el-silencio-tras-la-rectificacion-de-los-premios-olimpia-que-hara-con-su-nid24122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/deportes/faustino-oro-donara-el-olimpia-de-oro-al-club-torre-blanca-que-dijo-tras-la-polemica-a5Qzz3Q4MKm9"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T20:09:17.178619-03:00"
+ },
+ {
   "id": "64fc7a5b53",
   "region": "sanjuan",
   "provincia": "",
