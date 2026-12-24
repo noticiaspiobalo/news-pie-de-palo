@@ -1,5 +1,115 @@
 [
  {
+  "id": "aaea239c9c",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Sin agua de riego en Tulum, Ullum y Zonda durante las Fiestas por prevención",
+  "resumen": "Hidráulica cortará el agua de riego en varios valles de San Juan entre el 24 de diciembre y el 1 de enero para evitar accidentes en los canales.",
+  "cuerpo": "El Departamento de Hidráulica informó que, por Navidad y Año Nuevo, el agua de riego quedará cortada en el Valle de Tulum los días 24, 25 y 31 de diciembre, y el 1 de enero.\n\nEn Ullum, el corte empieza a las 7 y el servicio vuelve el sábado 26 de diciembre desde las 6. En Zonda, se corta a las 7 y se restituye el lunes 28 de diciembre desde las 6. En los dos casos también habrá corte los días 31 de diciembre y 1 de enero.\n\nLa medida busca reforzar la seguridad y evitar accidentes en los canales, sobre todo en estas fechas, cuando aumentan las juntadas familiares y la gente se mete a bañarse o a recrearse en el agua. Además, en esos días hay menos trabajo en las fincas, así que la demanda de riego es baja.\n\nCon el mismo objetivo preventivo, también se interrumpirá el caudal que se envía al río San Juan. El corte arranca el 24 de diciembre a las 16. La vuelta del agua al cauce se hará de a poco desde el 26 de diciembre a las 7, y el caudal previsto se estabilizará recién a las 18.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/por-prevencion-no-habra-agua-en-los-canales-de-riego-durante-las-fiestas_1798146268"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T18:13:06.899887-03:00"
+ },
+ {
+  "id": "5cc5cdfed4",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Buscan a un vecino de Neuquén que no aparece hace más de 15 días",
+  "resumen": "La Policía de Neuquén pidió ayuda para encontrar a César Gustavo Tagua, de 39 años, visto por última vez el lunes 7 de diciembre en la terminal de ómnibus de la capital neuquina.",
+  "cuerpo": "Según informó la Policía neuquina, Tagua tiene 39 años, mide 1,80 metros, es de tez trigueña, cabello corto y negro, ojos marrones y contextura robusta.\n\nLa última vez que lo vieron fue en la Estación Terminal de Ómnibus de Neuquén (ETON), en la calle Teodoro Planaes al 2900, esquina Solalique, en la capital. Cuando se fue vestía pantalón cargo beige, remera negra, gorra negra y zapatillas deportivas.\n\nLa denuncia quedó radicada en la Comisaría 17 del barrio La Sirena, con el número 388/26.\n\nQuien tenga datos puede llamar al (299) 6300287, comunicarse con la fiscalía interviniente, con la Unidad Fiscal de Homicidios o acercarse a la comisaría más cercana.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/desesperada-busqueda-un-hombre-neuquen-lleva-mas-15-dias-desaparecido-n1266189"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T18:13:06.899887-03:00"
+ },
+ {
+  "id": "1916eb0858",
+  "region": "provincias",
+  "provincia": "Catamarca",
+  "titulo": "Apagones en el norte: Catamarca quedó con el 42% sin luz y Salta y Jujuy reclaman a Nación",
+  "resumen": "Un corte de luz golpeó a seis provincias del norte, Catamarca incluida, y los gobernadores de Salta y Jujuy presentaron una denuncia ante Nación. Piden inversiones urgentes y una auditoría técnica.",
+  "cuerpo": "En Catamarca, según los registros preliminares que se presentaron en la denuncia, el apagón dejó sin luz al 42% de los usuarios. El corte fue generalizado y se dio en medio de una ola de calor, a seis días de otro episodio parecido.\n\nLos gobernadores Gustavo Sáenz (Salta) y Carlos Sadir (Jujuy) apuntaron contra el Gobierno nacional por la falta de inversiones en infraestructura eléctrica. Según la denuncia, la transportista Transener tiene previsto invertir un 25% menos entre 2025 y 2030, unos 186.319 millones de pesos, y esa baja no se tradujo en una rebaja de tarifas para los usuarios.\n\nLas dos provincias pidieron a la Secretaría de Energía de la Nación una auditoría técnica para saber qué causó los cortes y quién es responsable, y también un plan de contingencia para el verano en un plazo de cinco días hábiles. Además, reclamaron sanciones para las empresas y compensaciones para los damnificados.\n\nLos cortes también afectaron el suministro de agua potable, el funcionamiento de hospitales y clínicas, y la actividad productiva y comercial. Hay que tener en cuenta que el reclamo llega en un momento de buen vínculo político entre estos gobernadores y la Casa Rosada, lo que le suma peso al planteo.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "El Ancasti",
+    "link": "https://www.elancasti.com.ar/politica-y-economia/por-los-apagones-gobernadores-salta-y-jujuy-denunciaron-recortes-del-gobierno-nacional-n628618"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T18:13:06.899887-03:00"
+ },
+ {
+  "id": "843ff7b260",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "En Nochebuena suben las consultas cardíacas: qué cuidar antes de brindar",
+  "resumen": "Un cardiólogo advirtió que las guardias reciben más casos de problemas del corazón el 24 de diciembre. Cuidar la medicación, el alcohol y la comida puede evitar un susto.",
+  "cuerpo": "Según el cardiólogo Jorge Tartaglione, en la noche del 24 de diciembre las guardias registran alrededor de un 40% más de consultas por problemas cardíacos. El pico de riesgo se da cerca de las 22:00, cuando mucha gente llega a urgencias por no haberse cuidado a tiempo.\n\nEntre los factores que mencionó están la emoción de la reunión familiar, la comida pesada, el alcohol y olvidarse de tomar la medicación. Explicó que, en mayores de 60 años, tomar dos vasos de alcohol puede aumentar la probabilidad de una arritmia llamada fibrilación auricular.\n\nLo que más remarcó es no descuidar la medicación diaria, porque en las unidades coronarias se ven muchas más internaciones ese día. También señaló que seis de cada diez personas tuvieron síntomas antes y no les dieron importancia.\n\nSi aparece dolor o presión en el pecho, falta de aire, sudor frío o una cara torcida, hay que consultar de inmediato. En caso de emergencia, se recomienda llamar al 107 y no esperar a que el malestar pase solo.\n\nPara una Nochebuena más tranquila, sugirió servirse porciones chicas, alternar cada copa de vino con un vaso de agua y salir a caminar después de cenar.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/sociedad/un-cardiologo-explico-en-detalle-por-que-aumentan-las-consultas-en-las-guardias-los-24-de-diciembre-nid24122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T18:13:06.899887-03:00"
+ },
+ {
+  "id": "967b223ea9",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "El dólar atrasado dejó ganancias para el carry trade por tercer año seguido",
+  "resumen": "Quienes apostaron a tasas en pesos y después a dólares ganaron en 2026, pero el plazo fijo tradicional perdió contra la inflación. El tema suma riesgo de cara al calendario electoral.",
+  "cuerpo": "Según datos de GMA Capital, la operación de poner plata en tasas en pesos y después pasarla a dólares dio una ganancia de 11,7% en 2026. Es el tercer año seguido con resultado positivo, algo que no pasaba desde 2015 a 2017.\n\nDesde Portfolio Personal Inversiones, en tanto, señalaron que el esquema también atrajo inversores de afuera. Las tenencias de deuda en pesos de no residentes subieron 11,8% en el tercer trimestre, unos 285 millones de dólares.\n\nLa ganancia vino más por el dólar que se mantuvo atrasado que por tasas reales altas. Mientras la inflación minorista cerró el año cerca del 30%, el dólar CCL subió apenas 14,7%, y el peso se encareció frente a las monedas de los principales socios comerciales.\n\nPara el ahorrista que usó el plazo fijo tradicional, el balance fue negativo: perdió 1,2% en términos reales, es decir, 100 pesos de fines de 2025 hoy compran lo que valen 98,8.\n\nLos Boncer fueron los que más rindieron en dólares, con 18,7%, seguidos de cerca por el plazo fijo UVA, con 18,5%. Hay que tener en cuenta que estas cuentas no son iguales para todos y que el resultado depende del momento en que se entró.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/economia/con-el-atraso-del-dolar-el-carry-trade-de-javier-milei-sumo-su-tercer-ano-de-ganancias-aHGiD0U2oNck"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T18:13:06.899887-03:00"
+ },
+ {
   "id": "85e87f4ad6",
   "region": "sanjuan",
   "provincia": "",
