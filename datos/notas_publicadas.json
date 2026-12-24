@@ -1,5 +1,51 @@
 [
  {
+  "id": "3a480b3e8f",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Rosemblat entrevistó a Milei y la charla terminó con cruces y reacciones de todos los colores",
+  "resumen": "El periodista Pedro Rosemblat entrevistó al presidente Javier Milei en la Casa Rosada y el cierre fue tenso. Desde distintos sectores de la política salieron a opinar sobre cómo fue el encuentro.",
+  "cuerpo": "La entrevista se hizo en la Casa Rosada y duró más de dos horas y media. Según se informó, el video se transmitió en vivo y superó los cuatro millones de visualizaciones.\n\nEntre los temas que se tocaron estuvieron las investigaciones judiciales por el caso de la criptomoneda $LIBRA y por Andis, que tocaron a dirigentes del partido de Milei. También se habló del presupuesto para las universidades, de discapacidad, de las jubilaciones y de la relación del país con Estados Unidos e Israel, además de las Islas Malvinas.\n\nEl momento más caliente llegó al final. Rosemblat le reprochó a Milei los insultos que le dirigió a su esposa, la cantante Lali Espósito, y eso terminó en un corte abrupto de la charla.\n\nDespués, el comunicador habló sobre el encuentro. Dijo que no buscó convencer ni ser convencido, y que cree que hace falta discutir sin pensar que una mitad del país es buena y la otra mala. También afirmó que no comparte el rumbo del Gobierno, aunque reconoció el amplio respaldo popular que tiene el Presidente.\n\nEn la política hubo reacciones de todo tipo. Desde el oficialismo celebraron la decisión de Milei de dar la entrevista, mientras que dirigentes de la oposición y de la izquierda opinaron distinto sobre el tono del periodista y sobre algunas definiciones del Presidente.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/asi-vieron-desde-distintos-sectores-politicos-la-entrevista-de-pedro-rosemblat-a-javier-milei_1798067690"
+   },
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/entrevista-de-javier-milei-y-pedro-rosemblat-en-vivo-hora-temas-y-donde-verla-nid23122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-23T22:12:11.195170-03:00"
+ },
+ {
+  "id": "ffac245145",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Compras de último momento en Neuquén: calles llenas y jugueterías a full por la Navidad",
+  "resumen": "En Neuquén, sobre todo en el bajo, mucha gente salió a comprar regalos, comida y dulces para la cena de Nochebuena.",
+  "cuerpo": "En Neuquén, las calles de la capital provincial se llenaron de vecinos que buscaban resolver las compras de último momento para la Navidad. Según lo que se pudo ver en la jornada, la gente salió a buscar regalos, comida, bebida y dulces para la cena de Nochebuena.\n\nLas jugueterías fueron las grandes protagonistas. Varios locales sacaron la mesa a la vereda para envolver regalos, y se formaron largas filas con mucha demanda y negocios llenos.\n\nEl movimiento se dio en la previa de la Navidad, un momento que se repite todos los años. Por eso, si todavía te falta algo para la cena, conviene prever que los comercios van a estar cargados.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/en-15-fotos-asi-fue-el-movimiento-las-compras-ultimo-momento-el-neuquino-n1266121"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T22:12:11.195170-03:00"
+ },
+ {
   "id": "13dcc874bb",
   "region": "provincias",
   "provincia": "Buenos Aires",

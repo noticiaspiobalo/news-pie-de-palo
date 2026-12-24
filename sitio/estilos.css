@@ -145,6 +145,11 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 /* Fotos ilustrativas */
 .con-foto{position:relative}
 .foto{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.foto-credito{margin:0;padding:4px 8px;font-size:.6875rem;line-height:1.4;opacity:.8}
+.foto-credito a{color:inherit}
+.foto-lugar{margin:0}
+.foto-lugar .nota-ilustracion{margin-bottom:var(--s2)}
+.foto-lugar .foto-credito{padding:0 0 var(--s4)}
 .foto-aviso{position:absolute;left:8px;bottom:8px;background:rgba(14,14,16,.78);color:#f3f0e8;font-size:.6875rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 6px;line-height:1.4}
 
 /* Compartir */

@@ -1,0 +1,62 @@
+{
+ "san-luis-cuyo": {
+  "sin_foto": "2026-12-23T22:12-03:00"
+ },
+ "neuquen-neuquen": {
+  "sin_foto": "2026-12-23T22:12-03:00"
+ },
+ "la-plata-buenos-aires": {
+  "lugar": "La Plata",
+  "autor": "Scopel favio a",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_platense.jpg"
+ },
+ "santiago-del-estero-santiago-del-estero": {
+  "sin_foto": "2026-12-23T22:12-03:00"
+ },
+ "catamarca-catamarca": {
+  "lugar": "Catamarca",
+  "autor": "Biruma",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_de_Catamarca_Argentina_frente.jpg"
+ },
+ "corrientes-corrientes": {
+  "lugar": "Corrientes",
+  "autor": "Jara-Arroyo",
+  "licencia": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Puente_General_Manuel_Belgrano.jpg"
+ },
+ "posadas-misiones": {
+  "lugar": "Posadas",
+  "autor": "cecito",
+  "licencia": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:San_Roque_Gonz%C3%A1lez_de_Santa_Cruz_Bridge_2.jpg"
+ },
+ "viedma-rio-negro": {
+  "lugar": "Viedma",
+  "autor": "Santiago matamoro",
+  "licencia": "CC BY-SA 3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Viedma.JPG"
+ },
+ "san-salvador-de-jujuy-jujuy": {
+  "sin_foto": "2026-12-23T22:12-03:00"
+ },
+ "mendoza-cuyo": {
+  "sin_foto": "2026-12-23T22:12-03:00"
+ },
+ "jachal-sanjuan": {
+  "sin_foto": "2026-12-23T22:12-03:00"
+ },
+ "rawson-sanjuan": {
+  "sin_foto": "2026-12-23T22:12-03:00"
+ },
+ "albardon-sanjuan": {
+  "sin_foto": "2026-12-23T22:12-03:00"
+ },
+ "zonda-sanjuan": {
+  "sin_foto": "2026-12-23T22:12-03:00"
+ },
+ "pocito-sanjuan": {
+  "sin_foto": "2026-12-23T22:12-03:00"
+ }
+}
