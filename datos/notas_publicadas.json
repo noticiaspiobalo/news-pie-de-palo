@@ -1,5 +1,145 @@
 [
  {
+  "id": "633abcab22",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Milei habló del plan de alfabetización de San Juan y sus resultados",
+  "resumen": "En una entrevista, Milei volvió a mencionar el lanzamiento del plan de alfabetización en la Casa Natal de Sarmiento, en San Juan. Hay una fecha que no coincide con lo que dijo.",
+  "cuerpo": "El Presidente Javier Milei nombró a San Juan en una entrevista con Pedro Rosemblat, realizada en la Casa Rosada. Recordó que el Plan Nacional de Alfabetización se presentó en la Casa Natal de Domingo Faustino Sarmiento, en la provincia. Según lo que se informó, ese acto fue el 4 de julio de 2024 y estuvieron funcionarios nacionales y autoridades educativas de la provincia.\n\nSegún el Presidente, dos años después las evaluaciones mostraron mejoras en lectura y escritura en todas las provincias, de hasta un 70%, y las que estaban más atrasadas fueron las que más avanzaron. En matemática, en cambio, dijo que los resultados se mantuvieron estables y que el próximo paso es reforzar esa área.\n\nLa charla también pasó por temas como los jubilados, las manifestaciones y las críticas a su gestión, y tuvo muchísimas visualizaciones en YouTube. Después, una periodista que analizó la entrevista opinó que el Presidente salió favorecido en lo comunicacional. Es una opinión personal, no un dato verificable.",
+  "categoria": "educación",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/por-que-milei-nombro-a-san-juan-en-la-entrevista-del-momento-con-pedro-rosemblat_1798056855"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/argentina/nancy-pazos-critica-pedro-rosemblat-entrevista-javier-milei-n6592007"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T15:34:23.558353-03:00"
+ },
+ {
+  "id": "3bbce64e9b",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "San Juan bajó la mortalidad infantil a 7,3 por mil y quedó debajo del promedio nacional",
+  "resumen": "La provincia registró una caída fuerte en 2025 y ahora está por debajo de la media del país. Desde Salud atribuyen el resultado a los controles en el embarazo y a los traslados rápidos desde zonas alejadas.",
+  "cuerpo": "Según el análisis de los indicadores de 2025 que hizo la provincia, la tasa de mortalidad infantil bajó de 9,2 a 7,3 por cada mil nacidos vivos. Es una caída de casi dos puntos, y deja a San Juan por debajo del promedio nacional, que quedó en 8 por mil.\n\nLa directora de Maternoinfancia, Lenka Dumandzic, explicó que el resultado no viene de una sola medida, sino de un seguimiento médico continuo y de trabajar en red con los distintos departamentos. Para ella, el número se traduce en familias concretas que hoy siguen con sus hijos.\n\nDesde el Ministerio de Salud remarcan que la tasa refleja mucho más que la salud: también depende de tener casa, agua potable, vacunas y controles al día. Por eso, la estrategia busca captar a las embarazadas apenas confirman el embarazo.\n\nEn el plano sanitario, uno de los ejes es el traslado de pacientes desde departamentos alejados hacia el Hospital Rawson, con atención en el lugar y derivación a tiempo. También se mencionó el retiro mensual del Nutripack, la asistencia alimentaria para embarazadas que funciona como puente para los controles periódicos.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/en-san-juan-la-estrategia-sanitaria-detras-de-la-baja-en-la-mortalidad-infantil-controles-prenatales-y-redes-de-traslado_1798117898"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T15:34:23.558353-03:00"
+ },
+ {
+  "id": "2a0c2fc293",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Viajar en remis en La Plata ya es más caro: sube la bajada y cada kilómetro",
+  "resumen": "Desde esta semana, los remises de La Plata cobran más por subirse y por cada kilómetro. El aumento es del 12% y llega en medio de un pedido del sector para cambiar la normativa.",
+  "cuerpo": "Si te tomás un remis en La Plata, tenés que prepararte para pagar más. La Cámara de Agencias de Remises Platenses confirmó una suba del 12% en las tarifas, tanto en el valor inicial del viaje como en lo que se cobra por la distancia. Con el ajuste, la bajada de bandera queda en $1.600 y cada kilómetro pasa a costar $1.300.\n\nEl aumento se da mientras el sector reclama cambios en las reglas que rigen la actividad. Según explicaron las agencias, hay requisitos de la normativa municipal que les complican seguir funcionando dentro del sistema habilitado.\n\nEn septiembre, la misma cámara presentó en el Concejo Deliberante un proyecto para modificar la Ordenanza 9.215/00, que regula el servicio en la ciudad. La propuesta busca subir el cupo de autos habilitados de 1.500 a 2.000 y permitir que los vehículos tengan hasta 20 años, con una prórroga de un año más.\n\nEl proyecto también suma utilitarios, furgones y SUV de hasta ocho plazas, cambios en la infraestructura que deben tener las agencias y una exención de impuestos para los autos eléctricos. Por otro lado, los requisitos de seguridad de los pasajeros, las revisiones técnicas de los autos y las licencias de los conductores se mantienen.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/aumentaron-un-12-los-remises-en-la-plata-bajada-de-1-600-y-el-kilometro-1-300-la-ciudad_1798135751"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T15:34:23.558353-03:00"
+ },
+ {
+  "id": "b82b3b5ad2",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "La entrevista de Milei con Rosemblat batió récord de menciones en redes",
+  "resumen": "La charla de Milei con el streamer Pedro Rosemblat fue el momento de más conversación digital sobre el Presidente en 2026. Durante la entrevista, la mayoría de los comentarios fueron negativos.",
+  "cuerpo": "El saldo de la jornada completa fue levemente favorable para Milei: 47% de menciones positivas, 42% negativas y 11% neutrales. Pero durante la franja de la entrevista, que duró unas dos horas y veinte minutos, la negatividad superó por 24 puntos a las expresiones a favor. Para la consultora, la mayor positividad se dio antes de la charla.\n\nLa conversación pasó por los jubilados, las causas $LIBRA y Andis, Malvinas y la economía. El momento más tenso fue al final, cuando Rosemblat cuestionó los ataques de Milei contra la cantante Lali Espósito. Tras la discusión, el conductor dio por terminada la entrevista de forma abrupta. Después del cierre, el nombre de Lali pasó a ser el término más repetido alrededor de la nota.\n\nRosemblat también subió mucho en la medición: superó las 75.000 menciones el miércoles, casi el triple de su pico anterior, registrado el 18 de diciembre.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/el-impacto-en-las-redes-sociales-la-entrevista-con-pedro-rosemblat-genero-el-pico-mas-alto-de-nid24122026/"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/argentina/milei-pedro-rosemblat-record-menciones-2026-pero-56-negatividad-la-entrevista-n6592022"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T15:34:23.558353-03:00"
+ },
+ {
+  "id": "521bce017e",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Horóscopo chino 2027: arranca el año de la Cabra de Fuego el 6 de febrero",
+  "resumen": "El año de la Cabra de Fuego empieza el 6 de febrero de 2027 y termina el 25 de enero de 2028. Según el horóscopo chino, pide calma, trabajo en equipo y ganas de crecer sin apuro.",
+  "cuerpo": "Según la astrología china, el año de la Cabra de Fuego empieza el 6 de febrero de 2027 y termina el 25 de enero de 2028. La Cabra simboliza la armonía, la unión y la cooperación en los vínculos, y se la asocia con la sensibilidad y la creatividad.\n\nEl elemento Fuego le suma decisión, calidez y fuerza a ese espíritu sensible, así que el año invita a convertir las buenas intenciones en acciones concretas. Se habla mucho de la resiliencia, porque la Cabra suele levantarse de las caídas y salir más fuerte.\n\nLa lectura general es que el año arranca con paso lento y que conviene no apurar decisiones grandes en la primera etapa. Varias versiones del horóscopo coinciden en que hay oportunidades de crecer en lo laboral y en lo personal, sobre todo para quienes sepan tener paciencia.\n\nCada signo de la rueda zodiacal tiene su propia lectura del año, así que cada uno puede buscar la suya según su animal. Son interpretaciones astrológicas y no tienen respaldo científico, pero son el tema del momento para mucha gente.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/horoscopo/horoscopo-chino-2027/horoscopo-chino-2027-para-el-mono-como-sera-el-ano-de-la-cabra-de-fuego-nid23122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T15:34:23.558353-03:00"
+ },
+ {
+  "id": "138253e9f8",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Mar Marzo lanza Efectos adversos, su segundo disco, y cuenta cómo convirtió sus heridas en canciones",
+  "resumen": "La cantante que ganó un concurso de la TV Pública presentó su nuevo álbum, con un sonido más potente y bailable que el de su debut.",
+  "cuerpo": "Mar Marzo sacó este año Efectos adversos, su segundo disco, en el que le da forma de canción a sus heridas. Según contó ella misma en una nota, la música empezó como un juego en su habitación y hoy es su manera de ser feliz y de lidiar con el dolor.\n\nSu primer disco, Pulsión, salió en 2023 después de ganar un concurso de la TV Pública, que le permitió grabar en el estudio de Lito Vitale. En este nuevo trabajo su voz sigue siendo dulce, pero la canción se anima a más potencia y velocidad, con ritmos pop y electrónica.\n\nEl disco tiene varias colaboraciones: Leo García aparece en una bachata y participan sus amigos BB ASUL y Axel Fiks. Ella cuenta que la Escuela de Música Juan Pedro Esnaola fue clave en su formación y en sus contactos dentro de la industria.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/espectaculos/musica/mar-marzo-la-cantante-que-gano-un-concurso-de-tv-fue-revelacion-y-debio-tomar-decisiones-para-volver-nid24122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T15:34:23.558353-03:00"
+ },
+ {
   "id": "b412b5f8f8",
   "region": "pais",
   "provincia": "",
