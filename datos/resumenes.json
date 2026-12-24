@@ -2470,5 +2470,20 @@
   },
   "cuando": "2026-12-24T01:46:23.314743-03:00",
   "v": 7
+ },
+ "https://www.diarionorte.com/338813-nochebuena-con-calor-agobiante-en-la-capital-chaquena": {
+  "resumen": {
+   "titulo": "En Chaco, Nochebuena con calor de 37 grados y bajará a 32 para el brindis",
+   "resumen": "En Resistencia, la capital chaqueña, se espera una Nochebuena con calor agobiante. Las temperaturas rondarían los 37 grados este jueves.",
+   "cuerpo": "Para la hora del brindis, el termómetro bajaría hasta los 32 grados. Es un alivio, aunque sigue siendo una noche bien caliente.\n\nAl toque, si vas a salir o a preparar la cena, conviene tomar mucha agua y buscar la sombra o un lugar fresco en las horas más pegadoras.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: chaco, resistencia",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-24T04:58:30.116666-03:00",
+  "v": 7
  }
 }
