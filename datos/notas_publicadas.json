@@ -1,5 +1,71 @@
 [
  {
+  "id": "456988aac9",
+  "region": "cuyo",
+  "provincia": "",
+  "titulo": "Nochebuena con viento Zonda en Mendoza y alerta amarilla en la cordillera",
+  "resumen": "En Mendoza, el Servicio Meteorológico Nacional mantiene la alerta amarilla por viento Zonda para la noche de Nochebuena. Las zonas más afectadas están en la precordillera y la cordillera.",
+  "cuerpo": "Para la Nochebuena, el Servicio Meteorológico Nacional dejó activada la alerta amarilla por viento Zonda en varias zonas de la provincia vecina. Las áreas señaladas son la precordillera de Las Heras y de Luján de Cuyo, la cordillera de San Carlos y de Tunuyán, y la cordillera de Malargüe y de San Rafael, con el aviso para la tarde y la noche.\n\nSegún el pronóstico, el viento llegaría con velocidades de entre 30 y 45 kilómetros por hora, con ráfagas que podrían superar los 70 kilómetros por hora. También se espera que afecte sectores de Uspallata durante la tarde.\n\nEl fenómeno puede reducir la visibilidad, subir la temperatura de golpe y dejar el ambiente muy seco. La máxima prevista es de 31 grados y la mínima de 21, con poca nubosidad y vientos moderados del sur.\n\nDesde Contingencias Climáticas indicaron que la inestabilidad atmosférica se mantiene, así que conviene estar atentos a los cambios durante la jornada.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/el-tiempo-en-mendoza-se-mantiene-el-efecto-zonda-para-nochebuena/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T06:44:24.440383-03:00"
+ },
+ {
+  "id": "3749dac308",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Con la nafta por las nubes, más platenses se pasan al GNC",
+  "resumen": "Las conversiones a GNC subieron más de 60% en el país y la provincia de Buenos Aires lidera. En La Plata la situación varía según el taller.",
+  "cuerpo": "Según datos del ente nacional que regula el gas y la electricidad (Enrege), entre enero y noviembre se hicieron 86.921 conversiones en todo el país, unas 32.878 más que en el mismo tramo del año pasado. Eso es un salto de 61%.\n\nBuenos Aires es la que más se suma: concentró 41.677 equipos instalados, casi la mitad del total nacional, y unos 14.000 más que en 2025. Detrás de esta suba está sobre todo la diferencia de precio. Con datos de YPF, en enero el litro de nafta súper rondaba los $1.594, y en diciembre ya estaba en $2.179. En el mismo período, el metro cúbico de GNC pasó de unos $600 a $849,50.\n\nEn La Plata, los talleres no ven todos lo mismo. Uno de la zona de 43 entre 25 y 26 dice que venía colocando entre 12 y 13 equipos por semana, un ritmo que se sostuvo cinco meses, aunque en diciembre bajó un poco por las fiestas. Un equipo de quinta generación sale unos $1.500.000 con instalación y oblea.\n\nEn un taller de 149 y 76 cuentan entre cuatro y cinco consultas por día, y señalan que la gente compara presupuestos buscando ofertas. Allí el equipo de quinta generación se ofrece por unos $1.800.000. Según calculan, el ahorro supera el 50% y la inversión se podría recuperar en unos cuatro meses.\n\nOtro taller, de 532 entre 17 y 18, estima la diferencia en 65 a 70%. Hay, en cambio, quienes dicen que la actividad está estancada, así que el movimiento no es parejo en toda la ciudad.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/con-el-costo-de-la-nafta-en-alza-cada-vez-mas-automovilistas-miran-al-gnc-la-ciudad_1798091611"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T06:44:24.440383-03:00"
+ },
+ {
+  "id": "2d6fbacd9a",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Dólar hoy en Banco Nación: cómo cotiza este 24 de diciembre",
+  "resumen": "El dólar oficial en el Banco Nación se vende a $1.650 y se compra a $1.600 este jueves 24 de diciembre. Un dato útil para quien quiera cambiar moneda antes de las fiestas.",
+  "cuerpo": "Según los valores publicados para este jueves 24 de diciembre, el dólar oficial minorista en el Banco Nación tiene un precio de venta de $1.650 y de compra de $1.600.\n\nUna de las versiones que circulan indica que la venta estaría en $1.655, por lo que conviene chequear la cotización en el momento de operar, porque puede cambiar durante el día.\n\nEs un dato de referencia para quienes necesitan comprar o vender dólares en el banco, sobre todo en estos días de fiestas con movimiento en bancos y casas de cambio.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-a-cuanto-cotiza-este-jueves-24-de-diciembre-aqg1C3M5dmo5"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T06:44:24.440383-03:00"
+ },
+ {
   "id": "199848df24",
   "region": "pais",
   "provincia": "",
