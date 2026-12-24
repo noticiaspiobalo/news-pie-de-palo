@@ -1,14 +1,14 @@
 {
- "hora": "2026-12-23T22:55-03:00",
+ "hora": "2026-12-23T23:44-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 31,
-   "estado": "Algo nublado"
+   "temp": 30,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 24,
+   "temp": 23,
    "estado": "Algo nublado"
   },
   {
@@ -23,32 +23,32 @@
   },
   {
    "nombre": "Santa Fe",
-   "temp": 25,
-   "estado": "Tormenta"
+   "temp": 24,
+   "estado": "Chaparrones"
   },
   {
    "nombre": "Tucumán",
-   "temp": 33,
+   "temp": 32,
    "estado": "Despejado"
   },
   {
    "nombre": "Jujuy",
    "temp": 25,
-   "estado": "Algo nublado"
-  },
-  {
-   "nombre": "Santiago del Estero",
-   "temp": 38,
    "estado": "Casi despejado"
   },
   {
+   "nombre": "Santiago del Estero",
+   "temp": 32,
+   "estado": "Llovizna"
+  },
+  {
    "nombre": "Catamarca",
-   "temp": 34,
-   "estado": "Niebla"
+   "temp": 33,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "Neuquén",
-   "temp": 19,
+   "temp": 18,
    "estado": "Nublado"
   },
   {

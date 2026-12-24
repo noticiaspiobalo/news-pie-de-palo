@@ -1,5 +1,51 @@
 [
  {
+  "id": "f48350f3b4",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Repercusiones políticas tras la entrevista de Rosemblat a Milei en Casa Rosada",
+  "resumen": "Dirigentes de distintos partidos opinaron sobre la charla entre el periodista Pedro Rosemblat y el presidente Milei, y las miradas fueron muy opuestas.",
+  "cuerpo": "Después de la entrevista que el periodista Pedro Rosemblat le hizo al presidente Javier Milei en Casa Rosada, varios dirigentes salieron a opinar. Hay versiones distintas sobre la fecha exacta del encuentro, según los textos que circulan.\n\nEl jefe de Gabinete, Diego Santilli, celebró que Milei lo haya mencionado como posible candidato a gobernador bonaerense para 2027. Desde el PRO, Alejandro Finocchiaro criticó el final abrupto del reportaje y lo calificó como una falta de educación, mientras que el ex jefe de Gabinete Juan Manuel Abal Medina destacó que Rosemblat hizo todas las preguntas que tenía que hacer sin dudar.\n\nEl asesor presidencial Santiago Caputo consideró una gran decisión que Milei aceptara la entrevista. Por su parte, el dirigente del Frente de Izquierda Gabriel Solano cuestionó la afirmación de Milei sobre el origen ideológico del fascismo europeo, y el diputado Itai Hagman dijo que el Presidente no aguanta repreguntas sobre el caso Libra. La ex diputada Graciela Camaño, en cambio, calificó la entrevista como excelente.\n\nDel lado del periodista, Rosemblat contó en su propio canal que la entrevista fue difícil y que se propuso hacer preguntas que otros colegas no hacen. Aseguró que no todos los que votan a Milei son como los críticos que suelen aparecer en redes, y que su espacio sigue buscando una alternativa de gobierno.\n\nLa charla dejó una discusión abierta: unos la ven como un ejercicio periodístico firme y otros como un momento de tensión que no sirvió para debatir ideas.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/asi-vieron-desde-distintos-sectores-politicos-la-entrevista-de-pedro-rosemblat-a-javier-milei_1798067690"
+   },
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/pedro-rosemblat-sobre-la-entrevista-con-javier-milei-estar-ahi-es-mas-dificil-de-lo-que-parece-nid23122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-23T23:44:00.130472-03:00"
+ },
+ {
+  "id": "49dc0655d8",
+  "region": "provincias",
+  "provincia": "Catamarca",
+  "titulo": "Volvió la luz en parte de Catamarca tras el apagón del norte",
+  "resumen": "Después de varias horas sin energía, el servicio empezó a volver en algunos barrios de Catamarca, pero la recuperación todavía es parcial.",
+  "cuerpo": "La luz empezó a regresar de a poco en algunos sectores de la provincia durante la noche de este miércoles, aunque todavía hay zonas sin servicio.\n\nEl corte se dio en el marco de un apagón que pegó en varias provincias del norte del país, que dejó sin energía a millones de usuarios. En el NOA, además de Catamarca, quedaron afectadas La Rioja, Santiago del Estero, Tucumán, Salta y Jujuy.\n\nSegún explicó EC SAPEM, el problema arrancó pasadas las 14, cuando el sistema registró una caída de frecuencia a nivel nacional. Eso disparó los mecanismos de protección de la red y obligó a desconectar de forma temporal líneas de media y alta tensión en toda la región, para evitar un colapso más grande.\n\nPor ahora no hay un horario confirmado para que se normalice todo el servicio, así que conviene estar atentos a los anuncios oficiales de la distribuidora.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "El Ancasti",
+    "link": "https://www.elancasti.com.ar/informacion-general/comenzo-volver-la-luz-algunos-sectores-catamarca-el-apagon-n628563"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-23T23:44:00.130472-03:00"
+ },
+ {
   "id": "e6bc853659",
   "region": "provincias",
   "provincia": "Jujuy",
