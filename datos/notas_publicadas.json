@@ -1,5 +1,98 @@
 [
  {
+  "id": "5d6be434f6",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Sanjuaninos y otros del interior compran departamentos en Buenos Aires",
+  "resumen": "Operadores inmobiliarios porteños ven más compradores de provincias mineras, San Juan incluida. Mientras tanto, en San Juan también llegan inversores de afuera por la minería.",
+  "cuerpo": "Según operadores del mercado inmobiliario de la Ciudad de Buenos Aires, cada vez más gente de provincias como San Juan, Catamarca, Mendoza, San Luis y Neuquén compra departamentos allá. Uno de los motivos principales es comprar para los hijos que se mudan a estudiar, y Bajo Belgrano es una zona que despierta interés por su cercanía con las universidades. Recoleta, en cambio, atrae a quienes tienen más plata y buscan propiedades de categoría como resguardo.\n\nHugo Koifman, CEO de Branson Real Estate, señaló que parte de las ganancias de las economías regionales está terminando en el negocio inmobiliario porteño, y desde el sector esperan que la tendencia se mantenga en los próximos meses.\n\nEl movimiento también va en sentido contrario. Desarrolladores inmobiliarios locales registraron más consultas de inversores de Buenos Aires, Rosario y otros puntos del país, interesados en departamentos de categoría, terrenos y espacios industriales en San Juan. En Capital y Rivadavia, la demanda de categoría arranca en US$1.500 por metro cuadrado y promedia los US$2.500.\n\nLa minería fue clave en este movimiento: entre enero y noviembre de 2026 representó el 85,4% de las exportaciones sanjuaninas, con ventas al exterior por US$1.593 millones. De cara a 2027, el sector espera que los grandes proyectos mineros le den a la provincia un impulso propio, parecido al que tuvo Neuquén con Vaca Muerta.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/economia/san-juan-entre-las-provincias-que-impulsan-la-compra-de-departamentos-en-buenos-aires_1798230930"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T18:03:42.376740-03:00"
+ },
+ {
+  "id": "967b5d471e",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Alerta naranja por calor fuerte en Santiago del Estero: llegó a 38 grados",
+  "resumen": "El Servicio Meteorológico Nacional puso en alerta naranja a Santiago del Estero por el calor extremo. Pidió cuidarse especialmente, sobre todo los chicos, los mayores y quienes tienen enfermedades crónicas.",
+  "cuerpo": "En Santiago del Estero, el Servicio Meteorológico Nacional activó una alerta naranja por altas temperaturas. Según su registro de las 17 horas, el termómetro marcó 38,4 grados, con una humedad del 52%, lo que hace que se sienta todavía más pesado.\n\nEl organismo explicó que este nivel de alerta implica un efecto moderado a alto para la salud. Quienes corren más riesgo son los chicos, los adultos mayores y las personas con enfermedades crónicas.\n\nLa recomendación es tomar mucha agua, evitar salir al sol en las horas más fuertes, bajar el ritmo de la actividad física, usar ropa liviana y quedarse en lugares frescos y con buena ventilación. Si aparecen mareos, dolor de cabeza, náuseas o mucho cansancio, puede tratarse de un golpe de calor.\n\nPara la noche de este viernes se prevén tormentas aisladas, aunque el pronóstico aclara que no todas las zonas de la provincia van a recibir lluvia. Conviene seguir de cerca las actualizaciones oficiales del Servicio Meteorológico Nacional.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577417/santiago-estero-bajo-alerta-naranja-calor-extremo-temperatura-supero-38-grados"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T18:03:42.376740-03:00"
+ },
+ {
+  "id": "e8d274c2aa",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "La Plata tendrá 19 muñecos de fin de año: fechas, medidas y horario de la quema",
+  "resumen": "En La Plata se inscribieron 19 muñecos para la quema de fin de año, con personajes de películas y series. La Municipalidad los inspecciona antes de dar las autorizaciones.",
+  "cuerpo": "La Municipalidad de La Plata confirmó que este año hay 19 estructuras registradas en distintos barrios de la ciudad, con personajes como Monsters Inc., Star Wars, Toy Story, Bob Esponja, Minions y Depredador, entre otros.\n\nAntes de la quema, el Municipio hace inspecciones y ya dio una capacitación obligatoria a los responsables, con personal de Bomberos, Explosivos y el SAME. Las estructuras no pueden superar los seis metros de altura ni los tres de ancho y de largo, y deben tener un radio de seguridad de tres veces su altura.\n\nSi en las inspecciones encuentran incumplimientos, los responsables deberán retirar el muñeco. Si no lo hacen, la Comuna puede hacerlo por su cuenta.\n\nLas últimas revisiones son el 27, 28 y 29 de diciembre, y las autorizaciones se entregan el miércoles 30. La quema será el jueves 1° de enero de 2027, entre las 00.01 y las 3 de la madrugada, y después hay que limpiar el espacio entre las 3 y las 6.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/munecos-de-fin-de-ano-en-la-plata-inscriptos-donde-estaran-y-que-medidas-de-seguridad-deben-cumplir-la-ciudad_1798230479"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T18:03:42.376740-03:00"
+ },
+ {
+  "id": "2bcc871f24",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "El Colo Barco y Yazmín Jaureguy serán padres otra vez",
+  "resumen": "El futbolista y su pareja anunciaron por redes sociales que esperan su segundo hijo, en una postal navideña junto a su hija Gemma.",
+  "cuerpo": "El futbolista Valentín \"el Colo\" Barco, de 22 años, y su pareja, la modelo Yazmín Jaureguy, anunciaron que van a tener un segundo hijo. Lo hicieron en la Nochebuena, a través de Instagram, con una serie de fotos navideñas junto a Gemma, la hija de un año y nueve meses que ya tienen en común.\n\nLa pareja también mostró cómo decoraron su casa de Londres, donde viven desde agosto. Por ahora no dieron a conocer el sexo del bebé ni la fecha estimada de parto.\n\nEn las redes llegaron muchos mensajes de felicitaciones de amigos y compañeros del mundo del fútbol y del espectáculo. Según se informó, el Chelsea, el club donde juega Barco, vuelve a jugar el domingo 27 contra el Coventry City, ya que en Europa la temporada no tiene receso en estas fechas.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/valentin-el-colo-barco-y-yazmin-jaureguy-anunciaron-que-seran-nuevamente-padres-nuestro-mejor-regalo-nid25122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/entretenimiento/el-colo-barco-y-yazmin-jaureguy-anunciaron-que-seran-padres-por-segunda-vez-a-partir-de-ahora-somos-cuatro-acBvY8f5MjxX"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T18:03:42.376740-03:00"
+ },
+ {
   "id": "b2eb407a17",
   "region": "provincias",
   "provincia": "Santa Fe",
