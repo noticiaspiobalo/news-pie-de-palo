@@ -1,5 +1,185 @@
 [
  {
+  "id": "c0a807e3d1",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Dónde se puede nadar con seguridad en San Juan este verano",
+  "resumen": "El Gobierno provincial marcó cuatro lugares habilitados para bañarse con guardavidas y zonas boyadas, y recordó que el río San Juan y los canales de riego siguen prohibidos.",
+  "cuerpo": "En todos esos espacios hay guardavidas, el área permitida está delimitada y trabajan juntos Seguridad Náutica, la Policía de San Juan, Bomberos y Salud. A esa lista se suman los clubes privados que tengan zona boyada y guardavidas, y las escuelas náuticas habilitadas que cumplan los requisitos de seguridad vigentes.\n\nDel otro lado, la advertencia es clara: está prohibido bañarse en el río San Juan en todo su recorrido, y también en canales de riego, cauces o cualquier espejo de agua que no esté autorizado. Según las autoridades, las corrientes, el tipo de terreno y los cambios repentinos de caudal hacen que esos lugares sean un peligro real.\n\nLa recomendación oficial pasa por cuidarse entre todos: respetar los carteles, hacer caso al personal de seguridad y bañarse solo en los sitios habilitados.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/verano-san-juan-estos-son-los-cuatro-lugares-habilitados-disfrutar-playas-seguras-n6592054"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T12:35:39.655028-03:00"
+ },
+ {
+  "id": "293f258e9e",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Milei envió saludo navideño y ya habló de 2027 como el año más importante",
+  "resumen": "El Presidente hizo un balance de sus tres años de gobierno en un video desde Olivos y dijo que la inflación se acerca a su final. También llamó a sostener el rumbo político de cara al próximo año.",
+  "cuerpo": "Javier Milei aprovechó el saludo de Navidad para mandar un mensaje político con la mirada puesta en 2027. En un video que se publicó en sus redes, agradeció el apoyo de los argentinos y defendió lo que, según él, logró su gestión en estos tres años.\n\nEn ese mensaje sostuvo que la inflación cae y que se acerca a lo que llamó su \"inevitable final\". También dijo que Argentina tiene la tasa de homicidios más baja desde que hay registros, aunque no dio cifras ni precisó con qué período lo compara.\n\nEl tramo más político fue para el año que viene: el Presidente definió a 2027 como \"el año más importante de la historia\" argentina y pidió sostener el camino iniciado en 2023. Pasó la Navidad en la Residencia de Olivos y, por ahora, no hay actos ni anuncios oficiales previstos para el fin de semana largo.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/milei-saludo-por-navidad-aseguro-que-la-inflacion-se-acerca-a-su-final-y-lanzo-una-arenga-electoral-para-2027_1798211704"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T12:35:39.655028-03:00"
+ },
+ {
+  "id": "ab867c5607",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "En San Juan los salarios privados le ganaron a la inflación entre enero y septiembre",
+  "resumen": "Los sueldos registrados del sector privado subieron 2% en términos reales en la provincia, muy por encima del promedio nacional. Solo Catamarca superó a San Juan.",
+  "cuerpo": "Según un informe de Politikon Chaco elaborado con datos oficiales, en San Juan las remuneraciones de los trabajadores registrados del sector privado tuvieron una mejora real del 2% entre enero y septiembre de este año, comparado con el mismo período de 2025. Esto significa que, descontando la inflación, la plata que se cobra alcanzó para un poquito más que antes.\n\nA nivel país la cosa fue al revés: los salarios privados registrados cayeron un 1,4% en términos reales. Solo tres provincias cerraron con números positivos: Catamarca, con un 2,3%, San Juan, y La Pampa, con 1,4%. Santa Cruz quedó casi igual, con un 0,1% de crecimiento.\n\nOjo que ganarle a la inflación no quiere decir que San Juan esté entre los que más cobran. En septiembre, el sueldo bruto promedio de los trabajadores registrados del sector privado en la provincia fue de $2.027.234, por debajo de la media nacional, que llegó a $2.368.158. Los datos salen del Observatorio de Empleo y Dinámica Empresarial de la Secretaría de Trabajo de la Nación.\n\nLa minería y el petróleo aparecen entre los rubros mejor pagos de la provincia, con un promedio de $7.081.431 en septiembre, muy por encima del promedio general. En cambio, hotelería y restaurantes, enseñanza y agropecuario están entre las actividades con sueldos más bajos.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/economia/san-juan-entre-las-tres-provincias-donde-los-salarios-privados-le-ganaron-a-la-inflacion-en-2026_1798210432"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T12:35:39.655028-03:00"
+ },
+ {
+  "id": "b7e6389fee",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "Parque Astronómico de San Luis: vacaciones con ciencia gratis hasta fin de febrero",
+  "resumen": "La Universidad de La Punta abre el Parque Astronómico para toda la familia en enero y febrero, con actividades gratuitas de día y de noche.",
+  "cuerpo": "Si andás buscando qué hacer en las vacaciones, San Luis tiene una propuesta para toda la familia. La Universidad de La Punta, a través del Parque Astronómico (PALP), arma una temporada de actividades para aprender jugando, con experimentos, talleres y contacto directo con la ciencia.\n\nLa agenda arranca el lunes 4 de enero y se extiende hasta el viernes 26 de febrero. Los horarios son de lunes a jueves de 9:00 a 14:00, y los viernes de 18:00 a 23:00, así que podés elegir entre planes de día o de noche. Todo es libre, gratuito y abierto al público.\n\nEl recorrido pasa por varios espacios del parque: visitas guiadas al Solar de las Miradas, funciones de planetario, charlas de divulgación astronómica, una caminata por el Sendero de la Biodiversidad y experiencias de realidad virtual para explorar el espacio. También estará disponible la Maqueta Explora San Luis, con robótica educativa y actividades vinculadas al desarrollo tecnológico de la provincia.\n\nLa Planta de Reciclado también suma su parte, con propuestas sobre cuidado del ambiente, reutilización de materiales y producción sustentable. Hay visitas por los sectores húmedo y seco, una demostración de cómo se fabrica papel reciclado y charlas sobre separación de residuos y economía circular.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/25/1246574-la-ulp-invita-a-visitar-el-parque-astronomico-en-verano/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T12:35:39.655028-03:00"
+ },
+ {
+  "id": "b12b2a1a78",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "Danzantes cerró un año con más de 100 bailarines y ya prepara su próxima etapa",
+  "resumen": "La Compañía Folklórica Internacional Danzantes terminó su temporada en San Luis y ya se prepara para 2027. Tomará un breve descanso antes de volver a los escenarios con la pretemporada.",
+  "cuerpo": "Según informó la propia compañía, la temporada cerró el 4 de diciembre con la gala anual Latidos, en el Cine Teatro San Luis. El show juntó a más de 100 bailarines y tuvo dos grupos invitados, en una puesta bien colorida que resumió lo hecho durante el año.\n\nAhora la compañía tiene un descanso corto y después vuelve con la pretemporada 2027. La idea es sumarse a festivales en el verano y arrancar nuevos proyectos artísticos para el próximo ciclo. El año pasado también pasaron por localidades del interior como Unión, Villa del Carmen, San Pablo y La Carolina.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/25/1246218-danzantes-proyecta-una-nueva-etapa-creativa-para-2027/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T12:35:39.655028-03:00"
+ },
+ {
+  "id": "be33e8caaf",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Las Grutas estrena estacionamiento medido con pago digital: cuánto cuesta y cómo pagar",
+  "resumen": "En Las Grutas, Río Negro, arranca un nuevo sistema de estacionamiento medido que se paga con QR o app. Hay que tener cuidado con el destinatario del pago para no caer en una estafa.",
+  "cuerpo": "En Las Grutas, Río Negro, el estacionamiento medido cambia para la temporada de verano. El servicio va de lunes a domingo, de 8 a 20, y cuesta $1.100 la hora. También hay abonos por uno, dos o tres días, que salen $11.000, $22.000 y $33.000.\n\nAl pagar, el destinatario va a figurar como el Club Atlético Talleres, que tiene a cargo la concesión del servicio. Te pedimos que revises que el pago se haga por la plataforma oficial, porque si el destinatario no coincide, podría ser una estafa.\n\nPara consultas, infracciones o el retiro del cepo, la oficina de atención al vecino está en Bariloche 1067, esquina Jacobacci, local 1, de lunes a domingo de 10.30 a 13 y de 16.30 a 20. Durante la implementación habrá promotores en la ciudad y en las bajadas a la playa, y se instalarán más de 200 carteles informativos. Los inspectores van a controlar las patentes para ver que los autos tengan el estacionamiento pagado.\n\nEn esta primera etapa, la idea es informar y reducir de a poco la cantidad de vendedores en la vía pública.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/voy-turismo/si-vas-a-las-grutas-este-verano-2027-presta-atencion-como-funcionara-el-estacionamiento-medido-4848757/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T12:35:39.655028-03:00"
+ },
+ {
+  "id": "e0d7675ecc",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "En Corrientes no hubo incidentes graves en Nochebuena",
+  "resumen": "La provincia de Corrientes pasó la Nochebuena sin incidentes graves, según informaron las autoridades. El mismo operativo de prevención se va a repetir para Año Nuevo.",
+  "cuerpo": "En Corrientes, el operativo de seguridad que se hizo por Nochebuena cubrió la capital y también el interior de la provincia. Según informaron las autoridades, no se registraron incidentes graves durante la noche.\n\nPara controlar todo, se usó el sistema de monitoreo del 911 con 773 cámaras repartidas en la zona. Es una herramienta que sirve para seguir lo que pasa en tiempo real y reaccionar rápido si hace falta.\n\nLas mismas autoridades confirmaron que el esquema preventivo va a seguir igual para la noche de Año Nuevo. Si vas a salir, conviene tener en cuenta que el dispositivo va a estar activo.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398403-corrientes-no-registro-incidentes-graves-en-nochebuena"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T12:35:39.655028-03:00"
+ },
+ {
+  "id": "48ceb2919b",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Ventas de Navidad subieron apenas 0,1% pese a las promociones",
+  "resumen": "Las compras navideñas casi no crecieron frente al año pasado: la gente cuidó el bolsillo, usó mucho la tarjeta y compró lo justo.",
+  "cuerpo": "Según un relevamiento de la Confederación Argentina de la Mediana Empresa (CAME), hecho entre el miércoles 23 y el jueves 24 de diciembre en comercios de todo el país, las ventas navideñas subieron 0,1% contra el año pasado, descontada la inflación.\n\nCasi nueve de cada diez comercios (87%) hicieron promociones para atraer gente, pero los compradores estuvieron prudentes, pagaron mucho con tarjeta y usaron poco efectivo. La falta de plata en el bolsillo fue el principal freno.\n\nEl ticket promedio fue de $65.173. Perfumería fue el rubro que mejor le fue, con un aumento de 8,6% y un gasto promedio de $92.000, y Librería tuvo el gasto más bajo, con $40.852. En la mitad de los rubros las ventas crecieron y en la otra mitad bajaron.\n\nTambién hubo cortes de luz en varias provincias, sobre todo del norte del país, que afectaron el trabajo de algunos comercios y les hicieron perder ventas.\n\nPara casi la mitad de los comerciantes (49,7%) las ventas estuvieron como esperaban, mientras que un 28,8% las vio mejores de lo previsto y un 21,5% peores.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/economia/las-ventas-en-navidad-crecieron-apenas-01-con-respecto-al-ano-pasado-segun-came-azhI81s961IA"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T12:35:39.655028-03:00"
+ },
+ {
   "id": "ada49ec2a0",
   "region": "sanjuan",
   "provincia": "",
