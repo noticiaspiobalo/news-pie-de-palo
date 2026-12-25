@@ -1,5 +1,121 @@
 [
  {
+  "id": "c7a2936a18",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Verano en San Juan: los cuatro lugares donde podés bañarte con seguridad",
+  "resumen": "El Gobierno provincial recordó qué playas y diques tienen guardavidas y zonas delimitadas para la temporada. También reforzó la prohibición de meterse al río San Juan y a los canales de riego.",
+  "cuerpo": "Con el calor de las últimas semanas, mucha gente va a buscar dónde refrescarse. Desde el Gobierno de la provincia, a través del Ministerio de Turismo, Cultura y Deporte y de la Secretaría de Seguridad y Orden Público, dieron a conocer la lista oficial de espacios habilitados para bañarse y hacer actividades recreativas.\n\nTambién están habilitados los clubes privados que tengan zonas boyadas y guardavidas, y las escuelas náuticas deportivas que cumplan con los requisitos de seguridad vigentes.\n\nLa recomendación oficial es respetar los carteles, hacerle caso al personal de seguridad y meterse al agua solo en los lugares autorizados.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/verano-san-juan-estos-son-los-cuatro-lugares-habilitados-disfrutar-playas-seguras-n6592054"
+   },
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/verano-en-san-juan-cuales-son-los-cuatro-lugares-habilitados-para-banarse-y-disfrutar-del-agua_1798234073"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T19:00:31.527105-03:00"
+ },
+ {
+  "id": "d274fea974",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Alerta amarilla en Neuquén por viento fuerte y lluvias para Navidad y el sábado",
+  "resumen": "El SMN activó alertas amarillas por viento y lluvias en Neuquén para el viernes de Navidad y el sábado 26. Conviene estar atentos a los cambios del tiempo, sobre todo si vas a la cordillera o a rutas de montaña.",
+  "cuerpo": "Desde la tarde del viernes 25 de diciembre se espera viento fuerte en varias zonas de la provincia. Según el Servicio Meteorológico Nacional, el viento sopla del oeste, con velocidades sostenidas de entre 40 y 60 kilómetros por hora. Las ráfagas podrían llegar a los 90 kilómetros por hora, y en algunos puntos ese valor podría superarse.\n\nEn paralelo, el mismo organismo emitió otra alerta amarilla, esta vez por lluvias persistentes en sectores de la cordillera. Se calculan entre 15 y 30 milímetros de agua acumulada, aunque en lugares puntuales podría haber más. Las precipitaciones se darían en distintos momentos del día, desde la madrugada hasta la tarde en algunas zonas.\n\nPara el sábado 26 de diciembre, el SMN también anticipó alerta amarilla por viento, esta vez en zonas de Neuquén y de Río Negro. En Neuquén, la advertencia alcanza a sectores como Catán Lil, Collón Curá y Zapala, además de zonas bajas de Aluminé, Huiliches y Lácar.\n\nLos riesgos más grandes son para las localidades turísticas y los caminos de montaña, donde la lluvia puede bajar la visibilidad y complicar el manejo. El organismo recomienda seguir de cerca las actualizaciones oficiales y tomar precauciones ante cualquier cambio en el pronóstico.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/neuquen-alerta-amarilla-lluvias-y-fuertes-vientos-que-zonas-seran-afectadas-n1266219"
+   },
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/servicios/alerta-por-fuertes-vientos-en-neuquen-y-rio-negro-este-sabado-las-zonas-afectadas-4849031/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-25T19:00:31.527105-03:00"
+ },
+ {
+  "id": "061363b4f5",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Cortes de luz de Edelap en La Plata dejaron a oscuras la Nochebuena",
+  "resumen": "Vecinos de varios barrios de La Plata se quedaron sin luz la noche de Navidad, en pleno calor. Reclaman que los cortes se repiten y piden soluciones de fondo.",
+  "cuerpo": "En La Plata, varios barrios como Barrio Norte, Hipódromo, Tolosa y City Bell se quedaron sin luz a poco de la medianoche del jueves, justo cuando la gente estaba festejando la Nochebuena.\n\nSegún relataron vecinos, los cortes empezaron alrededor de las 22.50 y se extendieron por distintas calles de la zona. Varios reportaron que el corte también afectó el suministro de agua en algunos sectores.\n\nLos vecinos cuentan que el calor fuerte que se sentía esa noche hizo todavía más difícil pasar las fiestas sin electricidad, porque no podían prender ventiladores ni aires acondicionados.\n\nLa queja de fondo es que los cortes se repiten en esos barrios y que los reclamos hechos hasta ahora no se tradujeron en mejoras duraderas. Hasta el momento no se conocen detalles oficiales sobre las causas del episodio.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/por-los-cortes-de-luz-de-edelap-en-numerosos-barrios-de-la-plata-brindaron-a-oscuras-en-medio-del-calor-agobiante-la-ciudad_1798203024"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T19:00:31.527105-03:00"
+ },
+ {
+  "id": "653da71d1a",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Las Grutas: calor fuerte el domingo 27 y mareas altas al mediodía",
+  "resumen": "El fin de semana de cierre de 2026 en Las Grutas, Río Negro, va a tener un sábado agradable y un domingo bien caluroso. Las mareas altas se van a notar sobre todo al mediodía.",
+  "cuerpo": "En Río Negro, el pronóstico para Las Grutas marca un cambio de un día al otro. El sábado 26 va a estar soleado, con mínima de 17°C y máxima de 26°C, y viento del sur de entre 21 y 33 km/h.\n\nEl domingo 27 el calor se pone fuerte: la máxima podría llegar a 33°C o 34°C, y la mínima rondaría entre 16°C y 17°C. El viento va a ser más calmo, del noroeste u oeste. Las horas de mayor calor serían entre las 16 y las 18, y el índice UV llegaría a 10, que es un nivel muy alto.\n\nSegún las tablas de referencia para fin de diciembre, las pleamares superarían los 8 metros cerca del mediodía en ambos días, y hacia el atardecer la bajamar dejaría más playa libre. Los horarios y alturas pueden cambiar según el puerto de referencia y el viento.\n\nPara el arranque de 2027 se anticipan máximas de entre 26°C y 30°C, con más viento del este y noreste. Si vas a la costa, conviene llevar protector solar y tener en cuenta los horarios de la marea.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/servicios/clima-y-mareas-en-las-grutas-como-estara-el-ultimo-fin-de-semana-de-2026-4849022/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T19:00:31.527105-03:00"
+ },
+ {
+  "id": "1ce1e41746",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "Calor extremo en Jujuy: cómo ayudar a quienes viven en la calle",
+  "resumen": "Las altas temperaturas ponen en riesgo a las personas sin hogar en Jujuy. Hay una forma simple de ayudar: llevar agua fresca para darle a quien la necesite.",
+  "cuerpo": "En Jujuy, el calor fuerte se siente especialmente en quienes pasan horas a la intemperie y no siempre tienen agua potable ni un lugar fresco para resguardarse. Por eso se volvió a difundir una iniciativa solidaria que nació entre voluntarios de la provincia.\n\nLa idea es sencilla: al salir de casa, llevar una botella de agua fresca en una mochila, en una cartera o en el auto, y entregarla a alguien que esté viviendo en la calle. Ayuda a prevenir la deshidratación y baja el riesgo que implica estar expuesto al sol por mucho tiempo.\n\nTambién hay otras formas de colaborar. Se puede acompañar a organizaciones y grupos de voluntarios que dan comida, asistencia y contención, y consultar sus necesidades por sus redes sociales.\n\nSi alguien muestra mareos, dolor de cabeza, náuseas, confusión, debilidad o pierde el conocimiento, conviene avisar cuanto antes al SAME (107), a la Policía (911) o a Defensa Civil (103). Mientras llega la ayuda, se aconseja llevar a la persona a un sitio fresco si es seguro y refrescarle el cuerpo. Si está inconsciente o tiene problemas para tragar, no hay que darle nada de tomar.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/calor-extremo-jujuy-campana-donar-agua-fresca-personas-situacion-calle-n300638"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T19:00:31.527105-03:00"
+ },
+ {
   "id": "5d6be434f6",
   "region": "sanjuan",
   "provincia": "",
