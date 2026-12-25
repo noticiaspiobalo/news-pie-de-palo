@@ -1,5 +1,73 @@
 [
  {
+  "id": "68d12ad5a4",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "El Paraná sube fuerte en Corrientes: Goya ya tiene 18 centímetros más en un día",
+  "resumen": "En Corrientes el río Paraná sigue creciendo en varios puntos. Goya fue de las localidades donde más subió en las últimas 24 horas.",
+  "cuerpo": "En Corrientes el río Paraná sigue en ascenso en distintos puntos de la provincia. Según los registros de las 14 horas, Goya fue una de las localidades con más suba, con 18 centímetros en apenas un día.\n\nEl dato más grande que se conoce hasta ahora es el de la ciudad de Corrientes Capital, donde el nivel llegó a 8,15 metros.\n\nPor ahora no hay información oficial sobre cuánto puede seguir creciendo el río en los próximos días. Quienes viven cerca de la costa deberían estar atentos a los avisos de las autoridades, así no los agarra de sorpresa.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398412-el-parana-subio-18-centimetros-en-24-horas-en-goya-y-capital-llego-a-815-metros"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T16:15:22.541598-03:00"
+ },
+ {
+  "id": "b79d466273",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Río Negro suma 279 policías nuevos para reforzar la seguridad en el verano",
+  "resumen": "La provincia de Río Negro incorporó 279 agentes y oficiales recién egresados, que se van a destinar a distintas unidades para reforzar la prevención durante la temporada.",
+  "cuerpo": "En Río Negro, el Gobierno provincial sumó 279 nuevos efectivos a la Policía durante diciembre. Son egresados de cinco institutos de formación, ubicados en Los Menucos, Sierra Grande, Cipolletti, Viedma y Bariloche.\n\nLa idea es que los nuevos agentes y oficiales se destinen a distintas unidades operativas de la provincia, con foco en los operativos de prevención y seguridad durante el verano. En ciudades con mucho movimiento, como Bariloche, el refuerzo busca responder al crecimiento urbano y al flujo constante de turistas.\n\nCon estas incorporaciones, la provincia pretende acompañar el crecimiento demográfico de sus ciudades. La fuerza ya tiene más de 8.500 integrantes en todo el territorio rionegrino.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/sociedad/policia-de-rio-negro-sumaron-279-nuevos-efectivos-para-reforzar-la-seguridad-en-verano/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T16:15:22.541598-03:00"
+ },
+ {
+  "id": "1af0cfe094",
+  "region": "provincias",
+  "provincia": "Córdoba",
+  "titulo": "Frente frío en Córdoba: alerta por viento sur y tormentas",
+  "resumen": "En Córdoba llega un frente frío y rige una alerta por viento sur y tormentas hacia el cierre de la jornada del viernes.",
+  "cuerpo": "En Córdoba se acerca un frente frío que va a cambiar el tiempo hacia el final del viernes. Según la información disponible, rige una alerta por viento del sur y posibles tormentas en la provincia.\n\nPara San Juan no hay un efecto directo confirmado en lo que se informó, pero si el frente avanza hacia el oeste, cuando baje la temperatura va a sentirse el cambio. Ojo con los cambios bruscos de clima.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Cba24n",
+    "link": "https://www.cba24n.com.ar/cordoba/avanza-un-frente-frio-en-cordoba-y-rige-alerta-por-viento-sur-y-tormentas_a6b2eb61ddfedaf15ab20c147"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T16:15:22.541598-03:00"
+ },
+ {
   "id": "6dcf82f519",
   "region": "sanjuan",
   "provincia": "",
