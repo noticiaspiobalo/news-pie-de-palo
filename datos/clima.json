@@ -1,40 +1,40 @@
 {
- "hora": "2026-12-25T13:36-03:00",
+ "hora": "2026-12-25T14:30-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 36,
+   "temp": 37,
    "estado": "Despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 31,
+   "temp": 32,
    "estado": "Despejado"
   },
   {
    "nombre": "San Luis",
-   "temp": 25,
+   "temp": 24,
    "estado": "Tormenta"
   },
   {
    "nombre": "Córdoba",
-   "temp": 27,
-   "estado": "Algo nublado"
+   "temp": 29,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "Santa Fe",
-   "temp": 30,
+   "temp": 31,
    "estado": "Casi despejado"
   },
   {
    "nombre": "Tucumán",
-   "temp": 29,
-   "estado": "Nublado"
+   "temp": 30,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Jujuy",
-   "temp": 30,
-   "estado": "Nublado"
+   "temp": 31,
+   "estado": "Llovizna"
   },
   {
    "nombre": "Santiago del Estero",
@@ -43,27 +43,27 @@
   },
   {
    "nombre": "Catamarca",
-   "temp": 33,
+   "temp": 34,
    "estado": "Despejado"
   },
   {
    "nombre": "Neuquén",
-   "temp": 26,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Viedma",
    "temp": 27,
    "estado": "Casi despejado"
   },
   {
+   "nombre": "Viedma",
+   "temp": 28,
+   "estado": "Despejado"
+  },
+  {
    "nombre": "La Plata",
-   "temp": 30,
-   "estado": "Nublado"
+   "temp": 28,
+   "estado": "Tormenta"
   },
   {
    "nombre": "Posadas",
-   "temp": 33,
+   "temp": 34,
    "estado": "Nublado"
   },
   {
@@ -74,12 +74,12 @@
   {
    "nombre": "Corrientes",
    "temp": 36,
-   "estado": "Casi despejado"
+   "estado": "Despejado"
   },
   {
    "nombre": "CABA",
-   "temp": 30,
-   "estado": "Llovizna"
+   "temp": 28,
+   "estado": "Tormenta"
   }
  ]
 }
