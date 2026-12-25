@@ -3803,5 +3803,19 @@
   },
   "cuando": "2026-12-25T01:47:14.831534-03:00",
   "v": 7
+ },
+ "https://www.lanacion.com.ar/estados-unidos/california/por-primera-vez-en-california-decenas-de-serpientes-criadas-en-cautiverio-vuelven-a-su-habitat-nid24122026/": {
+  "resumen": {
+   "titulo": "En California liberan por primera vez serpientes criadas en cautiverio para salvar a su especie",
+   "resumen": "Un zoológico soltó 62 culebras jóvenes en San Mateo, en un plan para recuperar una especie que está en peligro de extinción. Todavía no hay datos de cuántas sobreviven.",
+   "cuerpo": "El método se llama head-starting: los animales se crían protegidos durante su etapa más frágil y se sueltan cuando ya tienen un tamaño que les permite defenderse de los depredadores y competir por comida. Antes de la liberación, cada serpiente pasó por un análisis genético para definir dónde iba a vivir.\n\nEn el programa participan organismos federales y estatales de pesca, vida silvestre y parques nacionales. Según el zoológico, la especie figura desde 1967 en la primera lista federal de especies amenazadas, y hoy quedarían apenas un par de miles de ejemplares silvestres. Por seguridad, los lugares exactos de la suelta no se difunden.\n\nEl zoológico ya cría más de 130 serpientes nacidas en 2026, que se planean soltar en 2027. Los equipos van a monitorear las poblaciones, aunque todavía no se conocen datos de supervivencia de las 62 liberadas.\n\nPara sacarla de la lista, la meta es tener al menos diez poblaciones reproductoras autosostenibles de 200 ejemplares cada una, mantenidas durante 15 años seguidos, según un informe del USGS de 2024. Ese mismo trabajo, que es un modelo con supuestos simplificados, indica que las sueltas sostenidas durante 15 o 20 años dan mejores resultados que las de cinco o diez.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-25T02:46:10.622548-03:00",
+  "v": 7
  }
 }
