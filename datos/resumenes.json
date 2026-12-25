@@ -1,15 +1,4 @@
 {
- "https://www.diariodecuyo.com.ar/argentina/el-gobierno-nacional-activo-un-plan-alternativo-afrontar-la-deuda-2027-n6591771|https://www.tiempodesanjuan.com/politica/el-gobierno-activo-su-plan-b-para-garantizar-el-pago-de-la-deuda-en-2027-y-bajar-el-riesgo-pais_1797934681": {
-  "resumen": {
-   "titulo": "El Gobierno dice tener cubierto el pago de deuda de 2027 mientras baja el riesgo país",
-   "resumen": "Según Caputo, el programa financiero de 2027 está garantizado aunque no haya refinanciación en el mercado local. El plan suma el swap con China y un acuerdo de USD 20.000 millones con Estados Unidos, además de una posible recompra de bonos.",
-   "cuerpo": "El ministro de Economía, Luis Caputo, aseguró que el programa financiero de 2027 está cubierto, incluso si el Gobierno no logra refinanciar sus vencimientos colocando deuda en el mercado local. La idea original era emitir bonos por unos USD 5.000 millones, pero cuando el riesgo país superó los 1.000 puntos esa colocación se volvió inviable, en medio del proceso preelectoral.\n\nEl plan B se apoya en tres patas. Del swap con China ya se activaron 1.788 millones de dólares, y la Argentina pidió usar unos USD 5.000 millones en tramos: 1.800 millones ahora, un monto similar en junio y el resto después. Se escalona porque los intereses empiezan a correr desde que se activa cada tramo. Además, se renueva el acuerdo por USD 20.000 millones con el Tesoro de Estados Unidos, negociado con Scott Bessent. Sobre ese fondo hay versiones distintas: una nota dice que serviría ante presiones cambiarias, y otra que Caputo aclaró que no se usaría para recomprar deuda.\n\nEn lo inmediato, el Gobierno tiene vencimientos por unos USD 4.400 millones el 9 de enero, entre capital e intereses. Para cubrirlos también cuenta con un crédito de liquidez de la CAF por USD 250 millones, cuyo desembolso está previsto para el 28 de diciembre.\n\nOtra herramienta bajo análisis es la recompra de bonos soberanos, que Caputo confirmó que está en estudio, aunque todavía no hay una decisión ni un monto definido. Según el ministro, algunos títulos se negocian entre 60 y 65 centavos por cada dólar de valor nominal. Durante las conversaciones se mencionaron cifras de entre USD 4.000 millones y USD 8.000 millones como referencia.",
-   "categoria": "economía",
-   "alertas": []
-  },
-  "cuando": "2026-12-22T19:29:18.886526-03:00",
-  "v": 3
- },
  "https://www.lanacion.com.ar/politica/el-congreso-sanciono-la-ley-del-super-rigi-que-amplia-los-beneficios-para-las-grandes-inversiones-nid22122026/|https://www.tiempodesanjuan.com/politica/el-super-rigi-ya-es-ley-beneficios-a-las-grandes-inversiones-de-las-nuevas-industrias_1797965998": {
   "resumen": {
    "titulo": "Súper RIGI: el Congreso lo convirtió en ley y amplía beneficios a sectores ya existentes",
@@ -47,52 +36,6 @@
   "cuando": "2026-12-22T20:59:40.753558-03:00",
   "v": 3
  },
- "https://www.eldiarioar.com/sociedad/condenaron-seis-acusados-muerte-diego-maradona-10-anos-prision-luque-9-cosachov_1_13754317.html|https://www.lanacion.com.ar/seguridad/la-justicia-condeno-a-los-seis-acusados-de-la-muerte-de-diego-armando-maradona-nid22122026/|https://www.lanacion.com.ar/seguridad/la-justicia-condeno-al-neurocirujano-leopoldo-luque-por-la-muerte-de-diego-maradona-nid22122026/": {
-  "resumen": {
-   "titulo": "Condenaron a seis profesionales por la muerte de Diego Maradona; Luque recibió 10 años",
-   "resumen": "El TOC N° 7 de San Isidro condenó a seis profesionales de la salud por la muerte de Diego Maradona en Tigre el 25 de noviembre de 2020. Según los medios, Luque recibió 10 años, Cosachov 9 y Forlini 8, y los demás tuvieron penas de hasta 4 años o condicionales.",
-   "cuerpo": "El neurocirujano Leopoldo Luque fue condenado a 10 años de prisión y 10 de inhabilitación profesional. La psiquiatra Agustina Cosachov recibió 9 años y Nancy Forlini, de Swiss Medical, 8. Los tres fueron hallados culpables de homicidio simple con dolo eventual. El psicólogo Carlos Díaz tuvo 4 años de prisión por homicidio culposo, y el coordinador de enfermería Mariano Perroni, cuyo apellido aparece también como Perrone en los medios, y el enfermero Ricardo Almirón recibieron 3 años de prisión de ejecución condicional por el mismo delito.\n\nSegún La Nación, ninguno de los condenados irá a la cárcel hasta que la Cámara de Casación bonaerense revise el fallo, y el tribunal rechazó los pedidos de detención inmediata. Por otro lado, el médico clínico Pedro Di Spagna había sido absuelto en octubre, después de que la Fiscalía y las querellas dejaran de sostener la acusación contra él.\n\nGianinna Maradona, una de las hijas del Diez, dijo que tiene sentimientos encontrados, pero que el fallo le da una sensación de paz. Por fuera de este proceso quedó la enfermera Dahiana Gisela Madrid, que pidió ser juzgada por un tribunal de jurados, y todavía no tiene fecha.",
-   "categoria": "policiales",
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, o frase igual al medio)"
-   ]
-  },
-  "cuando": "2026-12-22T19:12:00.394680-03:00",
-  "v": 3
- },
- "https://www.lanacion.com.ar/politica/el-gobierno-debio-postergar-en-el-senado-el-tratamiento-del-acuerdo-entre-la-argentina-y-estados-nid22122026/|https://www.tiempodesanjuan.com/politica/el-senado-tratara-el-acuerdo-con-estados-unidos-las-voces-a-favor-y-en-contra-del-arti_1797891349": {
-  "resumen": {
-   "titulo": "El Senado tratará el acuerdo comercial con Estados Unidos (ARTI) el martes 22 de diciembre",
-   "resumen": "El Senado de la Nación tiene previsto tratar el martes 22 de diciembre el ARTI, el acuerdo sobre comercio e inversiones recíprocos firmado por Javier Milei y Donald Trump. Según el Gobierno, el pacto eliminaría aranceles para 1.675 productos argentinos, mientras que sectores…",
-   "cuerpo": "El Senado de la Nación tiene previsto tratar este martes, desde las 12, el Acuerdo sobre Comercio e Inversiones Recíprocos (ARTI), firmado por los gobiernos de Javier Milei y Donald Trump. La votación llega después de que el oficialismo no consiguiera los consensos necesarios en la sesión anterior, cuando el proyecto quedó afuera.\n\nDesde la Cancillería defienden el acuerdo como una forma de ganar competitividad y de fortalecer la relación con Estados Unidos. Según el organismo, Estados Unidos eliminaría los aranceles para 1.675 productos argentinos, lo que permitiría recuperar exportaciones por unos 1.013 millones de dólares. También se prevé ampliar el acceso preferencial de la carne vacuna, con una cuota que llegaría a las 100.000 toneladas.\n\nEl Gobierno sostiene que el acuerdo podría beneficiar al agro, a los productores de alimentos, a la minería y a la energía, además de dar más previsibilidad a las inversiones. Según Cancillería, ya hay más de 330 empresas estadounidenses operando en el país.\n\nDel otro lado, el Centro de Economía Política Argentina (CEPA) señala que las obligaciones de la Argentina se mantienen aunque cambiaron las condiciones arancelarias de Estados Unidos, lo que haría el acuerdo desigual. Según los críticos, también podría afectar la producción nacional y limitar la autonomía económica y regulatoria del país. El texto del protocolo de enmienda, firmado en octubre, surgió después de que la Corte Suprema estadounidense invalidara los aranceles recíprocos en los que se basaba parte del entendimiento original.",
-   "categoria": "economía",
-   "alertas": []
-  },
-  "cuando": "2026-12-22T19:11:32.038561-03:00",
-  "v": 3
- },
- "https://www.diariodecuyo.com.ar/politica/el-senado-postergo-el-debate-del-acuerdo-comercial-estados-unidos-n6591815|https://www.elsol.com.ar/el-pais/no-hubo-quorum-en-el-senado-para-debatir-el-acuerdo-con-estados-unidos/": {
-  "resumen": {
-   "titulo": "El Senado postergó el debate del acuerdo con Estados Unidos por falta de quórum",
-   "resumen": "El Senado postergó este martes el debate del acuerdo comercial con Estados Unidos porque no se logró el quórum. Según El Sol, bloques dialoguistas no dieron quórum; Diario de Cuyo señala que el oficialismo no llegó a los 37 senadores necesarios.",
-   "cuerpo": "El Senado suspendió la sesión de este martes en la que se iba a tratar el acuerdo comercial entre Argentina y Estados Unidos. No se reunió el quórum, y el tema es una prioridad del Gobierno de Javier Milei, que quería sancionarlo antes de fin de año.\n\nSegún El Sol, la falta de quórum se debió a que varios bloques dialoguistas, entre ellos radicales, salteños, misioneros, santacruceños, tucumanos y Convicción Federal, decidieron no participar. Diario de Cuyo, en cambio, informó que el oficialismo de La Libertad Avanza no logró juntar a los 37 senadores necesarios. Patricia Bullrich, jefa del bloque oficialista, atribuyó la postergación a motivos políticos, por el poco margen de debate que hubo, y a tormentas que impidieron llegar a algunos senadores.\n\nEl convenio, según los textos, prevé reducir aranceles bilaterales, homologar normas sanitarias y regulatorias y asumir compromisos en minería, telecomunicaciones y propiedad intelectual. Fue firmado el 5 de febrero de 2026 en Washington e incluye beneficios arancelarios para 1.675 productos argentinos. Después, el 14 de octubre, ambos países firmaron un protocolo que cambió condiciones originales por modificaciones legislativas y resoluciones judiciales en Estados Unidos.\n\nDesde la oposición, el jefe del bloque justicialista, José Mayans, sostuvo que el acuerdo podría comprometer la posición argentina dentro del Mercosur. Algunos legisladores pidieron más tiempo para estudiarlo antes de votarlo.\n\nTodavía hay dudas: no se confirmó una nueva fecha para tratarlo y no está claro qué pasará con la cuota de exportación de carne, que vence el 1 de enero y había sido ampliada de 20 mil a 100 mil toneladas. El oficialismo dijo que seguirá conversando con los bloques y con sectores productivos.",
-   "categoria": "política",
-   "alertas": []
-  },
-  "cuando": "2026-12-22T19:12:30.480557-03:00",
-  "v": 3
- },
- "https://www.eldiarioar.com/medios/ernesto-tenembaum-diego-iglesias-confirmaron-dejan-radio-vos-febrero_1_13753555.html|https://www.eldiarioar.com/politica/despido-bercovich-tenembaum-sietecase-dejan-radio-vos_1_13752375.html|https://www.perfil.com/entretenimiento/ernesto-tenembaum-sietecase-y-diego-iglesias-renunciaron-a-radio-con-vos-tras-el-despido-de-alejandro-bercovich-aYgxy2A0XJM3": {
-  "resumen": {
-   "titulo": "Tenembaum, Sietecase e Iglesias dejan Radio Con Vos tras el despido de Bercovich",
-   "resumen": "Ernesto Tenembaum, Reynaldo Sietecase y Diego Iglesias anunciaron que dejan Radio Con Vos después del despido de Alejandro Bercovich, según informaron los medios. Tenembaum dijo que terminará su contrato el 28 de febrero, mientras que la salida de Sietecase y de Iglesias aparece…",
-   "cuerpo": "Los periodistas Ernesto Tenembaum, Reynaldo Sietecase y Diego Iglesias confirmaron que dejarán Radio Con Vos, en solidaridad con Alejandro Bercovich, cuyo programa \"Pasaron Cosas\" fue levantado por las autoridades de la emisora. Según Perfil, Bercovich denunció que lo estaban \"persiguiendo ideológicamente\".\n\nTenembaum, conductor de \"Y ahora quién podrá ayudarnos\", dijo que terminará su contrato el 28 de febrero y que ese día se desvincula de la radio. Iglesias, que conduce \"Vamo a calmarno\" de 6 a 8, expresó su desacuerdo con los motivos y con la fecha de la decisión. Sietecase anunció el final de \"La inmensa minoría\".\n\nSegún elDiarioAR, las autoridades de la radio le explicaron a Bercovich que había cruzado \"dos líneas rojas\": un homenaje a Mario Roberto Santucho y sus cuestionamientos a Luis Majul. El periodista también señaló como factor las informaciones sobre Gaza y Cisjordania, algo que no está confirmado por la radio.\n\nLa decisión de despedir a Bercovich fue tomada por Gabriel Hochbaum, dueño del 70% de la emisora desde fines de 2024. Las notas difieren sobre si la salida de Tenembaum y Sietecase responde al mismo motivo: una fuente citada por elDiarioAR dijo que ambos ya evaluaban otro destino antes del despido, que habría acelerado la decisión.",
-   "categoria": "sociedad",
-   "alertas": []
-  },
-  "cuando": "2026-12-22T19:29:42.186160-03:00",
-  "v": 3
- },
  "https://www.diariodecuyo.com.ar/san-juan/circunvalacion-habilitan-forma-provisoria-un-tramo-del-anillo-interno-y-detallan-que-cortes-siguen-vigentes-n6591841|https://www.tiempodesanjuan.com/san-juan/habilitan-un-nuevo-tramo-del-anillo-interno-de-avenida-de-circunvalacion_1797968662": {
   "resumen": {
    "titulo": "Circunvalación: abren de forma provisoria un tramo del anillo interno desde este martes",
@@ -104,80 +47,6 @@
   },
   "cuando": "2026-12-23T00:13:28.608265-03:00",
   "v": 5
- },
- "https://www.elsol.com.ar/el-pais/diputados-convirtio-en-ley-el-presupuesto-2027-tras-los-cambios-en-el-senado/|https://www.tiempodesanjuan.com/politica/diputados-avalo-los-cambios-en-las-partidas-universitarias-del-presupuesto-2027_1797892517": {
-  "resumen": {
-   "titulo": "Diputados aprobó el Presupuesto 2027 con más fondos para universidades",
-   "resumen": "La Cámara de Diputados convirtió en ley el Presupuesto 2027 tras los cambios del Senado, que elevaron las partidas universitarias a 9,3 billones de pesos según el dictamen. Según los extractos, la votación fue de 144 a favor, 6 en contra y 85 abstenciones, mientras que uno de…",
-   "cuerpo": "Diputados dio sanción definitiva al Presupuesto 2027, que volvió desde el Senado con una modificación central: más plata para las universidades nacionales públicas. Según uno de los medios, la votación fue de 144 votos a favor, 6 en contra y 85 abstenciones.\n\nEl monto para el sistema universitario quedó en 9,3 billones de pesos. De ese total, según el dictamen de mayoría que informó El Sol de Mendoza, 90% iría a salarios de docentes y no docentes y 10% a gastos de funcionamiento. Esa suma surge de un acuerdo entre el Gobierno nacional y los rectores del Consejo Interuniversitario Nacional, que sumó casi dos billones de pesos al cálculo original.\n\nOtro medio, Tiempo de San Juan, informó cifras distintas para la partida: 7,3 billones distribuidos entre cada universidad y 1,9 billones para gastos de personal y funcionamiento. Por eso conviene tomar esos números con cuidado hasta tener el detalle oficial.\n\nEn el resto del proyecto, el Ejecutivo proyectó un superávit fiscal del 0,25%, una inflación promedio del 21%, un crecimiento económico del 4% y un tipo de cambio cercano a $1.827. También se aprobó la ley Súper RIGI, con 134 votos afirmativos, 96 rechazos y cinco abstenciones, según la misma fuente.\n\nLa sesión también mostró fuertes cruces políticos, entre ellos los que involucraron al bloque libertario y a la oposición, aunque los extractos no detallan más allá de lo señalado.",
-   "categoria": "política",
-   "alertas": []
-  },
-  "cuando": "2026-12-22T19:11:14.593725-03:00",
-  "v": 3
- },
- "https://www.elsol.com.ar/mendoza/mendoza-tiene-un-codigo-unificado-de-edificacion-tras-el-aval-del-senado/": {
-  "resumen": {
-   "titulo": "Mendoza aprobó el Código Unificado de Edificación con 29 votos a favor y 8 en contra",
-   "resumen": "El Senado de Mendoza sancionó como ley la creación del Código Unificado de Edificación, que ya había recibido media sanción de Diputados, con 29 votos positivos y 8 negativos. La norma busca unificar reglas técnicas para planificar, construir y fiscalizar obras, y la adhesión de…",
-   "cuerpo": "Ya es ley en Mendoza el Código Unificado de Edificación. El Senado lo aprobó este martes con 29 votos a favor y 8 en contra, y antes el proyecto había pasado por Diputados con media sanción.\n\nLa idea es juntar en una sola norma las reglas técnicas para planificar, ejecutar y fiscalizar construcciones, y de paso terminar con las diferencias que hoy existen entre las ordenanzas de cada municipio. El texto fija estándares mínimos en seguridad estructural, habitabilidad, accesibilidad, eficiencia energética y sustentabilidad, además de procedimientos comunes para permisos de obra, instalaciones y condiciones de seguridad de los edificios.\n\nLos municipios decidirán si se suman, de forma total o parcial, mediante sus propias ordenanzas. Las comunas mantienen sus competencias en planificación urbana, zonificación, habilitaciones, tasas y fiscalización edilicia.\n\nEn el debate hubo puntos de discusión. La legisladora Macarena D'Ambrogio, de La Libertad Avanza, remarcó que la Mesa de Trabajo Técnica Provincial es consultiva y no vinculante, pero cuestionó que el proyecto haya dejado afuera el régimen de inspecciones abiertas, que su espacio quiere seguir impulsando. Según explicó, el control estatal no desaparecería, sino que se concentraría en la supervisión. Por su parte, Félix González, de Fuerza Patria, señaló que la falta de coordinación entre la Provincia y los municipios complica a profesionales y vecinos, y planteó que se necesitan más incentivos para la adhesión.",
-   "categoria": "política",
-   "alertas": []
-  },
-  "cuando": "2026-12-22T19:11:41.770153-03:00",
-  "v": 3
- },
- "https://www.diariodecuyo.com.ar/politica/manuel-adorni-y-esposa-imputados-evasion-los-detalles-n6591838|https://www.perfil.com/politica/imputaron-a-manuel-adorni-y-a-su-esposa-por-presunta-evasion-tributaria-a8sUB3m7jFNO": {
-  "resumen": {
-   "titulo": "Adorni y su esposa quedan imputados por una presunta evasión de impuestos",
-   "resumen": "La fiscal Gabriela Ruiz Morales imputó a Manuel Adorni y a su esposa, Bettina Angeletti, por presunta evasión tributaria. La causa pasó al fuero Penal Económico porque se descartó el enriquecimiento ilícito.",
-   "cuerpo": "",
-   "categoria": "política",
-   "alertas": [
-    "Frase copiada del medio: «manuel adorni y a su esposa bettina angeletti por presunta evasion tributaria»",
-    "Saqué 3 párrafo(s) del texto completo (cifra o nombre sin fuente, link, o frase igual al medio)",
-    "Sin texto completo propio: sale solo el resumen"
-   ]
-  },
-  "cuando": "2026-12-22T19:12:15.402026-03:00",
-  "v": 3
- },
- "https://www.elsol.com.ar/el-pais/no-hubo-quorum-en-el-senado-para-debatir-el-acuerdo-con-estados-unidos/|https://www.tiempodesanjuan.com/politica/el-senado-tratara-el-acuerdo-con-estados-unidos-las-voces-a-favor-y-en-contra-del-arti_1797891349": {
-  "resumen": {
-   "titulo": "Acuerdo con Estados Unidos (ARTI): reportan que el Senado suspendió la sesión",
-   "resumen": "El Sol de Mendoza informó que el Senado suspendió la sesión sobre el acuerdo con Estados Unidos porque bloques aliados no dieron quórum. Tiempo de San Juan lo daba como previsto para este martes 22 de diciembre, así que los extractos se contradicen.",
-   "cuerpo": "El Senado tenía previsto tratar el ARTI, el acuerdo comercial firmado por Javier Milei y Donald Trump, este martes 22 de diciembre desde las 12, según informó Tiempo de San Juan. Sin embargo, El Sol de Mendoza cuenta que la sesión se suspendió porque los aliados no dieron quórum, así que todavía no queda del todo claro qué pasó finalmente.\n\nDesde el Gobierno defienden el convenio. Según la Cancillería, Estados Unidos eliminaría los aranceles para 1.675 productos argentinos, lo que permitiría recuperar exportaciones por unos 1.013 millones de dólares. También prevé ampliar la cuota de carne vacuna hasta 100.000 toneladas y, según el mismo organismo, ya hay más de 330 empresas estadounidenses operando en el país.\n\nDel otro lado hay críticas. El Centro de Economía Política Argentina (CEPA) advierte que el entendimiento es desigual, porque los compromisos argentinos se mantienen aunque cambiaron las concesiones de Estados Unidos. Además, hay preocupación por el impacto en la producción nacional y por el posible límite a la autonomía económica y regulatoria del país.\n\nLa senadora Carolina Moisés, de Convicción Federal, sostuvo que la relación que plantea el tratado es asimétrica y deja al país desprotegido en varios aspectos. Por su parte, Patricia Bullrich, jefa del bloque de La Libertad Avanza, atribuyó la postergación a motivos políticos, por el poco margen de debate, y a las tormentas que impidieron llegar a algunos senadores.\n\nBullrich afirmó que el debate va a seguir con los distintos sectores y con los senadores que los acompañaron durante el año. Todavía no hay una fecha confirmada para tratar el acuerdo, y la cuota de carne vence el 1 de enero, un punto que sigue abierto.",
-   "categoria": "política",
-   "alertas": []
-  },
-  "cuando": "2026-12-22T19:29:01.292546-03:00",
-  "v": 3
- },
- "https://www.elsol.com.ar/mendoza/el-valle-de-uco-estreno-su-polo-civico-judicial-como-es-la-obra-de-18-000-millones/": {
-  "resumen": {
-   "titulo": "Inauguraron en Tunuyán el Polo Cívico Judicial del Valle de Uco",
-   "resumen": "En Tunuyán se inauguró el Polo Cívico Judicial del Valle de Uco, que funciona en avenida San Martín 1900 donde estaba el ex Centro Cívico Carlos Ponce y dará servicio a los tres departamentos de la Cuarta Circunscripción Judicial. Según la información publicada, la obra costó…",
-   "cuerpo": "El Polo Cívico Judicial ya abrió sus puertas en Tunuyán. Está ubicado en avenida San Martín 1900, en el predio del ex Centro Cívico Carlos Ponce, y va a atender a los tres departamentos de la Cuarta Circunscripción Judicial del Valle de Uco.\n\nLa inversión superó los $18.000.000.000, según el reporte. La obra arrancó en enero de 2025 y tardó 540 días corridos. Con este edificio se juntan en un solo lugar oficinas que antes funcionaban en inmuebles separados.\n\nEl predio tiene diez salas de oralidad y una sala de Juicios por Jurados, todas con equipamiento para audiencias presenciales y virtuales. La obra fue ejecutada por Stonini SA y Constructora San José SRL. Ojo que el material recibido también incluye fragmentos sobre fallos de créditos hipotecarios UVA que no forman parte de esta noticia.",
-   "categoria": "otros",
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, o frase igual al medio)"
-   ]
-  },
-  "cuando": "2026-12-22T19:29:29.146536-03:00",
-  "v": 3
- },
- "https://www.elsol.com.ar/mendoza/la-corte-dejo-firmes-cinco-fallos-de-mendoza-que-bajan-las-cuotas-de-los-uva/": {
-  "resumen": {
-   "titulo": "La Corte dejó firmes cinco fallos de Mendoza que readecuan cuotas de créditos UVA",
-   "resumen": "La Corte Suprema rechazó recursos de bancos en unas 20 causas por créditos hipotecarios UVA, entre ellas cinco de Mendoza, y así quedaron en pie fallos que ordenaron readecuar las cuotas. Según el medio, la decisión se basó en un argumento formal: los recursos no cumplían con el…",
-   "cuerpo": "La Corte Suprema dejó sin efecto los recursos de los bancos en unas 20 causas de deudores de créditos hipotecarios UVA, y con eso confirmó las decisiones que mandaban readecuar las cuotas. Cinco de esos expedientes son de Mendoza. La firma es de Horacio Rosatti, Carlos Rosenkrantz y Ricardo Lorenzetti.\n\nEl motivo, según el medio, fue formal: los recursos extraordinarios de las entidades no fundamentaban de manera autónoma lo que pedían. El máximo tribunal no entró en si los créditos UVA son válidos. Al rechazar las apelaciones, quedaron vigentes las resoluciones de la Cámara Federal de Mendoza.",
-   "categoria": "economía",
-   "alertas": [
-    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, o frase igual al medio)"
-   ]
-  },
-  "cuando": "2026-12-22T19:29:36.974919-03:00",
-  "v": 3
  },
  "https://www.perfil.com/entretenimiento/zoe-hochbaum-la-hija-del-dueno-de-radio-con-vos-repudio-el-despido-de-alejandro-bercovich-me-parece-un-horror-lo-que-esta-pasando-ax6ew3U2GDJR|https://www.tiempodesanjuan.com/politica/crisis-en-radio-con-vos-la-hija-del-dueno-renuncia-tras-el-despido-de-alejandro-bercovich_1797974876": {
   "resumen": {
@@ -4795,6 +4664,111 @@
    "alertas": []
   },
   "cuando": "2026-12-25T19:01:10.233346-03:00",
+  "v": 7
+ },
+ "https://www.tiempodesanjuan.com/san-juan/alerta-en-san-juan-desaparecieron-una-adolescente-y-un-hombre-de-80-anos-y-piden-ayuda-para-encontrarlos_1798237237": {
+  "resumen": {
+   "titulo": "Buscan a una adolescente de 15 años y a un hombre de 80 en San Juan",
+   "resumen": "Desde el programa San Juan Te Busca piden ayuda para ubicar a Guadalupe Luján Gutiérrez (15) y a Augusto Manuel De Oro (80). Si sabés algo, podés llamar al 911 de forma anónima.",
+   "cuerpo": "En plena Navidad, el programa provincial San Juan Te Busca, que trabaja con las áreas de Seguridad del Gobierno de la provincia, difundió dos pedidos para dar con el paradero de personas desaparecidas.\n\nUno es Augusto Manuel De Oro, de 80 años. Tiene alrededor de 1,80 metros, contextura mediana, tez blanca, ojos verdes, pelo corto, lacio y canoso, y barba corta y blanca. Al desaparecer llevaba una camisa beige de manga corta con rayas rojas, pantalón largo beige y mocasines negros.\n\nLa otra es Guadalupe Luján Gutiérrez, de 15 años. Mide cerca de 1,60 metros, tiene contextura grande, tez trigueña, ojos marrones y pelo negro, largo y lacio. Según lo informado, tenía puesta una jardinera beige con un top del mismo color y zapatillas violetas, y se movía en una bicicleta Venzo blanca, rodado 29.\n\nLas autoridades pidieron a la comunidad que comparta cualquier dato que pueda ayudar. Quien tenga información puede comunicarse de manera anónima al 911.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-25T20:00:01.584608-03:00",
+  "v": 7
+ },
+ "https://www.tiempodesanjuan.com/economia/una-navidad-con-poco-efectivo-y-mucha-tarjeta-las-ventas-apenas-crecieron-un-0-1-respecto-al-ano-pasado_1798237170": {
+  "resumen": {
+   "titulo": "Navidad con poca plata y mucha tarjeta: las ventas casi no subieron",
+   "resumen": "Las ventas minoristas de las pymes crecieron apenas 0,1% en Navidad frente al año pasado, según la CAME. Pese a las promociones, la gente compró con cuidado por falta de efectivo y poder de compra.",
+   "cuerpo": "La Confederación Argentina de la Mediana Empresa (CAME) informó que las ventas de los comercios minoristas pymes subieron solo un 0,1% interanual a precios constantes, es decir, descontando la inflación. Casi todo el año pasado no alcanzó para mucho más.\n\nEl 87% de los comerciantes ofreció alguna promoción para animar las compras. Aun así, la falta de efectivo y los sueldos ajustados pesaron en el movimiento. Lo que más buscó la gente fueron precios bajos, descuentos con bancos y cuotas.\n\nEl ticket promedio, o sea lo que gastó cada persona por compra, fue de $65.173. Perfumería tuvo el monto más alto, con $92.000, y librería el más bajo, con $40.852.\n\nDe los seis rubros relevados, tres vendieron más y tres vendieron menos. Entre los productos que se destacaron estuvieron los perfumes árabes y la cosmética coreana, mientras que en tecnología se priorizaron los accesorios para celulares por sobre los equipos más caros.\n\nEl relevamiento se hizo entre el 23 y el 24 de diciembre en comercios de todo el país. Solo el 24,1% de los comerciantes dijo que la Navidad fue clave para mover las ventas del mes.",
+   "categoria": "economía",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-25T20:00:04.917811-03:00",
+  "v": 7
+ },
+ "https://www.diariodecuyo.com.ar/san-juan/jachal-las-localidades-mas-calurosas-argentina-n6592080": {
+  "resumen": {
+   "titulo": "Jáchal, de las localidades más calurosas del país este viernes",
+   "resumen": "Jáchal llegó a 39,2 °C a las 18:00 y superó a la Ciudad de San Juan en el ranking nacional de calor. Para la noche se esperan tormentas fuertes.",
+   "cuerpo": "Según el relevamiento oficial de las 18:00, San José de Jáchal se ubicó entre los lugares más calurosos de Argentina, con 39,2 °C y una humedad muy baja, de apenas 5%. Con esa marca quedó en el sexto puesto del ranking nacional, empatado con Presidencia Roque Sáenz Peña, en Chaco, aunque allá el ambiente estaba mucho más húmedo.\n\nEl primer lugar fue para La Rioja, con 39,6 °C y una sensación térmica de 47,8 °C. Así, el norte provincial le ganó a la Ciudad de San Juan, que quedó por debajo en el mismo horario.\n\nEl pronóstico marca un cambio para lo que queda del día. Se prevén tormentas, con probabilidad de lluvia de entre 40% y 70%, y una máxima de 29 °C con viento del sur de entre 13 y 22 km/h.\n\nDe noche la cosa puede complicarse: se esperan tormentas fuertes, con temperaturas que bajarían hasta los 25 °C, viento del sudeste de entre 23 y 31 km/h y ráfagas de 42 a 50 km/h. Ojo con eso si andás por la calle o tenés cosas sueltas en el patio.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-25T20:00:07.869315-03:00",
+  "v": 7
+ },
+ "https://www.diariodecuyo.com.ar/san-juan/murio-juan-mariel-erostarbe-referente-las-letras-y-los-estudios-sarmientinos-san-juan-n6592072": {
+  "resumen": {
+   "titulo": "Murió Juan Mariel Erostarbe, un referente de la cultura sanjuanina",
+   "resumen": "El escritor, investigador y docente falleció a los 82 años, según confirmó su hija. Su trabajo marcó la cultura y la educación de la provincia.",
+   "cuerpo": "Juan Alberto Mariel Erostarbe murió el viernes 25 de diciembre, a los 82 años. La noticia la confirmó su hija. Había nacido en la capital sanjuanina en octubre de 1944 y era una de las voces más conocidas de las letras locales.\n\nSe formó en la Universidad Nacional de San Juan, donde en 1977 se recibió de Profesor Superior en Letras y dio clases de Lengua y Literatura. Después hizo su doctorado en Rusia, en el Instituto Máximo Gorky de Moscú, con una investigación sobre las cartas que Domingo Faustino Sarmiento le escribió a su hija Faustina. Ese trabajo se convirtió en libros y ediciones sobre el prócer, y lo llevó a dar conferencias y seminarios en Alemania, España, Francia e Israel.\n\nTambién dejó huella en la gestión pública. Fue director de bibliotecas en dos facultades de la UNSJ y impulsó la creación de la carrera de Bibliotecología Mariano Moreno. Además ocupó cargos como director general de Cultura, director del Archivo Histórico provincial y subsecretario de Ciencia y Técnica y de Cultura.\n\nEn 2012 la Ciudad de San Juan lo declaró Vecino Ilustre. Su legado sigue presente en la cultura y en la docencia de la provincia.",
+   "categoria": "cultura",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-25T20:00:19.017636-03:00",
+  "v": 7
+ },
+ "https://www.diariopanorama.com/noticia/577429/alito-toledo-entre-amistad-ponzio-carino-tevez-pasion-futbolistas-manseros": {
+  "resumen": {
+   "titulo": "Alito Toledo habló de Ponzio, Tevez y el folclore de Los Manseros en el fútbol",
+   "resumen": "El músico santiagueño contó su amistad con Ponzio, su cariño por Tevez y una anécdota de Maradona con Los Manseros.",
+   "cuerpo": "El músico santiagueño Alito Toledo, de 73 años y nacido en Bandera, habló sobre la conexión entre el folclore y el fútbol argentino. Según contó en una entrevista con Olé, es hincha de River y mantiene una gran amistad con Leonardo Ponzio, actual entrenador del equipo.\n\nToledo también destacó que los jugadores de River cantaron \"Eterno amor\", uno de los clásicos de Los Manseros Santiagueños, durante sus festejos. Mencionó a Montiel y Almada como ejemplos de futbolistas que cantaron el tema entero.\n\nEl artista recordó su vínculo con Carlos Tevez, a quien considera parte de su familia, y la ovación que recibió el grupo cuando se presentó en La Bombonera durante la despedida del ex jugador.\n\nPara Toledo, \"Eterno amor\" no tiene bandera: cada hincha le da su propio significado.",
+   "categoria": "cultura",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-25T20:00:22.138958-03:00",
+  "v": 7
+ },
+ "https://www.diarionorte.com/338875-revocaron-la-libertad-condicional-del-represor-losito": {
+  "resumen": {
+   "titulo": "Revocan la libertad condicional a un represor condenado en Chaco",
+   "resumen": "La Justicia dejó sin efecto el beneficio de libertad condicional que tenía Losito, un militar condenado por crímenes de la dictadura. La decisión revierte lo que había resuelto antes el Tribunal Oral Federal de Resistencia.",
+   "cuerpo": "",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: chaco, justicia, tribunal, oral, federal",
+    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)",
+    "Sin texto completo propio: sale solo el resumen"
+   ]
+  },
+  "cuando": "2026-12-25T20:00:29.182577-03:00",
+  "v": 7
+ },
+ "https://www.diarioepoca.com/1398421-un-enorme-cardumen-de-peces-sorprendio-a-quienes-estaban-en-la-playa": {
+  "resumen": {
+   "titulo": "Un enorme cardumen de peces apareció cerca de la orilla en Corrientes",
+   "resumen": "En Corrientes, un cardumen gigante de peces se acercó a la orilla de la playa Arazaty mientras había gente bañándose.",
+   "cuerpo": "En Corrientes, un cardumen enorme de peces se juntó a pocos centímetros de la orilla de la Costanera, en la playa Arazaty, y la escena sorprendió a quienes estaban disfrutando del agua.\n\nSegún lo que se supo, el hecho ocurrió este jueves, aunque en el texto también aparece la palabra viernes para describir el día en la playa, así que hay datos que no terminan de coincidir.\n\nNo se informaron heridos ni problemas con los bañistas. Es una postal poco común, y por eso llamó la atención de quienes estaban en la zona.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-25T20:00:31.513442-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/estados-unidos/una-fuerte-tormenta-golpea-a-estados-unidos-en-navidad-miles-de-vuelos-afectados-y-mas-de-240000-nid25122026/|https://www.perfil.com/internacional/tormenta-invernal-en-estados-unidos-cortes-de-luz-y-vuelos-cancelados-a50-bgd-aTzbw2m9NBoa": {
+  "resumen": {
+   "titulo": "Tormenta de Navidad en Estados Unidos: más de 240 mil hogares sin luz y vuelos cancelados",
+   "resumen": "Una tormenta fuerte golpeó el este de Estados Unidos justo en Navidad, con cientos de vuelos suspendidos y miles de casas sin electricidad. Las autoridades piden evitar viajes innecesarios.",
+   "cuerpo": "El temporal llegó en plena Navidad y en una de las semanas con más movimiento de viajes del año. Lluvias fuertes, nevadas y ráfagas de viento complicaron los aeropuertos y las rutas de distintas regiones del país.\n\nLos vientos tiraron árboles y cables, lo que obligó a cerrar varias autopistas. El Servicio Meteorológico Nacional advirtió que el sistema sigue activo en la región de los Grandes Lagos y en el este del país, y que las condiciones podrían durar todo el fin de semana.\n\nLos tres aeropuertos principales de Nueva York pararon temporalmente el jueves por el viento, y en Newark las demoras superaron las tres horas. En Minneapolis, un avión de Delta se salió de una calle de rodaje por el hielo; nadie resultó herido. También hubo suspensiones en Tampa por tormentas eléctricas.\n\nEn Connecticut hubo evacuaciones cerca del río Yantic, en Norwich, por riesgo de crecidas. Las autoridades hablaron de posibles inundaciones importantes en Nueva Inglaterra, así que quien viaje a esa zona conviene que revise el estado de su vuelo y de la ruta antes de salir.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": [
+    "Cifra que no está en la fuente: 240",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-25T20:00:38.550700-03:00",
   "v": 7
  }
 }

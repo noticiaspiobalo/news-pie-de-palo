@@ -1,5 +1,116 @@
 [
  {
+  "id": "d5dd2f3c01",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Buscan a una adolescente de 15 años y a un hombre de 80 en San Juan",
+  "resumen": "Desde el programa San Juan Te Busca piden ayuda para ubicar a Guadalupe Luján Gutiérrez (15) y a Augusto Manuel De Oro (80). Si sabés algo, podés llamar al 911 de forma anónima.",
+  "cuerpo": "En plena Navidad, el programa provincial San Juan Te Busca, que trabaja con las áreas de Seguridad del Gobierno de la provincia, difundió dos pedidos para dar con el paradero de personas desaparecidas.\n\nUno es Augusto Manuel De Oro, de 80 años. Tiene alrededor de 1,80 metros, contextura mediana, tez blanca, ojos verdes, pelo corto, lacio y canoso, y barba corta y blanca. Al desaparecer llevaba una camisa beige de manga corta con rayas rojas, pantalón largo beige y mocasines negros.\n\nLa otra es Guadalupe Luján Gutiérrez, de 15 años. Mide cerca de 1,60 metros, tiene contextura grande, tez trigueña, ojos marrones y pelo negro, largo y lacio. Según lo informado, tenía puesta una jardinera beige con un top del mismo color y zapatillas violetas, y se movía en una bicicleta Venzo blanca, rodado 29.\n\nLas autoridades pidieron a la comunidad que comparta cualquier dato que pueda ayudar. Quien tenga información puede comunicarse de manera anónima al 911.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/alerta-en-san-juan-desaparecieron-una-adolescente-y-un-hombre-de-80-anos-y-piden-ayuda-para-encontrarlos_1798237237"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T19:59:41.315734-03:00"
+ },
+ {
+  "id": "0057864036",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Navidad con poca plata y mucha tarjeta: las ventas casi no subieron",
+  "resumen": "Las ventas minoristas de las pymes crecieron apenas 0,1% en Navidad frente al año pasado, según la CAME. Pese a las promociones, la gente compró con cuidado por falta de efectivo y poder de compra.",
+  "cuerpo": "La Confederación Argentina de la Mediana Empresa (CAME) informó que las ventas de los comercios minoristas pymes subieron solo un 0,1% interanual a precios constantes, es decir, descontando la inflación. Casi todo el año pasado no alcanzó para mucho más.\n\nEl 87% de los comerciantes ofreció alguna promoción para animar las compras. Aun así, la falta de efectivo y los sueldos ajustados pesaron en el movimiento. Lo que más buscó la gente fueron precios bajos, descuentos con bancos y cuotas.\n\nEl ticket promedio, o sea lo que gastó cada persona por compra, fue de $65.173. Perfumería tuvo el monto más alto, con $92.000, y librería el más bajo, con $40.852.\n\nDe los seis rubros relevados, tres vendieron más y tres vendieron menos. Entre los productos que se destacaron estuvieron los perfumes árabes y la cosmética coreana, mientras que en tecnología se priorizaron los accesorios para celulares por sobre los equipos más caros.\n\nEl relevamiento se hizo entre el 23 y el 24 de diciembre en comercios de todo el país. Solo el 24,1% de los comerciantes dijo que la Navidad fue clave para mover las ventas del mes.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/economia/una-navidad-con-poco-efectivo-y-mucha-tarjeta-las-ventas-apenas-crecieron-un-0-1-respecto-al-ano-pasado_1798237170"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T19:59:41.315734-03:00"
+ },
+ {
+  "id": "ddf52a065e",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Jáchal, de las localidades más calurosas del país este viernes",
+  "resumen": "Jáchal llegó a 39,2 °C a las 18:00 y superó a la Ciudad de San Juan en el ranking nacional de calor. Para la noche se esperan tormentas fuertes.",
+  "cuerpo": "Según el relevamiento oficial de las 18:00, San José de Jáchal se ubicó entre los lugares más calurosos de Argentina, con 39,2 °C y una humedad muy baja, de apenas 5%. Con esa marca quedó en el sexto puesto del ranking nacional, empatado con Presidencia Roque Sáenz Peña, en Chaco, aunque allá el ambiente estaba mucho más húmedo.\n\nEl primer lugar fue para La Rioja, con 39,6 °C y una sensación térmica de 47,8 °C. Así, el norte provincial le ganó a la Ciudad de San Juan, que quedó por debajo en el mismo horario.\n\nEl pronóstico marca un cambio para lo que queda del día. Se prevén tormentas, con probabilidad de lluvia de entre 40% y 70%, y una máxima de 29 °C con viento del sur de entre 13 y 22 km/h.\n\nDe noche la cosa puede complicarse: se esperan tormentas fuertes, con temperaturas que bajarían hasta los 25 °C, viento del sudeste de entre 23 y 31 km/h y ráfagas de 42 a 50 km/h. Ojo con eso si andás por la calle o tenés cosas sueltas en el patio.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/jachal-las-localidades-mas-calurosas-argentina-n6592080"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T19:59:41.315734-03:00"
+ },
+ {
+  "id": "86bf956ddb",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Alito Toledo habló de Ponzio, Tevez y el folclore de Los Manseros en el fútbol",
+  "resumen": "El músico santiagueño contó su amistad con Ponzio, su cariño por Tevez y una anécdota de Maradona con Los Manseros.",
+  "cuerpo": "El músico santiagueño Alito Toledo, de 73 años y nacido en Bandera, habló sobre la conexión entre el folclore y el fútbol argentino. Según contó en una entrevista con Olé, es hincha de River y mantiene una gran amistad con Leonardo Ponzio, actual entrenador del equipo.\n\nToledo también destacó que los jugadores de River cantaron \"Eterno amor\", uno de los clásicos de Los Manseros Santiagueños, durante sus festejos. Mencionó a Montiel y Almada como ejemplos de futbolistas que cantaron el tema entero.\n\nEl artista recordó su vínculo con Carlos Tevez, a quien considera parte de su familia, y la ovación que recibió el grupo cuando se presentó en La Bombonera durante la despedida del ex jugador.\n\nPara Toledo, \"Eterno amor\" no tiene bandera: cada hincha le da su propio significado.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577429/alito-toledo-entre-amistad-ponzio-carino-tevez-pasion-futbolistas-manseros"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T19:59:41.315734-03:00"
+ },
+ {
+  "id": "82c501fa1c",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "Un enorme cardumen de peces apareció cerca de la orilla en Corrientes",
+  "resumen": "En Corrientes, un cardumen gigante de peces se acercó a la orilla de la playa Arazaty mientras había gente bañándose.",
+  "cuerpo": "En Corrientes, un cardumen enorme de peces se juntó a pocos centímetros de la orilla de la Costanera, en la playa Arazaty, y la escena sorprendió a quienes estaban disfrutando del agua.\n\nSegún lo que se supo, el hecho ocurrió este jueves, aunque en el texto también aparece la palabra viernes para describir el día en la playa, así que hay datos que no terminan de coincidir.\n\nNo se informaron heridos ni problemas con los bañistas. Es una postal poco común, y por eso llamó la atención de quienes estaban en la zona.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398421-un-enorme-cardumen-de-peces-sorprendio-a-quienes-estaban-en-la-playa"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T19:59:41.315734-03:00"
+ },
+ {
   "id": "c7a2936a18",
   "region": "sanjuan",
   "provincia": "",
