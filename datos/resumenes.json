@@ -3865,5 +3865,33 @@
   },
   "cuando": "2026-12-25T06:41:19.421973-03:00",
   "v": 7
+ },
+ "https://www.diariopanorama.com/noticia/577373/maxima-36-probables-tormentas-hacia-noche-asi-estara-tiempo-este-viernes-25-diciembre-2026": {
+  "resumen": {
+   "titulo": "Santiago del Estero: máxima de 36 grados y chaparrones de noche en Navidad",
+   "resumen": "En Santiago del Estero el calor sigue fuerte este viernes, con 36 grados de máxima y sensación térmica de más de 40. Según el Servicio Meteorológico Nacional, de noche puede haber chaparrones.",
+   "cuerpo": "En Santiago del Estero, el día de Navidad arranca con un calor muy fuerte. Según el Servicio Meteorológico Nacional, la máxima llegará a 36 grados, pero la sensación térmica va a superar holgadamente los 40.\n\nEl organismo nacional indicó que durante el día no se esperan lluvias. Sin embargo, aclaró que hay inestabilidad y que podrían caer chaparrones en horas de la noche, así que conviene tenerlo en cuenta si hay planes al aire libre.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-25T07:39:21.045912-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/propiedades/construccion-y-diseno/compran-aviones-abandonados-y-los-transforman-en-hoteles-uno-por-uno-los-casos-que-sorprenden-por-su-nid25122026/": {
+  "resumen": {
+   "titulo": "Convierten aviones viejos en hoteles: casos de Suecia, Costa Rica y Alaska",
+   "resumen": "Aviones que dejaron de volar están siendo transformados en alojamientos de lujo en distintos países. Los casos cuentan con habitaciones, terrazas y vistas panorámicas.",
+   "cuerpo": "En Suecia, cerca del aeropuerto de Estocolmo-Arlanda, un Boeing 747-200 funciona como hotel desde 2008, cuando fue trasladado hasta su ubicación actual. Se lo conoce como Jumbo Stay y tiene 33 habitaciones con 76 camas. La cabina de los pilotos quedó convertida en una suite con instrumentos originales.\n\nLos precios van desde unos 450 coronas suecas por una cama en dormitorio compartido, hasta 1895 coronas, cerca de US$179, por una suite con baño privado.\n\nEn Alaska, el instructor de vuelo Jon Kotwicki compró un Douglas DC-6, un DC-9 y un Boeing 727 para convertirlos en alojamientos. Cada avión le costó entre US$600.000 y US$800.000, contando desguace y traslado. Los planes son alquilarlos en plataformas como Airbnb, a precios de entre US$200 y US$700 por noche.\n\nEn Costa Rica, un Boeing 727 de 1965 que estaba abandonado en el aeropuerto de San José quedó en manos de Allan Templeton, que lo consiguió sin costo. Se invirtieron unos US$300.000 en desmontarlo, trasladarlo y remodelarlo. Hoy está a 15 metros del suelo, con vista a las playas del Pacífico.\n\nLa nota no es de San Juan ni tiene un efecto directo en la provincia; es una curiosidad sobre proyectos en otros países.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": [
+    "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use"
+   ]
+  },
+  "cuando": "2026-12-25T07:39:24.803136-03:00",
+  "v": 7
  }
 }
