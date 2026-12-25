@@ -1,5 +1,27 @@
 [
  {
+  "id": "20009dcc33",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Pochettino confía en salir de la crisis del Manchester United y pide refuerzos con carácter",
+  "resumen": "El DT argentino, que está al frente del United, asegura que el equipo se va a recuperar aunque hoy esté último en la Premier League. Una leyenda del club sugirió sumar a Lewandowski a préstamo.",
+  "cuerpo": "El Manchester United va a pasar la Navidad último en la Premier League, con apenas dos victorias en 16 fechas y con riesgo de perder la categoría. Es una de las peores épocas del club en su historia.\n\nPese a eso, Mauricio Pochettino, que llegó hace poco para dirigir al equipo, dice que están convencidos de que van a revertir la situación. Explicó que las derrotas tienen que ver con la exigencia del calendario, la falta de tiempo para entrenar y las lesiones que tuvo el plantel en sus primeras semanas. Según el entrenador, con la vuelta de los jugadores el equipo va a rendir mejor.\n\nDe cara al mercado de pases de enero, el DT dijo que buscan futbolistas con carácter fuerte, que no se dejen presionar por jugar en un club tan grande, y que sean importantes desde el primer día, porque el tiempo es poco.\n\nPor otro lado, Paul Scholes, una leyenda del club, propuso traer a préstamo a Robert Lewandowski, de 38 años, que hoy juega en Chicago Fire de la MLS. La idea es aprovechar el receso de esa liga, ya que su temporada arranca recién en marzo.\n\nEl entrenador también remarcó que es importante que haya sintonía entre el cuerpo técnico y la dirección deportiva a la hora de sumar jugadores.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/futbol/que-dijo-mauricio-pochettino-en-medio-de-la-grave-crisis-de-manchester-united-y-el-crack-que-le-nid24122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T21:56:06.596248-03:00"
+ },
+ {
   "id": "472d74417c",
   "region": "sanjuan",
   "provincia": "",

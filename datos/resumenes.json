@@ -3685,5 +3685,32 @@
   },
   "cuando": "2026-12-24T20:59:56.827963-03:00",
   "v": 7
+ },
+ "https://www.lanacion.com.ar/el-mundo/el-primer-ministro-britanico-envio-un-mensaje-a-los-kelpers-dijo-que-los-ayudara-para-desarrollar-nid24122026/|https://www.tiempodesanjuan.com/el-mundo/en-su-mensaje-de-navidad-el-primer-ministro-britanico-reivindico-la-autodeterminacion-de-los-kelpers_1798158615": {
+  "resumen": {
+   "titulo": "Desde Londres prometen seguir con las Malvinas y Milei apuesta a recuperarlas",
+   "resumen": "En su mensaje de Navidad, Andy Burnham aseguró que las islas seguirán británicas si sus habitantes lo quieren. Milei dice que la alianza con Estados Unidos ayudará a recuperarlas.",
+   "cuerpo": "Burnham también habló de un plan del gobierno británico para las islas en el período 2026-2030, que incluye una posible construcción de un puerto nuevo en Puerto Argentino (Stanley, para ellos). Prometió acompañarlos mientras desarrollan sus recursos naturales, en referencia a la iniciativa Sea Lion para explorar petróleo en esas aguas, a cargo de empresas como Navitas Petroleum y Rockhopper Exploration.\n\nEl mensaje llega en medio de otras tensiones. El Ministerio de Defensa argentino informó la adjudicación de un muelle de servicios en Punta Oriental, en Ushuaia, que se suma a la Base Militar Integrada. También hay un buque, el Danstar, que quería retomar la ruta comercial entre Punta Arenas, en Chile, y el archipiélago.\n\nPor su parte, el presidente Javier Milei reconoció en una entrevista que fue un error apoyar la autodeterminación de los kelpers en abril de 2025. Además, sostuvo que el alineamiento de Argentina con Estados Unidos va a derivar en que el país pueda recuperar las Malvinas, en un contexto de presión sobre el Reino Unido.\n\nEl tema no tiene un efecto directo en San Juan, pero Malvinas es una causa que siempre se siente fuerte por acá.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: londres",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-24T21:56:41.107268-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/deportes/futbol/que-dijo-mauricio-pochettino-en-medio-de-la-grave-crisis-de-manchester-united-y-el-crack-que-le-nid24122026/": {
+  "resumen": {
+   "titulo": "Pochettino confía en salir de la crisis del Manchester United y pide refuerzos con carácter",
+   "resumen": "El DT argentino, que está al frente del United, asegura que el equipo se va a recuperar aunque hoy esté último en la Premier League. Una leyenda del club sugirió sumar a Lewandowski a préstamo.",
+   "cuerpo": "El Manchester United va a pasar la Navidad último en la Premier League, con apenas dos victorias en 16 fechas y con riesgo de perder la categoría. Es una de las peores épocas del club en su historia.\n\nPese a eso, Mauricio Pochettino, que llegó hace poco para dirigir al equipo, dice que están convencidos de que van a revertir la situación. Explicó que las derrotas tienen que ver con la exigencia del calendario, la falta de tiempo para entrenar y las lesiones que tuvo el plantel en sus primeras semanas. Según el entrenador, con la vuelta de los jugadores el equipo va a rendir mejor.\n\nDe cara al mercado de pases de enero, el DT dijo que buscan futbolistas con carácter fuerte, que no se dejen presionar por jugar en un club tan grande, y que sean importantes desde el primer día, porque el tiempo es poco.\n\nPor otro lado, Paul Scholes, una leyenda del club, propuso traer a préstamo a Robert Lewandowski, de 38 años, que hoy juega en Chicago Fire de la MLS. La idea es aprovechar el receso de esa liga, ya que su temporada arranca recién en marzo.\n\nEl entrenador también remarcó que es importante que haya sintonía entre el cuerpo técnico y la dirección deportiva a la hora de sumar jugadores.",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-24T21:56:45.818616-03:00",
+  "v": 7
  }
 }
