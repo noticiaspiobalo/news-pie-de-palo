@@ -1,9 +1,9 @@
 {
- "hora": "2026-12-25T00:43-03:00",
+ "hora": "2026-12-25T01:46-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 28,
+   "temp": 27,
    "estado": "Despejado"
   },
   {
@@ -18,13 +18,13 @@
   },
   {
    "nombre": "Córdoba",
-   "temp": 23,
+   "temp": 22,
    "estado": "Llovizna"
   },
   {
    "nombre": "Santa Fe",
    "temp": 25,
-   "estado": "Tormenta"
+   "estado": "Llovizna"
   },
   {
    "nombre": "Tucumán",
@@ -48,23 +48,23 @@
   },
   {
    "nombre": "Neuquén",
-   "temp": 19,
+   "temp": 18,
    "estado": "Despejado"
   },
   {
    "nombre": "Viedma",
-   "temp": 19,
+   "temp": 18,
    "estado": "Despejado"
   },
   {
    "nombre": "La Plata",
-   "temp": 23,
-   "estado": "Despejado"
+   "temp": 22,
+   "estado": "Niebla"
   },
   {
    "nombre": "Posadas",
    "temp": 29,
-   "estado": "Casi despejado"
+   "estado": "Nublado"
   },
   {
    "nombre": "Resistencia",
@@ -78,7 +78,7 @@
   },
   {
    "nombre": "CABA",
-   "temp": 25,
+   "temp": 24,
    "estado": "Despejado"
   }
  ]

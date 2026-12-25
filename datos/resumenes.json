@@ -3789,5 +3789,19 @@
   },
   "cuando": "2026-12-25T00:43:38.205168-03:00",
   "v": 7
+ },
+ "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-realineamiento-con-eeuu-va-a-provocar-que-recuperemos-las-nid25122026/": {
+  "resumen": {
+   "titulo": "Milei y el streamer Rosemblat: la charla que más ruido hizo en redes y el pedido de juicio político",
+   "resumen": "La entrevista de Milei con el streamer opositor Pedro Rosemblat fue lo más comentado en redes del año, y el diputado Esteban Paulón va a ampliar su pedido de juicio político por sus dichos sobre $LIBRA.",
+   "cuerpo": "Según la consultora Ad Hoc, la charla que el Presidente le dio al streamer opositor Pedro Rosemblat generó más conversación digital que cualquier otro tema sobre él en lo que va del año, incluso más que su encuentro con el papa León XIV en noviembre.\n\nEl diputado nacional Esteban Paulón anunció que va a ampliar su pedido de juicio político contra Javier Milei después de esa entrevista, por lo que dijo sobre el caso $LIBRA.\n\nEn paralelo, se cayó la sesión que iba a tratar el acuerdo de comercio e inversiones recíprocas con Estados Unidos, conocido como ARTI. Eso dejó al descubierto las diferencias entre Patricia Bullrich y la Casa Rosada, y también generó ruido en la bancada radical, donde todavía buscan entender qué hizo Eduardo Vischi.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-25T01:47:14.831534-03:00",
+  "v": 7
  }
 }
