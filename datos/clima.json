@@ -1,85 +1,85 @@
 {
- "hora": "2026-12-24T19:04-03:00",
+ "hora": "2026-12-24T20:59-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 34,
+   "temp": 32,
    "estado": "Despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 29,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "San Luis",
-   "temp": 26,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Córdoba",
    "temp": 27,
    "estado": "Algo nublado"
   },
   {
-   "nombre": "Santa Fe",
-   "temp": 29,
-   "estado": "Nublado"
+   "nombre": "San Luis",
+   "temp": 24,
+   "estado": "Despejado"
   },
   {
-   "nombre": "Tucumán",
-   "temp": 33,
-   "estado": "Algo nublado"
-  },
-  {
-   "nombre": "Jujuy",
-   "temp": 30,
+   "nombre": "Córdoba",
+   "temp": 25,
    "estado": "Llovizna"
   },
   {
+   "nombre": "Santa Fe",
+   "temp": 28,
+   "estado": "Llovizna"
+  },
+  {
+   "nombre": "Tucumán",
+   "temp": 29,
+   "estado": "Tormenta"
+  },
+  {
+   "nombre": "Jujuy",
+   "temp": 24,
+   "estado": "Tormenta"
+  },
+  {
    "nombre": "Santiago del Estero",
-   "temp": 34,
-   "estado": "Algo nublado"
+   "temp": 31,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "Catamarca",
-   "temp": 35,
+   "temp": 31,
    "estado": "Casi despejado"
   },
   {
    "nombre": "Neuquén",
-   "temp": 27,
+   "temp": 25,
    "estado": "Despejado"
   },
   {
    "nombre": "Viedma",
-   "temp": 27,
-   "estado": "Nublado"
+   "temp": 22,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "La Plata",
-   "temp": 28,
-   "estado": "Algo nublado"
+   "temp": 24,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "Posadas",
-   "temp": 33,
+   "temp": 31,
    "estado": "Despejado"
   },
   {
    "nombre": "Resistencia",
-   "temp": 35,
-   "estado": "Despejado"
+   "temp": 32,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "Corrientes",
-   "temp": 34,
+   "temp": 32,
    "estado": "Despejado"
   },
   {
    "nombre": "CABA",
-   "temp": 27,
-   "estado": "Algo nublado"
+   "temp": 25,
+   "estado": "Casi despejado"
   }
  ]
 }

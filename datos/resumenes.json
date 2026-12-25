@@ -3647,5 +3647,43 @@
   },
   "cuando": "2026-12-24T20:10:05.758377-03:00",
   "v": 7
+ },
+ "https://www.elsol.com.ar/el-pais/argentina-stream-fighter-el-videojuego-que-enfrenta-a-politicos-con-superpoderes/|https://www.tiempodesanjuan.com/politica/el-videojuego-de-la-navidad-argentina-el-stream-fighter-con-24-politicos-y-periodistas-superpoderosos_1798144542": {
+  "resumen": {
+   "titulo": "Un videojuego de peleas enfrenta a 24 políticos argentinos con superpoderes",
+   "resumen": "Se creó en el país un juego donde figuras como Milei, Massa o Caputo se pelean entre sí. Su contenido cambia casi al mismo tiempo que las noticias.",
+   "cuerpo": "El juego se llama Argentina Stream Fighter y lo hizo Eduardo Labollita, fundador de Sigma Digital. Reúne a 24 dirigentes nacionales convertidos en personajes con habilidades propias, armados a partir de cosas conocidas de su trayectoria y de la actualidad del país.\n\nHay tres formas de jugar: contra la computadora, contra un amigo o en modo arcade, donde hay que vencer rival por rival hasta llegar al jefe final. Ese jefe es \"El Javo\", que pelea con una motosierra y un paquetazo de medidas. Las peleas se dan en lugares conocidos de la política, como la Plaza de la República, el Senado, la Plaza del Congreso o el estudio donde se graba la Cadena Nacional, y todas suenan con la Marcha de San Lorenzo de fondo.\n\nLo más llamativo es que el juego se va actualizando con lo que pasa en el país. Hace poco se sumó un escenario inspirado en las escalinatas del Banco Central, con atril y lluvia, que apareció a menos de una semana del acto en el que se quitó el cartel de la entrada de la entidad.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-24T20:59:50.339894-03:00",
+  "v": 7
+ },
+ "https://www.eldia.com/la-ciudad/como-estara-el-tiempo-en-la-plata-para-nochebuena-y-navidad-la-ciudad_1798109280": {
+  "resumen": {
+   "titulo": "En La Plata, alerta amarilla por tormentas para la tarde y noche de Navidad",
+   "resumen": "La Municipalidad de La Plata activó el nivel amarillo de riesgo por tormentas para el viernes 25 de diciembre. Piden precauciones por ráfagas de viento, granizo y chaparrones intensos.",
+   "cuerpo": "Desde la comuna informaron que podrían venir ráfagas de viento, caída de granizo y chaparrones intensos. Por eso se armó un operativo de monitoreo y prevención entre las distintas áreas municipales.\n\nLas recomendaciones son quedarse en lugares seguros en el momento de mayor inestabilidad, no sacar la basura para evitar que se tapen los desagües y circular con cuidado si es necesario, con luces bajas y reduciendo la velocidad.\n\nTambién piden no tocar cables ni postes de luz y retirar de balcones y ventanas macetas u objetos que puedan caerse con el viento.\n\nEn cambio, para la Nochebuena el pronóstico es más tranquilo: cielo algo nublado, sin lluvias y unos 23 grados a la noche. Para el brindis de Navidad, a medianoche, se espera cielo despejado con 26 grados.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-24T20:59:53.480803-03:00",
+  "v": 7
+ },
+ "https://www.perfil.com/politica/milei-villarruel-macri-y-kicillof-saludaron-a-los-argentinos-por-navidad-y-dejaron-guinos-para-2027-a3cFM6V511X5": {
+  "resumen": {
+   "titulo": "Navidad con mensajes políticos: qué dijeron Milei, Villarruel, Macri y Kicillof",
+   "resumen": "Para Nochebuena, varios dirigentes aprovecharon los saludos para marcar posiciones de cara a 2027. Hubo mensajes religiosos, de apoyo condicionado al Gobierno y de esperanza en tiempos difíciles.",
+   "cuerpo": "Javier Milei habló en cadena nacional de quienes ya no están y del país que viene. Además, publicó en su cuenta personal un video con una figura navideña armada con una ecuación matemática, sin referencias religiosas. Según se informó, pasará el 24 y el 25 en la Quinta de Olivos, sin actos públicos, acompañado por su secretario personal y sus perros.\n\nLa vicepresidenta Victoria Villarruel puso el foco en la fe. En un video dijo que, cuando el futuro se vuelve incierto, lo que sostiene a la gente es la fe, citó el Evangelio de Juan y deseó que Dios acompañe al país en 2027.\n\nMauricio Macri, en un video sobre las actividades de su partido, dijo que el PRO quiere acompañar las reformas del Gobierno, pero marcando lo que hay que corregir. Remarcó que no va a acompañar sin cuestionamientos y dejó una frase que apunta a 2027: el próximo paso lo darán juntos el año que viene.\n\nDesde la provincia de Buenos Aires, Axel Kicillof les deseó a los bonaerenses una Navidad en paz con sus familias. Reconoció que son tiempos complicados y pidió renovar la esperanza por un futuro mejor.\n\nLos mensajes se leen como una forma de mostrar posiciones antes de la próxima elección, más allá de los buenos deseos de fin de año.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-24T20:59:56.827963-03:00",
+  "v": 7
  }
 }
