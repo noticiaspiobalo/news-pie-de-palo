@@ -3841,5 +3841,17 @@
   },
   "cuando": "2026-12-25T04:59:23.588038-03:00",
   "v": 7
+ },
+ "https://www.perfil.com/politica/encuesta-el-66-de-los-argentinos-esta-insatisfecho-y-el-60-cree-que-el-pais-empeoro-aeGp89T8Rh5K": {
+  "resumen": {
+   "titulo": "Encuesta: dos de cada tres argentinos están insatisfechos con el rumbo del país",
+   "resumen": "Una encuesta de la Universidad de San Andrés muestra que el 66% está insatisfecho con la marcha del país y el 60% cree que la situación empeoró. Los que más preocupan son la falta de trabajo y los bajos salarios.",
+   "cuerpo": "Según el sondeo de Satisfacción Política y Opinión Pública de diciembre, realizado por la Universidad de San Andrés, el 66% está insatisfecho con cómo van las cosas en el país y el 31% se declara satisfecho, tres puntos más que en noviembre.\n\nA nivel personal, el 52% dice que su situación empeoró el último año y solo el 13% que mejoró. Para el año que viene, el 36% espera un empeoramiento y el 30% una mejora.\n\nLa aprobación del gobierno de Javier Milei está en 35%, mientras que el 61% lo desaprueba. Según el informe, esa cifra casi no cambió desde abril. Las mayores preocupaciones de la gente son la falta de trabajo (39%), los bajos salarios (38%) y la pobreza (35%). Frente a noviembre, la pobreza subió seis puntos y la corrupción bajó cinco.\n\nEn cuanto a los ingresos del hogar, el 38% dice que le alcanzan justo, sin poder ahorrar, y el 36% directamente no le alcanzan. Entre estos últimos, el 21% tuvo que endeudarse.\n\nEn la intención de voto, el peronismo tiene 26% y La Libertad Avanza 25%. El informe habla de empate técnico, y el 19% todavía no sabe a quién votaría.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-25T05:51:57.532586-03:00",
+  "v": 7
  }
 }
