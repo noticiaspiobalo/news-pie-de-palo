@@ -1,5 +1,118 @@
 [
  {
+  "id": "ada49ec2a0",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Docentes de la UNSJ: menos profesores, sueldos bajos y crisis en la obra social",
+  "resumen": "Los docentes de la UNSJ hablan de su peor año desde que empezó el gobierno de Milei. Cada vez más profesores piden licencia o se van a otros trabajos por el sueldo.",
+  "cuerpo": "Según la secretaria general de ADICUS, Edith Liquitay, muchos docentes de la Universidad Nacional de San Juan pidieron licencias o redujeron sus horas, y otros dejaron sus cargos para dar clases en institutos de educación superior o en escuelas de la provincia. El gremio no sabe con exactitud cuántos se fueron del todo y cuántos solo bajaron su carga horaria.\n\nLa parte más pesada es la plata. Según fuentes oficiales, un docente que recién empieza en la UNSJ, sin antigüedad y con un cargo de unas 10 horas semanales, puede cobrar entre $180.000 y $250.000. Desde el gremio calculan que el poder de compra cayó cerca del 30% en 2026, después de llegar a acercarse al 50% antes de junio, cuando hubo un aumento del 21% que recuperó solo una parte.\n\nLiquitay explicó que, mientras los salarios se quedaron quietos, las cuentas de los servicios siguieron subiendo. También hubo problemas con la obra social DAMSU, que tiene dificultades para sostener las prestaciones de salud.",
+  "categoria": "educación",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/el-peor-ano-de-los-docentes-de-la-unsj-mas-profesores-que-piden-licencias-cuanto-es-el-sueldo-mas-bajo-y-la-crisis-en-la-obra-social_1798141196"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T11:39:32.769931-03:00"
+ },
+ {
+  "id": "5329ed0cff",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Un lavarropas con falla eléctrica prendió fuego una casa en Centenario en Nochebuena",
+  "resumen": "Un incendio en el lavadero de una vivienda de Centenario fue controlado por Bomberos Voluntarios sin heridos. Vecinos dieron el aviso a tiempo.",
+  "cuerpo": "En Neuquén, durante la tarde de Nochebuena, se prendió fuego un lavarropas en el lavadero de una casa del barrio 120 Viviendas, en Centenario. Según se informó, el electrodoméstico se incendió por una falla eléctrica.\n\nVecinos del sector vieron el humo y avisaron a la Comisaría N° 52 y al cuartel de Bomberos Voluntarios de Centenario. La dotación llegó rápido y logró frenar las llamas antes de que llegaran a las paredes y el techo de la casa.\n\nLa vivienda pertenece a un vecino de toda la vida de Centenario, que no sufrió daños en su salud. Su hijo también estaba adentro cuando pasó todo, y tampoco se registraron heridos.\n\nEn la misma noche, en Rincón de los Sauces, un auto se incendió por completo en calle Buenos Aires al 179. Según informaron los bomberos voluntarios de la zona, el aviso entró a las 22:13 y el rodado quedó totalmente destruido, sin personas lesionadas. Tras apagarlo, revisaron la temperatura para descartar que el fuego volviera a arrancar.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/un-desperfecto-electrico-provoco-un-incendio-una-vivienda-centenario-nochebuena-n1266225"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T11:39:32.769931-03:00"
+ },
+ {
+  "id": "f0f60cdf51",
+  "region": "provincias",
+  "provincia": "Córdoba",
+  "titulo": "Córdoba: cómo funcionan el transporte y la recolección de basura el feriado de Navidad",
+  "resumen": "En Córdoba capital, el viernes feriado de Navidad los servicios básicos tienen un funcionamiento especial. Conviene saber cómo se mueve la ciudad ese día.",
+  "cuerpo": "En Córdoba, el viernes que cae feriado por Navidad, los servicios básicos de la capital van a funcionar con horarios y condiciones distintas a un día normal.\n\nLa nota original sólo menciona que hay particularidades en el transporte y en la recolección de residuos, sin dar más detalles en el texto que llegó a la redacción. Por eso, si vas a moverte por la ciudad o tenés que sacar la basura, lo mejor es chequear los horarios oficiales antes de salir.\n\nEl dato central es que el feriado cambia la rutina de la ciudad, así que conviene planificar el día con tiempo.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Cba24n",
+    "link": "https://www.cba24n.com.ar/cordoba/transporte-y-recoleccion--como-funcionan-los-servicios-en-cordoba_a6b2e703cdfedaf15ab1e5239"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T11:39:32.769931-03:00"
+ },
+ {
+  "id": "0f4fa28326",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Calor extremo en Misiones: qué zonas tienen alerta naranja y amarilla",
+  "resumen": "Misiones está bajo alerta por temperaturas extremas este viernes 25 de diciembre, con nivel naranja en San Pedro y General Manuel Belgrano. Las autoridades piden cuidarse del calor.",
+  "cuerpo": "En Misiones rige una alerta por temperaturas extremas este viernes 25 de diciembre. Según la Dirección General de Alerta Temprana, los departamentos de San Pedro y General Manuel Belgrano están en nivel naranja, que advierte que el calor puede ser muy peligroso para la salud. En el resto de la provincia el nivel es amarillo, con posibles efectos leves a moderados, sobre todo para las personas más vulnerables.\n\nEl calor se venía sintiendo desde principios de semana y fue uno de los protagonistas de la Nochebuena y la Navidad. Según el Servicio Meteorológico Nacional, el jueves 24 a las 11 Posadas registró 34,7°C de temperatura y una sensación térmica de 44,2°C, y quedó en el primer puesto del ranking nacional.\n\nPara este viernes se pronostican máximas de 37°C en el sur y 38°C en el centro y el norte, con mínimas de entre 23°C y 26°C, y casi sin chances de lluvia.\n\nLas autoridades sanitarias recomiendan tomar agua seguido aunque no tengas sed, evitar el sol en las horas más fuertes, bajar la actividad física, quedarse en lugares frescos o con aire acondicionado y usar ropa liviana y de colores claros. También aconsejan evitar el alcohol, las bebidas muy azucaradas y el exceso de cafeína, y prestar atención a chicos, adultos mayores y personas con enfermedades crónicas.\n\nOjo con las reuniones al aire libre, porque la exposición al calor puede durar varias horas.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172129/calor-extremo-en-misiones-que-zonas-estan-bajo-alerta-naranja-y-amarilla/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T11:39:32.769931-03:00"
+ },
+ {
+  "id": "70075ef6a6",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Así pasaron Navidad los famosos: viajes, pileta y casas decoradas",
+  "resumen": "Varios famosos compartieron en redes cómo celebran Nochebuena y Navidad, algunos de viaje y otros en casa con la familia.",
+  "cuerpo": "Según mostraron en sus redes sociales, varias figuras del espectáculo pasaron las fiestas en lugares muy distintos. Wanda Nara viajó a Punta del Este, en Uruguay, para festejar el cumpleaños de su papá y quedarse allí durante las fiestas.\n\nZaira Nara eligió la Patagonia argentina, donde pasa los días con su pareja Jakob von Plessen y sus hijos, en una cabaña con mates, pesca y animales. Nicole Neumann y Manu Urcera fueron a Disney con sus hijos, y mostraron un restaurante temático y mucha decoración navideña.\n\nPampita se fue a las Cataratas del Iguazú para desconectarse por unos días, con excursiones, pileta y relax. La China Suárez, que está embarazada de su cuarto hijo, celebra en Nordelta junto a Mauro Icardi y sus hijos, en una casa decorada para las fiestas.\n\nVicky Xipolitakis se fotografió en la pileta de un hotel en Pilar con su hijo Salvador, y esperaba la noche de Navidad para festejar con su familia.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/espectaculos/personajes/de-lali-esposito-y-pedro-rosemblat-a-pampita-y-wanda-nara-asi-celebraron-la-navidad-los-famosos-nid25122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/entretenimiento/de-pampita-y-wanda-nara-a-nicole-neumann-y-la-china-suarez-asi-pasaran-nochebuena-y-navidad-los-famosos-aK9pC1i8KVeP"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-25T11:39:32.769931-03:00"
+ },
+ {
   "id": "c76978c1ff",
   "region": "sanjuan",
   "provincia": "",
