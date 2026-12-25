@@ -1,5 +1,28 @@
 [
  {
+  "id": "eae9d6f815",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Navidad solidaria en el Congreso: cena para miles de personas, con juguetes y peluquería",
+  "resumen": "El MTE y la UTEP organizaron otra vez una cena de Navidad en la Plaza de los Dos Congresos, con la idea de que nadie pase la noche sin festejo.",
+  "cuerpo": "Según lo informado, la previsión era reunir unas 5 mil personas, muchas de ellas en situación de calle y otras que viven al día por la crisis. Se sirvió una cena de tres platos, con más de 3.000 pollos cocinados en parrillas grandes, a cargo de decenas de cocineras comunitarias.\n\nTambién hubo talleres para chicos, shows musicales, postas de salud y servicios gratuitos de peluquería, maquillaje y manicuría. Más de 1.500 voluntarios ayudaron durante toda la jornada.\n\nPara cerrar, se informó que pasada la medianoche Papá Noel iba a repartir unos 700 juguetes entre los chicos.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/actualidad/navidad-solidaria-en-congreso-comida-y-afecto-para-miles-de-personas-muchas-en-situacion-de-calle-ayMjK9W2OnSK"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-24T23:43:08.670603-03:00"
+ },
+ {
   "id": "20009dcc33",
   "region": "pais",
   "provincia": "",

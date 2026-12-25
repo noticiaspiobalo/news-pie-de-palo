@@ -3712,5 +3712,34 @@
   },
   "cuando": "2026-12-24T21:56:45.818616-03:00",
   "v": 7
+ },
+ "https://www.tiempodesanjuan.com/politica/conductores-y-motoristas-navales-repudiaron-la-aprobacion-de-la-ley-de-cabotaje_1798146321": {
+  "resumen": {
+   "titulo": "Sindicato naval rechaza la ley de cabotaje y anuncia pelea en la Justicia",
+   "resumen": "El gremio de conductores y motoristas navales rechazó la aprobación en Diputados del proyecto que desregula el cabotaje, la navegación entre puertos argentinos. Dice que va a seguir peleando por la vía judicial y gremial.",
+   "cuerpo": "La ley que desregula el cabotaje fue aprobada en la Cámara de Diputados y el Sindicato de Conductores y Motoristas Navales (Siconara) salió con todo a criticarla. Después de una movilización frente al Congreso, el gremio, que lidera Mariano Vilar, dijo que va a impulsar todas las medidas necesarias para proteger la flota nacional, los puestos de trabajo y la soberanía.\n\nVilar apuntó contra el Gobierno de Javier Milei y contra los gobernadores que acompañaron el proyecto. Según sus palabras, algunos legisladores le dieron la espalda a la gente que los votó y aseguró que la historia les va a pasar factura. También vinculó la medida con un alineamiento del oficialismo con Estados Unidos.\n\nDesde el sector aseguran que habían presentado propuestas para impulsar la industria naval y la Marina Mercante, y para mejorar la logística del país, pero que no fueron tenidas en cuenta por el Ejecutivo.\n\nEl proyecto todavía no es ley en forma definitiva, así que el tema sigue en movimiento en lo que resta del trámite.",
+   "categoria": "economía",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: justicia",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-24T23:43:26.069721-03:00",
+  "v": 7
+ },
+ "https://www.perfil.com/actualidad/navidad-solidaria-en-congreso-comida-y-afecto-para-miles-de-personas-muchas-en-situacion-de-calle-ayMjK9W2OnSK": {
+  "resumen": {
+   "titulo": "Navidad solidaria en el Congreso: cena para miles de personas, con juguetes y peluquería",
+   "resumen": "El MTE y la UTEP organizaron otra vez una cena de Navidad en la Plaza de los Dos Congresos, con la idea de que nadie pase la noche sin festejo.",
+   "cuerpo": "Según lo informado, la previsión era reunir unas 5 mil personas, muchas de ellas en situación de calle y otras que viven al día por la crisis. Se sirvió una cena de tres platos, con más de 3.000 pollos cocinados en parrillas grandes, a cargo de decenas de cocineras comunitarias.\n\nTambién hubo talleres para chicos, shows musicales, postas de salud y servicios gratuitos de peluquería, maquillaje y manicuría. Más de 1.500 voluntarios ayudaron durante toda la jornada.\n\nPara cerrar, se informó que pasada la medianoche Papá Noel iba a repartir unos 700 juguetes entre los chicos.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-24T23:43:28.852065-03:00",
+  "v": 7
  }
 }
