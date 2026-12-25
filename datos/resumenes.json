@@ -3829,5 +3829,17 @@
   },
   "cuando": "2026-12-25T03:53:48.271064-03:00",
   "v": 7
+ },
+ "https://www.lanacion.com.ar/estados-unidos/texas/la-ley-que-ya-se-aplica-en-texas-y-cambia-los-taxes-para-los-duenos-de-casas-en-la-frontera-con-nid24122026/": {
+  "resumen": {
+   "titulo": "Texas le baja los impuestos a quien tenga muros o cercas en la frontera con México",
+   "resumen": "Desde el 1 de enero de 2026 rige en Texas una exención que alivia el impuesto a la propiedad en condados fronterizos. Solo aplica al aumento de valor que suman muros, cercas y otras obras de seguridad.",
+   "cuerpo": "En Texas, desde el 1 de enero de 2026, está vigente la ley HB 247. Según lo que informó la Legislatura del estado, los dueños de terrenos en condados que limitan con México pueden dejar de pagar impuesto sobre el valor que agregan muros, cercas u otras obras de vigilancia instaladas en su propiedad.\n\nLa norma salió después de que los votantes aprobaran la Proposición 17 el 4 de noviembre de 2025. El beneficio no alcanza a todo el terreno, sino únicamente al plus de valor que generan esas construcciones.\n\nQué se considera válido: muros, barreras, cercas, caminos, zanjas, aparatos y otras mejoras diseñadas para controlar el paso de personas o cosas por la frontera. El pedido se presenta ante el tasador principal del distrito donde está el inmueble. Una vez aprobado, no hace falta volver a pedirlo cada año, aunque el tasador puede reclamar una nueva presentación para verificar que se cumplen los requisitos.\n\nLa exención se pierde si la propiedad cambia de manos o si deja de cumplir las condiciones. Además, los tasadores no pueden tomar como referencia lo que pagó el Estado o el gobierno federal por una franja de terreno para valuar otras propiedades.\n\nEl argumento de los impulsores, según el análisis del Centro de Investigación del Senado de Texas, fue el de respaldar a quienes viven cerca de la frontera y tienen que convivir con la infraestructura de seguridad.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-25T04:59:23.588038-03:00",
+  "v": 7
  }
 }
