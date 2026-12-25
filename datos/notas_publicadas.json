@@ -1,5 +1,50 @@
 [
  {
+  "id": "6dcf82f519",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Tempo, el supermercado sanjuanino que traía productos que nadie más tenía",
+  "resumen": "Desde los años 60, el supermercado Tempo se hizo conocido en San Juan por traer mercadería del exterior y ofrecer cosas que no se conseguían en otros lados.",
+  "cuerpo": "Tempo abrió en 1962 con Mario W. Victorio como uno de sus principales impulsores, según cuentan quienes conocieron la historia. Llegó a tener cuatro sucursales en San Juan y su primera esquina fue la de Avenida Rioja y Laprida.\n\nSegún fuentes calificadas, fue el primero en traer mercadería del exterior y en ofrecer novedades alimenticias que no se encontraban en otros comercios. Para muchos sanjuaninos, entrar significaba descubrir productos que no estaban en sus compras de siempre.\n\nLa propuesta iba más allá de las góndolas. Tenía un departamento de perfumería que funcionaba casi como un local aparte, con una persona para atender a los clientes, y una carnicería reconocida por la calidad de su carne.\n\nOtro punto clave era que los empleados se mantenían durante años detrás del mostrador, así que la gente conocía a quienes le atendían. Eso generaba confianza y hacía que los clientes se sintieran cómodos en el lugar.\n\nEntre los nombres que marcaron la historia de la empresa aparece Leónidas Coria, que empezó como empleado y llegó a gerente, acompañando al negocio durante buena parte de su existencia.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/tempo-el-supermercado-sanjuanino-donde-se-podia-comprar-lo-que-nadie-mas-tenia_1797959822"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T15:06:21.176991-03:00"
+ },
+ {
+  "id": "b8c1d3668f",
+  "region": "provincias",
+  "provincia": "Córdoba",
+  "titulo": "Hallaron muerto a un hombre de 33 años junto a su moto en Laboulaye, Córdoba",
+  "resumen": "En Córdoba, la policía encontró sin vida a un hombre de 33 años en la calle, al lado de su moto, la mañana de Navidad. Investigan qué pasó.",
+  "cuerpo": "En Laboulaye, Córdoba, la policía encontró a un hombre de 33 años muerto en la calle la mañana de Navidad. Estaba junto a su moto.\n\nLa causa está en investigación para determinar qué pasó exactamente. Por el momento, no hay más información oficial disponible.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Cba24n",
+    "link": "https://www.cba24n.com.ar/cordoba/cordoba--lo-hallaron-muerto-en-la-calle-junto-a-su-moto-e-investigan-que-paso_a6b2eaa56dfedaf15ab20541f"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T15:06:21.176991-03:00"
+ },
+ {
   "id": "ef58507bab",
   "region": "sanjuan",
   "provincia": "",
