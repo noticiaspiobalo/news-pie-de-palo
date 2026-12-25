@@ -1,5 +1,27 @@
 [
  {
+  "id": "da2c591d9d",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Montecristo, el primer Spider-Man y otras series argentinas con historias detrás de escena",
+  "resumen": "Una nota de TV Retro repasa anécdotas poco conocidas de series que marcaron a varias generaciones, como la versión argentina de Montecristo de 2006.",
+  "cuerpo": "La sección TV Retro, de LA NACION, siguió durante 2026 contando secretos y anécdotas de series que muchos vimos de chicos o de adolescentes. Entre los relatos más leídos aparecen una novela con Osvaldo Laport, una historia de venganza que reversionó un clásico de la literatura y un superhéroe bastante precario.\n\nUno de los casos es Montecristo, una novela de 2006 de Telefe protagonizada por Pablo Echarri, Paola Krum y Joaquín Furriel. Según contó el propio Echarri, la idea era llevar el libro de Alejandro Dumas a la Argentina actual y hablar también de los nietos apropiados durante la dictadura.\n\nKrum, por su parte, recordó la escena del reencuentro entre los personajes de Santiago y Laura, que según dijo le generó mucha presión porque el público la esperaba con ansias. La novela llegó a medir 30 puntos de rating.\n\nLa nota también recuerda el rol de Alejandro Romay al frente de Canal 9, a quien se le atribuyen varias decisiones que terminaron en grandes éxitos. Para quien tenga ganas de volver a ver estas series, es una buena excusa para revisarlas.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/espectaculos/series-de-tv/de-montecristo-al-primer-spider-man-las-perlitas-e-historias-desconocidas-detras-de-las-series-mas-nid25122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T06:41:04.878847-03:00"
+ },
+ {
   "id": "0a10e38f6b",
   "region": "pais",
   "provincia": "",
