@@ -1,5 +1,95 @@
 [
  {
+  "id": "7165eed790",
+  "region": "provincias",
+  "provincia": "Santa Fe",
+  "titulo": "Nochebuena con tormentas en Santa Fe: alerta amarilla para La Capital, Garay y San Jerónimo",
+  "resumen": "El Servicio Meteorológico Nacional emitió alerta amarilla por tormentas para la noche del 24 y la madrugada del 25 de diciembre en tres departamentos santafesinos. Conviene tener un plan B bajo techo.",
+  "cuerpo": "En Santa Fe, el Servicio Meteorológico Nacional puso en alerta amarilla por tormentas a los departamentos La Capital, Garay y San Jerónimo, desde la noche de este jueves 24 de diciembre hasta la madrugada del viernes 25.\n\nSegún el organismo, se esperan tormentas de variada intensidad, algunas fuertes, con lluvias abundantes en cortos periodos, caída de granizo ocasional y ráfagas de viento que podrían llegar a los 90 kilómetros por hora. La lluvia acumulada podría ser de entre 40 y 70 milímetros, con posibilidad de que se supere en puntos concretos.\n\nPara el viernes 25 el pronóstico anticipa tormentas fuertes durante todo el día, con mínima de 22 °C y máxima de 32 °C. El calor y la humedad van a estar presentes en la celebración. Para el sábado 26 se prevé que el tiempo empiece a mejorar, con cielo parcialmente nublado en la ciudad de Santa Fe.\n\nLa recomendación oficial es seguir las actualizaciones del tiempo y tener preparado un espacio cubierto por si la cena al aire libre se complica.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "UNO Santa Fe",
+    "link": "https://www.unosantafe.com.ar/santa-fe/mesa-adentro-o-afuera-rige-un-alerta-amarillo-tormentas-nochebuena-y-navidad-santa-fe-n10299479.html"
+   },
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/navidad-neuquen-mesa-adentro-o-afuera-el-pronostico-la-cena-nochebuena-n1266135"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-25T00:43:15.434989-03:00"
+ },
+ {
+  "id": "d3e12193d9",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "En Jujuy, los colectivos no andan en Navidad: vuelven recién a las 17 horas",
+  "resumen": "Los colectivos urbanos de San Salvador de Jujuy paran la noche del 24 y vuelven a circular el 25 de diciembre recién desde las 17 horas, con pocas unidades.",
+  "cuerpo": "Según informó la Municipalidad de San Salvador de Jujuy, el servicio de colectivos dejó de funcionar el jueves 24 de diciembre a las 21 horas por las fiestas de Nochebuena y Navidad. Va a estar parado unas 20 horas.\n\nEl viernes 25 de diciembre el transporte vuelve recién desde las 17 horas, y va a haber menos unidades en la calle. Por eso, si tenés que moverte por la mañana o a la tarde temprano, conviene organizarte con tiempo.\n\nLos taxis van a tener una tarifa especial durante los dos días feriados. Para los demás servicios, el viernes no hay recolección de residuos domiciliarios, comerciales ni patógenos, ni barrido ni recolección de malezas o escombros. Desde el municipio pidieron respetar los días y horarios para sacar la basura.\n\nLos ascensores urbanos 1 y 2 van a estar fuera de servicio todo el viernes, y el estacionamiento tarifado tampoco va a funcionar. En los cementerios municipales se mantienen los horarios de atención y de visitas.\n\nPara consultas sobre la basura, la Dirección General de Higiene Urbana atiende al 388-3131807.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/jujuy/los-colectivos-dejaron-circular-jujuy-cuando-vuelve-funcionar-el-transporte-y-como-seran-los-servicios-este-viernes-n300625"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T00:43:15.434989-03:00"
+ },
+ {
+  "id": "e709b48806",
+  "region": "provincias",
+  "provincia": "Tucumán",
+  "titulo": "Llegaron los pirpintos a Tucumán: por qué migran y qué pasa con las plantaciones",
+  "resumen": "Los pirpintos ya volaron a Tucumán, anunciando el verano, pero cada vez se ven menos. Una bióloga explica de dónde vienen y por qué pueden afectar a algunos cultivos.",
+  "cuerpo": "En Tucumán ya se ven los pirpintos, esas mariposas blancas y amarillas que suelen anunciar el calor. Según explicó la bióloga Adriana Chalup, del Instituto de Entomología de la Fundación Miguel Lillo, la especie que aparece en la provincia es la Ascia monuste, también conocida como mariposa de la col.\n\nLas mariposas migran desde Bolivia hacia el sur, pasando por un corredor del NOA que incluye a Salta, Jujuy y Tucumán, y también llegan hasta Mendoza. Mientras vuelan de flor en flor, se llevan polen sin querer y ayudan a polinizar las plantas.\n\nEl problema aparece en los cultivos. Las orugas se alimentan de plantas de la familia de las crucíferas, como el repollo, la coliflor y el brócoli. Por eso, los productores deben tomar recaudos durante la migración, porque las hembras ponen sus huevos en esas plantaciones y eso puede causar perjuicios.\n\nEl nombre pirpinto viene del quichua y significa mariposa. Se cree que, aunque antes eran más numerosas, hoy se ven mangas más chicas en la zona.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "La Gaceta (Tucumán)",
+    "link": "https://www.lagaceta.com.ar/nota/1168415/sociedad/pirpintos-tucuman-viaje-mariposas-anuncia-verano.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T00:43:15.434989-03:00"
+ },
+ {
+  "id": "c86be545f7",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "El consumo de cerdo en Argentina llegó a un récord y se metió fuerte en las cenas de Navidad",
+  "resumen": "En Navidad la carne de cerdo gana lugar en la mesa argentina y el consumo por persona se triplicó en veinte años. Te contamos los cortes que se recomiendan.",
+  "cuerpo": "Según un informe que circuló en la agencia Noticias Argentinas, el cerdo tiene especial protagonismo en las fiestas de este 2026, con niveles de consumo récord en el país.\n\nEn 2005 cada argentino comía en promedio 6,22 kilos de carne de cerdo por año. En 2025 la cifra se triplicó, hasta llegar a 18,9 kilos por habitante. Hasta octubre de 2026 el consumo anualizado rondaba los 20,78 kilos por persona.\n\nDiciembre es uno de los meses más fuertes para el sector: en 2025 se registró la faena más alta del año, con 831.491 cabezas.\n\nSegún lo que se informó, algunos cortes tienen menos grasa que antes y aportan proteínas, vitaminas del complejo B y minerales como hierro, zinc y fósforo. Para comer equilibrado, se recomienda elegir cortes magros como carré, solomillo o nalga, cocinados a la parrilla, al horno o a la plancha, con verduras u otros alimentos frescos.\n\nDesde el sector de porcicultura se destacó que el crecimiento responde a años de trabajo en tecnología, procesos productivos y buenas prácticas sanitarias.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/sociedad/la-carne-de-cerdo-desplaza-a-otras-opciones-en-navidad-y-su-consumo-logra-niveles-record-en-argentina-aB74e3d1oQKv"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T00:43:15.434989-03:00"
+ },
+ {
   "id": "eae9d6f815",
   "region": "pais",
   "provincia": "",
