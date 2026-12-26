@@ -1,5 +1,73 @@
 [
  {
+  "id": "e25af1c8bc",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Vecinos cortaron una esquina de Rawson pidiendo semáforos y minutos después hubo otro choque",
+  "resumen": "Vecinos y familiares de un joven muerto en el cruce de 25 de Mayo y República del Líbano pidieron semáforos. Apenas levantaron el corte, se produjo un nuevo choque en la misma esquina.",
+  "cuerpo": "La protesta se hizo este sábado en la intersección de 25 de Mayo y República del Líbano, en el límite entre Rawson y Rivadavia. Participaron vecinos, comerciantes y familiares de Claudio Ismael Álvarez Valdez, el motociclista que murió en ese cruce tras chocar contra una camioneta.\n\nLos frentistas dicen que en el último mes contaron al menos cuatro accidentes en esa esquina. Según explicaron, muchos autos usan esa calle para esquivar el semáforo de San Miguel, y la visibilidad es mala por los autos estacionados frente a una ferretería, los camiones que descargan y una parada de colectivo cercana.\n\nEntre los antecedentes que recordaron están un choque fuerte entre dos utilitarios, donde uno terminó sobre la vereda, y un auto que se metió dentro de un comercio cercano y causó daños graves.\n\nCuando la protesta se estaba disolviendo y se liberó la circulación, según contaron los presentes, a los cinco minutos se produjo otro choque en el mismo lugar.\n\nLos vecinos pidieron a las autoridades que avancen sin demoras con la semaforización y el ordenamiento del tránsito en esa esquina.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/pedian-semaforos-una-esquina-peligrosa-y-cinco-minutos-despues-levantar-el-corte-hubo-otro-choque-n6592131"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T17:01:36.780332-03:00"
+ },
+ {
+  "id": "fa4ef67070",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Saqueo de salmones tras el vuelco de un camión en la Ruta 40 de Neuquén",
+  "resumen": "En Neuquén, unas 500 personas se llevaron 24.000 kilos de salmón de un camión volcado en la Ruta 40 en Navidad. Parte del pescado ya se vende en Zapala sin control sanitario.",
+  "cuerpo": "En Neuquén, el camión que venía de Chile hacia Brasil con salmón volcó en la noche del 25 de diciembre, en las curvas cerca del puente Covunco Pavia. El conductor tuvo golpes leves y un nene de 3 años quedó en observación en el hospital local.\n\nDesde el lado legal, la carga no puede repartirse: según lo que se explicó, Aduana abrirá un sumario por impuestos y derechos de exportación, y la mercadería debe nacionalizarse pagando lo que corresponde o destruirse.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/oportunismo-o-necesidad-la-historia-detras-del-indignante-saqueo-al-camion-salmones-que-volco-navidad-la-ruta-40-n1266321"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T17:01:36.780332-03:00"
+ },
+ {
+  "id": "089e83dab7",
+  "region": "provincias",
+  "provincia": "Santa Fe",
+  "titulo": "El Paraná quedó a tres centímetros del nivel de evacuación en Santa Fe",
+  "resumen": "En Santa Fe, el río Paraná llegó a 5,67 metros y quedó casi en la cota de evacuación. El intendente Juan Pablo Poletti reunió de urgencia a su equipo para monitorear la situación.",
+  "cuerpo": "En Santa Fe, el río Paraná subió y llegó a 5,67 metros en el puerto local este sábado al mediodía, según informó Prefectura Naval Argentina. Eso deja al río a solo tres centímetros de la cota de evacuación, que está fijada en 5,70 metros, y 37 centímetros por encima del nivel de alerta.\n\nDurante la madrugada, el intendente Juan Pablo Poletti convocó a una reunión urgente en el Centro de Operaciones y Monitoreo, en barrio Barranquitas Sur. Allí su equipo revisó imágenes de los barrios más afectados por las lluvias de los últimos días y pidió informes hídricos actualizados.\n\nEl objetivo fue ordenar prioridades y coordinar qué hace cada área municipal frente a un escenario de lluvias persistentes, suelos saturados y ríos en crecida. Se supo que las perspectivas meteorológicas e hidrológicas para los próximos días también se analizaron en el encuentro.\n\nLa suba viene de la semana pasada, cuando el río había bajado durante la primera quincena de diciembre. Según se informó, el aporte de las cuencas superiores y el fenómeno El Niño, que favorece lluvias intensas en la cuenca del Plata, complican el panorama.\n\nLa saturación de los suelos puede prolongar los anegamientos y dificultar que el agua escurra en distintos sectores de la ciudad.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "UNO Santa Fe",
+    "link": "https://www.unosantafe.com.ar/santa-fe/el-parana-quedo-al-borde-del-nivel-evacuacion-santa-fe-poletti-convoco-una-reunion-emergencia-y-reforzo-el-monitoreo-n10299667.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T17:01:36.780332-03:00"
+ },
+ {
   "id": "3f5ba17b03",
   "region": "provincias",
   "provincia": "Jujuy",
