@@ -1,5 +1,139 @@
 [
  {
+  "id": "06568b46fc",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "La nueva terminal de Viedma estaría lista en febrero de 2027",
+  "resumen": "El intendente Marcos Castro estimó que la obra de la terminal de ómnibus estará terminada en febrero de 2027, con más tiempo que lo que se pensaba antes. Ya se definieron servicios como boleterías, comercios y preembarque.",
+  "cuerpo": "En Río Negro, el intendente de Viedma, Marcos Castro, dio una nueva fecha para la terminal de ómnibus de la ciudad. Según dijo, la obra estará lista en febrero de 2027. Antes el objetivo era inaugurarla antes de fin de año o en los primeros días de enero.\n\nCastro explicó que la parte interna está casi terminada, pero faltan trabajos afuera, sobre todo el playón donde maniobran los colectivos y la estructura que cubre las dársenas. La idea es inaugurarla con el playón listo, para no tener que cortar el servicio después para hacer esas obras.\n\nLa terminal va a tener 10 boleterías con una gráfica unificada, aunque cada empresa podrá poner su marca. También habrá señalización, tótems informativos, un sector de gastronomía con cocina propia, un kiosco y lugar para un local de regalos o merchandising. El área de preembarque ya está terminada.\n\nEl 28 de diciembre se recibirían las propuestas de privados interesados en los espacios comerciales. Además, se informó que Viedma tiene entre 10 y 12 frecuencias diarias a Buenos Aires, sobre todo, más servicios de corto alcance.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/politica/terminal-de-viedma-castro-estima-que-estara-terminada-en-febrero-y-detallo-que-servicios-tendra/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T00:36:53.753337-03:00"
+ },
+ {
+  "id": "eab106f38a",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Luna casi llena en Santiago tras una Navidad de calor fuerte y tormentas en camino",
+  "resumen": "En Santiago del Estero, la Navidad cerró con una Luna casi llena y cielo despejado. El Servicio Meteorológico Nacional anticipa tormentas fuertes para la madrugada del sábado.",
+  "cuerpo": "En Santiago del Estero, la noche del viernes 25 de diciembre tuvo cielo casi sin nubes y una Luna que se veía casi llena. A simple vista parece completa, pero si se mira con atención se ve una parte de su superficie en sombra, porque está en fase gibosa menguante, después de llegar a su punto más lleno el miércoles 23.\n\nLa noche llegó después de un día de calor muy fuerte. Según el Servicio Meteorológico Nacional, la sensación térmica llegó a 48,5 °C a las 20, y la capital santiagueña estuvo bajo alerta naranja por altas temperaturas.\n\nEl mismo organismo anticipa tormentas fuertes para la madrugada y la mañana del sábado, con ráfagas de viento de hasta 69 km/h. La gente espera esas lluvias y un alivio del calor, que se viene después de días muy pesados.\n\nSe supo que el cambio de tiempo sería brusco, así que conviene estar atentos a los avisos de las próximas horas.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577443/navidad-se-despidio-santiago-luna-radiante-espera-lluvias-alivio-termico"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T00:36:53.753337-03:00"
+ },
+ {
+  "id": "e0658c7368",
+  "region": "provincias",
+  "provincia": "Catamarca",
+  "titulo": "Jalil culpa a Nación por los cortes de luz en el NOA y pide disculpas a los catamarqueños",
+  "resumen": "Los gobernadores del norte apuntan contra Transener y el Gobierno nacional por los apagones de diciembre. Catamarca pide mejoras en la conexión eléctrica del oeste.",
+  "cuerpo": "En Catamarca, el gobernador Raúl Jalil dijo que los cortes de luz no dependen de la provincia, sino del transporte nacional de energía. Por eso pidió disculpas a los catamarqueños. Su postura coincide con la de Salta y Jujuy, que también señalan a la empresa Transener y reclaman medidas urgentes a la Nación.\n\nJalil defendió el empréstito de hasta 92 millones de dólares, que ya es ley. Según explicó, el oeste necesita otra línea de conexión, porque cuando se corta el suministro desde Tucumán la provincia se queda sin energía. Además, indicó que el tendido de Bajo de la Alumbrera servirá para unir Santa María con el resto del oeste, y negó que la obra esté pensada para la minería.\n\nEl tema salió a la luz tras dos apagones en el norte, el último el miércoles, en plena ola de calor y en vísperas de Nochebuena. Desde Salta, Gustavo Sáenz rechazó que se culpe a los aires acondicionados y reclamó a Transener que haga las obras pendientes, ya que, según dijo, a las empresas se les condonaron inversiones y se mantuvieron las tarifas.\n\nTransener es la principal transportista de energía en alta tensión del país. Desde mayo, el Estado ya no tiene acciones de la compañía, que hoy está dividida entre Pampa Energía y Edison-Genneia. Salta y Jujuy presentaron una denuncia ante Nación y piden una auditoría técnica, revisar inversiones y un plan urgente de mantenimiento.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "El Ancasti",
+    "link": "https://www.elancasti.com.ar/politica-y-economia/gobernadores-del-noa-responsabilizaron-nacion-las-fallas-electricas-n628667"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T00:36:53.753337-03:00"
+ },
+ {
+  "id": "192ed6e884",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Neuquén proyecta un teatro municipal de 1.000 butacas y un centro de convenciones",
+  "resumen": "La candidata a intendenta de Primero Neuquén, María Pasqualini, anunció dos obras culturales para la capital. Buscan atraer eventos y generar trabajo local más allá de Vaca Muerta.",
+  "cuerpo": "En Neuquén, la candidata a intendenta por Primero Neuquén, María Pasqualini, habló de dos obras grandes para la capital. La primera es un Nuevo Teatro Municipal para 1.000 espectadores, que según contó se empezaría a licitar y construir el año que viene. Ella dijo que la ciudad pide un teatro con foso, balcones, camarines y buena acústica para poder hacer ópera.\n\nEl teatro se levantaría en el predio del Polo Científico Tecnológico. La idea, según explicó, es repartir equipamiento cultural en distintos puntos de la capital, que sea fácil de llegar y tenga lugar para estacionar.\n\nLa segunda obra es un Centro de Convenciones al lado del Museo Nacional de Bellas Artes. El proyecto ejecutivo se está terminando y después vendría la licitación. Hoy el auditorio del museo tiene 320 localidades, que se quedan cortas para la cantidad de eventos, y el nuevo centro tendría un ala para 700 personas y otra versátil.\n\nPasqualini también planteó que estas obras pueden generar trabajo para la construcción, la cultura y los técnicos, y que la ciudad apunte a ser un polo turístico, tecnológico e industrial, aprovechando el momento que vive Vaca Muerta.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/nuevo-teatro-municipal-y-centro-convenciones-como-son-los-proyectos-pasqualini-el-desarrollo-cultural-neuquen-n1266227"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T00:36:53.753337-03:00"
+ },
+ {
+  "id": "6d4516645f",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Pity Álvarez fue internado de urgencia por una crisis de presión en el Hospital Tornú",
+  "resumen": "El músico está estable y consciente tras una crisis hipertensiva. Su caso sigue atado a la condena por el crimen de 2018 en Villa Lugano.",
+  "cuerpo": "Cristian \"Pity\" Álvarez fue internado de urgencia en el Hospital Tornú, en la Ciudad de Buenos Aires, después de tener una crisis hipertensiva. Le dieron medicación por vía intravenosa para bajarle la presión. Según se informó, ahora está estable y consciente.\n\nEs un año complicado para su salud. En septiembre ya había tenido una emergencia en el mismo hospital y después la Justicia Civil lo mandó a Solar Colonial, una clínica psiquiátrica de Castelar, donde estaba internado de forma involuntaria.\n\nEl juicio por el crimen de Cristian Maximiliano Díaz, ocurrido en julio de 2018 en el barrio Samoré, en Villa Lugano, también estuvo marcado por su salud. La defensa dijo varias veces que no estaba en condiciones de seguir el debate, y el tribunal pidió nuevos estudios. El 20 de noviembre lo condenaron a 12 años de prisión por homicidio agravado por uso de arma de fuego.\n\nLos jueces resolvieron que, cuando termine la internación psiquiátrica, cumpla la pena con arresto domiciliario. Según los fundamentos del fallo, tuvieron en cuenta sus antecedentes médicos y la necesidad de seguir con el tratamiento. Una evaluación de febrero detectó un trastorno cognitivo leve y otras patologías físicas.\n\nLa domiciliaria todavía no es automática: la Justicia tiene que verificar la vivienda que propuso la defensa y ver si se puede poner un sistema de vigilancia electrónica.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/internaron-de-urgencia-a-pity-alvarez-en-el-hospital-tornu-tras-una-nueva-descompensacion_1798214333"
+   },
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/internaron-de-urgencia-al-pity-alvarez-por-una-crisis-hipertensiva/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-26T00:36:53.753337-03:00"
+ },
+ {
+  "id": "0438f133d9",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Las críticas literarias más filosas del año: Cusk, Vance y Hernán Díaz en la mira",
+  "resumen": "Una selección anual de críticas literarias muy duras muestra que este género sigue vivo. Entre los blancos figuran una novela de Rachel Cusk, un libro de J. D. Vance y una novela del escritor argentino Hernán Díaz.",
+  "cuerpo": "En Estados Unidos, la web Literary Hub publica cada fin de año una recopilación de las reseñas de libros más mordaces del periodo. La selección la arma Dan Sheehan, de su sección Book Marks, y el criterio es reunir la crítica más venenosa sobre libros que probablemente lleguen pronto a otros idiomas como éxitos.\n\nUno de los blancos es Life of M, de Rachel Cusk. La reseña de Parul Sehgal, publicada en The New York Times Magazine, la describe como un libro indisciplinado, sin rumbo y fácil de olvidar, y señala que sus problemas son más técnicos que éticos.\n\nEl caso más comentado es Communion, el libro en el que J. D. Vance, vicepresidente de Estados Unidos, cuenta su vuelta a la fe. La crítica de Ginny Hogan, publicada en The Cut, arranca con una broma sobre una colonoscopía y sigue con una lectura muy negativa.\n\nTambién aparece Ply, la novela de Hernán Díaz, ganador del Pulitzer de Ficción 2023 con Fortuna. Dwight Garner, del New York Times, la critica por tener poco humor y por una mirada más espiritual que terrenal. Según la selección, la crítica también se vuelve contra otros colegas de la profesión.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/edicion-impresa/la-literatura-y-el-placer-de-hacer-dano-las-criticas-mas-despiadadas-del-ano-aPguc7O3lCbO"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T00:36:53.753337-03:00"
+ },
+ {
   "id": "053ee134f6",
   "region": "sanjuan",
   "provincia": "",
