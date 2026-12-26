@@ -1,5 +1,160 @@
 [
  {
+  "id": "8e5da9ed8b",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Sábado con calor moderado en San Juan y después vuelve el sol fuerte hasta 36°C",
+  "resumen": "El Servicio Meteorológico Nacional prevé un sábado sin lluvias y con máxima de 30°C. Desde el domingo sube el calor y el martes llega a 36°C.",
+  "cuerpo": "Según el Servicio Meteorológico Nacional, este sábado 26 de diciembre en San Juan va a estar tranquilo, con cielo algo nublado y sin probabilidad de lluvia en todo el día. La mínima arranca en 24°C y la máxima llega a 30°C a la tarde, con vientos suaves del Este que rotan al Sur de noche.\n\nEl alivio no va a durar mucho. Desde el domingo el calor vuelve a subir, con máximas de 35°C el domingo y el lunes, y un pico de 36°C el martes. Para el miércoles se esperan 33°C, el jueves 34°C y el viernes también 34°C, así que la semana arranca con temperaturas altas.\n\nPara quien tenga planes al aire libre, conviene cuidarse del sol en las horas de más calor y tomar agua seguido. Las noches igual refrescan algo, con mínimas que rondan entre 19°C y 26°C.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/despues-del-viento-sur-se-espera-un-sabado-agradable-y-lluvias-san-juan-una-maxima-30c-n6592098"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T09:35:52.051126-03:00"
+ },
+ {
+  "id": "e5d03960c8",
+  "region": "cuyo",
+  "provincia": "",
+  "titulo": "Paso Cristo Redentor abierto las 24 horas para todo tipo de vehículo",
+  "resumen": "El Paso Cristo Redentor funciona las 24 horas sin restricciones, y el Pehuenche abre de 8 a 20. Las temperaturas en la cordillera están bajo cero.",
+  "cuerpo": "El Paso Internacional Cristo Redentor amaneció habilitado todo el día para cualquier vehículo: autos particulares, micros y camiones de carga pueden cruzar sin límite de horario. Esto vale también para quienes piensan volver de Chile este fin de semana, en plena época de vacaciones.\n\nMás al sur, el Paso Pehuenche está abierto, pero con horario acotado: funciona de 8 a 20.\n\nEl frío es fuerte del lado de la cordillera. Según los datos del día, en Las Cuevas, el último pueblo antes del túnel, la mínima llegó a 4 grados bajo cero. En Puente del Inca marcó 3 bajo cero y en Punta de Vacas, 1 bajo cero. Uspallata, que está a menor altura, fue la excepción con 8 grados.\n\nAntes de salir, conviene chequear el estado del paso, porque puede cambiar de un momento a otro según cómo esté el tiempo en la montaña.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/como-funciona-el-paso-a-chile-despues-de-navidad/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T09:35:52.051126-03:00"
+ },
+ {
+  "id": "89b5495519",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Cortes de luz de Edelap en La Plata: hubo familias sin luz en Navidad y Nochebuena",
+  "resumen": "En La Plata, varios barrios pasaron Nochebuena y Navidad sin luz por cortes de Edelap, que siguieron durante todo el viernes. Los vecinos piden respuestas por la cantidad de interrupciones.",
+  "cuerpo": "En La Plata, muchas familias tuvieron que recibir la Navidad a oscuras por los cortes de energía de Edelap. Según se conoció, en la Nochebuena del jueves las fallas afectaron desde las 22.50 a Barrio Norte, Hipódromo, Tolosa y City Bell, y en algunos casos se extendieron hasta la madrugada.\n\nSegún los vecinos, la zona norte de la ciudad viene con un diciembre complicado por las constantes caídas de la red. Algunos afectados dijeron que hicieron reclamos y que no les informaron cuándo se iba a restablecer el servicio.\n\nEl calor agobiante de esas fechas hizo todavía más pesada la situación para quienes no tenían energía. Lo que más preocupa a los vecinos es que el problema se repite y que no ven una solución de fondo.",
+  "categoria": "servicios",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/tras-el-brindis-a-oscuras-los-cortes-de-luz-de-edelap-no-dieron-tregua-en-navidad-la-ciudad_1798285043"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T09:35:52.051126-03:00"
+ },
+ {
+  "id": "9815e85166",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "Golpe de calor en Jujuy: cómo reconocerlo y qué hacer si pasa",
+  "resumen": "El golpe de calor es una emergencia médica que aparece cuando el cuerpo no puede bajar su temperatura. Conocer sus señales a tiempo puede evitar complicaciones graves.",
+  "cuerpo": "El golpe de calor pasa cuando el organismo pierde la capacidad de regular su temperatura y el calor corporal sube a niveles peligrosos. Puede afectar el funcionamiento de varios órganos, así que sin atención médica rápida pueden venir consecuencias severas.\n\nSegún la información difundida, suele darse con exposición prolongada al sol, estar en ambientes muy calurosos o hacer actividad física intensa en días de temperaturas altas. Ojo que no es lo mismo que el agotamiento por calor: el golpe de calor ya es una urgencia.\n\nLos más vulnerables son los adultos mayores, los bebés, los chicos pequeños y las personas con enfermedades crónicas. También deben cuidarse quienes trabajan o hacen deporte al aire libre y quienes toman ciertos medicamentos.\n\nSi aparecen síntomas como confusión o alteración del estado de conciencia, hay que pedir asistencia médica de inmediato. Mientras llega la ayuda, se recomienda no esperar a que los síntomas se pasen solos y tratar de bajar la temperatura de la persona.\n\nPara prevenirlo, la clave es hidratarse, evitar el sol en las horas más fuertes y prestar atención a las primeras señales de alerta durante las jornadas de calor intenso.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/jujuy/golpe-calor-que-es-cuales-son-los-sintomas-y-como-prevenirlo-n300644"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T09:35:52.051126-03:00"
+ },
+ {
+  "id": "de11ee90c5",
+  "region": "provincias",
+  "provincia": "Santa Fe",
+  "titulo": "El Paraná sube en Santa Fe y ya está a centímetros del nivel de evacuación",
+  "resumen": "El río llegó a 5,64 metros en el puerto capitalino, a seis centímetros de la altura que obliga a evacuar. Hay 329 personas alojadas en centros de asistencia.",
+  "cuerpo": "El agua del Paraná no para de subir en la ciudad de Santa Fe. Según Prefectura Naval Argentina, el río llegó a 5,64 metros en el puerto, y el nivel de evacuación está en 5,70. En los últimos días ganó 40 centímetros, así que la tendencia sigue para arriba y la alerta está más que activa.\n\nEn la cuenca del Salado también hay suba. Desde el Ministerio de Recursos Hídricos de la provincia informaron que en Recreo el río marca 4,01 metros y sigue creciendo, con un aumento de 1,40 metros en ocho días.\n\nPor ahora, la Municipalidad informó que 329 personas están alojadas en los centros de asistencia: 197 adultos mayores y 132 chicos. En la última jornada no hubo nuevos ingresos. Trabajan allí áreas de Salud y Educación, el IMUSA, el COBEM, organizaciones de la sociedad civil y el apoyo del Gobierno provincial, con entrega de provisiones, control de plagas y seguimiento sanitario para quienes se quedaron en sus casas de la costa.\n\nDe cara a una posible necesidad de más lugares, ya quedaron listos 31 módulos habitacionales en el Centro de Asistencia Integral Nº 3 de Colastiné Norte, construidos con un convenio con la ONG TECHO, y sigue la segunda etapa. Según el municipio, todas las estaciones de bombeo están operativas.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "UNO Santa Fe",
+    "link": "https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-santa-fe-el-rio-esta-seis-centimetros-del-nivel-evacuacion-n10299607.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T09:35:52.051126-03:00"
+ },
+ {
+  "id": "63e65a74e6",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Alerta amarilla por tormentas para toda Misiones: ráfagas de hasta 90 km/h este sábado",
+  "resumen": "En Misiones, la alerta amarilla por tormentas vale para toda la provincia entre las 12 y las 18. Piden cuidarse de lluvias fuertes, granizo y vientos.",
+  "cuerpo": "En Misiones, la Dirección General de Alerta Temprana actualizó este sábado la alerta amarilla por tormentas para todo el territorio provincial. La advertencia rige entre las 12 y las 18.\n\nSegún el informe del organismo, se esperan tormentas de intensidad variada, algunas fuertes, que podrían dejar mucha agua en poco tiempo y venir con bastante actividad eléctrica. También se anticipan ráfagas de viento de hasta 90 kilómetros por hora y acumulados de entre 20 y 60 milímetros, con posibles valores más altos en algunas zonas.\n\nDesde Alerta Temprana recordaron que siguen vigentes las recomendaciones del nivel amarillo, que indican que el fenómeno puede causar inconvenientes y riesgos. La actualización fue difundida por el Ministerio de Ecología y Recursos Naturales Renovables, con información del Servicio Meteorológico Nacional.\n\nEn caso de emergencia, se puede llamar al 911 o a Defensa Civil al 103.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172274/alerta-amarilla-tormentas-misiones-rafagas-90-kmh/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T09:35:52.051126-03:00"
+ },
+ {
+  "id": "0d59291766",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "LeBron y Bronny James se enfrentaron en la cancha por primera vez en la NBA",
+  "resumen": "Los Philadelphia 76ers ganaron 126-104 a los Lakers y, al final, el padre y el hijo jugaron uno contra el otro. Es la primera vez que pasa algo así en la liga.",
+  "cuerpo": "La noche del viernes, LeBron James y su hijo Bronny se cruzaron en la cancha durante unas pocas posesiones al cierre del triunfo de los Philadelphia 76ers sobre los Lakers, por 126-104. Fue en el estadio de Los Ángeles, donde los dos habían compartido equipo las dos temporadas anteriores.\n\nLos especialistas en la NBA remarcan que nunca antes un padre y un hijo habían jugado al mismo tiempo en la liga, mucho menos en equipos rivales. Durante esos minutos se marcaron mutuamente y el público, que colmó el estadio, se entusiasmó con cada jugada.\n\nLeBron dijo después, en el vestuario de los Sixers, que le costaba encontrar palabras para describir lo que vivió. Contó que Bronny creció rodeado de básquetbol y que siempre tuvo ese sueño. Bronny anotó siete puntos, su mejor cifra de la temporada, aunque no habló con la prensa tras el partido.\n\nLos Lakers no tenían a LeBron en su mejor versión esa noche, porque Luka Doncic estaba lesionado, y el equipo terminó perdiendo por 20 puntos. El entrenador JJ Redick vació el banco a falta de casi seis minutos, y LeBron se retiró con 24 puntos y 12 rebotes.\n\nNick Nurse, entrenador de Filadelfia, le pidió a LeBron que marcara a su hijo cuando Bronny entró. Al final del partido, los dos se abrazaron.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/basquetbol/lebron-james-jugo-contra-su-hijo-bronny-en-el-triunfo-de-philadelphia-ante-los-lakers-en-la-nba-nid26122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T09:35:52.051126-03:00"
+ },
+ {
   "id": "200e287828",
   "region": "sanjuan",
   "provincia": "",
