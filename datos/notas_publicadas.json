@@ -1,5 +1,27 @@
 [
  {
+  "id": "8e4f085a98",
+  "region": "provincias",
+  "provincia": "Santa Fe",
+  "titulo": "Camioneta volcó en Circunvalación Oeste, en Recreo: el conductor no se lastimó",
+  "resumen": "Un hombre de 58 años perdió el control de su camioneta cerca del mediodía del sábado y quedó volcada en una avenida de Recreo, en Santa Fe. No tuvo heridas.",
+  "cuerpo": "En Santa Fe, una camioneta se dio vuelta este sábado a la tarde sobre la avenida Circunvalación Oeste, a la altura de Recreo. Iba un solo ocupante, un hombre de 58 años, que pudo salir por su cuenta sin lesiones.\n\nEl golpe fue cerca de las 12.45, a unos mil metros al norte del cruce con la ruta provincial 70. Según informaron las autoridades, la causa todavía se investiga. La Toyota Hilux gris quedó apoyada sobre un lateral, con parte del vehículo en la calzada y otra en la banquina.\n\nAl llamado al 911 llegaron efectivos del Comando Radioeléctrico de Recreo y de la Guardia Provincial Vial, que armaron desvíos y cortes preventivos para ordenar el tránsito. Un rato después llegaron bomberos zapadores del cuartel Zona Norte, que revisaron el auto y confirmaron que no había nadie atrapado.\n\nCon una grúa, los bomberos enderezaron la camioneta y la llevaron a la banquina. Como funcionaba con nafta y GNC, desconectaron la batería y cerraron el paso de gas por seguridad. Después limpiaron la calzada. Mientras duró el operativo hubo demoras, con paso alternado en algunos tramos. Los bomberos volvieron al cuartel a las 14.20.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "UNO Santa Fe",
+    "link": "https://www.unosantafe.com.ar/santa-fe/volco-una-camioneta-circunvalacion-oeste-la-altura-recreo-el-conductor-salio-ileso-n10299690.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T19:57:47.252455-03:00"
+ },
+ {
   "id": "6939de9831",
   "region": "sanjuan",
   "provincia": "",
