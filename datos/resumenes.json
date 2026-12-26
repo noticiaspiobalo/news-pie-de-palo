@@ -1,64 +1,4 @@
 {
- "https://www.diariodecuyo.com.ar/san-juan/el-pronostico-del-tiempo-san-juan-este-miercoles-23-diciembre-indica-que-continua-el-calor-agobiante-n6591870": {
-  "resumen": {
-   "titulo": "Miércoles 23 de diciembre en San Juan: día caluroso, con máxima de 38 grados y sin lluvia",
-   "resumen": "Según el Servicio Meteorológico Nacional, el miércoles 23 de diciembre va a estar muy caluroso en San Juan, con 38 grados de máxima por la tarde. No se esperan lluvias y el cielo va a estar parcialmente nublado casi todo el día.",
-   "cuerpo": "Si vas a salir mañana, hidratate bien y evitá el sol de la tarde, que es cuando más pega. El SMN calcula que la mañana arranca con algo de nubes y unos 32 grados, y que recién después del mediodía el termómetro llega a su punto más alto.\n\nEl viento va a rotar hacia el sudeste durante la tarde, con ráfagas suaves de entre 13 y 22 km/h, y no se anuncian ráfagas fuertes. La noche baja a unos 32 grados, con el mismo viento y cielo parcialmente nublado.\n\nLa probabilidad de precipitaciones es del 0% en todas las franjas horarias, así que no hay chances de lluvia según el pronóstico oficial.\n\nDato para tener en cuenta: San Juan tiene clima desértico, con lluvias escasas y mucha amplitud térmica, así que en verano es normal que el calor sea fuerte. Las máximas pueden superar los 39 grados en enero, y el pronóstico de esta semana sigue esa tendencia.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-23T07:41:21.848159-03:00",
-  "v": 5
- },
- "https://www.elsol.com.ar/mendoza/mendoza-renegocio-potasio-rio-colorado-y-fijo-una-prueba-clave-para-marzo-de-2027/": {
-  "resumen": {
-   "titulo": "Mendoza reformuló el acuerdo por Potasio Río Colorado y pone plazo a marzo de 2027",
-   "resumen": "Por el Decreto 2913, el Gobierno de Mendoza ajustó el convenio con Compañía Minera Aguilar Potasio y subió la inversión a US$1.132,6 millones. Todo depende de un aporte de US$10 millones y de que la planta piloto produzca para vender antes del 31 de marzo de 2027.",
-   "cuerpo": "La cartera de Energía y Ambiente de la Provincia firmó con la compañía responsable del proyecto una adenda que cambia los números y los tiempos de la reactivación. Según el decreto, firmado el 22 de diciembre, la inversión comprometida pasó a US$1.132.651.000, con una capacidad nominal de 1,05 millones de toneladas por año de cloruro de potasio.\n\nLa empresa tendrá que depositar US$10 millones en efectivo y sin devolución dentro de los 10 días corridos posteriores a la aprobación de la Legislatura, que todavía no se dio. A cambio, podrá liberar acciones que hoy garantizan el proyecto, hasta llegar al 51% del capital, aunque la Provincia conserva sus derechos y puede pedir que vuelvan si el acuerdo pierde validez.\n\nLa otra condición grande es la fecha del 31 de marzo de 2027. Para ese día la planta piloto de flotación tiene que estar produciendo de manera comercial, con al menos un despacho facturado a un tercero sin relación con la empresa. Terminar obras o hacer pruebas no alcanza. Si no se cumple, la adenda se cae sola y vuelve a regir el acuerdo original.\n\nLos nuevos números salen de estudios de ingeniería FEL 3 y de un plan maestro hechos por la consultora Hatch, con auditoría del consultor técnico de la Provincia. Hay versiones distintas sobre cuánto puede cambiar la situación si el proyecto no llega a esa prueba, así que conviene seguir de cerca lo que diga la Legislatura.",
-   "categoria": "minería",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-23T07:41:36.358414-03:00",
-  "v": 5
- },
- "https://www.elsol.com.ar/mendoza/mendoza-destina-fondos-para-agua-potable-en-la-ampliacion-del-metrotranvia-a-las-heras/": {
-  "resumen": {
-   "titulo": "Mendoza aporta $757.846,12 para agua en la obra del Metrotranvía hacia Las Heras",
-   "resumen": "El Gobierno de Mendoza aprobó un aporte de capital a la Sociedad de Transporte de Mendoza para perforaciones y obras de agua en el barrio Cirsubdoz. El dinero se libera después de firmar un convenio y según la disponibilidad de la Tesorería.",
-   "cuerpo": "Por decreto publicado en el Boletín Oficial, la Provincia habilitó un aporte de capital de $757.846,12 a favor de la Sociedad de Transporte de Mendoza, STM, para pagar perforaciones y obras complementarias de agua potable en el barrio Cirsubdoz.\n\nLa plata corresponde al certificado N° 13 y forma parte de la ampliación del Metrotranvía en sus etapas III y IV, el tramo que el proyecto prevé llevar hacia el Aeropuerto. Según el texto oficial, el abastecimiento de agua en esa zona es clave para que los frentes de trabajo de la traza sigan avanzando.\n\nEl pedido salió del presidente de STM, Daniel Vilches, y se encuadra en los controles contables y presupuestarios del ejercicio 2026.\n\nAntes de que el dinero llegue, el Ministerio de Gobierno, Infraestructura y Desarrollo Territorial tiene que firmar un convenio con la empresa estatal. Ahí se fijarán los tiempos y la modalidad de la capitalización, y el desembolso depende de que haya fondos disponibles en la Tesorería General.",
-   "categoria": "otros",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-23T07:41:42.485449-03:00",
-  "v": 5
- },
- "https://www.eldiarioar.com/espectaculos/clint-eastwood-leyenda-cine-fallece-96-anos-edad_1_13755216.html|https://www.lanacion.com.ar/espectaculos/murio-el-emblematico-actor-clint-eastwood-a-los-96-anos-nid22122026/|https://www.perfil.com/internacional/murio-clint-eastwood-a-los-96-anos-adios-a-una-leyenda-del-cine-estadounidense-ahY2G9d9as4U": {
-  "resumen": {
-   "titulo": "Murió Clint Eastwood a los 96 años, la leyenda de Hollywood que dejó dos carreras enormes",
-   "resumen": "El actor y director murió en su rancho de Carmel, California, según confirmó su portavoz, Susie Arons, por causas naturales. Su legado va desde los westerns de los sesenta hasta las películas que le dieron cuatro premios Oscar.",
-   "cuerpo": "La familia del actor y director Clint Eastwood comunicó este martes que murió a los 96 años en su rancho de Carmel, California. Según el comunicado que difundió la portavoz Susie Arons, la causa fue natural y no se dieron más detalles sobre su salud.\n\nEn el comunicado, la familia lo recordó como una figura destacada y singular de la industria del entretenimiento, por su trabajo como actor, director, productor y, en algunas ocasiones, compositor.\n\nEastwood empezó en la televisión con la serie western Rawhide y después se volvió famoso con la trilogía de Sergio Leone. Más tarde, con Harry el Sucio, se transformó en un ícono del cine de acción, y en los noventa y dos mil se consolidó como director con títulos como Los imperdonables y Golpes del destino, que le dieron cuatro Oscar cada una.\n\nSegún el relato que circula, su última película como director fue Jurado Nº 2, estrenada en 2024. Hay además una versión sobre sus últimos años: su hija Alison Eastwood dijo semanas antes que el actor estaba disfrutando del descanso en casa, aunque no se sabe si volvería a filmar.\n\nPara quienes crecimos viendo westerns y películas de acción, es de esas noticias que pegan fuerte. Su obra sigue en cartelera de plataformas y en las videotecas de siempre.",
-   "categoria": "cultura",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-23T07:41:50.564704-03:00",
-  "v": 5
- },
- "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid23122026/|https://www.perfil.com/cordoba/el-dolar-en-cordoba-a-cuanto-cotiza-este-miercoles-23-de-diciembre-apelH3q5LlbM": {
-  "resumen": {
-   "titulo": "Dólar hoy miércoles 23 de diciembre: cómo cotizan el oficial y el blue",
-   "resumen": "El dólar oficial en el Banco Nación cerró el martes 22 de diciembre a $1655 para la venta y $1605 para la compra, según la cotización informada. El blue se ubicó en $1705, y las cifras varían levemente según el medio consultado.",
-   "cuerpo": "Para arrancar, el dólar oficial en el Banco Nación cerró el martes 22 de diciembre con un precio de venta de $1655 y de compra de $1605.\n\nEn el mercado paralelo, el dólar blue cerró en $1705 para la misma operación. Hay que tener en cuenta que el blue no sigue horarios bancarios: se opera todos los días, incluso fines de semana y feriados cambiarios.\n\nTambién se supo que el blue se accede a través de plataformas de exchange, donde se compran otras divisas y monedas estables, las llamadas stablecoins, que tienen paridad con el dólar.\n\nAlgunas fuentes informaron cifras algo distintas para el oficial en el Banco Nación, por lo que conviene chequear la cotización en la sucursal o en la app del banco antes de operar.",
-   "categoria": "economía",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-23T07:41:53.267719-03:00",
-  "v": 5
- },
  "https://www.tiempodesanjuan.com/departamentales/san-martin-vivira-un-nuevo-pesebre-viviente-en-la-montana-lo-que-hay-que-saber_1798024708": {
   "resumen": {
    "titulo": "Vuelve el Pesebre Viviente a la quebrada Nacif Waze de San Martín el 25 de diciembre",
@@ -4735,6 +4675,33 @@
    ]
   },
   "cuando": "2026-12-26T05:35:46.969491-03:00",
+  "v": 7
+ },
+ "https://www.primeraedicion.com.ar/nota/101172246/boleto-educativo-misionero-ahorro-impacto-pobreza/": {
+  "resumen": {
+   "titulo": "El Boleto Educativo de Misiones vale hasta $686 millones por día hábil",
+   "resumen": "Un estudio del IPEC calculó cuánto ahorran las familias con el boleto educativo en Misiones y cuánto aporta el Estado. Según el análisis, sin ese beneficio subiría la pobreza en Posadas.",
+   "cuerpo": "En Misiones, el Boleto Educativo Misionero (BEM) cubre viajes que, según el Instituto Provincial de Estadística y Censos (IPEC), valen entre $571 millones y $686 millones por día hábil en toda la provincia. Hecho el cálculo para un año de 190 días de clases, eso da entre $109.000 millones y $130.000 millones, algo así como entre el 2,7% y el 3,2% del presupuesto provincial de 2026.\n\nEl mismo informe aclara que no es lo mismo el valor del beneficio para las familias que la plata que pone el Estado. Durante 2025, según dijo el gobernador Hugo Passalacqua en la apertura de sesiones de la Legislatura, la provincia destinó más de $12.000 millones de recursos propios al programa, que actualizados a octubre de 2026 rondan los $17.300 millones. Según el IPEC, la diferencia podría explicarse por compensaciones a las empresas o por costos absorbidos en las tarifas, aunque para confirmarlo hacen falta datos más detallados de la ejecución presupuestaria.\n\nPara las familias, el ahorro mensual por estudiante en el aglomerado Posadas va de $39.688 a $80.000. Con dos chicos en la casa, la cuenta sube a entre $79.376 y $160.000 por mes, hasta $1,6 millones en diez meses de clases. El beneficio pesa más en los hogares de menores ingresos: en el 20% más pobre representa entre el 9,4% y el 14,8% de lo que entra a la casa, mientras que en el 20% que más gana baja a entre el 1,6% y el 2,6%.\n\nEl estudio también simuló qué pasaría si las familias tuvieran que pagar el transporte escolar: la pobreza en Posadas subiría del 30,2% a un rango de entre 33,3% y 34%, lo que significa entre 15.522 y 18.195 personas más por debajo de la línea de pobreza.",
+   "categoria": "economía",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-26T07:59:19.563386-03:00",
+  "v": 7
+ },
+ "https://www.perfil.com/cordoba/jose-luis-serrano-el-exito-y-el-fracaso-son-dos-grandes-mentiras-a9M8q8j4Y7Xp": {
+  "resumen": {
+   "titulo": "José Luis Serrano recordó a Luis Landriscina y cómo nació Doña Jovita",
+   "resumen": "El humorista cordobés habló de su trabajo con el narrador y de cómo se construyó el personaje que tiene décadas de historia.",
+   "cuerpo": "Serrano dijo que Landriscina era un jefe muy exigente con los horarios y los libretos, y que le marcó la idea de que el talento necesita trabajo y estudio para dar resultado. Según explicó, Doña Jovita nació del humor y de la forma de hablar del interior, y el personaje sigue vigente hace unos 40 años.\n\nEn la charla también habló de la vida más allá del arte. Serrano planteó que lo que importa es pasar los años con dignidad, sin atarse a la fama, el éxito o el fracaso, a los que definió como dos grandes mentiras.\n\nSobre el ritmo de rendimiento que se ve hoy, sostuvo que la salud y el bienestar interior valen más que cualquier lujo, y puso como ejemplo que un familiar en terapia intensiva no quiere una Ferrari, sino oxígeno.",
+   "categoria": "sociedad",
+   "exclusiva": true,
+   "alertas": [
+    "Depende de una exclusiva de un medio: no se publica sin verificarla en la fuente original",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-26T07:59:22.801495-03:00",
   "v": 7
  }
 }

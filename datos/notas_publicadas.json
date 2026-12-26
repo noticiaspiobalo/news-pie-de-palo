@@ -1,5 +1,27 @@
 [
  {
+  "id": "30b4504d5f",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "El Boleto Educativo de Misiones vale hasta $686 millones por día hábil",
+  "resumen": "Un estudio del IPEC calculó cuánto ahorran las familias con el boleto educativo en Misiones y cuánto aporta el Estado. Según el análisis, sin ese beneficio subiría la pobreza en Posadas.",
+  "cuerpo": "En Misiones, el Boleto Educativo Misionero (BEM) cubre viajes que, según el Instituto Provincial de Estadística y Censos (IPEC), valen entre $571 millones y $686 millones por día hábil en toda la provincia. Hecho el cálculo para un año de 190 días de clases, eso da entre $109.000 millones y $130.000 millones, algo así como entre el 2,7% y el 3,2% del presupuesto provincial de 2026.\n\nEl mismo informe aclara que no es lo mismo el valor del beneficio para las familias que la plata que pone el Estado. Durante 2025, según dijo el gobernador Hugo Passalacqua en la apertura de sesiones de la Legislatura, la provincia destinó más de $12.000 millones de recursos propios al programa, que actualizados a octubre de 2026 rondan los $17.300 millones. Según el IPEC, la diferencia podría explicarse por compensaciones a las empresas o por costos absorbidos en las tarifas, aunque para confirmarlo hacen falta datos más detallados de la ejecución presupuestaria.\n\nPara las familias, el ahorro mensual por estudiante en el aglomerado Posadas va de $39.688 a $80.000. Con dos chicos en la casa, la cuenta sube a entre $79.376 y $160.000 por mes, hasta $1,6 millones en diez meses de clases. El beneficio pesa más en los hogares de menores ingresos: en el 20% más pobre representa entre el 9,4% y el 14,8% de lo que entra a la casa, mientras que en el 20% que más gana baja a entre el 1,6% y el 2,6%.\n\nEl estudio también simuló qué pasaría si las familias tuvieran que pagar el transporte escolar: la pobreza en Posadas subiría del 30,2% a un rango de entre 33,3% y 34%, lo que significa entre 15.522 y 18.195 personas más por debajo de la línea de pobreza.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172246/boleto-educativo-misionero-ahorro-impacto-pobreza/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T07:59:03.864092-03:00"
+ },
+ {
   "id": "cb6ae3244f",
   "region": "provincias",
   "provincia": "Buenos Aires",
