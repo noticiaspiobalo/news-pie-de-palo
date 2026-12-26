@@ -1,5 +1,72 @@
 [
  {
+  "id": "053ee134f6",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Chimbas arma pozos blancos para bancar las lluvias de El Niño",
+  "resumen": "El municipio de Chimbas construye 15 pozos que captan el agua de lluvia y la mandan al suelo para evitar que se junte en las calles. Cuatro ya están hechos.",
+  "cuerpo": "Chimbas se prepara para el posible efecto de El Niño, el fenómeno que puede traer lluvias fuertes a San Juan. Uno de los trabajos centrales son los llamados pozos blancos: estructuras bajo tierra que reciben el agua de lluvia y la dejan filtrarse hacia las capas de abajo del terreno. No son lo mismo que un pozo ciego, porque estos sirven solo para agua pluvial y no para líquidos cloacales.\n\nEl plan municipal prevé levantar 15 de estos pozos. Según se informó, cuatro ya están terminados, en Cipolletti y Arenales, Villa Morrone, Los Tamarindos y en la zona de Salta y Costanera.\n\nA eso se suman 24.442 metros lineales de cunetas impermeabilizadas y 93 caños de hormigón para pasantes, que llevan el agua hacia los puntos de descarga. Las obras pasan por barrios como Villa Obrera, Villa Morrone, Lote Hogar 43, Parque Industrial, Los Toneles, Lote Hogar 62 y Villa Unión, entre otros.\n\nLa intendenta Daniela Rodríguez habló de los trabajos en una entrevista radial. Explicó que la plata sale de una reserva formada con ahorros de la gestión y con fondos vinculados a la emergencia departamental declarada por decreto. También dijo que en algunos sectores se hacen derivaciones de efluentes donde no hace falta un pozo, y destacó como prioridades una intervención profunda en Villa Unión y otra en Villa Obrera.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/que-son-los-pozos-blancos-la-obra-pluvial-con-la-que-chimbas-busca-prepararse-para-el-nino_1798212722"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T23:39:23.973017-03:00"
+ },
+ {
+  "id": "be7d38ebc8",
+  "region": "provincias",
+  "provincia": "Córdoba",
+  "titulo": "Córdoba: convocan a contar historias del centro en un concurso de relatos",
+  "resumen": "La Universidad Nacional de Córdoba abrió una convocatoria para presentar relatos, recuerdos, poesías y ficciones sobre el centro de la ciudad. Los trabajos se pueden mandar hasta el 2 de abril de 2027.",
+  "cuerpo": "En Córdoba, la Universidad Nacional de Córdoba lanzó una iniciativa llamada Ciudades (In)Visibles, que invita a la gente a escribir sobre el área central de la ciudad.\n\nLo que piden son relatos breves, recuerdos personales, poesías y ficciones inspiradas en el centro cordobés. La idea es rescatar las historias que viven en las calles y los lugares de siempre.\n\nLa recepción de trabajos va a estar abierta hasta el 2 de abril de 2027. Si te gusta escribir y tenés algo para contar de esa zona, es una buena oportunidad para sumarte.\n\nPor ahora no hay más detalles sobre cómo será la selección de los textos ni sobre la premiación.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Cba24n",
+    "link": "https://www.cba24n.com.ar/espectaculos/ciudades--in-visibles--una-convocatoria-para-contar-las-historias-del-centro-de-cordoba_a6b2d10017b29469b8a23c576"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T23:39:23.973017-03:00"
+ },
+ {
+  "id": "be7c52991e",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "Salas, piloto chaqueño, habló de su consagración en la Fiat 1.4",
+  "resumen": "El piloto chaqueño Salas repasó su consagración en la Fiat 1.4. Contó que pasaron diez días difíciles, pero que sabían que el auto estaba bien.",
+  "cuerpo": "La fuente cuenta que Salas también destacó el aprendizaje que le dejó todo el proceso. Además, recordó la exclusión técnica que se le había aplicado y que finalmente fue revertida.\n\nNo hay más detalles en los textos disponibles sobre cómo se dio la revisión ni sobre las próximas competencias del piloto. Por ahora, lo que queda claro es que el chaqueño volvió a estar arriba después de un momento complicado.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/338895-salas-pasamos-diez-dias-muy-malos-pero-sabiamos-que-el-auto-estaba-bien"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T23:39:23.973017-03:00"
+ },
+ {
   "id": "6b600bb054",
   "region": "sanjuan",
   "provincia": "",

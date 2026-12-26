@@ -86,19 +86,6 @@
   "cuando": "2026-12-23T00:13:11.015002-03:00",
   "v": 5
  },
- "https://www.tiempodesanjuan.com/san-juan/el-parque-de-mayo-inauguro-su-segunda-etapa-de-remodelacion-el-trencito-volvio-a-funcionar-despues-de-20-anos_1797989715": {
-  "resumen": {
-   "titulo": "El Parque de Mayo inauguró su segunda etapa de remodelación y volvió el trencito después…",
-   "resumen": "Según el texto, el gobernador Marcelo Orrego encabezó la apertura de la segunda etapa de remodelación del Parque de Mayo, que incluyó la laguna, nueva iluminación, seguridad y espacios de recreación. El regreso del trencito, inactivo por más de dos décadas, fue uno de los…",
-   "cuerpo": "El gobernador Marcelo Orrego encabezó la inauguración y destacó el trabajo realizado: \"Llegó el día tan esperado para todos\". Además, remarcó que se trató de un plan maestro desarrollado en distintas etapas.\n\nEn la laguna se limpió el espejo de agua tras reubicar su fauna, y los antiguos bordes de piedra se reemplazaron por hormigón iluminado con LED. También se informó la construcción de un nuevo puente peatonal hacia la isla, propulsores hídricos automatizados y un prisma con cámaras de videovigilancia. Además, se incorporará el Paseo de los Artesanos y un sector gastronómico para 18 carros sobre calle Alberdi.\n\nSegún el gobernador, el resultado estético de la obra quedó muy bien, y convocó a la comunidad a visitar el parque.",
-   "categoria": "sociedad",
-   "alertas": [
-    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, o frase igual al medio)"
-   ]
-  },
-  "cuando": "2026-12-22T22:56:01.897756-03:00",
-  "v": 3
- },
  "https://www.tiempodesanjuan.com/politica/ruta-40-sur-san-juan-prepara-la-licitacion-de-los-tres-tramos-y-apunta-a-arrancar-en-enero_1797992543": {
   "resumen": {
    "titulo": "Ruta 40 Sur: San Juan prepara licitación de tres tramos y apunta a arrancar en enero",
@@ -4852,6 +4839,59 @@
    "alertas": []
   },
   "cuando": "2026-12-25T22:49:56.811615-03:00",
+  "v": 7
+ },
+ "https://www.tiempodesanjuan.com/politica/que-son-los-pozos-blancos-la-obra-pluvial-con-la-que-chimbas-busca-prepararse-para-el-nino_1798212722": {
+  "resumen": {
+   "titulo": "Chimbas arma pozos blancos para bancar las lluvias de El Niño",
+   "resumen": "El municipio de Chimbas construye 15 pozos que captan el agua de lluvia y la mandan al suelo para evitar que se junte en las calles. Cuatro ya están hechos.",
+   "cuerpo": "Chimbas se prepara para el posible efecto de El Niño, el fenómeno que puede traer lluvias fuertes a San Juan. Uno de los trabajos centrales son los llamados pozos blancos: estructuras bajo tierra que reciben el agua de lluvia y la dejan filtrarse hacia las capas de abajo del terreno. No son lo mismo que un pozo ciego, porque estos sirven solo para agua pluvial y no para líquidos cloacales.\n\nEl plan municipal prevé levantar 15 de estos pozos. Según se informó, cuatro ya están terminados, en Cipolletti y Arenales, Villa Morrone, Los Tamarindos y en la zona de Salta y Costanera.\n\nA eso se suman 24.442 metros lineales de cunetas impermeabilizadas y 93 caños de hormigón para pasantes, que llevan el agua hacia los puntos de descarga. Las obras pasan por barrios como Villa Obrera, Villa Morrone, Lote Hogar 43, Parque Industrial, Los Toneles, Lote Hogar 62 y Villa Unión, entre otros.\n\nLa intendenta Daniela Rodríguez habló de los trabajos en una entrevista radial. Explicó que la plata sale de una reserva formada con ahorros de la gestión y con fondos vinculados a la emergencia departamental declarada por decreto. También dijo que en algunos sectores se hacen derivaciones de efluentes donde no hace falta un pozo, y destacó como prioridades una intervención profunda en Villa Unión y otra en Villa Obrera.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-25T23:39:43.282693-03:00",
+  "v": 7
+ },
+ "https://www.diariopanorama.com/noticia/577442/controles-viales-navidad-detectaron-26-casos-alcoholemia-positiva-retuvieron-20-vehiculos": {
+  "resumen": {
+   "titulo": "Controles viales de Navidad en Santiago del Estero: 26 alcoholemias positivas",
+   "resumen": "En Santiago del Estero, la Policía detectó 26 casos de alcohol al volante y retuvo 20 vehículos en los controles de Navidad. El operativo sigue hasta el 10 de enero.",
+   "cuerpo": "El saldo de los operativos fue de 26 conductores con alcohol en sangre, 20 vehículos retenidos y 37 actas de infracción por incumplir la Ley de Tránsito. Los uniformados de la Dirección General de Seguridad Vial pusieron puestos fijos y móviles en zonas con mucho movimiento, como accesos y puentes, y también en la Costanera y la Autopista.\n\nDurante los controles revisaron la documentación de los conductores de autos, motos y camionetas, les hicieron el test de alcoholemia y chequearon las medidas de seguridad obligatorias.\n\nDesde la fuerza indicaron que el dispositivo se va a extender por toda la provincia hasta el 10 de enero de 2027, con patrullajes en zonas comerciales, bancarios y lugares con mucha gente. Además, pidieron a los conductores no manejar después de tomar y cumplir las normas para evitar accidentes en estas fiestas.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: santiago, estero",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-25T23:39:48.725059-03:00",
+  "v": 7
+ },
+ "https://www.cba24n.com.ar/espectaculos/ciudades--in-visibles--una-convocatoria-para-contar-las-historias-del-centro-de-cordoba_a6b2d10017b29469b8a23c576": {
+  "resumen": {
+   "titulo": "Córdoba: convocan a contar historias del centro en un concurso de relatos",
+   "resumen": "La Universidad Nacional de Córdoba abrió una convocatoria para presentar relatos, recuerdos, poesías y ficciones sobre el centro de la ciudad. Los trabajos se pueden mandar hasta el 2 de abril de 2027.",
+   "cuerpo": "En Córdoba, la Universidad Nacional de Córdoba lanzó una iniciativa llamada Ciudades (In)Visibles, que invita a la gente a escribir sobre el área central de la ciudad.\n\nLo que piden son relatos breves, recuerdos personales, poesías y ficciones inspiradas en el centro cordobés. La idea es rescatar las historias que viven en las calles y los lugares de siempre.\n\nLa recepción de trabajos va a estar abierta hasta el 2 de abril de 2027. Si te gusta escribir y tenés algo para contar de esa zona, es una buena oportunidad para sumarte.\n\nPor ahora no hay más detalles sobre cómo será la selección de los textos ni sobre la premiación.",
+   "categoria": "cultura",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-25T23:39:51.481774-03:00",
+  "v": 7
+ },
+ "https://www.diarionorte.com/338895-salas-pasamos-diez-dias-muy-malos-pero-sabiamos-que-el-auto-estaba-bien": {
+  "resumen": {
+   "titulo": "Salas, piloto chaqueño, habló de su consagración en la Fiat 1.4",
+   "resumen": "El piloto chaqueño Salas repasó su consagración en la Fiat 1.4. Contó que pasaron diez días difíciles, pero que sabían que el auto estaba bien.",
+   "cuerpo": "La fuente cuenta que Salas también destacó el aprendizaje que le dejó todo el proceso. Además, recordó la exclusión técnica que se le había aplicado y que finalmente fue revertida.\n\nNo hay más detalles en los textos disponibles sobre cómo se dio la revisión ni sobre las próximas competencias del piloto. Por ahora, lo que queda claro es que el chaqueño volvió a estar arriba después de un momento complicado.",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-25T23:39:54.054688-03:00",
   "v": 7
  }
 }
