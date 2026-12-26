@@ -1,5 +1,72 @@
 [
  {
+  "id": "d9486b8ae1",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "Jujuy en alerta roja: piden a EJESA reforzar guardias y cuadrillas por las tormentas",
+  "resumen": "Ante la alerta roja por tormentas, el Gobierno de Jujuy pidió a la distribuidora EJESA que active sus protocolos de emergencia. Buscan evitar cortes de luz y arreglar rápido los daños si los hay.",
+  "cuerpo": "En Jujuy, la provincia dio una orden fuerte a la distribuidora de luz: tienen que reforzar los equipos de trabajo y tener listos todos sus recursos. La medida viene por la alerta roja por tormentas que está vigente en la provincia.\n\nLa exigencia salió de la Secretaría de Energía y de la Superintendencia de Servicios Públicos y Otras Concesiones (SUSEPU). Les pidieron a la empresa que aumente las guardias técnicas y que mande más cuadrillas a distintos puntos del territorio, para atender fallas rápido.\n\nEl temor es que las tormentas, que según el informe vienen fuertes y se suman a los efectos del fenómeno climático El Niño, dañen la red eléctrica. Por eso los organismos siguen monitoreando la situación de manera permanente.\n\nSi se te corta la luz o tenés algún problema con el servicio, primero hacé el reclamo directo ante EJESA por sus canales oficiales y guardá el número de reclamo. Si no te dan una respuesta o solución conforme, podés hacer la denuncia ante el organismo de control.\n\nTambién piden no acercarse a cables caídos ni a instalaciones dañadas, y avisar por los canales oficiales si ves alguna.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/jujuy/alerta-roja-jujuy-el-gobierno-intimo-ejesa-reforzar-las-guardias-n300652"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T13:27:44.798241-03:00"
+ },
+ {
+  "id": "3cd7c1c465",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Neuquén avanza con 1000 cuadras de asfalto en el oeste de la capital",
+  "resumen": "El plan municipal de asfalto suma obras en Hi.Be.Pa. y Cuenca XVI, con calles troncales para conectar el oeste con el resto de la ciudad.",
+  "cuerpo": "En Neuquén, el Plan Orgullo Neuquino sigue sumando frentes de trabajo en el oeste de la capital. Según explicó el secretario de Infraestructura y Planeamiento Urbano de la Municipalidad, Alejandro Nicola, en Hi.Be.Pa. ya empezó la primera etapa, con unas 40 cuadras donde se hacen pluviales y cordón cuneta, y el asfalto viene en breve.\n\nEn Cuenca XVI y Cuenca Intermedia se hizo el movimiento de suelo, que es la preparación previa a la pavimentación. Además, se proyectan calles troncales que van desde Lago Viedma y Lago Musters hacia el norte, para ordenar el tránsito y acercar a los vecinos al centro.\n\nLa municipalidad informó que otras 100 cuadras, entre lo que falta de Hi.Be.Pa. y San Lorenzo Norte, se licitarían en enero. También están en proceso de licitación 370 viviendas, y se desarrolla el proyecto de la avenida Primero de Enero.\n\nEl plan de 1000 cuadras tendría una inversión de 85.000 millones de pesos, con fondos del superávit municipal y sin endeudamiento externo. Las obras incluyen también los servicios que van por debajo de la calle, como pluviales, agua y conectividad.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/plan-1000-cuadras-asfalto-el-oeste-avanzan-las-obras-hibepa-y-cuenca-xvi-n1266300"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T13:27:44.798241-03:00"
+ },
+ {
+  "id": "84395c75aa",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "El fondo de garantías de Río Negro ya avaló a 181 pymes y prevé llegar a $18.000 millones en 2027",
+  "resumen": "En su primer año, el Fondo de Garantías Río Negro (FOGARÍO) respaldó a 181 empresas de 18 localidades. El Gobierno provincial anunció que en 2027 su capital pasará de $2.000 millones a $6.000 millones.",
+  "cuerpo": "En Río Negro, el Fondo de Garantías Río Negro (FOGARÍO) cumplió su primer año con 181 empresas alcanzadas en 18 localidades. Según informó el Gobierno provincial, el programa no presta plata directamente: da garantías que respaldan los pedidos de crédito de pymes ante bancos y otras entidades, así que queda más fácil conseguir financiamiento para capital de trabajo, inversiones y crecimiento.\n\nLa mayor parte del dinero aprobado está en el Alto Valle, con $3.936 millones al cierre de septiembre. Le siguen la Zona Atlántica, con $1.471 millones, y la Zona Andina, con $930 millones. También hubo avales en el Norte, el Valle Medio y Este, y la Región Sur. Entre las localidades alcanzadas aparecen General Roca, Cipolletti, Viedma y Bariloche, entre otras.\n\nPara el año que viene está prevista una nueva etapa: el capital pasará de $2.000 millones a $6.000 millones, con aportes del Gobierno provincial y del Consejo Federal de Inversiones. La idea es respaldar hasta $18.000 millones en financiamiento para pymes durante 2027.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/politica/el-fondo-de-garantia-de-rio-negro-llego-a-181-pymes-de-18-localidades-cuanto-financiamiento-proyecta-para-2027-4849243/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T13:27:44.798241-03:00"
+ },
+ {
   "id": "ce23cb8922",
   "region": "sanjuan",
   "provincia": "",
