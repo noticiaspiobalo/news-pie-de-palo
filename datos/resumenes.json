@@ -4808,5 +4808,61 @@
   },
   "cuando": "2026-12-26T20:27:22.665569-03:00",
   "v": 7
+ },
+ "https://www.diarioepoca.com/1398474-demoraron-a-un-joven-y-recuperaron-una-honda-titan-sustraida-en-la-via-publica": {
+  "resumen": {
+   "titulo": "En Corrientes recuperaron una moto robada y demoraron a un joven",
+   "resumen": "La Policía de Corrientes encontró una Honda Titan que había sido robada en la calle el 24 de diciembre. Un joven quedó demorado por el caso.",
+   "cuerpo": "En Corrientes, efectivos de la Comisaría Octava recuperaron una motocicleta Honda Titan que tenía denuncia de robo en la vía pública desde el pasado 24 de diciembre.\n\nEl caso sigue en investigación, según lo que se informó hasta ahora. No se dieron más detalles sobre cómo fue la recuperación de la moto.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: policia",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-26T20:57:52.281679-03:00",
+  "v": 7
+ },
+ "https://www.diarionorte.com/338959-cambio-su-auto-por-una-moto-que-tenia-pedido-de-secuestro": {
+  "resumen": {
+   "titulo": "En Chaco, un hombre cambió su auto por una moto con pedido de secuestro",
+   "resumen": "En Sáenz Peña, Chaco, la policía alertó sobre un trueque de auto por moto que tenía pedido de secuestro. Pidió cuidado con las plataformas de compra y venta poco confiables.",
+   "cuerpo": "Desde la fuerza advirtieron sobre los trueques hechos a través de plataformas no confiables. Recomendaron revisar bien la documentación y el estado legal del vehículo antes de cerrar cualquier operación.\n\nSi estás pensando en vender o cambiar algo por internet, ojo: chequeá que el vehículo no tenga pedidos de secuestro ni impedimentos antes de firmar nada.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: chaco",
+    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-26T20:57:55.354995-03:00",
+  "v": 7
+ },
+ "https://www.eldia.com/espectaculos/el-plan-de-mirtha-legrand-para-ano-nuevo-viajara-a-mar-del-plata-y-recibira-el-2027-sin-su-familia-espectaculos_1798327669": {
+  "resumen": {
+   "titulo": "Mirtha Legrand pasará Año Nuevo en Mar del Plata lejos de su familia",
+   "resumen": "La conductora viajará a Mar del Plata el 28 de diciembre para recibir el 2027 con su equipo de trabajo, porque sus familiares se van a Punta del Este.",
+   "cuerpo": "Según trascendió, Mirtha Legrand, de 99 años, se va a Mar del Plata el próximo 28 de diciembre y se alojará en el Hotel Costa Galana. Va a pasar buena parte de la temporada de verano ahí, combinando descanso con trabajo.\n\nAntes, la conductora pasó la Navidad en la casa de Juana Viale, donde también estuvieron su madre, Marcela Tinayre, y otros integrantes de la familia. Se comentó que hubo ensaladas, mariscos y carne, según lo que adelantó el periodista Adrián Pallares en Intrusos.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-26T20:58:05.948362-03:00",
+  "v": 7
+ },
+ "https://www.primeraedicion.com.ar/nota/101172423/misiones-moviliza-recursos-para-restablecer-el-servicio-de-agua-potable-en-obera/": {
+  "resumen": {
+   "titulo": "Oberá sin agua potable: la Provincia pone plata y gente para volver a bombear",
+   "resumen": "El Gobierno de Misiones se comprometió a poner recursos para restablecer el agua potable en Oberá, afectada por inundaciones en la estación de bombeo del arroyo Bonito.",
+   "cuerpo": "Las inundaciones dañaron la estación de bombeo del arroyo Bonito y dejaron a Oberá sin el servicio de agua potable. El gobernador Hugo Passalacqua aseguró que habrá dinero, equipos y personal para solucionarlo, según informó este sábado el Gobierno provincial. Por ahora no hay un tope de financiamiento, y la inversión sería de cientos de millones de pesos.\n\nDesde el jueves 17 de diciembre trabajan juntos la Subsecretaría de Obras y Servicios Públicos, el Ente Provincial Regulador de Agua y Cloacas, la Municipalidad y la Cooperativa Eléctrica Limitada de Oberá. Entre las medidas que ya se tomaron están prender pozos profundos, llevar agua en camiones cisterna y poner bombas alternativas.\n\nUna de las obras más importantes es un sistema de bombeo desde el arroyo Ramón, que podrá aportar 220 mil litros de agua cruda por hora. Según la Provincia, empezaría a funcionar entre el sábado 26 y el domingo 27 de diciembre.\n\nMientras tanto, siguen los trabajos para recuperar las bombas del arroyo Bonito y limpiar su cámara. Con eso se va a saber cuánto se dañó todo y qué obras hacen falta para reconstruir.\n\nLa Provincia aclaró que el servicio de agua le corresponde a la cooperativa local, pero que el Gobierno va a reforzar la tarea con plata, equipamiento y asistencia técnica. Bomberos de distintas localidades misioneras también ayudan a llevar agua a los barrios sin suministro.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-26T20:58:12.562857-03:00",
+  "v": 7
  }
 }

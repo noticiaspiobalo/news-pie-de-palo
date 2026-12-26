@@ -1,5 +1,50 @@
 [
  {
+  "id": "17cebf9a25",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Mirtha Legrand pasará Año Nuevo en Mar del Plata lejos de su familia",
+  "resumen": "La conductora viajará a Mar del Plata el 28 de diciembre para recibir el 2027 con su equipo de trabajo, porque sus familiares se van a Punta del Este.",
+  "cuerpo": "Según trascendió, Mirtha Legrand, de 99 años, se va a Mar del Plata el próximo 28 de diciembre y se alojará en el Hotel Costa Galana. Va a pasar buena parte de la temporada de verano ahí, combinando descanso con trabajo.\n\nAntes, la conductora pasó la Navidad en la casa de Juana Viale, donde también estuvieron su madre, Marcela Tinayre, y otros integrantes de la familia. Se comentó que hubo ensaladas, mariscos y carne, según lo que adelantó el periodista Adrián Pallares en Intrusos.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/espectaculos/el-plan-de-mirtha-legrand-para-ano-nuevo-viajara-a-mar-del-plata-y-recibira-el-2027-sin-su-familia-espectaculos_1798327669"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T20:57:38.065029-03:00"
+ },
+ {
+  "id": "9752c74e97",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Oberá sin agua potable: la Provincia pone plata y gente para volver a bombear",
+  "resumen": "El Gobierno de Misiones se comprometió a poner recursos para restablecer el agua potable en Oberá, afectada por inundaciones en la estación de bombeo del arroyo Bonito.",
+  "cuerpo": "Las inundaciones dañaron la estación de bombeo del arroyo Bonito y dejaron a Oberá sin el servicio de agua potable. El gobernador Hugo Passalacqua aseguró que habrá dinero, equipos y personal para solucionarlo, según informó este sábado el Gobierno provincial. Por ahora no hay un tope de financiamiento, y la inversión sería de cientos de millones de pesos.\n\nDesde el jueves 17 de diciembre trabajan juntos la Subsecretaría de Obras y Servicios Públicos, el Ente Provincial Regulador de Agua y Cloacas, la Municipalidad y la Cooperativa Eléctrica Limitada de Oberá. Entre las medidas que ya se tomaron están prender pozos profundos, llevar agua en camiones cisterna y poner bombas alternativas.\n\nUna de las obras más importantes es un sistema de bombeo desde el arroyo Ramón, que podrá aportar 220 mil litros de agua cruda por hora. Según la Provincia, empezaría a funcionar entre el sábado 26 y el domingo 27 de diciembre.\n\nMientras tanto, siguen los trabajos para recuperar las bombas del arroyo Bonito y limpiar su cámara. Con eso se va a saber cuánto se dañó todo y qué obras hacen falta para reconstruir.\n\nLa Provincia aclaró que el servicio de agua le corresponde a la cooperativa local, pero que el Gobierno va a reforzar la tarea con plata, equipamiento y asistencia técnica. Bomberos de distintas localidades misioneras también ayudan a llevar agua a los barrios sin suministro.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172423/misiones-moviliza-recursos-para-restablecer-el-servicio-de-agua-potable-en-obera/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T20:57:38.065029-03:00"
+ },
+ {
   "id": "d7aa658665",
   "region": "provincias",
   "provincia": "Buenos Aires",
