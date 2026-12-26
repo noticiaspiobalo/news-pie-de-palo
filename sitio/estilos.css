@@ -2,7 +2,7 @@
 @font-face{font-family:"Big Shoulders";src:url("fuentes/bigshoulders.woff2") format("woff2");font-weight:600 900;font-style:normal;font-display:swap}
 :root{
   --tinta:#0e0e10;--papel:#f3f0e8;--sup:#ffffff;--gris:#5a5a63;--borde:#0e0e10;
-  --sol:#ff5a36;--violeta:#8b7bff;--cielo:#2fb8ff;--lima:#c6ff3d;
+  --sol:#ff5a36;--violeta:#8b7bff;--cielo:#2fb8ff;--lima:#c6ff3d;--amarillo:#ffd23f;
   --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;
   --linea:2px;--sombra:6px 6px 0 var(--borde);--sombra-chica:3px 3px 0 var(--borde);
   --sans:"Inter","Helvetica Neue",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
@@ -55,27 +55,36 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .tope{background:var(--papel);border-bottom:var(--linea) solid var(--borde)}
 @media (min-width:700px){.tope{position:sticky;top:0;z-index:5}.secciones{flex:none;flex-wrap:nowrap}}
 .tope-fila{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s3);padding-top:var(--s3);padding-bottom:var(--s3)}
-.marca{font-family:var(--display);display:inline-flex;align-items:center;gap:var(--s2);text-decoration:none;font-weight:900;text-transform:uppercase;letter-spacing:.01em;font-size:1.625rem;line-height:1;white-space:nowrap}
-.logo{width:36px;height:36px;flex:none;border:var(--linea) solid var(--borde)}
+.marca{display:block;text-decoration:none;line-height:0}
+.logo{display:block;width:auto;height:52px}
+@media (min-width:700px){.logo{height:56px}}
 .secciones{display:flex;flex-wrap:wrap;gap:var(--s2)}
+/* En el celular las secciones van en un solo renglón que se desliza con el dedo */
+@media (max-width:699px){.secciones{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(-1 * var(--s4));padding:2px var(--s4) 5px;max-width:100vw;scrollbar-width:none}.secciones::-webkit-scrollbar{display:none}.pill{flex:none}}
 .pill{font-family:var(--display);display:inline-block;white-space:nowrap;padding:6px var(--s3);border:var(--linea) solid var(--borde);background:var(--sup);font-weight:800;font-size:1rem;text-decoration:none;text-transform:uppercase;letter-spacing:.05em;box-shadow:var(--sombra-chica);transition:transform var(--t),box-shadow var(--t)}
 .pill:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--borde)}
 .pill:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--borde)}
 .pill-sanjuan{background:var(--sol);color:#0e0e10}
 .pill-cuyo{background:var(--violeta);color:#0e0e10}
-.pill-provincias{background:var(--lima);color:#0e0e10}
+.pill-provincias{background:var(--amarillo);color:#0e0e10}
 .pill-pais{background:var(--cielo);color:#0e0e10}
 .pill[aria-current="page"]{background:var(--lima);color:#0e0e10}
 
-/* Portada: frase grande + resumen del día */
-.portada{border-bottom:var(--linea) solid var(--borde);padding:var(--s7) 0}
+/* Portada: la noticia principal + lo que tenés que saber hoy */
+.portada{border-bottom:var(--linea) solid var(--borde);padding:var(--s4) 0 var(--s6)}
+.lema{margin:0 0 var(--s4);font-family:var(--display);font-size:1.125rem;line-height:1.4;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
+@media (min-width:700px){.portada{padding:var(--s5) 0 var(--s7)}.lema{font-size:1.5rem;margin-bottom:var(--s5)}}
+.lema span{background:var(--lima);color:#0e0e10;padding:0 .3em;white-space:nowrap}
 .portada-fila{display:grid;gap:var(--s6)}
-@media (min-width:1024px){.portada-fila{grid-template-columns:1.25fr 1fr;align-items:end}}
-.lema{margin:0;font-family:var(--display);font-size:3rem;line-height:.92;font-weight:900;letter-spacing:-.01em;text-transform:uppercase;max-width:14ch}
-@media (max-width:379px){.lema{font-size:2.5rem}}
-@media (min-width:700px){.lema{font-size:5rem}}
-@media (min-width:1024px){.lema{font-size:6.5rem}}
-.lema span{background:var(--lima);color:#0e0e10;padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+@media (min-width:1024px){.portada-fila{grid-template-columns:1.7fr 1fr;align-items:start}}
+.principal-imagen{border:var(--linea) solid var(--borde);box-shadow:var(--sombra);line-height:0;margin:0 0 var(--s4)}
+.principal .foto-lugar .principal-imagen{margin-bottom:var(--s2)}
+.principal .foto-lugar .foto-credito{padding:var(--s1) 0 var(--s3)}
+.principal-titulo{text-wrap:balance;margin:var(--s3) 0;font-family:var(--display);font-size:2.375rem;line-height:1.06;font-weight:900;letter-spacing:-.005em}
+@media (min-width:700px){.principal-titulo{font-size:3.25rem}}
+.principal-titulo a{text-decoration:none}
+.principal-titulo a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.principal-resumen{margin:0 0 var(--s4);font-size:1.125rem;color:var(--gris);max-width:60ch}
 .bajada{font-size:1.25rem;max-width:52ch;margin:var(--s5) 0 0;color:var(--gris)}
 .briefing{background:var(--sup);border:var(--linea) solid var(--borde);box-shadow:var(--sombra);padding:var(--s5)}
 .briefing-titulo{margin:0 0 var(--s3);font-family:var(--display);font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--gris)}
@@ -87,14 +96,14 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .briefing .tag{justify-self:start}
 
 /* Regiones */
-.region{padding:var(--s7) 0;border-bottom:var(--linea) solid var(--borde);scroll-margin-top:72px}
+.region{padding:var(--s7) 0;border-bottom:var(--linea) solid var(--borde);scroll-margin-top:80px}
 .region-cabeza{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s3);margin-bottom:var(--s5)}
 .region-cabeza h2{margin:0;white-space:nowrap;font-family:var(--display);font-size:3.25rem;line-height:.9;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
 @media (min-width:700px){.region-cabeza h2{font-size:5.5rem}}
 .cuenta{font-family:var(--display);font-size:1rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:var(--linea) solid var(--borde);padding:2px var(--s2);background:var(--sup)}
 .region-sanjuan{--acento:var(--sol)}
 .region-cuyo{--acento:var(--violeta)}
-.region-provincias{--acento:var(--lima)}
+.region-provincias{--acento:var(--amarillo)}
 .region-pais{--acento:var(--cielo)}
 .region-cabeza h2::after{content:"";display:block;height:10px;margin-top:var(--s2);background:var(--acento,var(--lima));border:var(--linea) solid var(--borde)}
 
@@ -112,9 +121,9 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .tag{display:inline-block;font-family:var(--display);font-size:.875rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:2px 6px;border:1.5px solid var(--borde);background:var(--papel);color:var(--tinta)}
 .tag-sanjuan{background:var(--sol);color:#0e0e10;border-color:#0e0e10}
 .tag-cuyo{background:var(--violeta);color:#0e0e10;border-color:#0e0e10}
-.tag-provincias{background:var(--lima);color:#0e0e10;border-color:#0e0e10}
+.tag-provincias{background:var(--amarillo);color:#0e0e10;border-color:#0e0e10}
 .tag-pais{background:var(--cielo);color:#0e0e10;border-color:#0e0e10}
-.tag-ok{background:var(--lima);color:#0e0e10;border-color:#0e0e10}
+.tag-ok{background:var(--sup);color:var(--tinta)}
 .titular{margin:0 0 var(--s3);font-family:var(--display);font-size:1.5rem;line-height:1.08;font-weight:800;letter-spacing:0}
 .resumen{margin:0 0 var(--s5);color:var(--gris);max-width:65ch}
 .titular a{text-decoration:none}
@@ -181,7 +190,7 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 
 /* Pie */
 .pie{background:#0e0e10;color:#f3f0e8;padding:var(--s8) 0 var(--s6)}
-.pie-frase{margin:0 0 var(--s7);font-family:var(--display);font-size:3rem;line-height:.92;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+.pie .pie-frase{margin:0 0 var(--s6);font-family:var(--display);font-size:3rem;line-height:1.24;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
 @media (min-width:700px){.pie-frase{font-size:5rem}}
 .pie-frase span{color:var(--lima)}
 .pie-grilla{display:grid;gap:var(--s5);padding:var(--s5) 0;border-top:var(--linea) solid #f3f0e8;border-bottom:var(--linea) solid #f3f0e8}
@@ -191,8 +200,6 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .pie a{color:var(--lima)}
 .pronto{color:var(--lima)}
 .redes{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4)}
-.pie-marca{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2);margin-top:var(--s5)!important;font-size:.8125rem;color:#a7a7b0}
-.pie-marca span{font-family:var(--display);font-size:1.125rem;font-weight:900;text-transform:uppercase;color:#f3f0e8}
-.pie-marca .logo{width:24px;height:24px;border-color:#f3f0e8}
+.pie-marca{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s5);margin-top:var(--s5)!important;font-size:.8125rem;color:#a7a7b0}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.ficha:hover,.pill:hover{transform:none}}

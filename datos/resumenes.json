@@ -4870,5 +4870,43 @@
   },
   "cuando": "2026-12-26T14:57:08.284665-03:00",
   "v": 7
+ },
+ "https://www.todojujuy.com/jujuy/temporal-jujuy-varios-barrios-y-localidades-estan-luz-las-intensas-lluvias-n300648": {
+  "resumen": {
+   "titulo": "Temporal en Jujuy: sin luz en varios barrios y localidades por las lluvias",
+   "resumen": "Un fuerte temporal dejó sin electricidad a barrios de San Salvador de Jujuy y localidades del interior. En Perico ya volvió la luz en varios sectores, pero siguen los trabajos en otros lugares.",
+   "cuerpo": "En Jujuy, el temporal de lluvia y viento provocó cortes de luz en barrios de San Salvador de Jujuy y en localidades del interior. Según informó EJESA, la empresa encargada del servicio, en San Salvador de Jujuy la luz ya está normalizada.\n\nEn Perico, varios sectores ya tienen electricidad de nuevo. Todavía siguen con problemas Yuto, San Antonio, Los Lapachos y Perico y sus zonas aledañas, donde las cuadrillas técnicas continúan trabajando para restablecer el servicio.\n\nLa empresa también atiende reclamos puntuales de usuarios que tuvieron inconvenientes en sus casas por el temporal.\n\nDesde EJESA recomendaron no acercarse a cables caídos, postes dañados ni instalaciones eléctricas afectadas, y no intentar retirar ramas que estén en contacto con las líneas. También pidieron no refugiarse debajo de árboles ni cerca de instalaciones eléctricas, y avisar cualquier riesgo eléctrico en la vía pública por los canales oficiales de la empresa.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-26T15:13:09.847245-03:00",
+  "v": 7
+ },
+ "https://www.eldia.com/la-ciudad/ofertas-de-trabajo-en-la-plata-y-alrededores-todos-los-avisos-de-el-dia-la-ciudad_1798308293": {
+  "resumen": {
+   "titulo": "Hay ofertas de trabajo en La Plata y alrededores: rubros para todos los gustos",
+   "resumen": "En La Plata y la Región hay nuevos avisos de empleo en gastronomía, comercio, administración, salud y transporte. Cada aviso pide requisitos distintos.",
+   "cuerpo": "Algunos puestos aceptan gente sin experiencia, pero en varios avisos se piden conocimientos comprobables y disponibilidad horaria. También hay lugares para quienes quieran entrar al sector comercial, gastronómico, inmobiliario o de atención al público.\n\nSegún la información que circula, cada aviso indica los requisitos, las direcciones y los datos de contacto. Quien quiera postularse puede llamar o escribir a los empleadores, o acercarse a los domicilios que figuran en cada publicación.\n\nComo la información no detalla cantidad de vacantes ni sueldos, conviene leer bien cada aviso antes de mandar el currículum.",
+   "categoria": "economía",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-26T15:13:12.712688-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/sociedad/atropellaron-y-mataron-a-una-joven-de-23-anos-se-fugaron-y-volcaron-en-la-panamericana-nid26122026/|https://www.perfil.com/sociedad/atropellaron-y-mataron-a-una-joven-en-pilar-escaparon-y-volcaron-en-la-panamericana-hay-un-detenido-y-un-profugo-ab5r52X8r7BL": {
+  "resumen": {
+   "titulo": "Atropellaron y mataron a una joven en Pilar y los agresores escaparon y volcaron",
+   "resumen": "En La Lonja, partido de Pilar, una joven de 23 años murió tras ser atropellada por una camioneta que después volcó en la Panamericana. Uno de los dos ocupantes fue detenido y el otro sigue prófugo.",
+   "cuerpo": "En la provincia de Buenos Aires, el viernes 25 de diciembre por la mañana, una camioneta Renault Kangoo gris atropelló a una pareja de jóvenes en el barrio Los Tilos, en La Lonja, partido de Pilar. Según informó la Policía, los dos ocupantes del vehículo no se detuvieron a asistir a las víctimas.\n\nMinutos después, cerca de las 9, la camioneta volcó sobre el kilómetro 50 del ramal Pilar de la Panamericana, en dirección a la Ciudad de Buenos Aires. Cuando llegaron los patrulleros ya no había nadie adentro, pero las cámaras de seguridad permitieron confirmar que era el mismo vehículo del atropello. Un automovilista filmó el momento en que los dos hombres salían del utilitario y corrían hacia la colectora.\n\nLa Policía detuvo a unos 200 metros a uno de los sospechosos, de 18 años. El segundo ya fue identificado, pero logró escapar y todavía no fue atrapado. La causa está caratulada como homicidio y la lleva la fiscalía de Pilar.\n\nLa joven, de 23 años, fue llevada al Hospital Central de Pilar, donde los médicos confirmaron su muerte. Tenía un hijo de seis años. Su pareja, de 20 años, quedó internada con fracturas en los brazos y en una pierna, pero fuera de peligro según los médicos.\n\nHay versiones distintas sobre si el atropello fue intencional. Mientras tanto, vecinos de Pilar se movilizaron para pedir la captura del prófugo.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-26T15:13:16.643508-03:00",
+  "v": 7
  }
 }

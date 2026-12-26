@@ -1,5 +1,50 @@
 [
  {
+  "id": "ffb28bc6ab",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "Temporal en Jujuy: sin luz en varios barrios y localidades por las lluvias",
+  "resumen": "Un fuerte temporal dejó sin electricidad a barrios de San Salvador de Jujuy y localidades del interior. En Perico ya volvió la luz en varios sectores, pero siguen los trabajos en otros lugares.",
+  "cuerpo": "En Jujuy, el temporal de lluvia y viento provocó cortes de luz en barrios de San Salvador de Jujuy y en localidades del interior. Según informó EJESA, la empresa encargada del servicio, en San Salvador de Jujuy la luz ya está normalizada.\n\nEn Perico, varios sectores ya tienen electricidad de nuevo. Todavía siguen con problemas Yuto, San Antonio, Los Lapachos y Perico y sus zonas aledañas, donde las cuadrillas técnicas continúan trabajando para restablecer el servicio.\n\nLa empresa también atiende reclamos puntuales de usuarios que tuvieron inconvenientes en sus casas por el temporal.\n\nDesde EJESA recomendaron no acercarse a cables caídos, postes dañados ni instalaciones eléctricas afectadas, y no intentar retirar ramas que estén en contacto con las líneas. También pidieron no refugiarse debajo de árboles ni cerca de instalaciones eléctricas, y avisar cualquier riesgo eléctrico en la vía pública por los canales oficiales de la empresa.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/jujuy/temporal-jujuy-varios-barrios-y-localidades-estan-luz-las-intensas-lluvias-n300648"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T15:12:52.038419-03:00"
+ },
+ {
+  "id": "515e2ad983",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Hay ofertas de trabajo en La Plata y alrededores: rubros para todos los gustos",
+  "resumen": "En La Plata y la Región hay nuevos avisos de empleo en gastronomía, comercio, administración, salud y transporte. Cada aviso pide requisitos distintos.",
+  "cuerpo": "Algunos puestos aceptan gente sin experiencia, pero en varios avisos se piden conocimientos comprobables y disponibilidad horaria. También hay lugares para quienes quieran entrar al sector comercial, gastronómico, inmobiliario o de atención al público.\n\nSegún la información que circula, cada aviso indica los requisitos, las direcciones y los datos de contacto. Quien quiera postularse puede llamar o escribir a los empleadores, o acercarse a los domicilios que figuran en cada publicación.\n\nComo la información no detalla cantidad de vacantes ni sueldos, conviene leer bien cada aviso antes de mandar el currículum.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/ofertas-de-trabajo-en-la-plata-y-alrededores-todos-los-avisos-de-el-dia-la-ciudad_1798308293"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T15:12:52.038419-03:00"
+ },
+ {
   "id": "e32d9c9b97",
   "region": "sanjuan",
   "provincia": "",
