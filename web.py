@@ -18,6 +18,8 @@ Seguridad (por qué está hecho así):
 """
 
 import argparse
+import base64
+import io
 import sys
 import datetime as dt
 import html
@@ -88,7 +90,70 @@ def fecha_larga(d):
     return f"{DIAS[d.weekday()]} {d.day} de {MESES[d.month - 1]} de {d.year}"
 
 
-LOGO = """<svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect width="48" height="48" fill="#0e0e10"/><circle cx="31" cy="19" r="8" fill="#ff5a36"/><polygon points="4,38 13,25 19,29 27,17 35,26 44,38" fill="#f3f0e8"/><rect x="4" y="38" width="40" height="4" fill="#c6ff3d"/></svg>"""
+# El logo: la huella del pie de palo del cacique. Se guarda en archivos aparte (logo.svg y logo-oscuro.svg) y el
+# navegador elige solo el que corresponde al modo claro u oscuro del teléfono.
+LOGO_CLARO = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1435 280" width="1435" height="280"><path d="M132.1 214L132.2 224.5L129.7 234.7L124.9 244L118.6 252.2L111.3 259.3L103.4 265.4L94.8 270.5L85.5 274.1L75.8 275.9L66 275.8L56.4 274.4L47.1 272.1L37.9 269.2L28.6 265.4L19.7 260.3L11.8 253.4L5.8 244.7L2.3 234.7L1.3 224.3L2 214L3.8 204.1L6.3 194.6L9.7 185.3L14.5 176.6L20.8 168.8L28.5 162.4L37.2 157.5L46.5 153.9L56.1 151.4L66 150L76.1 150L86.2 152L95.4 156.2L103.5 162.4L110.2 169.8L115.8 177.8L121 186L125.7 194.6L129.7 203.9Z" fill="#0E0E10"/><path d="M120.2 214L119.7 222.5L117 230.6L112.8 237.8L107.6 244.2L101.9 249.9L95.7 254.9L88.9 258.9L81.4 261.5L73.7 262.5L66 262.2L58.5 261.3L51 260.2L43.2 258.7L35.2 256.3L27.7 252.3L21.4 246.4L17.2 238.9L15.2 230.5L14.9 222.1L15.6 214L16.7 206.2L18.3 198.5L20.9 191L24.7 184L30 178L36.3 173.2L43.2 169.3L50.5 166.2L58 163.6L66 162L74.2 162L82.2 164.1L89.4 168.1L95.4 173.5L100.6 179.4L105.3 185.4L110.1 191.5L114.7 198.2L118.3 205.7Z" fill="#8F5B33"/><path d="M97.3 217.2L95.9 222.5L93.5 227.4L90.7 231.7L87.7 235.8L84.4 239.4L80.5 242.4L76 244.4L71.3 245.2L66.6 245.4L62.2 245.6L57.6 246.3L52.4 247.1L46.8 247.3L41.2 246.1L36.4 242.9L33.3 238.2L31.8 232.7L31.5 227.2L31.5 222.1L31.5 217.2L31.6 212.4L32.3 207.5L34.1 202.9L36.9 198.8L40.4 195.4L44.2 192.4L48.1 189.5L52.2 186.7L57 184.4L62.2 183.4L67.4 184.1L72.1 186.6L76.1 189.9L79.5 193.4L83 196.4L86.9 199.3L91 202.5L94.7 206.6L96.9 211.7Z" fill="none" stroke="#0E0E10" stroke-width="6.1"/><path d="M72.9 219.8L72.2 221.8L71.6 223.7L70.8 225.5L69.6 227.1L68.1 228.2L66.2 228.9L64.5 229.3L62.9 229.8L61.3 230.8L59.6 232.2L57.4 233.5L54.9 234.1L52.5 233.6L50.7 232L49.6 229.8L49 227.5L48.6 225.3L48.2 223.5L47.6 221.7L47.3 219.8L47.5 217.8L48.1 216L49.1 214.4L50.1 212.9L51 211.2L52 209.4L53.4 207.6L55.2 206.3L57.4 205.9L59.6 206.5L61.5 207.7L63.1 208.9L64.7 209.7L66.6 210.1L68.7 210.6L70.9 211.6L72.5 213.2L73.3 215.3L73.4 217.6Z" fill="#0E0E10"/><path d="M72.5 210L114.3 175L122.7 188.7Z" fill="#0E0E10"/><path d="M47.2 239.9L35.3 266.5L25.5 259.3Z" fill="#0E0E10"/><path d="M90.7 245.1L107.5 258.5L99.9 264.5Z" fill="#0E0E10"/><g transform="translate(140 6) scale(0.92)" fill="#0E0E10"><path d="M20 92C22 62 52 56 84 62C122 68 146 86 144 122C142 152 122 168 122 204C122 236 124 262 106 280C88 298 56 294 46 268C36 240 50 212 44 180C38 148 17 128 20 92Z"/><ellipse cx="38" cy="28" rx="20" ry="27" transform="rotate(-6 38 28)"/><ellipse cx="76" cy="24" rx="13" ry="19" transform="rotate(2 76 24)"/><ellipse cx="105" cy="34" rx="12" ry="17" transform="rotate(14 105 34)"/><ellipse cx="130" cy="50" rx="11" ry="15" transform="rotate(26 130 50)"/><ellipse cx="150" cy="72" rx="9" ry="13" transform="rotate(36 150 72)"/></g><path d="M334 64V24H344.9L347.9 36.8L350.6 57.4H351.9L350.5 41.1L349.9 24H357.1V64H345.8L342.8 50.9L340.7 30.5H339.3L340.6 48.6L341.2 64ZM385.5 64.5Q380 64.5 377.6 62.2Q375.1 59.9 375 54.5Q374.9 52 374.9 49.4Q374.9 46.7 374.9 44Q374.9 41.2 374.9 38.6Q374.9 36 375 33.5Q375.1 28.1 377.6 25.8Q380 23.5 385.5 23.5Q391.1 23.5 393.5 25.8Q395.9 28.1 396 33.5Q396.1 36 396.2 38.6Q396.2 41.3 396.2 44Q396.2 46.7 396.2 49.4Q396.1 52 396 54.5Q395.9 59.9 393.5 62.2Q391.1 64.5 385.5 64.5ZM385.5 58.4Q387 58.4 387.8 57.7Q388.5 57.1 388.5 55.9Q388.7 53.3 388.7 50.2Q388.8 47.2 388.8 44Q388.8 40.8 388.7 37.7Q388.7 34.6 388.5 32.1Q388.5 30.9 387.8 30.2Q387 29.6 385.5 29.6Q384.1 29.6 383.3 30.2Q382.5 30.9 382.5 32.1Q382.4 34.6 382.3 37.7Q382.3 40.8 382.3 44Q382.3 47.2 382.3 50.2Q382.4 53.3 382.5 55.9Q382.5 57.1 383.3 57.7Q384.1 58.4 385.5 58.4ZM418.7 64V30.6H412.3V24H432.6V30.6H426.2V64ZM448.9 64V24H456.4V64ZM484.8 64.5Q479.1 64.5 476.8 62.2Q474.4 59.9 474.2 54.5Q474.2 52.4 474.2 49.6Q474.2 46.9 474.2 44Q474.2 41 474.2 38.3Q474.2 35.6 474.2 33.5Q474.3 28.9 476.8 26.2Q479.3 23.5 484.8 23.5Q490.2 23.5 492.6 25.8Q495 28.1 495.2 33.5Q495.2 34.3 495.2 35.3Q495.2 36.2 495.2 37.2Q495.2 38.2 495.1 39H487.6Q487.7 38.1 487.7 36.8Q487.7 35.5 487.7 34.3Q487.7 33 487.7 32.1Q487.7 30.9 486.9 30.2Q486.1 29.6 484.8 29.6Q483.4 29.6 482.6 30.2Q481.8 30.9 481.7 32.1Q481.6 34.7 481.6 37.8Q481.6 40.8 481.6 44Q481.6 47.2 481.6 50.2Q481.6 53.2 481.7 55.9Q481.8 57.1 482.6 57.7Q483.4 58.4 484.8 58.4Q486.3 58.4 487.1 57.7Q487.9 57.1 487.9 55.9Q487.9 55 487.9 53.7Q487.9 52.4 487.9 51.2Q487.9 49.9 487.9 49H495.4Q495.4 50.2 495.4 51.7Q495.4 53.2 495.4 54.5Q495.2 59.9 492.8 62.2Q490.3 64.5 484.8 64.5ZM512.9 64V24H520.4V64ZM536.9 64 542.5 24H554.3L559.8 64H552.1L551.3 55.6H545.5L544.6 64ZM546.2 49H550.6L549.7 40.2L549.1 30.6H547.7L547.1 40.2ZM586.2 64.5Q580.7 64.5 578.4 62.2Q576 59.9 575.8 54.5Q575.8 53.6 575.8 52.7Q575.8 51.7 575.8 50.8Q575.9 49.8 576 49H583Q582.9 50.8 582.9 52.6Q582.9 54.4 583 55.9Q583.2 57.1 583.9 57.7Q584.7 58.4 586.2 58.4Q587.7 58.4 588.4 57.7Q589 57.1 589.2 55.9Q589.3 55 589.3 54.2Q589.4 53.3 589.3 52.5Q589.3 51.6 589.2 50.8Q589.1 49.8 588.5 48.9Q588 48 586.8 47.8L582.7 46.7Q580.1 46 578.6 44.8Q577 43.5 576.4 41.6Q575.7 39.8 575.6 37.2Q575.6 36.1 575.6 35.3Q575.6 34.4 575.6 33.5Q575.7 29.9 576.8 27.7Q577.9 25.5 580.1 24.5Q582.4 23.5 586.2 23.5Q591.5 23.5 593.9 25.8Q596.3 28.1 596.5 33.5Q596.6 34.6 596.6 36.1Q596.5 37.7 596.4 39H589.2Q589.3 37.3 589.3 35.5Q589.4 33.8 589.3 32.1Q589.3 30.9 588.4 30.2Q587.6 29.6 586.2 29.6Q584.7 29.6 584 30.2Q583.2 30.9 583.1 32.1Q582.9 33.4 582.9 34.7Q582.9 36 583.1 37.2Q583.2 38.2 583.8 39.1Q584.4 39.9 585.6 40.2L589.2 41Q592 41.7 593.6 43Q595.2 44.3 595.9 46.3Q596.6 48.2 596.7 50.8Q596.8 51.4 596.8 52Q596.8 52.6 596.8 53.2Q596.7 53.9 596.7 54.5Q596.5 59.9 594.1 62.2Q591.7 64.5 586.2 64.5Z" fill="#0E0E10"/><path fill-rule="evenodd" d="M333.5 97.3L418 92L442.6 114.9L446.2 174.7L425 201.1L384.6 206.4L386.3 264.5L337 268ZM381 132.5L402.2 129L403.9 165.9L382.8 169.4ZM460.2 95.5L507.8 92L506 268L456.7 262.7ZM525.4 92L618.6 97.3L615.1 137.8L572.9 132.5L572.9 158.9L609.8 155.4L606.3 195.8L572.9 197.6L572.9 225.8L620.4 220.5L618.6 268L521.8 264.5ZM673.2 95.5L745.4 92L784.1 127.2L785.8 227.5L750.6 268L669.7 262.7ZM720.7 134.2L734.8 134.2L740.1 151.8L738.3 211.7L729.5 225.8L719 225.8ZM798.2 97.3L893.2 92L896.7 132.5L847.4 136L849.2 160.6L880.9 162.4L884.4 197.6L847.4 195.8L847.4 222.2L893.2 227.5L896.7 264.5L803.4 268ZM951.3 92L1037.5 97.3L1060.4 123.7L1055.1 180L1032.2 204.6L997 201.1L995.3 268L946 262.7ZM998.8 129L1016.4 134.2L1014.6 167.7L997 165.9ZM1111.4 95.5L1159 92L1197.7 264.5L1150.2 268L1144.9 238.1L1122 239.8L1116.7 266.2L1069.2 262.7ZM1127.3 201.1L1141.4 199.4L1134.3 150.1ZM1213.5 92L1262.8 95.5L1261 225.8L1305 220.5L1303.3 268L1210 262.7ZM1345.5 92L1405.4 97.3L1433.5 129L1430 232.8L1401.8 268L1343.8 264.5L1315.6 231L1319.1 127.2ZM1366.6 136L1384.2 139.5L1384.2 224L1364.9 222.2Z" fill="#0E0E10"/></svg>
+"""
+LOGO_OSCURO = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1435 280" width="1435" height="280"><path d="M132.1 214L132.2 224.5L129.7 234.7L124.9 244L118.6 252.2L111.3 259.3L103.4 265.4L94.8 270.5L85.5 274.1L75.8 275.9L66 275.8L56.4 274.4L47.1 272.1L37.9 269.2L28.6 265.4L19.7 260.3L11.8 253.4L5.8 244.7L2.3 234.7L1.3 224.3L2 214L3.8 204.1L6.3 194.6L9.7 185.3L14.5 176.6L20.8 168.8L28.5 162.4L37.2 157.5L46.5 153.9L56.1 151.4L66 150L76.1 150L86.2 152L95.4 156.2L103.5 162.4L110.2 169.8L115.8 177.8L121 186L125.7 194.6L129.7 203.9Z" fill="#F3F0E8"/><path d="M120.2 214L119.7 222.5L117 230.6L112.8 237.8L107.6 244.2L101.9 249.9L95.7 254.9L88.9 258.9L81.4 261.5L73.7 262.5L66 262.2L58.5 261.3L51 260.2L43.2 258.7L35.2 256.3L27.7 252.3L21.4 246.4L17.2 238.9L15.2 230.5L14.9 222.1L15.6 214L16.7 206.2L18.3 198.5L20.9 191L24.7 184L30 178L36.3 173.2L43.2 169.3L50.5 166.2L58 163.6L66 162L74.2 162L82.2 164.1L89.4 168.1L95.4 173.5L100.6 179.4L105.3 185.4L110.1 191.5L114.7 198.2L118.3 205.7Z" fill="#C08F5C"/><path d="M97.3 217.2L95.9 222.5L93.5 227.4L90.7 231.7L87.7 235.8L84.4 239.4L80.5 242.4L76 244.4L71.3 245.2L66.6 245.4L62.2 245.6L57.6 246.3L52.4 247.1L46.8 247.3L41.2 246.1L36.4 242.9L33.3 238.2L31.8 232.7L31.5 227.2L31.5 222.1L31.5 217.2L31.6 212.4L32.3 207.5L34.1 202.9L36.9 198.8L40.4 195.4L44.2 192.4L48.1 189.5L52.2 186.7L57 184.4L62.2 183.4L67.4 184.1L72.1 186.6L76.1 189.9L79.5 193.4L83 196.4L86.9 199.3L91 202.5L94.7 206.6L96.9 211.7Z" fill="none" stroke="#F3F0E8" stroke-width="6.1"/><path d="M72.9 219.8L72.2 221.8L71.6 223.7L70.8 225.5L69.6 227.1L68.1 228.2L66.2 228.9L64.5 229.3L62.9 229.8L61.3 230.8L59.6 232.2L57.4 233.5L54.9 234.1L52.5 233.6L50.7 232L49.6 229.8L49 227.5L48.6 225.3L48.2 223.5L47.6 221.7L47.3 219.8L47.5 217.8L48.1 216L49.1 214.4L50.1 212.9L51 211.2L52 209.4L53.4 207.6L55.2 206.3L57.4 205.9L59.6 206.5L61.5 207.7L63.1 208.9L64.7 209.7L66.6 210.1L68.7 210.6L70.9 211.6L72.5 213.2L73.3 215.3L73.4 217.6Z" fill="#F3F0E8"/><path d="M72.5 210L114.3 175L122.7 188.7Z" fill="#F3F0E8"/><path d="M47.2 239.9L35.3 266.5L25.5 259.3Z" fill="#F3F0E8"/><path d="M90.7 245.1L107.5 258.5L99.9 264.5Z" fill="#F3F0E8"/><g transform="translate(140 6) scale(0.92)" fill="#F3F0E8"><path d="M20 92C22 62 52 56 84 62C122 68 146 86 144 122C142 152 122 168 122 204C122 236 124 262 106 280C88 298 56 294 46 268C36 240 50 212 44 180C38 148 17 128 20 92Z"/><ellipse cx="38" cy="28" rx="20" ry="27" transform="rotate(-6 38 28)"/><ellipse cx="76" cy="24" rx="13" ry="19" transform="rotate(2 76 24)"/><ellipse cx="105" cy="34" rx="12" ry="17" transform="rotate(14 105 34)"/><ellipse cx="130" cy="50" rx="11" ry="15" transform="rotate(26 130 50)"/><ellipse cx="150" cy="72" rx="9" ry="13" transform="rotate(36 150 72)"/></g><path d="M334 64V24H344.9L347.9 36.8L350.6 57.4H351.9L350.5 41.1L349.9 24H357.1V64H345.8L342.8 50.9L340.7 30.5H339.3L340.6 48.6L341.2 64ZM385.5 64.5Q380 64.5 377.6 62.2Q375.1 59.9 375 54.5Q374.9 52 374.9 49.4Q374.9 46.7 374.9 44Q374.9 41.2 374.9 38.6Q374.9 36 375 33.5Q375.1 28.1 377.6 25.8Q380 23.5 385.5 23.5Q391.1 23.5 393.5 25.8Q395.9 28.1 396 33.5Q396.1 36 396.2 38.6Q396.2 41.3 396.2 44Q396.2 46.7 396.2 49.4Q396.1 52 396 54.5Q395.9 59.9 393.5 62.2Q391.1 64.5 385.5 64.5ZM385.5 58.4Q387 58.4 387.8 57.7Q388.5 57.1 388.5 55.9Q388.7 53.3 388.7 50.2Q388.8 47.2 388.8 44Q388.8 40.8 388.7 37.7Q388.7 34.6 388.5 32.1Q388.5 30.9 387.8 30.2Q387 29.6 385.5 29.6Q384.1 29.6 383.3 30.2Q382.5 30.9 382.5 32.1Q382.4 34.6 382.3 37.7Q382.3 40.8 382.3 44Q382.3 47.2 382.3 50.2Q382.4 53.3 382.5 55.9Q382.5 57.1 383.3 57.7Q384.1 58.4 385.5 58.4ZM418.7 64V30.6H412.3V24H432.6V30.6H426.2V64ZM448.9 64V24H456.4V64ZM484.8 64.5Q479.1 64.5 476.8 62.2Q474.4 59.9 474.2 54.5Q474.2 52.4 474.2 49.6Q474.2 46.9 474.2 44Q474.2 41 474.2 38.3Q474.2 35.6 474.2 33.5Q474.3 28.9 476.8 26.2Q479.3 23.5 484.8 23.5Q490.2 23.5 492.6 25.8Q495 28.1 495.2 33.5Q495.2 34.3 495.2 35.3Q495.2 36.2 495.2 37.2Q495.2 38.2 495.1 39H487.6Q487.7 38.1 487.7 36.8Q487.7 35.5 487.7 34.3Q487.7 33 487.7 32.1Q487.7 30.9 486.9 30.2Q486.1 29.6 484.8 29.6Q483.4 29.6 482.6 30.2Q481.8 30.9 481.7 32.1Q481.6 34.7 481.6 37.8Q481.6 40.8 481.6 44Q481.6 47.2 481.6 50.2Q481.6 53.2 481.7 55.9Q481.8 57.1 482.6 57.7Q483.4 58.4 484.8 58.4Q486.3 58.4 487.1 57.7Q487.9 57.1 487.9 55.9Q487.9 55 487.9 53.7Q487.9 52.4 487.9 51.2Q487.9 49.9 487.9 49H495.4Q495.4 50.2 495.4 51.7Q495.4 53.2 495.4 54.5Q495.2 59.9 492.8 62.2Q490.3 64.5 484.8 64.5ZM512.9 64V24H520.4V64ZM536.9 64 542.5 24H554.3L559.8 64H552.1L551.3 55.6H545.5L544.6 64ZM546.2 49H550.6L549.7 40.2L549.1 30.6H547.7L547.1 40.2ZM586.2 64.5Q580.7 64.5 578.4 62.2Q576 59.9 575.8 54.5Q575.8 53.6 575.8 52.7Q575.8 51.7 575.8 50.8Q575.9 49.8 576 49H583Q582.9 50.8 582.9 52.6Q582.9 54.4 583 55.9Q583.2 57.1 583.9 57.7Q584.7 58.4 586.2 58.4Q587.7 58.4 588.4 57.7Q589 57.1 589.2 55.9Q589.3 55 589.3 54.2Q589.4 53.3 589.3 52.5Q589.3 51.6 589.2 50.8Q589.1 49.8 588.5 48.9Q588 48 586.8 47.8L582.7 46.7Q580.1 46 578.6 44.8Q577 43.5 576.4 41.6Q575.7 39.8 575.6 37.2Q575.6 36.1 575.6 35.3Q575.6 34.4 575.6 33.5Q575.7 29.9 576.8 27.7Q577.9 25.5 580.1 24.5Q582.4 23.5 586.2 23.5Q591.5 23.5 593.9 25.8Q596.3 28.1 596.5 33.5Q596.6 34.6 596.6 36.1Q596.5 37.7 596.4 39H589.2Q589.3 37.3 589.3 35.5Q589.4 33.8 589.3 32.1Q589.3 30.9 588.4 30.2Q587.6 29.6 586.2 29.6Q584.7 29.6 584 30.2Q583.2 30.9 583.1 32.1Q582.9 33.4 582.9 34.7Q582.9 36 583.1 37.2Q583.2 38.2 583.8 39.1Q584.4 39.9 585.6 40.2L589.2 41Q592 41.7 593.6 43Q595.2 44.3 595.9 46.3Q596.6 48.2 596.7 50.8Q596.8 51.4 596.8 52Q596.8 52.6 596.8 53.2Q596.7 53.9 596.7 54.5Q596.5 59.9 594.1 62.2Q591.7 64.5 586.2 64.5Z" fill="#F3F0E8"/><path fill-rule="evenodd" d="M333.5 97.3L418 92L442.6 114.9L446.2 174.7L425 201.1L384.6 206.4L386.3 264.5L337 268ZM381 132.5L402.2 129L403.9 165.9L382.8 169.4ZM460.2 95.5L507.8 92L506 268L456.7 262.7ZM525.4 92L618.6 97.3L615.1 137.8L572.9 132.5L572.9 158.9L609.8 155.4L606.3 195.8L572.9 197.6L572.9 225.8L620.4 220.5L618.6 268L521.8 264.5ZM673.2 95.5L745.4 92L784.1 127.2L785.8 227.5L750.6 268L669.7 262.7ZM720.7 134.2L734.8 134.2L740.1 151.8L738.3 211.7L729.5 225.8L719 225.8ZM798.2 97.3L893.2 92L896.7 132.5L847.4 136L849.2 160.6L880.9 162.4L884.4 197.6L847.4 195.8L847.4 222.2L893.2 227.5L896.7 264.5L803.4 268ZM951.3 92L1037.5 97.3L1060.4 123.7L1055.1 180L1032.2 204.6L997 201.1L995.3 268L946 262.7ZM998.8 129L1016.4 134.2L1014.6 167.7L997 165.9ZM1111.4 95.5L1159 92L1197.7 264.5L1150.2 268L1144.9 238.1L1122 239.8L1116.7 266.2L1069.2 262.7ZM1127.3 201.1L1141.4 199.4L1134.3 150.1ZM1213.5 92L1262.8 95.5L1261 225.8L1305 220.5L1303.3 268L1210 262.7ZM1345.5 92L1405.4 97.3L1433.5 129L1430 232.8L1401.8 268L1343.8 264.5L1315.6 231L1319.1 127.2ZM1366.6 136L1384.2 139.5L1384.2 224L1364.9 222.2Z" fill="#F3F0E8"/></svg>
+"""
+# El mismo logo en imagen, para las placas que muestran WhatsApp, Facebook y X al compartir una nota.
+LOGO_PNG = """
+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
+"""
+LOGO = ('<picture><source srcset="logo-oscuro.svg" media="(prefers-color-scheme: dark)">'
+        '<img class="logo" src="logo.svg" alt="" width="1435" height="280"></picture>')
+LOGO_PIE = '<img class="logo" src="logo-oscuro.svg" alt="{marca}" width="1435" height="280" loading="lazy">'
+
+ilustraciones.COLORES_REGION["provincias"] = "#ffd23f"  # amarillo propio, para que no se confunda con Análisis
 
 CORTOS = {"sanjuan": "SJ", "cuyo": "CUYO", "pais": "PAÍS"}
 
@@ -277,6 +342,7 @@ LETRAS_PIXEL = {
     "7": ["11111", "00001", "00010", "00100", "01000", "01000", "01000"],
     "8": ["01110", "10001", "10001", "01110", "10001", "10001", "01110"],
     "9": ["01110", "10001", "10001", "01111", "00001", "00010", "01100"],
+    "¡": ["00100", "00000", "00100", "00100", "00100", "00100", "00100"],
     "!": ["00100", "00100", "00100", "00100", "00100", "00000", "00100"],
     " ": ["000", "000", "000", "000", "000", "000", "000"],
 }
@@ -324,19 +390,19 @@ def _fuego(cx, cy, p, clase, demora):
 
 def svg_navidad():
     arbol = _pixeles(ARBOLITO, 6, 2, 3, {"1": "px-verde", "2": "px-luz", "3": "px-estrella", "4": "px-tronco"})
-    arbol2 = _pixeles(ARBOLITO, 286, 2, 3, {"1": "px-verde", "2": "px-luz px-luz-b", "3": "px-estrella", "4": "px-tronco"})
-    letras, ancho = texto_pixel("FELIZ NAVIDAD!", 0, 0, 3, "px-texto")
-    x = (330 - ancho) // 2
-    return (f'<svg class="fiesta-svg" viewBox="0 0 330 46" shape-rendering="crispEdges" focusable="false" aria-hidden="true">'
+    arbol2 = _pixeles(ARBOLITO, 321, 2, 3, {"1": "px-verde", "2": "px-luz px-luz-b", "3": "px-estrella", "4": "px-tronco"})
+    letras, ancho = texto_pixel("¡FELIZ NAVIDAD!", 0, 0, 3, "px-texto")
+    x = (360 - ancho) // 2
+    return (f'<svg class="fiesta-svg" viewBox="0 0 360 46" shape-rendering="crispEdges" focusable="false" aria-hidden="true">'
             f'{arbol}<g transform="translate({x} 12)">{letras}</g>{arbol2}</svg>')
 
 
 def svg_anio_nuevo(anio):
-    letras, ancho = texto_pixel(f"FELIZ {anio}!", 0, 0, 3, "px-texto")
-    x = (330 - ancho) // 2
-    fuegos = (_fuego(24, 14, 3, "px-rojo", 1) + _fuego(60, 28, 3, "px-amarillo", 2) +
-              _fuego(272, 16, 3, "px-celeste", 3) + _fuego(306, 30, 3, "px-rosa", 1))
-    return (f'<svg class="fiesta-svg" viewBox="0 0 330 46" shape-rendering="crispEdges" focusable="false" aria-hidden="true">'
+    letras, ancho = texto_pixel(f"¡FELIZ {anio}!", 0, 0, 3, "px-texto")
+    x = (390 - ancho) // 2
+    fuegos = (_fuego(24, 14, 3, "px-rojo", 1) + _fuego(62, 28, 3, "px-amarillo", 2) +
+              _fuego(326, 16, 3, "px-celeste", 3) + _fuego(362, 30, 3, "px-rosa", 1))
+    return (f'<svg class="fiesta-svg" viewBox="0 0 390 46" shape-rendering="crispEdges" focusable="false" aria-hidden="true">'
             f'{fuegos}<g transform="translate({x} 12)">{letras}</g></svg>')
 
 
@@ -779,7 +845,7 @@ def imagen_compartir(titulo, region, marca, destino, etiqueta=""):
         from PIL import Image, ImageDraw, ImageFont
     except ImportError:
         return False
-    colores = {"sanjuan": "#ff5a36", "cuyo": "#8b7bff", "pais": "#2fb8ff", "analisis": "#c6ff3d"}
+    colores = {"sanjuan": "#ff5a36", "cuyo": "#8b7bff", "provincias": "#ffd23f", "pais": "#2fb8ff", "analisis": "#c6ff3d"}
     acento = colores.get(region, "#c6ff3d")
     fuente = AQUI / "recursos" / "fuentes" / "bigshoulders.woff2"
 
@@ -801,12 +867,8 @@ def imagen_compartir(titulo, region, marca, destino, etiqueta=""):
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, 1199, 629], outline="#0e0e10", width=12)
     d.rectangle([0, 0, 1199, 110], fill="#0e0e10")
-    # logo: sol, montaña y base, como en la página
-    d.rectangle([48, 25, 108, 85], fill="#0e0e10", outline="#f3f0e8", width=3)
-    d.ellipse([84, 37, 104, 57], fill="#ff5a36")
-    d.polygon([(53, 75), (64, 59), (72, 64), (82, 50), (92, 61), (103, 75)], fill="#f3f0e8")
-    d.rectangle([53, 75, 103, 80], fill="#c6ff3d")
-    d.text((128, 55), marca.upper(), font=letra(54), fill="#f3f0e8", anchor="lm")
+    # el logo, sobre la franja negra
+    img.paste(Image.open(io.BytesIO(base64.b64decode(LOGO_PNG))).convert("RGB"), (48, 12))
     if etiqueta:
         caja = d.textbbox((0, 0), etiqueta.upper(), font=letra(34))
         ancho = caja[2] - caja[0] + 36
@@ -870,6 +932,14 @@ def cabecera_google(titulo, descripcion, ruta, datos, tipo_og="website"):
     return "\n".join(partes) + "\n" + json_ld(datos)
 
 
+def aviso_errores():
+    """Si en sitio.json hay un "correo", invita a escribir ahí. Si no hay, no promete un contacto que no existe."""
+    correo = str(SITIO.get("correo") or "").strip()
+    if re.fullmatch(r"[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", correo):
+        return f'¿Viste uno? Escribinos a <a href="mailto:{e(correo)}">{e(correo)}</a> y lo corregimos a la vista.'
+    return "Si nos equivocamos, lo corregimos a la vista."
+
+
 def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inicio", total=None, hay_propias=False,
               ruta="", datos=None, tipo_og="website", con_script=False):
     enlaces_redes = "".join(
@@ -916,7 +986,7 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
 <div class="ticker"><div class="ancho">{barra}</div></div>
 <header class="tope">
   <div class="ancho tope-fila">
-    <a class="marca" href="index.html" aria-label="{e(marca)}, inicio">{LOGO}<span>{e(marca)}</span></a>
+    <a class="marca" href="index.html" aria-label="{e(marca)}, inicio">{LOGO}</a>
     <nav class="secciones" aria-label="Secciones">{enlaces}</nav>
   </div>
 </header>
@@ -929,9 +999,9 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
     <div class="pie-grilla">
       <div><h2>Seguinos</h2>{redes_html}</div>
       <div><h2>Transparencia</h2><p><a href="como-trabajamos.html">Cómo trabajamos y qué fuentes leemos</a></p></div>
-      <div><h2>Errores</h2><p>¿Viste uno? Avisanos y lo corregimos a la vista.</p></div>
+      <div><h2>Errores</h2><p>{aviso_errores()}</p></div>
     </div>
-    <p class="pie-marca">{LOGO}<span>{e(marca)}</span> · Escribimos cada nota con nuestras palabras, con información de medios y organismos públicos.</p>
+    <p class="pie-marca">{LOGO_PIE.format(marca=e(marca))} Escribimos cada nota con nuestras palabras, con información de medios y organismos públicos.</p>
   </div>
 </footer>
 </body>
@@ -1132,22 +1202,49 @@ def mapa_del_sitio(paginas):
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(filas) + "\n</urlset>\n")
 
 
+def nota_principal(n, numero, region):
+    """La noticia más importante, grande y arriba de todo."""
+    destino = pagina_de(n)
+    titular = f'<a href="{e(destino)}">{e(n.get("titulo"))}</a>' if destino else e(n.get("titulo"))
+    leer = f'<a class="leer" href="{e(destino)}">Leé la nota completa</a>' if destino else ""
+    imagen = imagen_nota(n, n.get("categoria", ""), region, "principal-imagen").replace('loading="lazy"', 'fetchpriority="high"')
+    return f"""<article class="principal acento-{e(region)}" id="nota-{numero}">
+  {imagen}
+  <span class="tag tag-{e(region)}">{e(etiqueta_region(n, region))}</span>
+  <h2 class="principal-titulo">{titular}</h2>
+  <p class="principal-resumen">{e(n.get("resumen"))}</p>
+  {leer}
+</article>"""
+
+
 def pagina_inicio(notas, marca, hoy, redes, propias=()):
     numeradas, bloques, resumen = [], [], []
+    # Arriba va la primera nota de San Juan que tenga foto; si ninguna tiene, la primera a secas.
+    con_foto = [n for n in notas if n.get("region") == "sanjuan" and SITIO.get("fotos_portada", {}).get(n.get("id", ""))]
+    if con_foto:
+        notas = con_foto[:1] + [n for n in notas if n is not con_foto[0]]
     k = 0
     for region in REGIONES:
         for n in [n for n in notas if n.get("region") == region]:
             k += 1
             numeradas.append((k, region, n))
+    principal = numeradas[0] if numeradas else None
     for region, nombre in REGIONES.items():
         de_region = [(k, n) for k, r, n in numeradas if r == region]
+        # La principal ya está arriba: no se repite abajo, salvo que sea la única de su sección.
+        if len(de_region) > 1 and de_region[0][0] == principal[0]:
+            de_region = de_region[1:]
         if not de_region:
             continue
         k0, n0 = de_region[0]
-        resumen.append(f'<li><a href="#nota-{k0}"><span class="tag tag-{e(region)}">{e(nombre)}</span>'
-                       f'<span class="linea">{e(n0.get("titulo"))}</span></a></li>')
+        enlace = pagina_de(n0) or f"#nota-{k0}"
+        if k0 != principal[0]:
+            resumen.append(f'<li><a href="{e(enlace)}"><span class="tag tag-{e(region)}">{e(nombre)}</span>'
+                           f'<span class="linea">{e(n0.get("titulo"))}</span></a></li>')
         cantidad = len(de_region)
         fichas = "\n".join(tarjeta(n, k, region) for k, n in de_region)
+        if k0 == principal[0]:  # única de su sección: sale también acá, sin repetir el identificador
+            fichas = fichas.replace(f' id="nota-{k0}"', "", 1)
         bloques.append(
             f'<section class="region region-{e(region)}" id="{e(region)}" aria-labelledby="t-{e(region)}">\n'
             f'<div class="ancho"><header class="region-cabeza"><h2 id="t-{e(region)}">{e(nombre)}</h2>'
@@ -1165,11 +1262,14 @@ def pagina_inicio(notas, marca, hoy, redes, propias=()):
     if not bloques:
         cuerpo = '<div class="ancho"><p class="vacio">Todavía no hay notas en esta edición. Volvé en un rato.</p></div>'
     else:
-        cuerpo = (franja_clima(SITIO.get("clima")) + f'<section class="portada"><div class="ancho portada-fila">'
-                  f'<h1 class="lema">Noticias de San Juan, Cuyo y todo el país. <span>Sin vueltas.</span> Contadas por nosotros.</h1>'
-                  f'<div class="briefing"><p class="briefing-titulo">Lo que tenés que saber hoy</p>'
-                  f'<ol>{"".join(resumen)}</ol></div>'
-                  f'</div></section>\n' + "\n".join(bloques))
+        lista = f'<ol>{"".join(resumen)}</ol>' if resumen else ""
+        aparte = (f'<div class="briefing"><p class="briefing-titulo">Lo que tenés que saber hoy</p>{lista}</div>'
+                  if lista else "")
+        destacada = nota_principal(principal[2], principal[0], principal[1]) if principal else ""
+        cuerpo = (f'<section class="portada"><div class="ancho">'
+                  f'<h1 class="lema">Noticias de San Juan, Cuyo y todo el país. <span>Sin vueltas.</span></h1>'
+                  f'<div class="portada-fila">{destacada}{aparte}</div>'
+                  f'</div></section>\n' + franja_clima(SITIO.get("clima")) + "\n".join(bloques))
     return plantilla(f"{marca} · Noticias de San Juan, Cuyo y todo el país", marca, cuerpo, redes,
                      "Las noticias de San Juan, Cuyo y Argentina, contadas con nuestras palabras y sin vueltas.",
                      hoy=hoy, actual="inicio", total=len(numeradas), hay_propias=bool(propias),
@@ -1213,7 +1313,7 @@ ESTILOS = """/* Noticias Pie de Palo. Estilo directo: bordes gruesos, sombras du
 @font-face{font-family:"Big Shoulders";src:url("fuentes/bigshoulders.woff2") format("woff2");font-weight:600 900;font-style:normal;font-display:swap}
 :root{
   --tinta:#0e0e10;--papel:#f3f0e8;--sup:#ffffff;--gris:#5a5a63;--borde:#0e0e10;
-  --sol:#ff5a36;--violeta:#8b7bff;--cielo:#2fb8ff;--lima:#c6ff3d;
+  --sol:#ff5a36;--violeta:#8b7bff;--cielo:#2fb8ff;--lima:#c6ff3d;--amarillo:#ffd23f;
   --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;
   --linea:2px;--sombra:6px 6px 0 var(--borde);--sombra-chica:3px 3px 0 var(--borde);
   --sans:"Inter","Helvetica Neue",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
@@ -1266,27 +1366,36 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .tope{background:var(--papel);border-bottom:var(--linea) solid var(--borde)}
 @media (min-width:700px){.tope{position:sticky;top:0;z-index:5}.secciones{flex:none;flex-wrap:nowrap}}
 .tope-fila{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s3);padding-top:var(--s3);padding-bottom:var(--s3)}
-.marca{font-family:var(--display);display:inline-flex;align-items:center;gap:var(--s2);text-decoration:none;font-weight:900;text-transform:uppercase;letter-spacing:.01em;font-size:1.625rem;line-height:1;white-space:nowrap}
-.logo{width:36px;height:36px;flex:none;border:var(--linea) solid var(--borde)}
+.marca{display:block;text-decoration:none;line-height:0}
+.logo{display:block;width:auto;height:52px}
+@media (min-width:700px){.logo{height:56px}}
 .secciones{display:flex;flex-wrap:wrap;gap:var(--s2)}
+/* En el celular las secciones van en un solo renglón que se desliza con el dedo */
+@media (max-width:699px){.secciones{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(-1 * var(--s4));padding:2px var(--s4) 5px;max-width:100vw;scrollbar-width:none}.secciones::-webkit-scrollbar{display:none}.pill{flex:none}}
 .pill{font-family:var(--display);display:inline-block;white-space:nowrap;padding:6px var(--s3);border:var(--linea) solid var(--borde);background:var(--sup);font-weight:800;font-size:1rem;text-decoration:none;text-transform:uppercase;letter-spacing:.05em;box-shadow:var(--sombra-chica);transition:transform var(--t),box-shadow var(--t)}
 .pill:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--borde)}
 .pill:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--borde)}
 .pill-sanjuan{background:var(--sol);color:#0e0e10}
 .pill-cuyo{background:var(--violeta);color:#0e0e10}
-.pill-provincias{background:var(--lima);color:#0e0e10}
+.pill-provincias{background:var(--amarillo);color:#0e0e10}
 .pill-pais{background:var(--cielo);color:#0e0e10}
 .pill[aria-current="page"]{background:var(--lima);color:#0e0e10}
 
-/* Portada: frase grande + resumen del día */
-.portada{border-bottom:var(--linea) solid var(--borde);padding:var(--s7) 0}
+/* Portada: la noticia principal + lo que tenés que saber hoy */
+.portada{border-bottom:var(--linea) solid var(--borde);padding:var(--s4) 0 var(--s6)}
+.lema{margin:0 0 var(--s4);font-family:var(--display);font-size:1.125rem;line-height:1.4;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
+@media (min-width:700px){.portada{padding:var(--s5) 0 var(--s7)}.lema{font-size:1.5rem;margin-bottom:var(--s5)}}
+.lema span{background:var(--lima);color:#0e0e10;padding:0 .3em;white-space:nowrap}
 .portada-fila{display:grid;gap:var(--s6)}
-@media (min-width:1024px){.portada-fila{grid-template-columns:1.25fr 1fr;align-items:end}}
-.lema{margin:0;font-family:var(--display);font-size:3rem;line-height:.92;font-weight:900;letter-spacing:-.01em;text-transform:uppercase;max-width:14ch}
-@media (max-width:379px){.lema{font-size:2.5rem}}
-@media (min-width:700px){.lema{font-size:5rem}}
-@media (min-width:1024px){.lema{font-size:6.5rem}}
-.lema span{background:var(--lima);color:#0e0e10;padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+@media (min-width:1024px){.portada-fila{grid-template-columns:1.7fr 1fr;align-items:start}}
+.principal-imagen{border:var(--linea) solid var(--borde);box-shadow:var(--sombra);line-height:0;margin:0 0 var(--s4)}
+.principal .foto-lugar .principal-imagen{margin-bottom:var(--s2)}
+.principal .foto-lugar .foto-credito{padding:var(--s1) 0 var(--s3)}
+.principal-titulo{text-wrap:balance;margin:var(--s3) 0;font-family:var(--display);font-size:2.375rem;line-height:1.06;font-weight:900;letter-spacing:-.005em}
+@media (min-width:700px){.principal-titulo{font-size:3.25rem}}
+.principal-titulo a{text-decoration:none}
+.principal-titulo a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.principal-resumen{margin:0 0 var(--s4);font-size:1.125rem;color:var(--gris);max-width:60ch}
 .bajada{font-size:1.25rem;max-width:52ch;margin:var(--s5) 0 0;color:var(--gris)}
 .briefing{background:var(--sup);border:var(--linea) solid var(--borde);box-shadow:var(--sombra);padding:var(--s5)}
 .briefing-titulo{margin:0 0 var(--s3);font-family:var(--display);font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--gris)}
@@ -1298,14 +1407,14 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .briefing .tag{justify-self:start}
 
 /* Regiones */
-.region{padding:var(--s7) 0;border-bottom:var(--linea) solid var(--borde);scroll-margin-top:72px}
+.region{padding:var(--s7) 0;border-bottom:var(--linea) solid var(--borde);scroll-margin-top:80px}
 .region-cabeza{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s3);margin-bottom:var(--s5)}
 .region-cabeza h2{margin:0;white-space:nowrap;font-family:var(--display);font-size:3.25rem;line-height:.9;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
 @media (min-width:700px){.region-cabeza h2{font-size:5.5rem}}
 .cuenta{font-family:var(--display);font-size:1rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:var(--linea) solid var(--borde);padding:2px var(--s2);background:var(--sup)}
 .region-sanjuan{--acento:var(--sol)}
 .region-cuyo{--acento:var(--violeta)}
-.region-provincias{--acento:var(--lima)}
+.region-provincias{--acento:var(--amarillo)}
 .region-pais{--acento:var(--cielo)}
 .region-cabeza h2::after{content:"";display:block;height:10px;margin-top:var(--s2);background:var(--acento,var(--lima));border:var(--linea) solid var(--borde)}
 
@@ -1323,9 +1432,9 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .tag{display:inline-block;font-family:var(--display);font-size:.875rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:2px 6px;border:1.5px solid var(--borde);background:var(--papel);color:var(--tinta)}
 .tag-sanjuan{background:var(--sol);color:#0e0e10;border-color:#0e0e10}
 .tag-cuyo{background:var(--violeta);color:#0e0e10;border-color:#0e0e10}
-.tag-provincias{background:var(--lima);color:#0e0e10;border-color:#0e0e10}
+.tag-provincias{background:var(--amarillo);color:#0e0e10;border-color:#0e0e10}
 .tag-pais{background:var(--cielo);color:#0e0e10;border-color:#0e0e10}
-.tag-ok{background:var(--lima);color:#0e0e10;border-color:#0e0e10}
+.tag-ok{background:var(--sup);color:var(--tinta)}
 .titular{margin:0 0 var(--s3);font-family:var(--display);font-size:1.5rem;line-height:1.08;font-weight:800;letter-spacing:0}
 .resumen{margin:0 0 var(--s5);color:var(--gris);max-width:65ch}
 .titular a{text-decoration:none}
@@ -1392,7 +1501,7 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 
 /* Pie */
 .pie{background:#0e0e10;color:#f3f0e8;padding:var(--s8) 0 var(--s6)}
-.pie-frase{margin:0 0 var(--s7);font-family:var(--display);font-size:3rem;line-height:.92;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+.pie .pie-frase{margin:0 0 var(--s6);font-family:var(--display);font-size:3rem;line-height:1.24;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
 @media (min-width:700px){.pie-frase{font-size:5rem}}
 .pie-frase span{color:var(--lima)}
 .pie-grilla{display:grid;gap:var(--s5);padding:var(--s5) 0;border-top:var(--linea) solid #f3f0e8;border-bottom:var(--linea) solid #f3f0e8}
@@ -1402,14 +1511,12 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .pie a{color:var(--lima)}
 .pronto{color:var(--lima)}
 .redes{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4)}
-.pie-marca{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2);margin-top:var(--s5)!important;font-size:.8125rem;color:#a7a7b0}
-.pie-marca span{font-family:var(--display);font-size:1.125rem;font-weight:900;text-transform:uppercase;color:#f3f0e8}
-.pie-marca .logo{width:24px;height:24px;border-color:#f3f0e8}
+.pie-marca{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s5);margin-top:var(--s5)!important;font-size:.8125rem;color:#a7a7b0}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.ficha:hover,.pill:hover{transform:none}}
 """
 
-ICONO = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" fill="#0e0e10"/><circle cx="31" cy="19" r="8" fill="#ff5a36"/><polygon points="4,38 13,25 19,29 27,17 35,26 44,38" fill="#f3f0e8"/><rect x="4" y="38" width="40" height="4" fill="#c6ff3d"/></svg>
+ICONO = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><rect width="512" height="512" fill="#FF5A36"/><path d="M258.8 322L258.9 336.1L255.6 349.8L249.1 362.3L240.6 373.3L230.8 382.8L220.2 391.1L208.7 397.9L196.2 402.7L183.2 405.1L170 405.1L157.1 403.2L144.6 400.1L132.2 396.1L119.8 391.1L107.8 384.2L97.1 374.9L89.1 363.2L84.4 349.8L83 335.8L84 322L86.4 308.8L89.8 295.9L94.4 283.5L100.8 271.7L109.2 261.2L119.6 252.6L131.3 246.1L143.8 241.3L156.7 237.9L170 235.9L183.6 236L197.1 238.7L209.6 244.3L220.4 252.6L229.4 262.6L237 273.3L243.8 284.4L250.2 295.9L255.6 308.4Z" fill="#0E0E10"/><path d="M242.8 322L242.2 333.4L238.6 344.3L232.9 354L225.9 362.6L218.3 370.3L210 377L200.8 382.4L190.7 385.8L180.3 387.1L170 386.8L159.9 385.6L149.8 384L139.4 382.1L128.7 378.9L118.5 373.5L110.1 365.5L104.4 355.4L101.8 344.2L101.4 332.9L102.3 322L103.8 311.5L106 301.2L109.4 291.1L114.6 281.7L121.6 273.6L130.1 267.1L139.4 262L149.1 257.7L159.3 254.3L170 252.2L181.1 252.2L191.8 254.9L201.4 260.4L209.5 267.6L216.4 275.6L222.8 283.6L229.2 291.8L235.4 300.7L240.3 310.9Z" fill="#F3F0E8"/><path d="M212 326.3L210.2 333.5L207 340L203.2 345.8L199.2 351.2L194.7 356.2L189.4 360.2L183.4 362.8L177.1 364L170.8 364.2L164.8 364.5L158.7 365.4L151.8 366.5L144.2 366.8L136.6 365.1L130.3 360.9L126 354.5L124 347.1L123.6 339.7L123.7 332.8L123.7 326.3L123.8 319.8L124.7 313.3L127.1 307.1L130.9 301.6L135.6 297.1L140.7 293L145.9 289.1L151.5 285.3L157.9 282.2L164.8 280.8L171.9 281.9L178.2 285.1L183.5 289.6L188.1 294.3L192.8 298.4L198 302.2L203.6 306.5L208.5 312.1L211.5 318.9Z" fill="none" stroke="#0E0E10" stroke-width="8.2"/><path d="M179.2 329.7L178.4 332.4L177.5 335L176.5 337.4L174.9 339.5L172.8 341.1L170.3 342L167.9 342.5L165.8 343.3L163.7 344.6L161.4 346.4L158.5 348.2L155.1 349L151.9 348.4L149.4 346.2L147.9 343.2L147.2 340.1L146.7 337.2L146 334.7L145.3 332.3L144.9 329.7L145.1 327.2L146 324.7L147.3 322.6L148.7 320.5L149.9 318.2L151.2 315.8L153 313.3L155.5 311.6L158.5 311.2L161.4 312L164 313.5L166.1 315.1L168.3 316.2L170.8 316.8L173.7 317.5L176.6 318.7L178.8 320.9L179.9 323.7L179.9 326.8Z" fill="#0E0E10"/><path d="M178.8 316.6L234.9 269.5L246.2 288Z" fill="#0E0E10"/><path d="M144.7 356.8L128.8 392.5L115.6 382.9Z" fill="#0E0E10"/><path d="M203.1 363.8L225.7 381.7L215.5 389.9Z" fill="#0E0E10"/><g transform="translate(262 98) scale(1.06)" fill="#0E0E10"><path d="M20 92C22 62 52 56 84 62C122 68 146 86 144 122C142 152 122 168 122 204C122 236 124 262 106 280C88 298 56 294 46 268C36 240 50 212 44 180C38 148 17 128 20 92Z"/><ellipse cx="38" cy="28" rx="20" ry="27" transform="rotate(-6 38 28)"/><ellipse cx="76" cy="24" rx="13" ry="19" transform="rotate(2 76 24)"/><ellipse cx="105" cy="34" rx="12" ry="17" transform="rotate(14 105 34)"/><ellipse cx="130" cy="50" rx="11" ry="15" transform="rotate(26 130 50)"/><ellipse cx="150" cy="72" rx="9" ry="13" transform="rotate(36 150 72)"/></g></svg>
 """
 
 # Cabeceras de seguridad para Vercel. La CSP no permite scripts, iframes ni formularios.
@@ -1436,6 +1543,25 @@ VERCEL = {
 }
 
 
+NACIONAL = re.compile(r"(?i)\b(milei|bullrich|villarruel|casa rosada|quinta de olivos|cadena nacional|riesgo pa[ií]s|"
+                      r"el senado|c[aá]mara de diputados|congreso de la naci[oó]n)\b")
+DE_SAN_JUAN = re.compile(r"(?i)san juan|sanjuanin|\b(25 de mayo|9 de julio|albard[oó]n|angaco|calingasta|caucete|chimbas|"
+                         r"iglesia|j[aá]chal|pocito|rawson|rivadavia|san mart[ií]n|santa luc[ií]a|sarmiento|ullum|"
+                         r"valle f[eé]rtil|zonda|barreal|rodeo|parque de mayo|villa krause|circunvalaci[oó]n|orrego|"
+                         r"difunta correa|ischigualasto|cuesta del viento|pie de palo|media agua|veladero)\b")
+
+
+def ubicar(n):
+    """Un medio sanjuanino también publica política nacional. Si la nota habla del Gobierno o el Congreso de la Nación
+    y no nombra ningún lugar de San Juan, va a País. Ante la duda, queda donde estaba."""
+    if n.get("region") != "sanjuan":
+        return n
+    corto = f"{n.get('titulo', '')} {n.get('resumen', '')}"
+    if NACIONAL.search(corto) and not DE_SAN_JUAN.search(f"{corto} {n.get('cuerpo', '')}"):
+        return dict(n, region="pais")
+    return n
+
+
 def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, propias=None, config=None):
     carpeta = Path(carpeta)
     if config is None:
@@ -1445,10 +1571,12 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
             config = {}
     # Notas guardadas de antes del arreglo: la bajada queda en sus oraciones completas, sin "..." al final.
     archivo = [dict(n, resumen=_sin_puntos_suspensivos(n.get("resumen", ""))) for n in (archivo or [])]
+    archivo, notas = [ubicar(n) for n in archivo], [ubicar(n) for n in notas]
     SITIO["hora_armado"] = hoy.strftime("%H:%M")
     SITIO["armado"] = hoy
     SITIO["clima"] = obtener_clima(hoy)
     SITIO["dominio"] = config.get("dominio", "")
+    SITIO["correo"] = config.get("correo", "")
     SITIO["verificacion_google"] = config.get("verificacion_google", "")
     if propias is None:
         propias = leer_propias(AQUI / "propias")
@@ -1536,6 +1664,8 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
     (carpeta / "como-trabajamos.html").write_text(pagina_como_trabajamos(marca, fuentes, redes), encoding="utf-8")
     (carpeta / "estilos.css").write_text(ESTILOS, encoding="utf-8")
     (carpeta / "icono.svg").write_text(ICONO, encoding="utf-8")
+    (carpeta / "logo.svg").write_text(LOGO_CLARO, encoding="utf-8")
+    (carpeta / "logo-oscuro.svg").write_text(LOGO_OSCURO, encoding="utf-8")
     (carpeta / "compartir.js").write_text(COMPARTIR_JS, encoding="utf-8")
     (carpeta / "reloj.js").write_text(RELOJ_JS + FIESTAS_JS, encoding="utf-8")
     # Fuente propia (Big Shoulders, licencia libre OFL): servida desde el mismo sitio, sin terceros.
