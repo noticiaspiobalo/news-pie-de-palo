@@ -1,5 +1,139 @@
 [
  {
+  "id": "3d59f2aa1e",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Verano Tech 2027 en Iglesia: talleres gratis de robótica para chicos y jóvenes",
+  "resumen": "Ya están abiertas las inscripciones para Verano Tech 2027, con talleres gratuitos de robótica y tecnología del 11 de enero al 12 de febrero. Se anotan online.",
+  "cuerpo": "El municipio de Iglesia abrió las inscripciones para Verano Tech 2027, una propuesta gratuita para que chicos y jóvenes arranquen o profundicen en robótica y habilidades tecnológicas. Se llama \"Verano de Competencias Tech\" y va desde el 11 de enero hasta el 12 de febrero de 2027.\n\nLos talleres prácticos son los martes y miércoles, y combinan aprendizaje técnico, trabajo en equipo y resolución creativa de desafíos. La convocatoria está dividida en dos categorías según la edad, para adaptar los contenidos a cada etapa.\n\nEl cierre será el viernes 12 de febrero, con una jornada de competencias donde los estudiantes presentan los proyectos que hicieron durante el verano.\n\nLa inscripción es online: el formulario se completa desde el enlace oficial del programa, y al cargar los datos se elige la sede del departamento donde se quiere cursar, para que quede cerca de cada localidad.\n\nEl programa lo impulsan el Gobierno de San Juan, a través de los ministerios de Producción, Trabajo e Innovación; de Educación; y de Minería. A nivel local, lo acompaña la Dirección de Educación y Desarrollo Local del municipio, junto con el Programa de Fortalecimiento Educativo.",
+  "categoria": "educación",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/el-municipio-iglesia-abre-las-inscripciones-verano-tech-2027-fechas-edades-y-como-anotarse-n6592111"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T17:59:35.468383-03:00"
+ },
+ {
+  "id": "a042bcb642",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "En San Juan se hicieron 98 trasplantes en 2026 y 175 personas siguen esperando un órgano",
+  "resumen": "El reporte provincial muestra cuántos trasplantes se hicieron el año pasado y cuántos sanjuaninos esperan un órgano. Los pacientes renales son la mayoría.",
+  "cuerpo": "Los renales fueron los más numerosos, con 30 operaciones: 27 con órganos de donantes fallecidos y tres con donantes vivos relacionados. Hubo 15 trasplantes de hígado, cuatro de corazón, tres renopancreáticos y 46 de córneas. No se registraron trasplantes de pulmón ni de intestino en la provincia.\n\nAhora mismo hay 177 personas en lista de espera para un trasplante, de las cuales dos no son de San Juan pero se atienden en hospitales locales. De ese total, 138 esperan un riñón y 30 un hígado. Además, hay 304 pacientes en proceso de inscripción para sumarse a la lista más adelante.\n\nEl reporte también indica que 163 personas siguen con medicación inmunosupresora, un tratamiento clave para quienes ya fueron trasplantados, tanto este año como antes.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/donacion-organos-san-juan-se-concretaron-casi-100-trasplantes-y-175-sanjuaninos-continuan-lista-espera-n6592102"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T17:59:35.468383-03:00"
+ },
+ {
+  "id": "a7b9b96b08",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Talleres de teatro de verano en el IOPPS: cuatro cursos nocturnos para enero",
+  "resumen": "El IOPPS Patio de Artes abrió inscripciones para cuatro talleres intensivos de teatro en enero, pensados para jóvenes y adultos. Los cupos son limitados.",
+  "cuerpo": "El IOPPS Patio de Artes, en Pedro Echagüe 475 Oeste, anunció sus Talleres de Verano 2027, con cuatro propuestas de teatro para jóvenes y adultos que se hacen en la Salita Chica.\n\nLos encuentros van a estar a cargo del director Marcelo Villanueva-Meyer, que trabajará con grupos chicos para dar un seguimiento más cercano a cada participante. Las clases son de 21:00 a 23:00, para aprovechar la noche cuando baja el calor.\n\nEl cronograma arranca la tercera semana de enero, con horarios de lunes a jueves. La oferta está pensada para gente que recién empieza y también para quienes ya tienen experiencia y quieren perfeccionarse.\n\nDesde la organización recomiendan reservar lugar con anticipación, porque los cupos son limitados. Para consultar aranceles, formas de pago o inscribirse, se puede escribir por WhatsApp al 264 4438416.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/el-escenario-sanjuanino-no-apaga-sus-luces-este-verano-llegan-los-talleres-intensivos-de-teatro-del-iopps_1798139798"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T17:59:35.468383-03:00"
+ },
+ {
+  "id": "581aa0a5b8",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "Cortaron la navegación bajo el puente Chaco-Corrientes por un choque",
+  "resumen": "Prefectura frenó el paso de barcos bajo el puente Chaco-Corrientes después de que un remolcador chocó y movió una defensa.",
+  "cuerpo": "En Chaco, la Prefectura interrumpió la navegación debajo del puente que une Chaco con Corrientes.\n\nSegún informó la fuerza, el motivo es el desplazamiento de una defensa, la estructura que protege los pilares del puente, luego de que un remolcador chocara contra ella.\n\nPor ahora no hay un horario confirmado para volver a habilitar el paso de embarcaciones. Quienes naveguen por la zona deberán estar atentos a los avisos oficiales antes de salir.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/338942-prefectura-interrumpio-la-navegacion-bajo-el-puente-chaco-corrientes"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T17:59:35.468383-03:00"
+ },
+ {
+  "id": "cc501a931f",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Por la lluvia en Tucumán, el río Dulce sube fuerte y piden cuidado en las costas",
+  "resumen": "El agua que sale de Río Hondo hacia el río Dulce está más de seis veces por encima de lo normal, después del temporal que desbordó el Canal Sur en Tucumán. Piden no meterse al río.",
+  "cuerpo": "En Tucumán, el temporal de la madrugada de este sábado hizo desbordar el Canal Sur, en la capital tucumana. Hubo anegamientos, árboles caídos y daños en varios puntos de la provincia, que estuvo bajo alerta roja del Servicio Meteorológico Nacional.\n\nAunque el Canal Sur no pasa por Santiago del Estero, sus aguas llegan al río Salí y de ahí al embalse de Río Hondo. Desde allí, el Dique Frontal regula cuánta agua se libera hacia el río Dulce, así que más agua desde Tucumán puede cambiar cómo se comporta el río acá.\n\nEl caudal del río Dulce ya viene en alza: según los registros difundidos, la erogación llegó a 369 metros cúbicos por segundo, cuando el valor habitual ronda los 60 m³/s.\n\nPor ahora, la atención está puesta en cómo evolucionan las lluvias en Tucumán, cuánta agua llega a Río Hondo y cuáles serán las próximas erogaciones del Dique Frontal.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577519/desbordo-canal-sur-tucuman-preocupa-impacto-podria-tener-rio-dulce"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T17:59:35.468383-03:00"
+ },
+ {
+  "id": "3854b11d83",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Neuquén capital: el oficialismo llega a las elecciones de febrero con ventaja",
+  "resumen": "A menos de dos meses de las elecciones municipales del 14 de febrero, el oficialismo de Neuquén capital aparece con ventaja frente a una oposición dividida.",
+  "cuerpo": "En Neuquén, las elecciones municipales de la capital son el 14 de febrero y el tablero ya empieza a mostrar quién tiene las de ganar. Según la nota, el oficialismo llega con siete años seguidos de gestión municipal, algo que le da previsibilidad y una base de apoyo fuerte.\n\nLa estrategia del oficialismo pasa por poner a María Pasqualini como candidata a intendenta, hasta ahora jefa de Gabinete, mientras Mariano Gaido encabeza la lista de concejales. Como la Carta Orgánica no permite que Gaido vaya por un tercer mandato seguido como intendente, esta fórmula busca mantener la continuidad de la gestión.\n\nEl texto destaca que la campaña de Pasqualini se centra en hablar de gestión y de temas cotidianos de los vecinos, sin caer en discursos de confrontación. También se menciona que su imagen viene creciendo en las mediciones de opinión pública y en redes.\n\nDel otro lado, la oposición capitalina aparece dividida en varias candidaturas que compiten por el mismo electorado crítico. Según la nota, el principal problema para esos espacios es que todavía no presentaron propuestas de gobierno concretas que conecten con los vecinos.\n\nLa nota original no aclara todos los datos de las mediciones citadas, así que hay que tomar con cuidado el panorama que pinta.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/mariano-gaido-y-maria-pasqualini-la-solidez-siete-anos-gestion-frente-una-oposicion-dispersa-y-libreto-n1266315"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T17:59:35.468383-03:00"
+ },
+ {
   "id": "e25af1c8bc",
   "region": "sanjuan",
   "provincia": "",
