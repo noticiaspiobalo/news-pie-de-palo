@@ -1,5 +1,117 @@
 [
  {
+  "id": "c3ba518eb8",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "Arrancó la venta de entradas para el primer clásico correntino del torneo",
+  "resumen": "Ya se pueden comprar las entradas para el primer clásico correntino del torneo. Quienes quieran ir al estadio tienen que conseguirlas con tiempo.",
+  "cuerpo": "La información disponible es breve y solo indica que la venta ya está habilitada. No se dieron a conocer en este momento detalles como precios, puntos de venta, horario del partido ni cantidad de localidades disponibles.\n\nQuienes piensen ir a la cancha conviene que estén atentos a los canales oficiales de los clubes para saber cómo comprar y qué requisitos hay para entrar.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398446-comienza-la-venta-de-entradas-para-el-primer-clasico-correntino-del-torneo"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T01:38:52.157316-03:00"
+ },
+ {
+  "id": "9278627dba",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "En La Plata, la quema de muñecos de fin de año tiene reglas más estrictas",
+  "resumen": "El Municipio de La Plata pidió que los muñecos de fin de año cumplan requisitos de seguridad, con inspecciones antes de la quema del 1° de enero.",
+  "cuerpo": "En La Plata, los grupos de cada barrio ya están terminando los muñecos para despedir 2026. Según el Municipio, se inscribieron 19 estructuras, pero en la calle hay bastantes más: un relevamiento independiente contó 43 armadas en distintos puntos de la ciudad, aunque no reemplaza al listado oficial.\n\nAntes de quemar, los responsables de las inscriptas hicieron una capacitación en el Centro de Operaciones Municipal, con Bomberos, el área de Explosivos del Ministerio de Seguridad bonaerense y el SAME. Ahí se repasaron pautas de armado, ubicación, quema y qué hacer ante una emergencia.\n\nLas reglas son claras: los muñecos no pueden medir más de seis metros de alto ni tres de ancho y largo, deben usar materiales permitidos y mantener alrededor un espacio de seguridad de tres veces su altura. No se pueden poner bajo cables o árboles, cerca de gas o estaciones de servicio, ni sobre caños de combustible. Tampoco se permite meter pirotecnia de estruendo ni explosivos.\n\nLos controles siguen este sábado y después los días 27, 28 y 29. El miércoles 30 se darán las autorizaciones, pero anotarse no alcanza: cada muñeco tiene que pasar las revisiones. El Municipio también avisó que no se pueden armar ni quemar dentro del casco urbano y que puede labrar actas y aplicar multas.\n\nLa quema queda para el viernes 1° de enero, entre las 0.01 y las 3, y después hay que limpiar el espacio público entre las 3 y las 6. Los grupos cuestionaron las medidas y piden reglas estables y avisadas con tiempo. Hay versiones distintas sobre el traslado a la rambla de Circunvalación, planteado en 2025, y por ahora no hay un punto de concentración difundido.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/la-tradicion-de-los-munecos-en-el-tramo-final-hacia-la-quema-la-ciudad_1798259672"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T01:38:52.157316-03:00"
+ },
+ {
+  "id": "5c91d556dd",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Catriel abre el calendario electoral de Río Negro con votación el 21 de marzo",
+  "resumen": "En Río Negro, Catriel convocó a elecciones para el 21 de marzo de 2027, la primera fecha electoral del año en la provincia. Los partidos ya empezaron a organizar sus internas.",
+  "cuerpo": "En Río Negro, la primera fecha electoral de 2027 va a ser en Catriel, que convocó a votar el 21 de marzo. Es el primer paso de un año que viene movido en la provincia, así que conviene ir ubicándose desde ya.\n\nJuntos Somos Río Negro ya armó su cronograma interno para definir candidaturas. Según lo que informaron, tiene previstas elecciones eventuales el 17 de enero, con plazo para cerrar las listas el 4 de ese mes.\n\nNuevo Encuentro también publicó un esquema parecido para definir su competencia el día 20 de enero.\n\nPor otro lado, en Viedma, el intendente Walter Cortés cerró el año con el Concejo Municipal aprobándole el presupuesto y la ordenanza fiscal. También consiguió el respaldo al cambio del Código Electoral Municipal, que había quedado trabado la semana anterior porque la oposición dejó la sesión sin quórum. Esta vez salió por apenas cinco votos a favor.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/politica/esto-es-en-off-neuquen-y-rio-negro-campana-gestos-politicos-y-algunas-escenas-fuera-de-libreto/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T01:38:52.157316-03:00"
+ },
+ {
+  "id": "92b49a0b08",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Sábado de tormentas y alerta naranja en Santiago del Estero tras una Navidad calurosa",
+  "resumen": "El Servicio Meteorológico Nacional anticipó tormentas fuertes y un alivio de temperatura para este sábado en Santiago del Estero. Hay alertas en nueve departamentos.",
+  "cuerpo": "En Santiago del Estero, el Servicio Meteorológico Nacional pronostica para este sábado 26 de diciembre un día inestable, con una mínima de 23 °C y una máxima de 27 °C. Después de días de calor fuerte, con sensación térmica que superó los 48 °C en Navidad, el cambio llega como un alivio.\n\nEn la Capital se esperan tormentas fuertes de madrugada y mañana, con probabilidad de lluvia entre el 40 y el 70 %. Por la tarde mejora el tiempo, con cielo parcialmente nublado y sin lluvias, y de noche queda despejado con unos 24 °C.\n\nPara el domingo 27 de diciembre el pronóstico marca temperaturas más agradables, entre 20 °C y 28 °C, y se mantiene una alerta amarilla por tormentas para la mañana en los nueve departamentos. Ojo que para el lunes se anticipan 30 °C y para el martes 32 °C, en la previa de Año Nuevo.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577445/tiempo-santiago-estero-para-este-sabado-26-diciembre-2026-alerta-naranja-tormentas-marcado-descenso-temperatura"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T01:38:52.157316-03:00"
+ },
+ {
+  "id": "6149889ffc",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "91 conductores dieron positivo en alcoholemia en Nochebuena y Navidad",
+  "resumen": "En la Ciudad y en rutas de todo el país, los controles de Nochebuena y Navidad dejaron 91 positivos de alcohol al volante. Desde el 1 de enero arranca un operativo especial de verano.",
+  "cuerpo": "En la Ciudad de Buenos Aires, el Gobierno porteño informó que hasta las 16 del viernes 25 controló a 6.165 conductores y encontró 34 positivos, cerca del 0,5%. De esos, 10 tenían más de 1 gramo de alcohol por litro de sangre y 23 quedaron entre 0,5 y 0,99. También dio positivo el acompañante de una moto, con 1,13 g/l. El valor más alto en la ciudad fue de 2,03 g/l. Los puestos, 20 en total repartidos por las 15 comunas, usaron el método \"embudo\", que la OMS recomienda para cuidar a los agentes y bajar la velocidad.\n\nEn las rutas, autopistas e ingresos a las ciudades, la Agencia Nacional de Seguridad Vial revisó 4.830 vehículos y registró 57 casos positivos. Además, labró 85 infracciones por papeles, elementos de protección y patentes. Las mediciones más altas fueron en la Panamericana, donde un conductor superó el límite del alcoholímetro, en Santo Tomé (Corrientes) con 2,71 g/l, y en Gaiman (Chubut) con 2,01 g/l. Los controles seguían durante todo el 25.\n\nPara lo que viene, la Agencia anunció un operativo especial de fiscalización desde el 1 de enero hasta el 3 de marzo, por las vacaciones. Si vas a manejar y tomaste algo, lo mejor es no hacerlo, porque el control puede aparecer en cualquier ruta.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/sociedad/controles-de-alcoholemia-91-positivos-entre-ciudad-y-nacion-aIU9M2h5E2CJ"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T01:38:52.157316-03:00"
+ },
+ {
   "id": "06568b46fc",
   "region": "provincias",
   "provincia": "Río Negro",
