@@ -1,5 +1,71 @@
 [
  {
+  "id": "6b600bb054",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Fin de semana con alivio el sábado y calor de 35 grados el domingo en San Juan",
+  "resumen": "El sábado 26 de diciembre habrá temperaturas más agradables, pero el domingo 27 el calor vuelve con máximas de hasta 35 grados. No se esperan lluvias en los dos días.",
+  "cuerpo": "Después del viento Sur que marcó la Navidad, los sanjuaninos van a tener un respiro del calor el sábado 26 de diciembre. Según el Servicio Meteorológico Nacional, la mínima será de 20 grados y la máxima de 30.\n\nDurante la madrugada del sábado todavía va a soplar viento Sur, con ráfagas de hasta 59 kilómetros por hora. Más tarde el viento se calma y cambia hacia el Este, y de noche vuelve a venir del Sur, pero sin ráfagas fuertes.\n\nEl domingo 27 de diciembre el termómetro vuelve a subir: la mínima se mantiene en 20 grados y la máxima llega a 35. A la tarde el viento gira hacia el Norte y sigue desde ahí hasta la noche.\n\nLa buena noticia es que no se esperan precipitaciones en ninguno de los dos días, así que si tenés planes al aire libre, es un buen momento para aprovecharlos. Eso sí, llevá agua y buscá sombra en las horas de más calor.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/caluroso-y-sin-lluvias-asi-estara-el-ultimo-fin-de-semana-del-ano-en-san-juan_1798249264"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T22:49:34.013206-03:00"
+ },
+ {
+  "id": "820277b7a2",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "Chaco recibe fondos de Nación para atender las inundaciones",
+  "resumen": "Nación giró $19.500 millones a cinco provincias afectadas por la crecida de los ríos, entre ellas el Chaco. Es plata para atender la emergencia en las zonas inundadas.",
+  "cuerpo": "En Chaco, el Gobierno nacional envió fondos para atender los daños que dejaron las inundaciones causadas por la crecida de los ríos.\n\nEn total, la Nación giró $19.500 millones a cinco jurisdicciones que sufren las consecuencias del agua. El Chaco es una de ellas, así que el dinero está pensado para ayudar a las familias y a las zonas que quedaron afectadas.\n\nNo se detallaron todavía en qué se va a gastar cada peso en la provincia, ni cuánto le tocó exactamente a cada una de las otras cuatro jurisdicciones.\n\nPara quienes siguen de cerca la situación en el Norte, la noticia suma a la ayuda que ya circula en la región y deja en claro que el tema sigue en agenda.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/338910-el-chaco-es-una-de-las-provincias-que-recibio-fondos-para-atender-las-inundaciones"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T22:49:34.013206-03:00"
+ },
+ {
+  "id": "5efa6dfc65",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Alerta amarilla por tormentas y granizo en Misiones para este sábado",
+  "resumen": "El Servicio Meteorológico Nacional emitió alerta amarilla por tormentas para Misiones este sábado 26 de diciembre, con granizo y fuertes vientos. La inestabilidad sigue el domingo.",
+  "cuerpo": "En Misiones, el Servicio Meteorológico Nacional puso alerta amarilla por tormentas para este sábado 26 de diciembre. Según el mapa de Alerta Temprana, va a estar vigente entre las 6 y las 12 horas en la zona Sur, el Centro y parte del Norte de la provincia.\n\nSe espera que haya tormentas con ráfagas fuertes, caída de granizo y lluvias intensas en los lugares afectados. Hacia la tarde y la noche, también podrían aparecer tormentas aisladas en toda la provincia. Las máximas van a llegar a 33°C en el Sur, 34°C en el Centro y 36°C en el Norte, y la sensación térmica podría pasar los 40°C.\n\nPara el domingo 27 la inestabilidad sigue, con tormentas de distinta intensidad y acumulados de entre 10 y 40 milímetros. La humedad podría llegar al 100%, pero las temperaturas bajan un poco, con máximas de 28°C a 30°C.\n\nEn la capital, la Oficina de Prevención Ante Desastres Naturales también emitió advertencia amarilla para el fin de semana. El riesgo de incendios va a ser medio el sábado y bajo el domingo, y la radiación ultravioleta se mantiene alta las dos jornadas. Ojo con salir sin protección al sol y con los caminos mojados.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172240/alerta-amarilla-por-tormentas-granizo-y-fuertes-vientos-para-misiones-este-sabado/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T22:49:34.013206-03:00"
+ },
+ {
   "id": "c02672ccf4",
   "region": "sanjuan",
   "provincia": "",
