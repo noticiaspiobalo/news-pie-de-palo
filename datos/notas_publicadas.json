@@ -1,5 +1,72 @@
 [
  {
+  "id": "c02672ccf4",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Llega el viento sur y baja el calor en San Juan después de Navidad",
+  "resumen": "El sábado 26 de diciembre se siente el alivio por el viento sur, con bajadas de hasta 10 grados según la zona. La tregua dura poco: el domingo vuelve a subir la temperatura.",
+  "cuerpo": "Según los pronósticos meteorológicos, el viento sur va a bajar las máximas entre 5 y 10 grados en la mayoría de las localidades, respecto del viernes. El cielo estaría mayormente despejado en el Gran San Juan.\n\nLa mayor diferencia se nota en la cordillera y en el norte. En Rodeo, la máxima pasaría de 34 a unos 24 grados. En San José de Jáchal y en Villa Basilio Nievas (Zonda), el termómetro bajaría 9 grados, de 39 a 30. En Ullum y Albardón la caída sería de 8 grados, de 40 a 32.\n\nEn el Gran San Juan, que incluye Capital, Rawson, Rivadavia, Chimbas, Santa Lucía y Pocito, la máxima bajaría de 41 a 34 grados. En Valle Fértil marcarían 28 grados, y en el este y sur, como Caucete, Angaco, San Martín y Sarmiento, la temperatura pasaría de 40 a 35.\n\nEl descanso no sería largo. Para el domingo 27 de diciembre, el calor vuelve a subir en buena parte de la provincia. En el Gran San Juan la máxima rondaría los 36 grados, y en Sarmiento podría llegar a 37. Solo la cordillera y Valle Fértil quedarían con temperaturas más moderadas, con máximas cerca de 27 grados.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/tras-el-calor-y-el-zonda-cuando-llega-el-viento-sur-san-juan-traer-alivio-n6592094"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T21:41:17.262188-03:00"
+ },
+ {
+  "id": "56f7376988",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "En Resistencia, ocho condenas por ataques de perros con multas y arrestos",
+  "resumen": "En Resistencia, el Juzgado de Faltas dictó ocho condenas durante 2026 por ataques de perros a personas y animales. Hubo chicos y adolescentes heridos de gravedad.",
+  "cuerpo": "Entre las víctimas hubo niños y adolescentes que sufrieron lesiones graves. También se registraron mascotas que murieron como consecuencia de los ataques.\n\nEl caso está a cargo de la jueza Marcela Cortés, según informó el propio juzgado. Los hechos muestran lo importante que es que los dueños se hagan cargo de sus perros para evitar accidentes.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/338907-ataques-de-perros-en-resistencia-ocho-condenas-con-multas-arrestos-y-decomisos"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T21:41:17.262188-03:00"
+ },
+ {
+  "id": "4ab604f812",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "Jujuy en alerta roja por tormentas: qué hacer antes del temporal",
+  "resumen": "El Servicio Meteorológico Nacional puso alerta roja por tormentas fuertes en Jujuy para este sábado 26 de diciembre. Las autoridades piden extremar cuidados desde temprano.",
+  "cuerpo": "La alerta roja es el nivel más alto de advertencia meteorológica y se activó para la región de los Valles, donde se espera que las condiciones lleguen hacia el mediodía del sábado. Se anticipan lluvias abundantes, mucha actividad eléctrica, ráfagas fuertes de viento y posible granizo.\n\nLa recomendación principal es quedarse en lugares seguros y evitar salir si no es necesario mientras dure el temporal. Antes de que empiece, conviene asegurar macetas, muebles de jardín y todo lo que el viento pueda mover, limpiar canaletas y desagües, y desconectar los electrodomésticos si es seguro hacerlo.\n\nSi entra agua a la casa, solo hay que cortar la luz desde un lugar seco y seguro. Las lluvias pueden hacer crecer ríos y arroyos de golpe, y generar anegamientos. Por eso, es clave alejarse de los cauces, sobre todo en las zonas de montaña.\n\nNo conviene refugiarse debajo de árboles, postes o estructuras inestables, ni suspender las indicaciones de evacuación si las dan los organismos de emergencia. También se recomienda suspender las actividades deportivas y recreativas al aire libre.\n\nPor si hay cortes de energía o evacuaciones, es buena idea tener a mano linternas, agua y lo esencial. Ante cualquier peligro, los jujeños pueden comunicarse con los organismos de emergencia de su zona.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/jujuy-alerta-roja-las-precauciones-que-debes-tomar-antes-que-llegue-la-tormenta-n300642"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-25T21:41:17.262188-03:00"
+ },
+ {
   "id": "bc057229f5",
   "region": "sanjuan",
   "provincia": "",

@@ -1,79 +1,79 @@
 {
- "hora": "2026-12-25T20:34-03:00",
+ "hora": "2026-12-25T21:41-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 35,
+   "temp": 31,
    "estado": "Despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 31,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "San Luis",
-   "temp": 24,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Córdoba",
-   "temp": 23,
-   "estado": "Llovizna"
-  },
-  {
-   "nombre": "Santa Fe",
-   "temp": 24,
-   "estado": "Tormenta"
-  },
-  {
-   "nombre": "Tucumán",
-   "temp": 30,
-   "estado": "Llovizna"
-  },
-  {
-   "nombre": "Jujuy",
-   "temp": 28,
-   "estado": "Algo nublado"
-  },
-  {
-   "nombre": "Santiago del Estero",
-   "temp": 38,
-   "estado": "Algo nublado"
-  },
-  {
-   "nombre": "Catamarca",
-   "temp": 31,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Neuquén",
-   "temp": 22,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Viedma",
    "temp": 27,
    "estado": "Despejado"
   },
   {
-   "nombre": "La Plata",
+   "nombre": "San Luis",
+   "temp": 22,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Córdoba",
+   "temp": 25,
+   "estado": "Tormenta"
+  },
+  {
+   "nombre": "Santa Fe",
    "temp": 23,
+   "estado": "Tormenta"
+  },
+  {
+   "nombre": "Tucumán",
+   "temp": 29,
+   "estado": "Llovizna"
+  },
+  {
+   "nombre": "Jujuy",
+   "temp": 26,
+   "estado": "Llovizna"
+  },
+  {
+   "nombre": "Santiago del Estero",
+   "temp": 36,
+   "estado": "Algo nublado"
+  },
+  {
+   "nombre": "Catamarca",
+   "temp": 29,
+   "estado": "Casi despejado"
+  },
+  {
+   "nombre": "Neuquén",
+   "temp": 20,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Viedma",
+   "temp": 25,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "La Plata",
+   "temp": 24,
    "estado": "Llovizna"
   },
   {
    "nombre": "Posadas",
-   "temp": 32,
-   "estado": "Despejado"
+   "temp": 31,
+   "estado": "Nublado"
   },
   {
    "nombre": "Resistencia",
-   "temp": 34,
-   "estado": "Casi despejado"
+   "temp": 33,
+   "estado": "Despejado"
   },
   {
    "nombre": "Corrientes",
-   "temp": 33,
+   "temp": 32,
    "estado": "Despejado"
   },
   {
