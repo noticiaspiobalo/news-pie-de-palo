@@ -1,5 +1,72 @@
 [
  {
+  "id": "200e287828",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Mía y Mateo, los nombres más elegidos para bebés en San Juan en 2026",
+  "resumen": "En San Juan se anotaron 8.330 bebés este año y los nombres preferidos son cortos e inspirados en series y películas. Mía y Mateo lideran por segundo año seguido.",
+  "cuerpo": "Según informó el Registro Civil de San Juan, Mía fue el nombre más elegido para las nenas: 225 bebés se llamaron así este año. Es la misma posición que tuvo en 2025, así que ya se sostiene como favorita por segundo año consecutivo.\n\nEn el caso de los varones, el primer lugar fue para Mateo, que también se mantiene arriba desde el año pasado. Entre los diez nombres más pedidos para mujeres, casi todos son cortos: solo Isabella supera las seis letras.\n\nLa tendencia general muestra que a los padres sanjuaninos les gustan los nombres breves, aunque también aparecen algunos más largos. Muchos de los nombres tienen inspiración internacional, vinculada a películas y a ficción que se ve en plataformas.\n\nEl año también tuvo un leve descenso en la cantidad de nacimientos respecto de 2025, en línea con la baja de natalidad que se registra en la provincia y en el país.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/los-nombres-mas-elegidos-bebes-sanjuaninos-denominaciones-cortas-e-inspiracion-internacional-marcan-la-tendencia-n6591985"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T08:30:31.401808-03:00"
+ },
+ {
+  "id": "01a4ba7989",
+  "region": "cuyo",
+  "provincia": "",
+  "titulo": "Fin de semana de calor en Mendoza: hasta 36 grados el lunes",
+  "resumen": "Después de Navidad sube el calor en Mendoza y el lunes podría llegar a 36 grados. Recién hacia la noche del lunes se esperan tormentas en el sur de la provincia.",
+  "cuerpo": "El domingo el panorama cambia: se pronostica un día caluroso, con cielo despejado y vientos del sur que después giran hacia el noreste. La máxima llegaría a 35 grados y la mínima bajaría a 20.\n\nEl lunes la temperatura sigue subiendo, con 36 grados de máxima y 22 de mínima, y vientos leves del noreste. Para ese día, lo único distinto son las tormentas que podrían aparecer de noche en el sur mendocino.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/fin-de-semana-de-calor-en-mendoza-con-maximas-de-hasta-35-grados/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T08:30:31.401808-03:00"
+ },
+ {
+  "id": "fe61045da2",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Figueroa llega con el camino despejado a la reelección en Neuquén",
+  "resumen": "Con La Libertad Avanza sin pelear la gobernación, el voto opositor en Neuquén se dispersaría entre varias listas. Eso podría ayudar al gobernador Rolando Figueroa en las elecciones de febrero.",
+  "cuerpo": "En Neuquén, las elecciones para gobernador son el 14 de febrero, y según el análisis que leímos, el gobernador Rolando Figueroa tendría un camino bastante despejado para ser reelecto.\n\nLa clave es que La Libertad Avanza, el partido del presidente Javier Milei, decidió no competir por la gobernación. Eso hace que no se arme una pelea de dos bandos como la que Figueroa enfrentó en 2023, cuando le ganó al MPN después de 60 años. Ahora el voto opositor se reparte entre varias opciones.\n\nTambién el Movimiento Popular Neuquino y el Partido Justicialista no van a presentarse con sus propios sellos. Por eso no está claro adónde irán sus votantes históricos, y eso también puede jugar a favor del oficialismo.\n\nDe los cinco partidos de la oposición que se presentan, ninguno aparece como un rival capaz de polarizar con Figueroa. Parte del voto libertario podría ir a Jorge Sobisch o a Francisco Sánchez, y el peronismo también se divide entre distintas listas.\n\nDe todas formas, en política nada está escrito y los escenarios pueden cambiar hasta el día de la votación.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/el-camino-electoral-rolando-figueroa-n1266258"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T08:30:31.401808-03:00"
+ },
+ {
   "id": "30b4504d5f",
   "region": "provincias",
   "provincia": "Misiones",
