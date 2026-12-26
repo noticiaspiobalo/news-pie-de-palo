@@ -1,5 +1,118 @@
 [
  {
+  "id": "85de98bb69",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "Temporal en Jujuy: cortes de luz, árboles caídos y alerta roja en varias zonas",
+  "resumen": "Un fuerte temporal con lluvia y viento golpeó Jujuy este sábado. Hay cortes de luz y árboles caídos en rutas, y rige alerta meteorológica.",
+  "cuerpo": "El temporal empezó a sentirse alrededor de las 10 de la mañana del sábado 26 de diciembre, con lluvias intensas y ráfagas fuertes en distintos puntos de la provincia. Según el Servicio Meteorológico Nacional, hay advertencias de nivel rojo, naranja y amarillo para diferentes zonas, con posibilidad de granizo y actividad eléctrica.\n\nPor el viento y el agua se cayeron árboles sobre rutas provinciales, y eso complicó la circulación de vehículos. También se cortó la luz en sectores de San Salvador de Jujuy, Perico y zonas cercanas.\n\nLa empresa de energía informó que el servicio ya se restableció en su totalidad en San Salvador de Jujuy. En Perico y otros sectores de alrededor, los trabajos para normalizar la luz siguen en marcha.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/jujuy/temporal-jujuy-cortes-luz-arboles-caidos-y-fuertes-lluvias-viento-pocos-minutos-n300649"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T14:03:18.031909-03:00"
+ },
+ {
+  "id": "24b9f79fd3",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Termas Rock 2027 suma a No Te Va Gustar y cierra su grilla de trece bandas",
+  "resumen": "El festival de rock de Termas de Río Hondo, en Santiago del Estero, confirmó su programa completo para el 22 y 23 de mayo. Se suma la banda uruguaya No Te Va Gustar.",
+  "cuerpo": "En Santiago del Estero se armó la grilla completa del Termas Rock 2027, la primera edición del festival. La novedad es el grupo uruguayo No Te Va Gustar, que va a tocar el domingo 23 de mayo en el Circuito Internacional de Termas de Río Hondo.\n\nEn total son trece agrupaciones repartidas en dos jornadas. La organización está a cargo de DB Producciones Sgo.\n\nEl festival apuesta a un perfil de rock nacional e internacional, con Termas de Río Hondo como escenario principal.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577486/termas-rock-2027-confirmo-grilla-completa-no-te-va-gustar-como-nueva-incorporacion"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T14:03:18.031909-03:00"
+ },
+ {
+  "id": "5f505d78ca",
+  "region": "provincias",
+  "provincia": "Catamarca",
+  "titulo": "En Catamarca, 39 presos cumplen perpetua y hay talleres que los juntan cada 15 días",
+  "resumen": "En Catamarca, 39 personas privadas de la libertad cumplen prisión perpetua, uno de cada diez condenados. El Gobierno provincial creó un consejo para pensar las políticas penitenciarias.",
+  "cuerpo": "En Catamarca, según datos del Servicio Penitenciario Provincial, 39 personas condenadas a prisión perpetua están alojadas en el sistema, que tiene 468 internos en total. Eso equivale a uno de cada diez condenados. La mayoría de los presos están en la unidad de Capayán, y las mujeres cumplen condena en la Unidad Penitenciaria Nº 2, en la capital.\n\nLas perpetuas corresponden en su mayoría a homicidios agravados, varios cometidos contra la pareja en contexto de violencia de género. Por otro lado, casi 6 de cada 10 internos están detenidos por delitos contra la integridad sexual, según informó la directora del Servicio, Yuliana Gallo, cuando hace cuatro años eran el 38%.\n\nDesde 2021 funcionan talleres voluntarios de encuentro cada 15 días, donde los participantes se ayudan entre sí. Según una psicóloga del Equipo Técnico de los Juzgados de Ejecución Penal, es la única iniciativa de ese tipo en el país. También se trabaja con el Programa Aulas Móviles, cursos de confección y gastronomía, y un proyecto de articulación con un Centro de Formación Profesional.\n\nPor otro lado, el Gobierno provincial creó el Consejo Asesor de Políticas Penitenciarias, por resolución del ministro de Gobierno, Seguridad y Justicia, Alberto Natella. Es un órgano técnico y consultivo, con recomendaciones no vinculantes. Su primera reunión fue el 10 de diciembre, y sus integrantes trabajan ad honorem, se reúnen al menos una vez por mes y tienen 60 días para presentar el reglamento interno.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "El Ancasti",
+    "link": "https://www.elancasti.com.ar/policiales/en-catamarca-39-personas-privadas-la-libertad-cumplen-prision-perpetua-n628677"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T14:03:18.031909-03:00"
+ },
+ {
+  "id": "3c32fae40b",
+  "region": "provincias",
+  "provincia": "Santa Fe",
+  "titulo": "El Paraná ya está a centímetros de la altura de evacuación en Santa Fe capital",
+  "resumen": "En Santa Fe, el río Paraná subió hasta 5,67 metros y quedó casi en el nivel de evacuación. Hay 329 personas alojadas en centros de asistencia de la ciudad.",
+  "cuerpo": "En Santa Fe, el río Paraná sigue subiendo y llegó a 5,67 metros en el Puerto de la ciudad, según datos de Prefectura Naval Argentina. El nivel de evacuación está en 5,70 metros, así que faltan apenas tres centímetros. Hay versiones distintas sobre la medición exacta del día, porque algunos registros marcan 5,64 metros y otros 5,61 metros en momentos diferentes.\n\nEn el río Salado también hay una suba fuerte. Según el Gobierno de la provincia, en Recreo el agua creció 51 centímetros en una jornada y llegó a 4,52 metros.\n\nLa Municipalidad de Santa Fe informó que siguen alojadas 329 personas en los centros de asistencia: 284 en Alto Verde y 45 en Colastiné Sur. Entre ellas hay 197 mayores y 132 menores. Durante el día no hubo nuevos ingresos.\n\nPara ampliar la capacidad, ya se terminaron 31 módulos habitacionales en el Centro de Asistencia Integral Nº 3 de Colastiné Norte, hechos con un convenio con la ONG TECHO. También avanzan los trabajos para una segunda etapa. Además, el municipio hace controles de plagas y seguimiento sanitario para las familias que se quedaron en sus casas en la costa.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "UNO Santa Fe",
+    "link": "https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-santa-fe-el-rio-llego-567-metros-y-quedo-solo-tres-centimetros-del-nivel-evacuacion-n10299643.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T14:03:18.031909-03:00"
+ },
+ {
+  "id": "57cbd5ab17",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Groundwork: entrenar en el piso para recuperar movilidad de cadera",
+  "resumen": "Cada vez cuesta más sentarse en el suelo o agacharse, y una cadera rígida suele ser la causa. Entrenar en el piso puede ayudar a recuperar movimiento.",
+  "cuerpo": "Mucha gente nota que le cuesta levantarse de una silla baja, agacharse a recoger algo o sentarse con las piernas cruzadas. Según explica la nota, detrás de eso suele haber una cadera rígida, que se acostumbra a moverse siempre dentro de los mismos márgenes por pasar tanto tiempo sentada.\n\nLa cadera conecta las piernas con la columna, así que cuando pierde movilidad el cuerpo compensa con dolores de espalda baja, molestias en las rodillas y menos equilibrio al moverse.\n\nEl groundwork propone trabajar en el suelo. Daniel De Falco, educador del movimiento y creador de esta metodología, sostiene que al apoyarse en el piso el cuerpo recibe más información y puede descomprimir zonas que de pie están tensas todo el tiempo.\n\nLa práctica combina giros, inclinaciones y cambios de apoyo entre manos, rodillas y pies. Según el especialista, esto ayuda a disociar el movimiento de las piernas respecto de la pelvis y a pasar esas mejoras a gestos cotidianos como subir escaleras o levantarse sin ayuda.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/salud/movilidad-de-cadera-que-es-el-groundwork-y-como-ayuda-a-recuperar-el-movimiento-nid25122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T14:03:18.031909-03:00"
+ },
+ {
   "id": "d9486b8ae1",
   "region": "provincias",
   "provincia": "Jujuy",
