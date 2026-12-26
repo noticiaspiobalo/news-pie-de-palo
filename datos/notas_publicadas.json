@@ -1,5 +1,53 @@
 [
  {
+  "id": "de33e12aaa",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "El Gobierno giró $19.500 millones a cinco provincias por las inundaciones de El Niño",
+  "resumen": "Nación mandó ATN a Córdoba, Formosa, Misiones, Chaco y Corrientes por las crecidas. En diciembre ya suma $32.500 millones y el fenómeno seguiría hasta marzo de 2027.",
+  "cuerpo": "Según se informó desde el Gobierno nacional, los nuevos envíos de Aportes del Tesoro Nacional (ATN) suman $19.500 millones. Córdoba recibió $5.000 millones, Formosa, Misiones y Chaco $4.000 millones cada una, y Corrientes $2.500 millones. Son fondos para las provincias golpeadas por las lluvias y las crecidas de los ríos.\n\nCon este giro, el total de ATN de diciembre llega a $32.500 millones. Antes, el 9 de diciembre se habían repartido $13.000 millones entre Misiones, Santa Fe, Corrientes y Jujuy. Corrientes y Misiones ya recibieron dos envíos en el mes.\n\nUn dato que llamó la atención es que Formosa, gobernada por Gildo Insfrán, recibió ATN por primera vez en lo que va de la gestión de Javier Milei, según datos de la consultora Politikon Chaco. Desde el inicio de 2026, los ATN totalizan $235.500 millones repartidos entre 16 provincias, con Misiones como la más beneficiada.\n\nEl fenómeno de El Niño empezó este año y se espera que dure hasta marzo de 2027, con más lluvias, tormentas fuertes y riesgo de inundaciones en gran parte del país. En el norte, se sumaron alertas meteorológicas en varias provincias.\n\nEn Tucumán, un temporal en la Nochebuena dejó calles anegadas, cortes de luz y familias aisladas, y un chico de 12 años murió electrocutado. Las lluvias superaron los 200 milímetros en algunas localidades de la provincia.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/argentina/por-las-inundaciones-el-gobierno-le-giro-19500-millones-cinco-provincias-afectadas-n6592049"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/sociedad/inundaciones-por-el-nino-el-gobierno-giro-19.500-millones-y-un-temporal-golpeo-tucuman-aeLYN2x3Jo4I"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-26T02:33:12.398839-03:00"
+ },
+ {
+  "id": "c62df879d3",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Rusia atacó Kiev con misiles apenas terminó la tregua de Navidad",
+  "resumen": "Después del alto el fuego por Navidad, Rusia lanzó misiles balísticos contra la capital de Ucrania, que dejaron cortes de luz y de agua.",
+  "cuerpo": "En Ucrania, Rusia lanzó una serie de ataques con misiles balísticos contra Kiev, la capital, apenas terminó el primer alto el fuego pactado por las fiestas. Según informó el alcalde Vitali Klitschko, la ciudad quedó bajo ataque y pidió a la población que se quede en los refugios. Los bombardeos provocaron cortes de luz y de agua.\n\nEn la región de Donetsk, el gobernador Vadim Filashkin informó que las fuerzas rusas bombardearon 13 localidades en las últimas 24 horas. En Sloviansk, a unos 15 kilómetros del frente, un ataque con drones dejó un muerto y un herido, y en la aldea cercana de Malotaranivka murió otra persona. En total, se informaron dos muertos y seis heridos en la región.\n\nEl Ministerio de Defensa ruso acusó a Ucrania de violar el cese de combates en 3556 ocasiones. Desde Ucrania, en cambio, se dijo que el alto el fuego casi se respetó, con incidentes menores en el frente, aunque ahora los ataques volvieron con fuerza.\n\nEl enviado estadounidense Jared Kushner, que participa de las negociaciones, expresó en la red social X su deseo de que la paz dure. Por su parte, Zelensky propuso que no se reanuden las hostilidades después de las treguas, pero el Kremlin dijo que el cese al fuego seguía en curso. Según se supo, Moscú no aceptó extender la pausa.\n\nLas próximas treguas de 48 horas están previstas del 31 de diciembre al 2 de enero, por Año Nuevo, y del 6 al 8 de enero, por la Navidad ortodoxa.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/el-mundo/guerra-en-ucrania-rusia-lanzo-un-poderoso-ataque-contra-kiev-tras-el-alto-al-fuego-por-navidad-nid25122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/internacional/tras-la-tregua-de-navidad-rusia-lanzo-misiles-contra-kiev-la-capital-de-ucrania-aZeEP9R9wlf6"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-26T02:33:12.398839-03:00"
+ },
+ {
   "id": "c3ba518eb8",
   "region": "provincias",
   "provincia": "Corrientes",

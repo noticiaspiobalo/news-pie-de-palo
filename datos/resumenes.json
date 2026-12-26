@@ -1,30 +1,4 @@
 {
- "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/": {
-  "resumen": {
-   "titulo": "La Corte frenó una nueva reelección de Insfrán en Formosa y él respondió",
-   "resumen": "La Corte Suprema declaró inconstitucional la cláusula que permitía a Gildo Insfrán buscar un noveno mandato consecutivo en Formosa, y el fallo también alcanza al vicegobernador Eber Solís. El gobernador contestó con un comunicado en el que prioriza la asistencia por el fenómeno…",
-   "cuerpo": "Desde San Juan el impacto directo es, por ahora, nulo, pero es un caso de política nacional que vale la pena seguir de cerca. Según el máximo tribunal, la cláusula transitoria de la Constitución formoseña era un recurso para esquivar un fallo de 2024 que ya había invalidado la reelección indefinida en esa provincia.\n\nInsfrán respondió con un comunicado dirigido a los habitantes de la provincia. Dijo que su prioridad ahora es asistir a las familias afectadas por el fenómeno hídrico que golpea la región, y que las cuestiones electorales se discutirán el año que viene. También cuestionó que el fallo tenga, según él, argumentos políticos discutibles, y afirmó que sienta un precedente peligroso para el federalismo.\n\nEn el mensaje también reivindicó su trayectoria con la frase \"nunca me doblegué ante los poderosos\" y defendió el llamado Modelo Formoseño. Criticó además al poder central de Buenos Aires por haber decidido durante mucho tiempo sobre la provincia desde lejos.\n\nLo que viene es la discusión electoral de 2027 en Formosa, que el propio gobernador dice que se va a definir en las urnas.",
-   "categoria": "política",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-23T01:44:38.329685-03:00",
-  "v": 5
- },
- "https://www.lanacion.com.ar/espectaculos/personajes/clint-eastwood-el-ultimo-gran-exponente-de-un-hollywood-que-ya-no-existe-nid23122026/": {
-  "resumen": {
-   "titulo": "Murió Clint Eastwood a los 96 años en Carmel, California",
-   "resumen": "Clint Eastwood falleció a los 96 años en Carmel, California, dos años después de retirarse de la actividad sin anuncio público. Su obra, de la tradición clásica de Hollywood, incluyó una etapa final más humanista.",
-   "cuerpo": "Según informó la prensa cinematográfica, el actor y director murió a los 96 años en Carmel, el enclave de California donde vivía y donde llegó a ser alcalde en algún momento.\n\nSe supo que Eastwood se había retirado de la actividad dos años antes, sin un anuncio público, en línea con su perfil discreto de los últimos años.\n\nSe destaca que su última etapa como realizador tuvo un tono más humanista, cerrada en 2024 con Jurado n° 2, un film que, según se comentó, tuvo poca promoción por parte de Warner, el estudio con el que trabajó casi toda su vida.\n\nEntre sus títulos más recordados también aparece 15.17: Tren a París, con víctimas reales de un atentado actuando en la recreación del hecho. Hay lecturas distintas sobre su figura política, que incluyó su apoyo al Partido Republicano, pero se remarca que su obra no se puede reducir a una sola mirada.",
-   "categoria": "otros",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-23T01:44:41.198304-03:00",
-  "v": 5
- },
  "https://www.perfil.com/internacional/estados-unidos-hundio-a-otra-presunta-narcolancha-en-el-mar-caribe-dos-muertos-aZGqc9y8ZLDA": {
   "resumen": {
    "titulo": "Estados Unidos hundió otra presunta narcolancha en el Caribe y mató a dos personas",
@@ -4864,6 +4838,58 @@
    "alertas": []
   },
   "cuando": "2026-12-26T01:39:41.217318-03:00",
+  "v": 7
+ },
+ "https://www.eldia.com/policiales/crimen-en-la-nochebuena-de-la-plata-mato-a-su-padre-a-punaladas-y-quedo-detenido-policiales_1798203600": {
+  "resumen": {
+   "titulo": "Navidad trágica en La Plata: un hombre de 64 años murió a manos de su hijo",
+   "resumen": "En La Plata, un hombre de 64 años fue asesinado a puñaladas por su hijo de 25 durante la Nochebuena. El acusado quedó detenido y su caso va a incluir una evaluación de salud mental.",
+   "cuerpo": "En La Plata, la Nochebuena terminó con un parricidio que dejó conmocionado a todo el barrio San Carlos. Según informaron voceros del caso, Diego Richard Flores de Souza, de 64 años y de nacionalidad uruguaya, murió apuñalado dentro de su casa, en la zona de 49 entre 143 y 144.\n\nSe supo que el joven estaría mal de salud mental: voceros del caso indicaron que padece esquizofrenia. Esto deberá ser evaluado por profesionales para saber si comprendía lo que hacía y si podía dirigir sus acciones. Tener este diagnóstico no significa, por sí solo, que la persona sea inimputable.\n\nTambién se supo que familiares presentes en la casa señalaron que no sería la primera vez que el joven intentaba matar a su padre. Los investigadores deberán confirmar si existían antecedentes concretos de violencia.\n\nLa causa está a cargo del fiscal Álvaro Garganta, de la UFI N° 16 de La Plata. El hijo quedó aprehendido y a disposición de la Justicia, acusado de homicidio agravado por el vínculo.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-26T02:33:25.702997-03:00",
+  "v": 7
+ },
+ "https://www.diarioepoca.com/1398443-detuvieron-a-un-hombre-al-recuperar-una-moto-y-un-televisor": {
+  "resumen": {
+   "titulo": "En Corrientes detuvieron a un hombre y recuperaron una moto y un televisor robados",
+   "resumen": "En Corrientes la Policía detuvo a un hombre y recuperó una moto y un televisor que habían sido robados. Un sospechoso se escapó durante uno de los allanamientos.",
+   "cuerpo": "En Corrientes, los operativos se hicieron en la capital de la provincia, en Paso de los Libres y en Santa Rosa. Según informaron las fuentes oficiales, en esos procedimientos se detuvo a un hombre y se recuperaron los objetos denunciados.\n\nEntre lo recuperado también apareció una cartera que le habían robado a una mujer mayor. Se trata de un hecho que afectó directamente a una vecina de la provincia y que ahora tiene una parte de sus pertenencias de vuelta.\n\nEn una de las requisas, el sospechoso logró escapar antes de que lo atraparan. No se informaron más datos sobre esa persona en los textos disponibles.\n\nPor ahora, la información que circula no detalla la cantidad de allanamientos ni si hay más personas investigadas.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: policia"
+   ]
+  },
+  "cuando": "2026-12-26T02:33:28.391323-03:00",
+  "v": 7
+ },
+ "https://www.diariodecuyo.com.ar/argentina/por-las-inundaciones-el-gobierno-le-giro-19500-millones-cinco-provincias-afectadas-n6592049|https://www.perfil.com/sociedad/inundaciones-por-el-nino-el-gobierno-giro-19.500-millones-y-un-temporal-golpeo-tucuman-aeLYN2x3Jo4I": {
+  "resumen": {
+   "titulo": "El Gobierno giró $19.500 millones a cinco provincias por las inundaciones de El Niño",
+   "resumen": "Nación mandó ATN a Córdoba, Formosa, Misiones, Chaco y Corrientes por las crecidas. En diciembre ya suma $32.500 millones y el fenómeno seguiría hasta marzo de 2027.",
+   "cuerpo": "Según se informó desde el Gobierno nacional, los nuevos envíos de Aportes del Tesoro Nacional (ATN) suman $19.500 millones. Córdoba recibió $5.000 millones, Formosa, Misiones y Chaco $4.000 millones cada una, y Corrientes $2.500 millones. Son fondos para las provincias golpeadas por las lluvias y las crecidas de los ríos.\n\nCon este giro, el total de ATN de diciembre llega a $32.500 millones. Antes, el 9 de diciembre se habían repartido $13.000 millones entre Misiones, Santa Fe, Corrientes y Jujuy. Corrientes y Misiones ya recibieron dos envíos en el mes.\n\nUn dato que llamó la atención es que Formosa, gobernada por Gildo Insfrán, recibió ATN por primera vez en lo que va de la gestión de Javier Milei, según datos de la consultora Politikon Chaco. Desde el inicio de 2026, los ATN totalizan $235.500 millones repartidos entre 16 provincias, con Misiones como la más beneficiada.\n\nEl fenómeno de El Niño empezó este año y se espera que dure hasta marzo de 2027, con más lluvias, tormentas fuertes y riesgo de inundaciones en gran parte del país. En el norte, se sumaron alertas meteorológicas en varias provincias.\n\nEn Tucumán, un temporal en la Nochebuena dejó calles anegadas, cortes de luz y familias aisladas, y un chico de 12 años murió electrocutado. Las lluvias superaron los 200 milímetros en algunas localidades de la provincia.",
+   "categoria": "economía",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-26T02:33:32.136870-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/el-mundo/guerra-en-ucrania-rusia-lanzo-un-poderoso-ataque-contra-kiev-tras-el-alto-al-fuego-por-navidad-nid25122026/|https://www.perfil.com/internacional/tras-la-tregua-de-navidad-rusia-lanzo-misiles-contra-kiev-la-capital-de-ucrania-aZeEP9R9wlf6": {
+  "resumen": {
+   "titulo": "Rusia atacó Kiev con misiles apenas terminó la tregua de Navidad",
+   "resumen": "Después del alto el fuego por Navidad, Rusia lanzó misiles balísticos contra la capital de Ucrania, que dejaron cortes de luz y de agua.",
+   "cuerpo": "En Ucrania, Rusia lanzó una serie de ataques con misiles balísticos contra Kiev, la capital, apenas terminó el primer alto el fuego pactado por las fiestas. Según informó el alcalde Vitali Klitschko, la ciudad quedó bajo ataque y pidió a la población que se quede en los refugios. Los bombardeos provocaron cortes de luz y de agua.\n\nEn la región de Donetsk, el gobernador Vadim Filashkin informó que las fuerzas rusas bombardearon 13 localidades en las últimas 24 horas. En Sloviansk, a unos 15 kilómetros del frente, un ataque con drones dejó un muerto y un herido, y en la aldea cercana de Malotaranivka murió otra persona. En total, se informaron dos muertos y seis heridos en la región.\n\nEl Ministerio de Defensa ruso acusó a Ucrania de violar el cese de combates en 3556 ocasiones. Desde Ucrania, en cambio, se dijo que el alto el fuego casi se respetó, con incidentes menores en el frente, aunque ahora los ataques volvieron con fuerza.\n\nEl enviado estadounidense Jared Kushner, que participa de las negociaciones, expresó en la red social X su deseo de que la paz dure. Por su parte, Zelensky propuso que no se reanuden las hostilidades después de las treguas, pero el Kremlin dijo que el cese al fuego seguía en curso. Según se supo, Moscú no aceptó extender la pausa.\n\nLas próximas treguas de 48 horas están previstas del 31 de diciembre al 2 de enero, por Año Nuevo, y del 6 al 8 de enero, por la Navidad ortodoxa.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-26T02:33:35.843721-03:00",
   "v": 7
  }
 }
