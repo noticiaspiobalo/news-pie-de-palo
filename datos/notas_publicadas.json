@@ -1,5 +1,161 @@
 [
  {
+  "id": "05578f51d8",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "La minería pone millones para mejorar el riego de Iglesia, Jáchal y Calingasta",
+  "resumen": "En dos años, las mineras y los fondos mineros juntaron más de $33.000 millones para canales, diques y defensas contra las crecidas. En Calingasta, el 97% de los canales todavía es de tierra.",
+  "cuerpo": "En Calingasta, las mineras Los Azules y Glencore Pachón aportaron más de $3.500 millones solo en este año. El problema de fondo es que el 97% de los canales no está impermeabilizado y, en verano, las crecidas dejan sedimentos que tapan los cauces y complican el agua que llega a las fincas.\n\nLas Juntas de Riego y la Comisión de Canales definieron 12 obras prioritarias, validadas por la Secretaría del Agua y el Departamento de Hidráulica. Glencore, a cargo del proyecto El Pachón, financió el estudio y la ingeniería de esas obras y anunció la construcción de cuatro desarenadores en Barreal, que según el proyecto beneficiarán a unas 3.400 hectáreas agrícolas.\n\nPara los productores, la clave es que estas obras ayudan a que el agua llegue más segura a las fincas, aunque todavía hay varias etapas por completar.",
+  "categoria": "minería",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/mineria/iglesia-jachal-y-calingasta-la-mineria-vuelca-millones-para-mejorar-el-riego-del-agro-sanjuanino_1797988254"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T11:25:36.188414-03:00"
+ },
+ {
+  "id": "2d9994fe33",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "Un taller de escritura de San Luis hizo su propia antología de crónicas",
+  "resumen": "Tres participantes de un taller de la Nave Cultural publicaron juntos un libro con historias personales sobre temas sociales. Fue una autopublicación hecha casi toda por ellos mismos.",
+  "cuerpo": "Se trata de 'De crónicas y encuentros', un libro que reúne textos de Jimena Boccardo, Agustina Collado y Guillermo Demo. Todos participaron del taller de escritura narrativa de no ficción que coordina la periodista Natalia Villarroel en la Nave Cultural.\n\nEl proceso arrancó en abril, con lecturas de crónica periodística y de autores argentinos y latinoamericanos, y después cada uno escribió sus propias historias. En noviembre el grupo retomó esos textos y los trabajó entre encuentros virtuales y presenciales, con preguntas de Villarroel para profundizar cada relato y con devoluciones entre compañeros.\n\nLas historias hablan de infancia, trabajo, roles sociales, educación y soledad. La idea que atraviesa el libro, según Villarroel, es que lo malo y la crueldad de la sociedad actual se pueden enfrentar trabajando en colectivo.\n\nComo es una autopublicación, los participantes se encargaron de la maquetación, el diseño y la organización de la impresión. Villarroel lo describió como algo chico que refleja el trabajo de todo el año.\n\nLa presentación se hizo en el cierre de los talleres de la Nave Cultural, con una lectura y un espacio para que el público charlara con cada autor.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/26/1246219-entre-lo-intimo-y-lo-social-una-antologia-reune-textos-de-un-taller-de-escritura/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T11:25:36.188414-03:00"
+ },
+ {
+  "id": "301e4d119a",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "Merlo se llena de fernet artesanal el 2 y 3 de enero, con entrada gratis",
+  "resumen": "En la Villa de Merlo, San Luis, habrá una gran juntada de fernet artesanal el 2 y 3 de enero en el Parque Recreativo. La entrada es libre y gratuita, desde las 18.",
+  "cuerpo": "En la Villa de Merlo, San Luis, empieza el 2027 con una fiesta del fernet artesanal. Será el sábado 2 y el domingo 3 de enero en el Parque Recreativo, desde las 18, y se puede entrar sin pagar.\n\nSegún la organización, van a estar unos 15 productores de La Pampa, Buenos Aires, Córdoba y varios puntos de San Luis, junto con 10 productores afines, 40 feriantes, 3 asociaciones civiles, 10 carros gastronómicos y juegos para chicos.\n\nHabrá un concurso donde un jurado va a repartir medallas de oro, plata y bronce. Para organizarlo trabajan con el Instituto Gastronómico Internacional, que tiene sede en Merlo. Además, el público puede hacer catas a ciegas: prueba distintas marcas sin saber cuáles son y les pone puntaje, y esos votos se suman a la evaluación final.\n\nTambién hay charlas y talleres sobre ingredientes regionales. Uno de los espacios es para la peperina serrana, una planta aromática que hace poco recibió la Indicación Geográfica para Córdoba y San Luis.\n\nLa música ocupa las dos jornadas con ocho grupos y artistas, entre ellos Los Soplafortune, Lucho Chávez y Dúo Sures. Tocan folclore, cumbia, rock y reggae. Completan el programa la feria de artesanos, los foodtrucks y las degustaciones.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/26/1246603-la-villa-de-merlo-arrancara-el-2027-con-el-3-encuentro-nacional-de-fernet-artesanal/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T11:25:36.188414-03:00"
+ },
+ {
+  "id": "8779f89266",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Santino Contreras, de El Soberbio, subió 799 puestos en el ranking mundial de pádel en 2026",
+  "resumen": "El misionero de 16 años pasó del puesto 903 al 104 del ranking de la Federación Internacional de Pádel en un solo año. Ahora es uno de los nuevos talentos del deporte en el país.",
+  "cuerpo": "En ese camino ganó seis títulos Bronze y Silver del Circuito Mundial y llegó a una final Gold. También jugó un Premier P1 en Buenos Aires, donde se convirtió en el jugador más joven en disputar el cuadro principal de un torneo de esa categoría.\n\nSegún contó el propio Santino, el objetivo al empezar el año no era llegar tan arriba, porque todo se dio muy rápido. Dijo que entrena más de cinco horas por día, con gimnasio por la mañana y pádel o preparación física por la tarde, y que los viajes obligan a ajustar esa rutina.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172310/santino-contreras-estoy-viviendo-todo-lo-que-alguna-vez-sone/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T11:25:36.188414-03:00"
+ },
+ {
+  "id": "0fdcaeb180",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "Chaco: ya son 4.500 personas evacuadas o aisladas por la creciente",
+  "resumen": "Por la crecida de los ríos Paraná y Paraguay, hay 2.872 personas evacuadas y 1.628 aisladas en Chaco. Puerto Vilelas es la zona más complicada.",
+  "cuerpo": "En Chaco, la creciente de los ríos no para y ya hay cerca de 4.500 personas afectadas. Según el último parte oficial, 2.872 tuvieron que dejar sus casas y otras 1.628 siguen aisladas, sin poder salir de la zona.\n\nLa situación más complicada está en Puerto Vilelas, donde viven 3.175 personas que sufren los efectos del agua. Es el punto que más preocupa a las autoridades en este momento.\n\nEl río Paraná llegó a los 8,01 metros a las 10 de la mañana de este sábado. Por su parte, el Paraguay alcanzó los 8,94 metros en la Isla del Cerrito, un nivel que sigue subiendo en varios sectores.\n\nPor ahora, lo importante es estar atentos a los avisos oficiales y no cruzar zonas anegadas. Ojo con las rutas cortadas y con los caminos de tierra, que se complican re rápido con el agua.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/338927-la-creciente-no-da-tregua-ya-son-4500-las-personas-evacuadas-autoevacuadas-y-aisladas-en-el-chaco"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T11:25:36.188414-03:00"
+ },
+ {
+  "id": "6f02d17412",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Lautaro Martínez, el jugador mejor pago de la Serie A de Italia",
+  "resumen": "Según un informe de La Gazzetta dello Sport, el delantero de Inter encabeza el ranking salarial de la liga italiana. Es el único argentino entre los 20 mejores pagos.",
+  "cuerpo": "En Italia, el informe del tradicional diario deportivo La Gazzetta dello Sport ubicó a Lautaro Martínez como el futbolista mejor pago de la Serie A. Según ese ranking, el delantero de Inter gana unos 9 millones de euros netos por año.\n\nEl capitán de Inter, de 29 años, tiene contrato hasta 2029 y es el tercer máximo goleador de la historia del club, con 185 goles. Esta temporada lleva 7 goles y 5 asistencias.\n\nDetrás de él aparecen su compañero Nicolò Barella, con 6,5 millones anuales, y el belga Kevin De Bruyne, de Napoli, con 6 millones. Inter tiene cinco de los diez salarios más altos de la liga.\n\nEl turco Hakan Calhanoglu también cobra 6 millones, pero según el mismo informe esa cifra bajará a entre 4 y 5 millones a partir del 30 de junio. Kenan Yildiz, de Juventus, completa el top cinco con 6 millones al año.\n\nLa nota no tiene un impacto directo en San Juan, pero sirve para ver cuánto se paga en el fútbol europeo, donde Lautaro es el único argentino entre los 20 más afortunados.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/futbol/lautaro-martinez-es-el-futbolista-mejor-pago-de-la-serie-a-nid26122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T11:25:36.188414-03:00"
+ },
+ {
+  "id": "be9ca4b48a",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Una familia de Caleta Olivia logra cultivar azafrán en el norte de Santa Cruz",
+  "resumen": "En Caleta Olivia, Santa Cruz, una familia consiguió que el azafrán crezca en una zona de petróleo y minería, con resultados que van en aumento.",
+  "cuerpo": "En Caleta Olivia, Santa Cruz, una familia viene probando el cultivo de azafrán en un terreno propio, en una zona más conocida por el petróleo y la minería. Lo que empezó como curiosidad hoy muestra resultados que crecen de un año al otro.\n\nSegún cuentan, en el primer año obtuvieron unas 40 flores, en el segundo cerca de 300 y en la última temporada alrededor de 900. De esa cosecha salieron unos ocho gramos de azafrán en hebras. Para conseguirlo, recolectan las flores a mano y las deshidratan en una máquina familiar, que les quita cerca del 80% del peso.\n\nLos bulbos se compraron en San Rafael, Uspallata y Trevelin, y el proceso fue acompañado por técnicos del INTA, tanto de Caleta Olivia como de Mendoza. Por ahora es una producción de escala familiar y todavía no venden.\n\nLa experiencia abre posibilidades en gastronomía, farmacia, turismo y venta de bulbos. Este año la familia envió una muestra al INTI para evaluar la calidad del producto, un paso clave si quieren pensar en comercializarlo.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/economia/campo/oro-rojo-el-tesoro-que-una-familia-cultiva-en-una-tierra-de-petroleo-y-mineria-nid25122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T11:25:36.188414-03:00"
+ },
+ {
   "id": "510114c064",
   "region": "sanjuan",
   "provincia": "",
