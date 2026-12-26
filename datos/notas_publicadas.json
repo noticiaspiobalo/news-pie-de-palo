@@ -1,5 +1,49 @@
 [
  {
+  "id": "d7aa658665",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Kicillof quiere mantener las PASO en la Provincia en agosto y el PJ está dividido",
+  "resumen": "El peronismo bonaerense discute si hace primarias en agosto para elegir candidatos a gobernador, o si las saltea. Todavía no hay decisión y las opiniones están divididas.",
+  "cuerpo": "El calendario electoral de la Provincia de Buenos Aires todavía tiene varias cosas sin definir. Lo único confirmado es que las elecciones nacionales, para presidente y legisladores nacionales, serán el 24 de octubre, y que si nadie gana en primera vuelta habrá balotaje en noviembre.\n\nEn cambio, los bonaerenses también tienen que votar gobernador, legisladores provinciales, intendentes y concejales, y ahí el panorama no está claro. Lo que se sabe es que el peronismo bonaerense analiza qué conviene hacer, tanto para su candidato a presidente como para quien quiera suceder a Axel Kicillof.\n\nSegún lo que se conoce, Kicillof se inclina por mantener las PASO en la Provincia y hacerlas en agosto. Para suspenderlas haría falta aprobar un proyecto en la Legislatura, así que mientras tanto siguen en pie. Hay dirigentes que quieren hacerlas para que el partido defina su candidato a gobernador, porque hay varios anotados, y también porque creen que un buen resultado podría fortalecer al candidato presidencial.\n\nOtros dentro del PJ piensan distinto y no hay una postura unificada. Por ahora no hay una decisión final, así que habrá que seguir de cerca lo que resuelva el partido y la Legislatura.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/politica-y-economia/con-o-sin-paso-la-incognita-que-debe-resolver-el-pj-en-buenos-aires-politica-y-economia_1798325721"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T20:27:02.914650-03:00"
+ },
+ {
+  "id": "49d73c16af",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "De tres abrigos a más de 400 prendas: la costurera neuquina que viste mascotas",
+  "resumen": "Mercedes Leiva, de 51 años, arrancó con tres abrigos de polar y hoy tiene un emprendimiento de ropa para perros y gatos con cientos de diseños.",
+  "cuerpo": "En Neuquén, Mercedes Leiva empezó con un retazo de polar que tenía en su casa y tres prendas para llevar a una feria. Hoy su emprendimiento, Sama, tiene cientos de diseños para mascotas.\n\nCon 51 años, trabaja desde el comedor de su casa, donde instaló un pequeño taller. Hace cuatro años que participa de la feria Casita Emprendedora, en Mitre 150, y también forma parte de Neuquén Emprende cuando la convocan.\n\nAntes vendía papelería para fiestas infantiles y muñecos, pero las ventas no terminaban de acompañarla. Una compañera de feria la animó a dedicarse solo a la ropa para mascotas, que casi no tenía competencia en ese rubro.\n\nLos talles van desde el 3XS, para perros muy chicos, hasta el 10XL, para los más grandes. Como cada raza tiene un cuerpo distinto, también trabaja con curvas y adaptaciones, y le pide fotos a quien consulta por una raza que no conoce.\n\nSus propios perros y gatos son sus modelos para probar las medidas antes de vender.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/empezo-tres-abrigos-y-hoy-tiene-mas-400-prendas-la-costurera-que-viste-las-mascotas-glamour-n1265126"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T20:27:02.914650-03:00"
+ },
+ {
   "id": "8e4f085a98",
   "region": "provincias",
   "provincia": "Santa Fe",
