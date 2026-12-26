@@ -1,5 +1,95 @@
 [
  {
+  "id": "7848e6db3d",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "Temporal en Perico: se cayeron árboles y una pared sobre calles y una ruta",
+  "resumen": "Una tormenta en Perico, Jujuy, tiró árboles y ramas sobre calles y una ruta, y una pared se vino abajo en otro sector. Bomberos y policía despejaron la zona.",
+  "cuerpo": "En Jujuy, el temporal que pasó por Perico dejó árboles y ramas caídos sobre calles y sobre una ruta de doble mano. Hubo que cortar la circulación para sacar los troncos que tapaban el paso.\n\nEn la intersección de calle Bullrich y avenida José Hernández se derrumbó parte de una pared de ladrillos. Los escombros quedaron en la vereda y en la calzada, y los bomberos los retiraron a mano.\n\nPersonal policial de la Unidad Regional 6 se encargó de hacer cortes y ordenar el tránsito mientras duraron los trabajos. Todo se hizo en conjunto para liberar la circulación y bajar el riesgo de accidentes.\n\nDesde las fuerzas de seguridad pidieron a los conductores manejar con cuidado, bajar la velocidad y no acercarse a árboles, postes o cables caídos.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/el-temporal-provoco-la-caida-arboles-y-el-derrumbe-una-pared-perico-n300655"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T15:31:18.695987-03:00"
+ },
+ {
+  "id": "8b4ed70d2f",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Neuquén: en diciembre subieron a 21.820 las vacunas contra el sarampión",
+  "resumen": "El ministro de Salud de Neuquén, Martín Regueiro, hizo un balance de fin de año con foco en el sarampión, el hantavirus y el dengue. Las vacunas se dispararon en diciembre.",
+  "cuerpo": "En Neuquén, el ministro de Salud, Martín Regueiro, contó cómo cerró el año en materia sanitaria. Según dijo, durante diciembre la campaña de vacunación pasó de unas 500 aplicaciones a 21.820 dosis de triple viral.\n\nPara llegar a más gente, los equipos sanitarios armaron puestos en espacios públicos y hicieron recorridas casa por casa en las zonas con casos confirmados o sospechosos. La campaña también sirvió para revisar carnets de vacunación y completar esquemas pendientes en una misma consulta, algo clave para quienes no pueden ir seguido al centro de salud por el trabajo o la familia.\n\nLa provincia registró tres casos de sarampión: uno importado y dos contagios posteriores. Regueiro estimó que la primera cadena de transmisión podría darse por cerrada el 31 de diciembre, aunque se seguirá con el monitoreo de los contactos.\n\nEn otros frentes, en San Martín de los Andes un paciente con hantavirus sigue internado, y el personal sanitario hace seguimiento de su familia y de más de 20 personas que estuvieron cerca de él. En Zapala se investiga un caso sospechoso de botulismo en una persona de 39 años que comió una conserva artesanal comprada en una feria de Ingeniero Jacobacci, en Río Negro. También se detectó el mosquito transmisor del dengue en la región Confluencia. En total, unas 300 personas están bajo seguimiento.\n\nEl ministro también pidió cuidado con la pirotecnia durante las fiestas, tras la muerte de un joven, y mencionó el impacto de los estruendos en personas con hipersensibilidad y en los animales.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/en-diciembre-aumentamos-un-500-la-aplicacion-dosis-sarampion-n1266313"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T15:31:18.695987-03:00"
+ },
+ {
+  "id": "3550355e9d",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Tormenta en pleno vuelo: un avión de Santiago rumbo a Buenos Aires terminó aterrizando en Chaco",
+  "resumen": "Un vuelo que salió de Santiago del Estero hacia Buenos Aires tuvo que desviarse a Resistencia por una fuerte tormenta. La pasajera que contó el susto dice que el avión bajó de golpe unos 20 metros.",
+  "cuerpo": "En Santiago del Estero, un vuelo que tenía que llegar a Buenos Aires en menos de dos horas se transformó en una experiencia larguísima para quienes iban a bordo. El avión despegó a las 22 y, por las tormentas que se estaban dando esa noche, tuvo que aterrizar en Resistencia, Chaco, en lugar de seguir viaje.\n\nLa santiagueña Zoqui Paz contó en sus redes sociales lo que vivió con su familia. Publicó un video tomado desde la ventanilla, donde se ve la actividad eléctrica del cielo, y confesó que en un momento sintió que se quería bajar del avión como fuera. Según su relato, en medio de las turbulencias la aeronave bajó de golpe unos 20 metros, y se escucharon gritos y mucha desesperación.\n\nDe acuerdo con lo que ella cuenta, la llegada a Buenos Aires, que estaba prevista para las 23.45 en Aeroparque, se demoró muchísimo. Los pasajeros recién llegaron a Ezeiza alrededor de las 5 de la mañana. Ella dijo que, para tratar de calmarse, se acordó de que el avión es de los medios de transporte más seguros, y que abrazó a su hijo chiquito durante todo el momento.\n\nAl final, la pasajera destacó el trabajo del piloto y dijo que el susto le pareció eterno, aunque duró apenas unos cinco minutos.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577490/queria-eyectarme-avion-dramatico-relato-santiaguena-viajaba-buenos-aires-medio-fuerte-tormenta"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T15:31:18.695987-03:00"
+ },
+ {
+  "id": "a7728c1f62",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Incendio en un geriátrico de Brasil deja al menos 14 muertos y 8 heridos",
+  "resumen": "En Brasil, un incendio destruyó casi por completo una residencia de ancianos en Porto Belo y dejó al menos 14 personas muertas. Las causas todavía se están investigando.",
+  "cuerpo": "En Porto Belo, una ciudad costera del estado de Santa Catarina, en el sur de Brasil, un incendio arrasó una residencia de ancianos llamada Casa de Repouso Lírio do Campo. Según informaron las autoridades, hay al menos 14 muertos y 8 heridos. Hay versiones distintas sobre el número exacto de fallecidos en los primeros reportes.\n\nEl fuego se reportó a los bomberos cerca de las 19.30 del viernes 25 de diciembre. Para apagarlo fueron necesarios nueve vehículos de emergencia. Las llamas se controlaron cerca de las 21.30, pero los equipos siguieron trabajando toda la noche en la búsqueda y en asegurar una estructura que todavía corría riesgo de derrumbarse.\n\nLos heridos fueron trasladados a hospitales de la región. Los familiares de las víctimas recibieron contención en una iglesia cercana, con apoyo de psicólogos. La Policía de Santa Catarina empezó la identificación oficial de los fallecidos y los exámenes forenses.\n\nEl teniente coronel Silva Martins explicó en una conferencia de prensa que una revisión inicial de los registros de los bomberos mostró que el lugar tenía certificados de seguridad y funcionamiento válidos. También informó que el edificio era de mampostería, pero con acabados de madera y techo de policloruro de vinilo, materiales que pudieron favorecer la propagación del fuego. Por ahora, las causas siguen bajo investigación.\n\nEl gobernador del estado, Jorginho Mello, expresó sus condolencias y anunció luto oficial en Santa Catarina.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/el-mundo/un-incendio-en-un-geriatrico-de-brasil-dejo-al-menos-14-muertos-y-8-heridos-en-plena-navidad-nid26122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/internacional/al-menos-13-muertos-y-8-heridos-en-el-incendio-de-una-residencia-de-ancianos-en-brasil-aqHVl2k8J3Sc"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-26T15:31:18.695987-03:00"
+ },
+ {
   "id": "ffb28bc6ab",
   "region": "provincias",
   "provincia": "Jujuy",
