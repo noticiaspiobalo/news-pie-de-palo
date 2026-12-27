@@ -1,5 +1,101 @@
 [
  {
+  "id": "4953449bdd",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "La peatonal de San Juan cumple 40 años: cómo empezó con materiales reciclados",
+  "resumen": "Hace cuatro décadas, en diciembre de 1986, se inauguró la primera peatonal de San Juan, armada casi sin presupuesto y pensada como una obra de prueba.",
+  "cuerpo": "Hoy cuesta imaginar autos por la esquina de Rivadavia y Tucumán, pero hasta hace 40 años esas calles eran parte del tránsito del microcentro de la capital sanjuanina. El cambio llegó en diciembre de 1986, con la primera peatonal de la provincia.\n\nLa idea venía de 1983, cuando el entonces gobernador Leopoldo Bravo planteó tener un paseo así, parecido al de otras ciudades grandes. Tres años después se concretó durante la gestión del intendente Evaristo Alés. El tramo fue de cuatro cuadras, las mismas que se conservan hasta hoy.\n\nComo la Municipalidad no tenía plata para esto, buena parte de la obra se hizo con lo que había a mano. Las farolas se armaron con tubos soldados en los talleres municipales, los bancos se recuperaron de los bulevares y el color del piso salió de pinturas guardadas en los depósitos.\n\nAl principio se pensó como algo experimental: si no funcionaba, se podía desarmar. También había que dejar pasar camiones para la carga, los servicios de emergencia y la basura. Según se supo, la inauguración fue el domingo 7 de diciembre de 1986, a las 21 horas, con mucha gente en la esquina de Rivadavia y Tucumán.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/de-una-obra-experimental-a-un-simbolo-de-san-juan-las-distintas-caras-de-la-peatonal-en-40-anos-de-historia_1798381363"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T12:01:32.675809-03:00"
+ },
+ {
+  "id": "2b295411db",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "Chaco: ya son 4.664 personas fuera de sus casas o aisladas por la creciente",
+  "resumen": "El Gobierno del Chaco informó que la crecida de los ríos dejó 4.664 personas evacuadas, autoevacuadas o aisladas. Los centros de contención ya alojan a 478.",
+  "cuerpo": "Según el último reporte del Gobierno provincial, 3.057 personas están fuera de sus hogares y otras 1.607 quedaron aisladas por el agua.\n\nPara quienes no pueden quedarse en sus casas, los centros de contención subieron de nueve a 14, y ya reciben a 478 personas.\n\nEn cuanto a los ríos, el Paraná se mantiene en 8,01 metros, mientras que el Paraguay sigue en alza, según indicaron las autoridades.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/338977-la-creciente-sigue-sumando-afectados-ya-son-4664-los-evacuados-autoevacuados-y-aislados-en-el-chaco"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T12:01:32.675809-03:00"
+ },
+ {
+  "id": "7c159072b6",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Inundaciones en Corrientes: casi el 80% de Paso de la Patria está bajo agua",
+  "resumen": "Karina Milei visitó Paso de la Patria con ministros nacionales mientras el río Paraná sigue subiendo y más de 400 familias se fueron por su cuenta. La crecida afecta a varias provincias del Litoral.",
+  "cuerpo": "En Corrientes, la crecida del Paraná dejó bajo agua cerca del 80% de Paso de la Patria. Según el intendente Oscar \"Chino\" García, de unas 600 manzanas solo unas 70 están a salvo, y el río marcaba 8,75 metros y seguía subiendo.\n\nLa actividad turística está parada y, según se estima, la recuperación demandará entre 20 y 30 días. Además, se habló de crecidas que podrían extenderse hasta marzo.\n\nEn Itatí, el Paraná superó los 8,98 metros, y en Chaco y Formosa también hay miles de personas evacuadas o desplazadas. El Gobierno nacional informó que destinará 19.500 millones de pesos en Aportes del Tesoro Nacional a las provincias afectadas.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/sociedad/karina-milei-visito-corrientes-se-complica-la-situacion-en-las-provincias-del-litoral-con-las-nid27122026/"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/politica/karina-milei-visito-corrientes-medio-inundaciones-record-mas-800-familias-afectadas-el-litoral-n6592164"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T12:01:32.675809-03:00"
+ },
+ {
+  "id": "fe6a5109d3",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Le rompieron una botella en la cara en Villa Gesell y pide testigos para que la agresora siga detenida",
+  "resumen": "Martina Cantale, de 30 años, recibió 44 puntos en el rostro tras un ataque en un bar de Villa Gesell la madrugada de Navidad. Pidió que aparezcan testigos para sostener la causa.",
+  "cuerpo": "Según su relato, todo empezó cuando una mujer desconocida se le cayó encima por detrás. Cuando ella se dio vuelta para preguntarle si estaba bien, la otra reaccionó mal, le gritó y después la atacó con una botella de vidrio de un litro, que le partió en la cara. Las heridas fueron desde la frente hasta el mentón, y por un centímetro no perdió la vista de un ojo.\n\nEl principal pedido de la víctima es que aparezcan testigos presenciales, para que la acusada, Catherina Melanie Cajal, de 32 años, siga detenida. Además, cuestionó que se permitieran botellas de vidrio grandes dentro del local.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/sociedad/salio-en-navidad-y-le-rompieron-una-botella-en-la-cara-agradezco-no-estar-ciega-a14AQ1r2afGt"
+   },
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/le-partieron-una-botella-en-la-cara-y-le-dieron-40-puntos-agradezco-no-estar-ciega/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T12:01:32.675809-03:00"
+ },
+ {
   "id": "1ea53969bb",
   "region": "sanjuan",
   "provincia": "",
