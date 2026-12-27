@@ -1,5 +1,93 @@
 [
  {
+  "id": "e632398f4b",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Una película internacional se filmó en Neuquén con apoyo de la provincia",
+  "resumen": "Un equipo de filmación grabó dos jornadas en la región Confluencia para la etapa final de una adaptación de Los siete locos de Roberto Arlt. La producción tiene elenco internacional y su estreno está previsto para el año que viene.",
+  "cuerpo": "Neuquén fue escenario de la etapa final del rodaje de Los siete locos, una película basada en novelas de Roberto Arlt. Según informó la provincia, el equipo grabó durante dos intensas jornadas en distintas locaciones de la región Confluencia.\n\nLa dirección es de Benjamín Naishtat y el elenco incluye a Martín Piroyansky, al brasileño Selton Mello y a Lorena Vega, entre otros. El Gobierno provincial acompañó la producción para facilitar la coordinación y el trabajo técnico y artístico en la zona.\n\nLa productora neuquina Damaris Rendón, coordinadora de producción, destacó que la provincia tiene un buen nivel técnico para este tipo de proyectos y remarcó que el cine también mueve la economía local. Por su parte, el productor Federico Eibuszyc dijo que el rodaje en Neuquén fue una gran experiencia y que el equipo fue muy bien recibido.\n\nEl proyecto es una coproducción encabezada por empresas argentinas, junto a productoras de Brasil, Francia, España y Alemania. La filmación empezó en octubre y el estreno está previsto para el año que viene.\n\nEl film mezcla Los siete locos con Los lanzallamas, llevándolas a un contexto actual. Además, Neuquén ya aparece en la obra de Arlt: en El juguete rabioso, el protagonista Silvio Astier sueña con irse al sur, al Neuquén.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/neuquen-el-escenario-elegido-grabar-una-pelicula-internacional-una-gran-experiencia-n1266369"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T17:03:37.358684-03:00"
+ },
+ {
+  "id": "7dece5566b",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Olímpico recibe a Quimsa en el clásico santiagueño de la Liga Nacional",
+  "resumen": "Olímpico y Quimsa se enfrentan este domingo desde las 22.05 en el Vicente Rosales de La Banda, en el último partido del año por la Liga Nacional de Básquet.",
+  "cuerpo": "El clásico santiagueño de básquet se juega en el estadio Vicente Rosales de La Banda, con transmisión de TyC Sports. Según los datos que circulan, en la historia de la Liga Nacional la Fusión tiene 37 victorias contra 22 de Quimsa, aunque en el Vicente Rosales el historial está parejo con 11 triunfos para cada uno.\n\nQuimsa viene de ganar los últimos dos clásicos disputados en la máxima categoría, y su último triunfo en La Banda fue el 22 de enero de 2024, por 74 a 68. En cuanto al presente, la Fusión está cuarta con 11 triunfos y cuatro derrotas, mientras que el Negro está séptimo con siete victorias y seis caídas.\n\nAmbos equipos llegan con la necesidad de recuperarse tras perder ante Gimnasia de Comodoro Rivadavia, vigente campeón de la competencia. Olímpico, además, no contará con Agustín Vergara, que fue desvinculado del club por razones deportivas.\n\nLas localidades se venden solo este domingo desde las 19.30, en boleterías separadas para hinchas locales y visitantes. El partido es el domingo 27 de diciembre, con arbitraje de Fernando Sampietro, Oscar Brites y Alejandro Zanabone.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577610/olimpico-vs-quimsa-como-esta-historial-clasico-santiagueno-liga-nacional"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T17:03:37.358684-03:00"
+ },
+ {
+  "id": "44d39fdcf5",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "En Misiones se cobra un 35% menos que el promedio del país",
+  "resumen": "Los asalariados privados registrados de Misiones ganan bastante menos que el promedio nacional, y el poder de compra también cayó. Además, la provincia perdió miles de puestos de trabajo desde fines de 2023.",
+  "cuerpo": "En Misiones, según datos del Sistema Integrado Previsional Argentino (SIPA), el sueldo promedio de los trabajadores en blanco del sector privado fue de $1.530.460 en septiembre de 2026. A nivel nacional, ese promedio fue de $2.368.158. Es decir, un trabajador misionero cobra alrededor del 64,6% de lo que cobra el promedio del país, una diferencia de más de $837.000 por mes.\n\nA esa brecha se suma la pérdida de poder de compra: descontando la inflación, los salarios formales de la provincia bajaron 3,6% en comparación con un año atrás. Mientras tanto, los gastos en comida, servicios, alquileres y transporte siguen subiendo.\n\nEl empleo también se achicó. En septiembre, Misiones tenía 96.550 asalariados privados registrados, 4.661 menos que un año antes. Desde noviembre de 2023, y sin contar los efectos de la estacionalidad, se perdieron 13.051 puestos, sobre todo en comercio, industria manufacturera y actividades agropecuarias y silvícolas.\n\nEl economista Darío Ezequiel Díaz sostiene que la forma en que está armada la economía misionera limita el crecimiento y la creación de empleo. La recuperación nacional viene de la minería y los hidrocarburos, que pagan por encima del promedio, mientras que la provincia depende del comercio, la industria y las economías regionales.\n\nTodo esto también pega en el consumo, del que vive buena parte de las pymes misioneras, y complica la recuperación en el corto plazo.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172374/la-brecha-salarial-de-misiones-con-el-promedio-nacional-alcanza-35/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T17:03:37.358684-03:00"
+ },
+ {
+  "id": "e6808f146f",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "La tregua de Navidad de 1914 en plena guerra mundial",
+  "resumen": "En la Nochebuena de 1914, soldados británicos y alemanes dejaron de pelear durante un rato en Bélgica. Fue una pausa espontánea que quedó como símbolo de la Navidad.",
+  "cuerpo": "Todo pasó en la Primera Guerra Mundial, en las trincheras de Saint-Yvon, cerca de Ploegsteert, en la región de Flandes, Bélgica. Hasta unas horas antes, tropas británicas y alemanes intentaban matarse entre sí.\n\nSegún el relato que circula, todo empezó cuando del lado alemán se escucharon cantos del villancico Stille Nacht, conocido en español como Noche de paz. Del otro lado los ingleses respondieron cantando la versión en su idioma, Silent Night.\n\nSe supo que soldados de los dos bandos salieron sin armas de las trincheras y se encontraron en tierra de nadie. Se abrazaron, intercambiaron chocolates, cigarrillos y pequeños regalos, y enterraron a sus muertos. Algunos hasta jugaron un partido de fútbol.\n\nLa guerra siguió al día siguiente, pero esa pausa quedó en la historia como la Tregua de Navidad. El villancico fue compuesto en 1816 en Austria por un cura de 26 años y un maestro de escuela y organista de 31, y hoy fue traducido a más de 300 idiomas y dialectos.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/cultura/tregua-navidena-nid27122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T17:03:37.358684-03:00"
+ },
+ {
   "id": "778e96de45",
   "region": "pais",
   "provincia": "",
