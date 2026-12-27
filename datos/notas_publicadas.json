@@ -1,5 +1,120 @@
 [
  {
+  "id": "3bfd5bead0",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Karina Milei llega a Corrientes por las inundaciones que obligaron a salir de sus casas a miles",
+  "resumen": "La secretaria general de la Presidencia viaja con ministros a Corrientes para seguir la emergencia por las crecidas del Litoral. Ya hay más de 10.000 personas evacuadas en varias provincias.",
+  "cuerpo": "En Corrientes, Karina Milei llega este domingo con una comitiva del Gobierno nacional para ver de cerca lo que dejó el agua. Según el gobernador Juan Pablo Valdés, unas 2.000 personas tuvieron que dejar sus casas en esa provincia, y advirtió que lo más complicado llegará cuando el río empiece a bajar.\n\nEl grupo que viaja incluye al jefe de Gabinete, Diego Santilli; al vicejefe de Gabinete del Interior, Gustavo Coria; al secretario de Hacienda, Carlos Guberman; y a los ministros de Seguridad, Alejandra Monteoliva, y de Defensa, Carlos Presti. La idea es reunirse en el Comité de Emergencias con Valdés y con el gobernador de Chaco, Leandro Zdero, y después sobrevolar las zonas afectadas.\n\nEntre los lugares más golpeados aparecen Itatí, con la mayor cantidad de evacuados, y Paso de la Patria, donde el agua cubre alrededor del 80% de la localidad. También se mencionan San Luis del Palmar como otro punto complicado.\n\nEn el resto del Litoral la situación también es dura. En Clorinda, Formosa, el río Paraguay subió hasta 9,48 metros y reforzaron las defensas. Hubo restricciones en la frontera entre Clorinda y Puerto Falcón, en Paraguay, evacuaciones en Chaco y cortes preventivos de caminos en Entre Ríos.\n\nPor último, el Gobierno nacional informó un nuevo envío de 19.500 millones de pesos en Aportes del Tesoro Nacional (ATN) para Córdoba, Formosa, Misiones, Chaco y Corrientes.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-llego-a-corrientes-en-medio-de-las-inundaciones-que-dejaron-unos-2-000-evacuados_1798379126"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/karina-milei-ya-llego-a-corrientes-en-medio-de-las-inundaciones-junto-a-una-comitiva-de-ministros-apGdl2h22ssi"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-27T12:59:29.935717-03:00"
+ },
+ {
+  "id": "753076dc0a",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "El estadio de hockey de Pocito ya llegó al 36% de avance y se empieza a ver desde el aire",
+  "resumen": "La obra del estadio de hockey en la Ciudad Deportiva de Pocito superó un tercio de ejecución. Va a ser el único de la provincia para este deporte.",
+  "cuerpo": "En Pocito, el estadio de hockey sobre césped ya tiene forma: según el avance informado, la obra acumula un 36% y hay 60 obreros y 4 capataces trabajando en el predio, con maquinaria, hormigón y estructuras de tribunas a la vista.\n\nEl proyecto incluye un sistema de riego automatizado con aspersores que puede recuperar y reutilizar el agua, pensado para cuidar el recurso en una zona donde es clave. Según se informó, el estadio quedaría junto al Estadio del Bicentenario, sobre la Ruta 40.\n\nLos trabajos ya completaron la limpieza del predio, la nivelación del terreno y la colocación del cartel de obra. Ahora avanzan las fundaciones, las gradas, la losa de las tribunas y la entrada metálica, además de las instalaciones eléctricas, las cañerías contra incendio y la red de riego.\n\nDe acuerdo con el plazo previsto, la ejecución demandaría 150 días corridos, a lo que se suma un período estimado de unos tres meses para fabricar y proveer la alfombra de agua. Desde el deporte local se destaca que el estadio permitiría recibir competencias nacionales e internacionales y sumar espacios para entrenamientos y formación de clubes de distintos departamentos.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/un-gigante-que-ya-se-ve-desde-el-cielo-el-estadio-de-hockey-alcanza-el-36-e-ilusiona-a-todo-san-juan_1798061419"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T12:59:29.935717-03:00"
+ },
+ {
+  "id": "c7e1cc9faf",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "Buscan a una joven de 22 años de Palpalá desaparecida desde el 25 de diciembre",
+  "resumen": "En Jujuy, una joven de 22 años de Palpalá no aparece desde el 25 de diciembre y piden a la gente que aporte datos para encontrarla.",
+  "cuerpo": "En Jujuy, la familia y las autoridades buscan a Patricia Micaela Mamani Alemán, de 22 años, que vive en Palpalá. Según informó el organismo que atiende estos casos, no se sabe dónde está desde el viernes 25 de diciembre.\n\nLa denuncia se presentó el sábado 26 de diciembre. Desde el CINDAC pidieron a los vecinos que, si tienen algún dato sobre su paradero, lo comuniquen a las autoridades por los teléfonos que difundieron.\n\nEl comunicado describe a la joven como de contextura robusta, tez blanca y cabello largo castaño. El día que desapareció llevaba puesto un vestido enterizo negro y sandalias.\n\nCualquier información, por pequeña que parezca, puede ayudar a localizarla. Si te cruzaste con alguien que coincida con esta descripción, avisá enseguida.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/buscan-patricia-micaela-mamani-aleman-una-joven-22-anos-palpala-n300672"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T12:59:29.935717-03:00"
+ },
+ {
+  "id": "ba5d2da3f9",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Eldorado: un conductor alcoholizado despistó con nueve jóvenes y cuatro quedaron heridos",
+  "resumen": "Una camioneta con nueve jóvenes despistó este domingo en Eldorado, Misiones, y cuatro de ellos resultaron lesionados. El conductor de 22 años dio positivo en el test de alcoholemia.",
+  "cuerpo": "En Misiones, más precisamente en Eldorado, una camioneta Volkswagen Amarok que iba con nueve jóvenes despistó este domingo por la mañana sobre la calle Santa Fe, a la altura del kilómetro 13. El hecho ocurrió alrededor de las 7.30.\n\nCuatro de los ocupantes resultaron lesionados y recibieron asistencia médica. Según el informe médico, dos de ellos tienen un tiempo probable de curación de 45 días. Los otros cinco jóvenes no se lastimaron.\n\nTras confirmarse el resultado del test, el conductor fue detenido por disposición judicial. Actuaron efectivos de la Comisaría Seccional Tercera, de la Unidad Regional III.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172494/eldorado-nueve-jovenes-viajaban-en-una-amarok-y-resultaron-heridos-tras-un-despiste/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T12:59:29.935717-03:00"
+ },
+ {
+  "id": "d52e538dc9",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Bolmaro sufrió una conmoción cerebral en Europa y ya está fuera de servicio",
+  "resumen": "El cordobés Leandro Bolmaro tuvo una fuerte caída en la Euroliga con Olimpia Milano. Los estudios salieron sin lesiones graves, pero deberá descansar sin fecha de vuelta.",
+  "cuerpo": "El club informó que Bolmaro tuvo una conmoción cerebral y pasó la noche en observación. Le hicieron varios estudios que dieron negativos, y una resonancia por molestias en un hombro tampoco mostró lesiones. Por eso recibió el alta.\n\nAun así, el cuerpo médico le indicó reposo absoluto. El club no dijo cuándo podrá volver a entrenar ni cuánto tardaría en regresar a las canchas.\n\nEn su historia de Instagram, Bolmaro contó que fue un momento muy fuerte, que está bien y agradeció los mensajes de apoyo.\n\nDesde Argentina también siguen de cerca su caso, porque es una de las figuras del seleccionado nacional. El cuerpo técnico de la Selección tiene otros casos en seguimiento, como los de Facundo Campazzo y Gabriel Deck.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/cordoba/fue-un-momento-aterrador-el-cordobes-leandro-bolmaro-hablo-tras-la-caida-que-encendio-las-alarmas-en-europa-aYt1b6O9hr0K"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T12:59:29.935717-03:00"
+ },
+ {
   "id": "4953449bdd",
   "region": "sanjuan",
   "provincia": "",
