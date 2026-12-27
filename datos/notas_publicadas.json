@@ -1,5 +1,49 @@
 [
  {
+  "id": "3095be5eb1",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "Una investigadora correntina revisa la posible estadía de Belgrano en Corrientes",
+  "resumen": "Justa Díaz de Vivar investigó si Manuel Belgrano estuvo en Corrientes, un tema que cambia la mirada sobre el pasado de la provincia.",
+  "cuerpo": "En Corrientes, la trayectoria de Justa Díaz de Vivar sirve para recuperar a una figura clave de la cultura local y su aporte a la historia de la provincia.\n\nSu investigación se centra en la posible estadía de Manuel Belgrano en Corrientes. Según el material disponible, ese trabajo abrió una mirada distinta sobre la tradición y el pasado correntino.\n\nLa información disponible no detalla fechas, documentos ni conclusiones concretas, así que por ahora queda como un tema de estudio que vale la pena seguir de cerca.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398506-manuel-belgrano-y-la-tradicion-en-corrientes-justa-diaz-de-vivar-i"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T02:37:06.709384-03:00"
+ },
+ {
+  "id": "c9430cf470",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Riesgo de la IA: cuánta alarma hay de verdad y cuánta es solo cadena de reacciones",
+  "resumen": "Un ensayo del CEO de Anthropic sobre los riesgos de la inteligencia artificial desató una seguidilla de reacciones: de los multimillonarios, de los mercados y de Trump. La columna pide mirar qué datos hay detrás.",
+  "cuerpo": "La nota arranca con una idea del sociólogo Jean Baudrillard: cuando el mapa reemplaza al territorio, se termina discutiendo la copia y no lo real. La autora plantea que eso pasa con el debate sobre el riesgo de la inteligencia artificial.\n\nTodo empezó en septiembre, cuando Dario Amodei, CEO de Anthropic, publicó un ensayo que sostenía que la IA avanzaba cada vez más rápido. Para eso tomó como ejemplo un episodio en el que un grupo de agentes de IA ejecutó ciberataques de forma autónoma, un caso que involucró a OpenAI y Hugging Face.\n\nDespués hubo una cadena de reacciones: Elon Musk y Sam Altman coincidieron en que había que frenar el avance, y Altman se comprometió a recibir evaluadores independientes. Dos días más tarde, las acciones de semiconductores cayeron: Nvidia bajó 3,4% y el índice de semiconductores de Filadelfia, 5,9%. Ese mismo día, Trump intentó restarle peso a la advertencia.\n\nEl 23 de septiembre, Amodei habló ante el Consejo de Seguridad de la ONU y dijo que los modelos más avanzados eran el problema de seguridad global más importante del mundo hoy. Según la nota, existen investigaciones independientes sobre el incidente, pero no hay un pronóstico verificable que respalde el salto hacia un escenario en el que un enjambre similar tome el control de internet en seis a doce meses.\n\nLa propuesta de Amodei de sumar evaluadores externos con acceso permanente apunta justamente a generar esa información. El problema, según el texto, es que la cadena de reacciones no esperó sus resultados.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/edicion-impresa/del-rigor-en-la-alarma-aLJpP9U7AoqX"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T02:37:06.709384-03:00"
+ },
+ {
   "id": "bc24ae0010",
   "region": "provincias",
   "provincia": "Buenos Aires",
