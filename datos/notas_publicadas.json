@@ -1,5 +1,73 @@
 [
  {
+  "id": "af197ae2df",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "Karina Milei va a Corrientes por las inundaciones y se reúne con gobernadores",
+  "resumen": "En Corrientes, Karina Milei llega este domingo para una reunión por las inundaciones. También sobrevolará las ciudades afectadas.",
+  "cuerpo": "Después de la reunión, está previsto que Karina Milei haga un sobrevuelo por las ciudades que sufrieron las inundaciones. La idea es ver de cerca cuánto afectó el agua a la zona.\n\nLa visita es este domingo. Por ahora no hay más detalles sobre las medidas que se van a anunciar.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398476-karina-milei-llega-este-domingo-a-corrientes-por-las-inundaciones"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T21:47:14.951498-03:00"
+ },
+ {
+  "id": "31883f5460",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Neuquén subió su calificación crediticia por quinta vez en tres años",
+  "resumen": "Una calificadora de riesgo le subió la nota a la provincia por sus cuentas ordenadas y el peso de Vaca Muerta. Para la gente, significa que la provincia tiene más confianza para pedir y pagar financiamiento.",
+  "cuerpo": "Según el informe, la decisión se apoya en resultados fiscales y financieros mejores de lo previsto. La agencia dijo que la provincia tiene una sólida capacidad de pago y que no tiene riesgos de refinanciación en los próximos 24 meses.\n\nEl informe marca cuatro puntos clave: el superávit operativo, que según la calificadora cerraría 2026 en 10,8%, frente al 7,6% de 2025; el equilibrio del Instituto de Seguridad Social del Neuquén (ISSN) durante los últimos dos años; un endeudamiento muy bajo, con una deuda que equivale al 16% de los ingresos corrientes en 2025; y una fuerte autonomía fiscal, ya que los recursos propios pesan cerca del 86%.\n\nTambién se informó que la provincia canceló las Letras del Tesoro en el mercado local y que en julio de 2026 colocó bonos a 2034 por USD 500 millones en el mercado internacional, destinados principalmente a obras de infraestructura y administración de pasivos.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/neuquen-elevo-su-nota-crediticia-largo-plazo-quinta-vez-tres-anos-n1266309"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T21:47:14.951498-03:00"
+ },
+ {
+  "id": "be357d1e25",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Rescataron a un hombre que cayó a un arroyo en Posadas",
+  "resumen": "En Posadas, un hombre de 49 años cayó por accidente a un arroyo y fue sacado del agua por la Policía de Misiones. Quedó a resguardo y recibió atención médica.",
+  "cuerpo": "Según informó la Policía de Misiones, el episodio ocurrió este sábado alrededor de las 18:45, cerca de la rotonda de la ruta nacional 12, en la capital misionera.\n\nPara sacar al hombre del agua intervinieron los especialistas de la División Rescates Complejos, que hicieron las maniobras necesarias para ponerlo a salvo. También colaboró personal de la Comisaría Octava, que depende de la Unidad Regional X.\n\nUna vez fuera del arroyo, el hombre fue llevado a un hospital de la ciudad para que lo revisaran.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172429/rescataron-a-un-hombre-que-cayo-accidentalmente-a-un-arroyo-en-posadas/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T21:47:14.951498-03:00"
+ },
+ {
   "id": "17cebf9a25",
   "region": "provincias",
   "provincia": "Buenos Aires",
