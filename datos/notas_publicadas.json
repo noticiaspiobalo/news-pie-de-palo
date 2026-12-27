@@ -1,5 +1,75 @@
 [
  {
+  "id": "32e2956af3",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Cortes de luz en La Plata y City Bell: vecinos reclaman por apagones de hasta 12 horas",
+  "resumen": "Durante las fiestas de fin de año, vecinos de La Plata y City Bell sufrieron cortes de luz reiterados, algunos de más de 12 horas. Los reclamos se multiplican sin respuesta clara.",
+  "cuerpo": "En La Plata, la Zona Norte y localidades como City Bell, Villa Elisa y Tolosa vienen teniendo cortes de luz que se repiten casi a diario. Según relataron vecinos, en algunos casos el servicio tardó más de 24 horas en volver, y en otros los apagones duraron cuatro horas o se cortaron de nuevo al poco tiempo de regresar.\n\nLos cortes empezaron la noche de Nochebuena y siguieron el fin de semana. Vecinos de varios barrios denunciaron fallas, oscilaciones de tensión cuando vuelve la luz y falta de información sobre cuándo se normaliza el servicio.\n\nMuchos vecinos hicieron reclamos ante la distribuidora, con los números de gestión correspondientes. Algunos señalaron que una explosión en un transformador de la zona estaría detrás de los cortes frecuentes.\n\nTambién se queja la gente por el costo: hay vecinos que dicen que las facturas son muy altas mientras el servicio sigue fallando.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/denuncian-varios-cortes-de-luz-por-dia-en-barrios-de-la-zona-norte-la-ciudad_1798345490"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T07:59:32.414354-03:00"
+ },
+ {
+  "id": "00b9a8b0fc",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Karina Milei viaja a Corrientes con ministros por las inundaciones del Litoral",
+  "resumen": "La secretaria general de la Presidencia va este domingo a Corrientes con varios ministros para ver de cerca el daño que dejaron las crecidas. Hay al menos 10.000 evacuados en la región.",
+  "cuerpo": "Según informaron fuentes oficiales, las provincias más golpeadas son Corrientes, Chaco y Formosa, y los ríos Paraguay, Paraná y Uruguay siguen subiendo. Las crecidas y las tormentas ya dejaron al menos 10.000 evacuados, con operativos de emergencia y rescates en marcha.\n\nEl Gobierno nacional anunció un nuevo envío de Aportes del Tesoro Nacional por $19.500 millones para cinco distritos: Córdoba, Formosa, Misiones, Chaco y Corrientes. Además, la Agencia Federal de Emergencias trabaja en el Plan de Coordinación Federal ENOS 2026/2027 para seguir de cerca el fenómeno climático.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-viaja-a-corrientes-con-ministros-por-las-inundaciones_1798331325"
+   },
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/karina-milei-y-tres-ministros-llegan-a-corrients-por-las-inundaciones/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T07:59:32.414354-03:00"
+ },
+ {
+  "id": "80d800c002",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Alerta amarilla por tormentas fuertes en el norte del país este domingo 27 de diciembre",
+  "resumen": "El Servicio Meteorológico Nacional avisó alerta amarilla por tormentas fuertes en Chaco, Corrientes, Formosa y Misiones, con posibles granizo y ráfagas de hasta 90 km/h.",
+  "cuerpo": "Después de varios días de calor fuerte, el Servicio Meteorológico Nacional informó que este domingo 27 de diciembre baja un poco la temperatura, pero se mantiene alta. Ya no hay alerta por calor extremo, pero sí una alerta amarilla por tormentas fuertes.\n\nEl organismo indicó que las tormentas en Chaco, Corrientes, Formosa y Misiones podrían traer lluvias muy intensas en poco tiempo, granizo, ráfagas de hasta 90 kilómetros por hora y muchos relámpagos. Se esperan entre 20 y 70 milímetros de lluvia acumulada, con picos que podrían ser más altos en algunos puntos.\n\nTambién hay aviso por lluvias y vientos fuertes en Santa Cruz, que se extiende a Chubut y Tierra del Fuego. Desde el organismo recomendaron alejarse de zonas de riesgo, buscar un lugar elevado si uno está en una, no cruzar calles inundadas y comunicarse con los servicios de emergencia locales si hay problemas.\n\nEn Buenos Aires y el AMBA el día sería despejado en la mañana y con algo de nubosidad y viento por la tarde, sin probabilidad de lluvia. En San Juan, según el pronóstico nacional, la máxima llegaría a 37 grados y la mínima a 22, así que prepará el agua y buscá la sombra.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-fuertes-para-este-domingo-27-de-diciembre-las-provincias-afectadas-nid27122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T07:59:32.414354-03:00"
+ },
+ {
   "id": "324d240b67",
   "region": "cuyo",
   "provincia": "",
