@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-27T05:36-03:00",
+ "hora": "2026-12-27T06:29-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
@@ -8,7 +8,7 @@
   },
   {
    "nombre": "Mendoza",
-   "temp": 19,
+   "temp": 18,
    "estado": "Despejado"
   },
   {
@@ -58,7 +58,7 @@
   },
   {
    "nombre": "La Plata",
-   "temp": 15,
+   "temp": 16,
    "estado": "Despejado"
   },
   {

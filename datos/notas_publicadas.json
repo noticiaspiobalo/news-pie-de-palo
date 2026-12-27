@@ -1,5 +1,27 @@
 [
  {
+  "id": "4ca078c83f",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Dólar hoy domingo 27 de diciembre: cómo cerró la semana y cuánto cuesta el blue",
+  "resumen": "Este domingo no hay operaciones en el mercado, así que los precios toman como referencia el cierre del último día hábil. La inflación de noviembre fue la más baja del año.",
+  "cuerpo": "Como el mercado financiero no abre los domingos, tanto el dólar oficial como el blue se miran con los valores del último día hábil de la semana. En ese momento, el oficial en los bancos estaba a $1605 para comprar y $1655 para vender.\n\nEl dólar blue, que se compra y vende en el mercado informal, cerró a $1685 para comprar y $1705 para vender. Los dólares financieros, como el MEP y el CCL, se consiguen comprando y vendiendo bonos y acciones, y también tuvieron su propio cierre.\n\nPara comprar dólares financieros, los bancos permiten hacerlo desde el home banking, pero conviene consultar primero con tu entidad, porque cada banco tiene sus propios horarios para esta operación.\n\nPor otro lado, según el Indec, la inflación de noviembre fue de 1,5%, por debajo de lo que esperaba el mercado. Es la más baja del año y la menor desde noviembre de 2017. Los alimentos y bebidas, el rubro que más pesa, tuvieron la suba mensual más baja de toda la serie desde 2017.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-domingo-27-de-diciembre-nid27122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T06:29:22.744163-03:00"
+ },
+ {
   "id": "0a85269a34",
   "region": "pais",
   "provincia": "",
