@@ -1,5 +1,140 @@
 [
  {
+  "id": "dc15db668d",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "El Barrio Obrero de Rawson, nacido después del terremoto de 1944 y todavía con alma de familia",
+  "resumen": "El Barrio Obrero de Rawson surgió como proyecto para trabajadores y terminó siendo refugio para familias que perdieron todo en el terremoto de 1944. Hoy sigue siendo un punto clave de la vida social y sanitaria de la zona.",
+  "cuerpo": "El Barrio Obrero de Rawson tiene 118 viviendas, aunque empezó con unas 50 casas que se fueron sumando con el paso de las semanas. Según cuentan vecinas de toda la vida, la gente se conoce, se ayuda y comparte lo que tiene.\n\nEl barrio se pensó originalmente con 200 viviendas para obreros. Pero el terremoto del 15 de enero de 1944 cambió su destino: las casas, que todavía estaban desocupadas, resistieron el sismo y muchas quedaron en pie cuando buena parte de la zona se vino abajo. Los ladrillos estaban trabados en las uniones de los muros, algo que ayudó a que aguantaran.\n\nLas familias que llegaron después eran sobre todo de Concepción, una de las zonas más golpeadas por el sismo. Así, las viviendas se transformaron en refugio para quienes habían perdido su casa y necesitaban empezar de nuevo.\n\nMabel Palma, presidenta de la Unión Vecinal, nació en una de esas primeras casas y todavía vive ahí. Recuerda que al principio el progreso llegaba de a poco y que el barrio ni siquiera tenía cloacas, pero que la organización entre vecinos compensaba lo que faltaba.\n\nHoy, según vecinos como Laura Pérez, enfermera con más de tres décadas en el barrio, el Obrero sigue siendo un lugar donde la puerta está siempre abierta.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/ciento-dieciocho-casas-un-solo-corazon-las-voces-que-sostienen-a-un-emblematico-rincon-rawsino_1798317667"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T15:35:33.779345-03:00"
+ },
+ {
+  "id": "05efb1803a",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Karina Milei viaja a Corrientes por las inundaciones que dejaron unos 2.000 evacuados",
+  "resumen": "La secretaria general de la Presidencia llega hoy a Corrientes con ministros nacionales por la emergencia hídrica en el Litoral. Hay más de 10.000 personas fuera de sus casas en la región.",
+  "cuerpo": "La emergencia también se siente en otras provincias del Litoral. En Clorinda, Formosa, el río Paraguay llegó a los 9,48 metros, y hubo evacuaciones en Chaco y cortes preventivos de caminos en Entre Ríos.\n\nEl Gobierno nacional anunció un nuevo envío de 19.500 millones de pesos en Aportes del Tesoro Nacional para Córdoba, Formosa, Misiones, Chaco y Corrientes. Según el propio gobernador de Corrientes, lo más difícil va a llegar cuando el agua empiece a bajar.\n\nLa situación es de Corrientes y el Litoral, no de San Juan, pero sirve para ver cómo se organiza la ayuda ante este tipo de emergencias.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-llego-a-corrientes-en-medio-de-las-inundaciones-que-dejaron-unos-2-000-evacuados_1798379126"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T15:35:33.779345-03:00"
+ },
+ {
+  "id": "6d8fbb9abf",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "Zdero se reunió en Corrientes con Karina Milei y Santilli por la crecida",
+  "resumen": "El gobernador chaqueño Zdero acordó con Karina Milei y Santilli acciones conjuntas para ayudar a las zonas golpeadas por El Niño. El encuentro fue en Corrientes.",
+  "cuerpo": "Según informaron las partes, del encuentro salió el compromiso de trabajar en conjunto para llevar asistencia a los lugares más afectados por el fenómeno de El Niño.\n\nEn la reunión también estuvieron presentes la Agencia de Emergencia Nacional, el Comité de Emergencia de la provincia y las fuerzas armadas y federales, que van a tener un rol en el operativo.\n\nLo que todavía no se conoce en detalle son las medidas concretas, los plazos y qué localidades van a recibir ayuda primero. Por ahora, la idea es coordinar los pasos entre Nación y provincia.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/338986-zdero-se-reunio-con-karina-milei-y-santilli-en-corrientes-para-coordinar-la-respuesta-ante-la-creciente"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T15:35:33.779345-03:00"
+ },
+ {
+  "id": "97e68499ea",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Misiones: investigan a un hombre por arrojar a sus mellizas bebés a una letrina en Posadas",
+  "resumen": "En Posadas, la Policía detuvo a un hombre señalado por tirar a sus dos hijas mellizas a un pozo de letrina. Una de las bebés, según trascendió, no sobrevivió.",
+  "cuerpo": "En la Chacra 252 de Posadas, un hombre habría metido a sus dos hijas mellizas, ambas bebés, en el pozo de una letrina que está dentro de una casa de la calle 100. Fue en pleno mediodía y la que logró sacarlas fue la mamá.\n\nLa madre las llevó primero al Hospital Favaloro. Como el cuadro de las dos era grave, las mandaron de urgencia al Hospital de Pediatría de Posadas. Se supo que una de las nenas habría muerto, pero todavía no hay un comunicado oficial que lo confirme, ni tampoco novedades sobre cómo sigue la otra.\n\nLa causa sigue abierta y hay que esperar precisiones de las autoridades para saber bien qué ocurrió.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172539/posadas-mellizas-bebes-pozo-letrina-detenido-chacra-252/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T15:35:33.779345-03:00"
+ },
+ {
+  "id": "efd601c7ef",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Qué hace que una relación sea un verdadero tesoro, según Bernardo Stamateas",
+  "resumen": "El psicólogo Bernardo Stamateas dice que un vínculo sano es el que nos deja ser nosotros mismos, sin máscaras ni miedo a equivocarnos.",
+  "cuerpo": "Según el psicólogo y escritor Bernardo Stamateas, lo que vuelve valiosa a una relación no es cuánta gente tenemos cerca ni cuánto tiempo pasamos juntos, sino la calidad de lo que nos da cada vínculo.\n\nPara él, una relación es una riqueza cuando nos da un lugar seguro donde podemos confiar, decir la verdad, compartir recuerdos, mantener la calma y crecer. Puede pasar que veamos a alguien todos los días, como en el trabajo, y aun así no lo conozcamos de verdad.\n\nEntre las señales de un vínculo sano, Stamateas menciona que no hace falta ponerse una máscara, que podemos contar nuestros logros sin que nos envidien, equivocarnos sin que nos dejen de lado y poner límites sin que la relación se dañe.\n\nEl psicólogo explica que nuestra identidad se forma en la relación con los demás, por eso los vínculos tienen el poder de construir o derribar la imagen que tenemos de nosotros mismos.\n\nLa idea que deja, en esta época de fin de año, es empezar a mirar cada relación como un regalo y tratar de que sea un espejo que nos devuelva una imagen más auténtica de nosotros.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/lifestyle/bernardo-stamateas-psicologo-la-calidad-de-una-relacion-se-reconoce-por-la-clase-de-presencia-que-nid27122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T15:35:33.779345-03:00"
+ },
+ {
+  "id": "7474806bf3",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "En Corrientes, los padres de Loan siguen buscando a su hijo pasada la Navidad",
+  "resumen": "María Noguera y José Peña, padres de Loan, siguen buscando a su hijo en Corrientes, aun después de la Navidad.",
+  "cuerpo": "La familia de Loan atraviesa las fiestas sin su hijo. Mientras muchas casas se preparan para el fin de año, María Noguera y José Peña siguen con la búsqueda, y su pedido es volver a encontrarlo.\n\nUn abogado penalista publicó esta semana una columna sobre la espera de esta familia. En el texto se compara la Navidad con la espera de un hijo: lo que se imagina y lo que todavía no pasó, como una merienda, una tarde de juegos o un abrazo antes de dormir.\n\nLa columna no trae datos nuevos sobre la búsqueda. Lo que sí queda claro es que la familia sigue esperando, y que el caso continúa abierto.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/opinion/loan-maria-y-jose-siguen-buscando-a-su-hijo-aDEy69p1Absm"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T15:35:33.779345-03:00"
+ },
+ {
   "id": "6ca29f123b",
   "region": "sanjuan",
   "provincia": "",
