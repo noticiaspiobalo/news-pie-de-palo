@@ -1,5 +1,120 @@
 [
  {
+  "id": "1ea53969bb",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Karina Milei llega a Corrientes con ministros por las inundaciones del Litoral",
+  "resumen": "La secretaria general de la Presidencia viaja este domingo a Corrientes con varios ministros para ver de cerca la emergencia por el agua. Hay unas 10.000 personas fuera de sus casas en el norte del país.",
+  "cuerpo": "Según la agenda oficial, la funcionaria llega este domingo junto a una comitiva que incluye al jefe de Gabinete, Diego Santilli, y a los ministros de Seguridad y de Defensa, Alejandra Monteoliva y Carlos Presti. También viajan otros funcionarios del área económica y del Interior.\n\nEn Paso de la Patria, según Valdés, cerca del 80% de la localidad está bajo el agua. Él también advirtió que lo más complicado va a llegar cuando el río empiece a bajar, porque hay que organizar la recuperación.\n\nEn Clorinda, Formosa, el río Paraguay llegó a los 9,48 metros y se reforzaron las defensas. Hubo evacuaciones en Chaco y cortes preventivos de caminos en Entre Ríos.\n\nEl Gobierno nacional anunció un nuevo envío de 19.500 millones de pesos en Aportes del Tesoro Nacional para Córdoba, Formosa, Misiones, Chaco y Corrientes.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-llego-a-corrientes-en-medio-de-las-inundaciones-que-dejaron-unos-2-000-evacuados_1798379126"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/por-las-inundaciones-karina-milei-viaja-a-corrientes-junto-a-una-comitiva-de-ministros-apGdl2h22ssi"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T11:27:15.214996-03:00"
+ },
+ {
+  "id": "c738ff36cf",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Tenistas donaron más de $10 millones al Hospital de Niños de La Plata",
+  "resumen": "Tomás Etcheverry y Thiago Tirante participaron de la entrega de una donación de más de 10 millones de pesos al Hospital de Niños Sor María Ludovica. El dinero salió de la tercera Copa Ciudad de La Plata.",
+  "cuerpo": "Galland remarcó que la Copa sirvió para convertir una jornada de deporte en una ayuda concreta para el sistema de salud local. Según se informó, los fondos van a acompañar y fortalecer el trabajo de este hospital pediátrico, uno de los más importantes de la ciudad y la región.\n\nEn el torneo también estuvieron Francisco Cerúndolo y Camilo Ugo Carabelli, que compartieron una jornada que mezcló tenis y solidaridad. La idea fue acercar el tenis a la comunidad y juntar fondos para el hospital.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/deportes/etcheverry-y-tirante-encabezaron-una-donacion-de-mas-de-10-millones-al-hospital-de-ninos-de-la-plata-deportes-la-ciudad_1798380240"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T11:27:15.214996-03:00"
+ },
+ {
+  "id": "b5a6e10502",
+  "region": "provincias",
+  "provincia": "Córdoba",
+  "titulo": "Inundaciones en el Litoral: el Gobierno manda 19.500 millones a cinco provincias",
+  "resumen": "El Gobierno nacional confirmó el envío de $19.500 millones en ATN a cinco provincias afectadas por las inundaciones, entre ellas Córdoba. Karina Milei viaja a Corrientes para reunirse con gobernadores.",
+  "cuerpo": "En Córdoba, el Gobierno nacional confirmó que va a llegar parte de los $19.500 millones en ATN, los fondos que la Nación gira a las provincias para emergencias. El dinero está destinado a cinco provincias que sufrieron las inundaciones en el Litoral.\n\nSegún informó el Gobierno, la secretaria Karina Milei viaja a Corrientes para reunirse con los gobernadores de Corrientes y Chaco. También va a sobrevolar las zonas afectadas por el agua.\n\nLa comitiva que acompaña a Karina Milei incluye a Santilli, Presti y Monteoliva, según se informó en la previa del viaje.\n\nEl caso se da en Córdoba y en otras provincias del Litoral, pero no hay datos en los textos sobre efectos directos en San Juan.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Cba24n",
+    "link": "https://www.cba24n.com.ar/argentina/inundaciones-en-el-litoral--karina-milei-viaja-a-corrientes-con-santilli--presti-y-monteoliva_a6b3117684193f0525cb00856"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T11:27:15.214996-03:00"
+ },
+ {
+  "id": "f14ee11c9b",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "En Paraguay alquilan la mansión vinculada a Santiago Peña por US$ 5.700 al mes",
+  "resumen": "El Estado paraguayo busca inquilino para la casa de San Bernardino, que quedó bajo administración pública mientras avanza una causa judicial. Las ofertas se abren el 7 de enero de 2027.",
+  "cuerpo": "En Paraguay, la Secretaría Nacional de Administración de Bienes Incautados y Comisados (Senabico) puso en alquiler la mansión de San Bernardino vinculada al expresidente Santiago Peña. El precio base es de US$ 5.700 por mes, con un contrato de mínimo un año.\n\nLa casa quedó bajo administración del Estado después de que un juez ordenara un embargo preventivo en la investigación del caso Ueno Bank, donde Peña y su esposa, Leticia Ocampos, fueron imputados por presunto enriquecimiento ilícito y lavado de activos. Según la convocatoria, si se alquila al precio de partida, el Estado podría recaudar US$ 68.400 en 12 meses.\n\nLas ofertas se presentan en sobres cerrados hasta el 7 de enero de 2027 a las 10, y la apertura será pública a las 11 de ese día. La propiedad no puede usarse para actividades comerciales, industriales ni lucrativas, solo para recreación y mantenimiento.\n\nLa vivienda tiene más de 5.000 metros cuadrados de terreno, dos plantas, pileta con vista al lago Ypacaraí, sauna, hidromasaje, cava de vinos y una habitación blindada. Según lo informado, el embargo fijó un monto de unos US$ 576 millones, que corresponde al alcance de la medida y no al valor de la casa.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/internacional/alquilan-en-paraguay-la-mansion-vinculada-a-santiago-pena-adKlN9u5s93C"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T11:27:15.214996-03:00"
+ },
+ {
+  "id": "4ed1136c7e",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Six Kings Slam: Alcaraz y Djokovic juegan un torneo de exhibición en Arabia Saudita",
+  "resumen": "Desde este domingo se juega en Riad la tercera edición del Six Kings Slam, con premios millonarios y transmisión solo por Netflix. No da puntos para el ranking.",
+  "cuerpo": "El Six Kings Slam es un torneo de exhibición de tenis que arranca este domingo en Riad, Arabia Saudita. Se juega en el NB Arena, un estadio cubierto para 8000 personas que se construyó especialmente para el evento, en el distrito de Hittin.\n\nEntre los que van a jugar están el español Carlos Alcaraz y el serbio Novak Djokovic. No va Jannik Sinner, que ganó las dos ediciones anteriores. Los partidos de la primera ronda son el italiano Lorenzo Musetti contra el ruso Daniil Medvedev, y después el alemán Alexander Zverev contra el noruego Casper Ruud, que reemplaza al estadounidense Taylor Fritz por lesión. Musetti también reemplaza al australiano Alex de Minaur, que se lesionó.\n\nEl premio total es de US$13,5 millones. Cada participante se lleva 1,5 millones de dólares, y el campeón recibe seis millones de dólares. Además, el ganador tiene un trofeo con forma de raqueta de oro macizo de 24 quilates.\n\nEl torneo se iba a jugar en octubre, pero se postergó varias veces por los conflictos en Medio Oriente. Según la organización, el cambio se debió a dificultades organizativas y logísticas. Igual, el evento queda justo antes del Abierto de Australia, que empieza el 17 de enero.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/tenis/el-six-kings-slam-el-torneo-que-reune-a-alcaraz-con-djokovic-y-entrega-una-raqueta-de-oro-macizo-nid27122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T11:27:15.214996-03:00"
+ },
+ {
   "id": "e271a9c41e",
   "region": "sanjuan",
   "provincia": "",
