@@ -1,5 +1,50 @@
 [
  {
+  "id": "b4d5ae14c4",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Un club de Neuquén recibió 100 millones de la Provincia y renovó sus instalaciones",
+  "resumen": "El Club Río Grande, de la ciudad de Neuquén, hizo obras con una inversión provincial de 100 millones de pesos. Las mejoras buscan más comodidad y seguridad, y que más chicos puedan jugar.",
+  "cuerpo": "En Neuquén, el Club Río Grande de la capital provincial usó una inversión de 100 millones de pesos que dio el Gobierno provincial para renovar sus instalaciones. La plata salió del programa Clubes Sociales, que financia obras, mejoras edilicias y compra de equipamiento para instituciones deportivas.\n\nEntre los cambios se hicieron un nuevo cerramiento perimetral, sanitarios nuevos y el buffet en otro lugar. También se mejoró la iluminación, se armó una cabina de transmisión y se abrieron nuevos accesos y pasillos de circulación.\n\nEl club también quiere que más chicos hagan deporte: presta sus instalaciones para propuestas deportivas y tiene acciones de acompañamiento y becas para niños, niñas y jóvenes.\n\nLa secretaria de Deportes, María Fernanda Villone, dijo que acompañar a un club no es solo invertir en infraestructura, sino también fortalecer espacios de encuentro, inclusión y oportunidades. Desde la Provincia señalaron que buscan que estas instituciones sigan creciendo.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/un-club-neuquen-recibio-100-millones-y-renovo-sus-instalaciones-todas-las-obras-n1266402"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T20:25:41.262846-03:00"
+ },
+ {
+  "id": "d2ed46e92b",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Buscan a un camionero de Campo Grande desaparecido en Brasil desde el 22 de diciembre",
+  "resumen": "La Policía de Misiones busca a Franco Leonardo Muller, de 30 años, chofer misionero que no se sabe dónde está desde el 22 de diciembre en Brasil. Su familia pide ayuda para encontrarlo.",
+  "cuerpo": "En Misiones, la Policía inició una búsqueda de Franco Leonardo Muller, de 30 años, que vive en Campo Grande. Su familia perdió contacto con él el martes 22 de diciembre.\n\nEl hombre trabaja como chofer para una empresa brasileña. Según la información que se maneja, su camión apareció estacionado en un puesto de la ruta BR-277, en la zona de Foz de Iguazú, Brasil. Adentro estaban la llave de encendido y su ropa, pero no había rastros de él.\n\nLa madre hizo la denuncia este domingo en la Comisaría de Campo Grande. Desde la Dirección de Relaciones Internacionales de la Policía de Misiones se comunicaron con sus pares de Brasil para coordinar la búsqueda e intercambiar información.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172602/buscan-a-un-camionero-de-campo-grande-desaparecido-en-brasil-desde-el-22-de-diciembre/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T20:25:41.262846-03:00"
+ },
+ {
   "id": "5c55b3ee40",
   "region": "provincias",
   "provincia": "Córdoba",
