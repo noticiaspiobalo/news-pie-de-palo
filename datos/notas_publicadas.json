@@ -1,5 +1,141 @@
 [
  {
+  "id": "f32196b0a7",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "Este domingo hay pesebre viviente en la Catedral de Jujuy: horario y qué significa",
+  "resumen": "La Catedral Basílica de San Salvador de Jujuy tiene misa y después un pesebre viviente este domingo 27 de diciembre. Es parte de las fiestas de fin de año.",
+  "cuerpo": "La Catedral Basílica de San Salvador de Jujuy sigue con las celebraciones de Navidad este domingo 27 de diciembre. Según el cronograma difundido por la propia Catedral, primero hay una misa y, después, la presentación de un pesebre viviente, una de las tradiciones más queridas de estas fechas.\n\nEse mismo día, el calendario de la Iglesia católica celebra a la Sagrada Familia de Nazaret, formada por Jesús, María y José. La fecha invita a pensar en la unión, el respeto y el acompañamiento entre familiares.\n\nTambién se dieron a conocer los horarios para despedir 2026 y recibir 2027. El jueves 31 de diciembre, a las 20 horas, habrá una Misa de Acción de Gracias. El viernes 1 de enero, a las 20 horas, será la única misa de la jornada.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/jujuy/este-domingo-habra-un-pesebre-viviente-la-catedral-horario-y-que-significado-tiene-n300665"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T09:36:49.082535-03:00"
+ },
+ {
+  "id": "98ddb7c139",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Tabacaleros de Misiones piden que la Nación gire fondos mientras las lluvias complican la cosecha",
+  "resumen": "Las tormentas con granizo e inundaciones dañaron plantaciones de tabaco en Misiones, y la Provincia reclama a la Nación los fondos atrasados para ayudar a las familias productoras.",
+  "cuerpo": "En Misiones, los productores de tabaco intentan avanzar con la cosecha mientras las lluvias fuertes, asociadas al fenómeno de El Niño, siguen golpeando los campos. Según el presidente de la Cámara del Tabaco de Misiones, Gustavo Piñeiro, en algunas localidades cayeron más de 350 milímetros en un día y medio. Todavía no hay una evaluación final de los daños, pero se espera que las pérdidas sean importantes.\n\nLa Provincia entregó chapas a más de 800 familias productoras de San Vicente para reforzar los galpones donde se seca y guarda la hoja. Además, sigue repartiendo chapas, maíz y fertilizantes para acompañar a las familias afectadas.\n\nEl ministro del Agro y la Producción, Facundo López Sartori, pidió a la Nación que envíe los fondos del Fondo Especial del Tabaco que tiene demorados por cuestiones administrativas. Los agricultores necesitan esa plata para afrontar los gastos de la cosecha.\n\nLa preocupación ahora está en el clima de las próximas semanas, porque diciembre y enero son los meses de mayor recolección. El exceso de lluvia no solo baja el rendimiento, también complica el secado y el almacenamiento de las hojas.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172464/misiones-reclama-fondos-a-la-nacion-para-asistir-a-afectados-por-el-nino/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T09:36:49.082535-03:00"
+ },
+ {
+  "id": "fb532c138f",
+  "region": "provincias",
+  "provincia": "Santa Fe",
+  "titulo": "Híbridos enchufables: por qué un ingeniero los ve como la mejor opción para el país",
+  "resumen": "Un especialista de la UTN dice que los autos híbridos enchufables le convienen más a Argentina que los 100% eléctricos. Santa Fe ya registró 565 autos eléctricos en 2026.",
+  "cuerpo": "Los híbridos enchufables tienen un motor eléctrico y otro a combustión. La batería permite hacer entre 90 y 110 kilómetros solo con electricidad, y cuando se acaba, el auto sigue andando con nafta. Según el ingeniero Gustavo Salerno, eso les da más autonomía que a los eléctricos puros, que pueden recorrer entre 200 y 300 kilómetros pero están pensados sobre todo para la ciudad.\n\nSalerno también explicó que la mayoría de las cargas se hacen en casa: indicó que el 75% de las recargas a nivel mundial se hacen en los hogares. Una carga normal puede tardar unas ocho horas, y se puede programar para la madrugada, cuando la demanda de luz es más baja.\n\nEn cuanto al mantenimiento, el especialista señaló que ya no hay que hacer cambio de aceite, filtro ni distribución como en los autos tradicionales, y que algunos servicios cuestan alrededor de la mitad que los de un auto a combustión.\n\nLa electromovilidad crece en el país con marcas nuevas, muchas de origen chino. Por ahora, la oferta y las prestaciones varían bastante de un modelo a otro, así que conviene mirar bien qué necesidades de uso tiene cada uno.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "UNO Santa Fe",
+    "link": "https://www.unosantafe.com.ar/santa-fe/autos-hibridos-y-electricos-que-un-especialista-considera-que-el-modelo-enchufable-es-la-mejor-opcion-argentina-n10299577.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T09:36:49.082535-03:00"
+ },
+ {
+  "id": "a5d5516a17",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Apareció sana y salva la adolescente que buscaban desde el viernes en La Plata",
+  "resumen": "Una chica de 15 años que estaba desaparecida desde el viernes en La Plata fue encontrada este sábado en Los Hornos. La búsqueda quedó cerrada.",
+  "cuerpo": "La adolescente, de 15 años, se había ido de su casa de Villa Elvira el viernes. Tras horas de preocupación y una fuerte difusión en redes sociales, este sábado la encontraron en una vivienda de la zona de 140 y 60, en Los Hornos.\n\nDesde el lugar la llevaron a la sede de la DDI La Plata, y con eso se terminó el operativo de búsqueda. Según contaron cerca de su familia, la chica se habría ido por voluntad propia después de una discusión en casa, sin que hubiera terceras personas involucradas.\n\nLa noticia dio tranquilidad a sus familiares y allegados, que en las últimas horas habían pedido a la comunidad que ayudara a dar con ella.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/policiales/aparecio-sana-y-salva-jazmin-la-adolescente-que-era-intensamente-buscada-en-la-plata-policiales_1798371420"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T09:36:49.082535-03:00"
+ },
+ {
+  "id": "9e984f1efb",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Saquearon 24 toneladas de salmón de un camión volcado en la Ruta 40 de Neuquén",
+  "resumen": "Tras un vuelco en la Ruta 40, cientos de personas se llevaron la carga de salmón que iba de Chile a Brasil. Ahora se venden en redes sin frío ni control, y hay alerta sanitaria.",
+  "cuerpo": "En Neuquén, el camión volcó la noche de Navidad cerca de Mariano Moreno, sobre la Ruta Nacional 40. El conductor, de nacionalidad brasileña, tuvo heridas leves, y su esposa y un niño de 3 años que viajaban en la cabina fueron llevados al hospital local para observación.\n\nSegún el parte oficial de la Policía de la región del Pehuén, la Policía montó un operativo de seguridad durante la noche. Pero de madrugada, el 26 de diciembre, había más de 500 personas en el lugar y los efectivos, tras disparar al aire, tuvieron que retirarse. En una hora y media, la gente se llevó las 24 toneladas de salmón, muchas veces sin ningún tipo de protección térmica.\n\nSe supo que el pescado empezó a venderse en grupos de compraventa de Zapala en redes sociales, sin cadena de frío ni control sanitario. Los expertos advirtieron que, al romperse la cadena de frío, el producto no tiene trazabilidad y es un riesgo serio para la salud, así que no conviene comprarlo.\n\nLa aseguradora cubre el camión y la mercadería, pero la Aduana abrirá un sumario por impuestos. Por ley, la carga tiene que nacionalizarse pagando lo que corresponde o destruirse. Hay que tener en cuenta que el camión todavía tiene que ser retirado del lugar.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/sociedad/volco-un-camion-con-24-toneladas-de-salmon-en-neuquen-saquearon-el-cargamento-y-lo-venden-por-redes-nid27122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/sociedad/neuquen-venden-en-redes-sociales-el-salmon-robado-de-un-camion-que-volco-en-la-ruta-40-a03V80v5NIRd"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-27T09:36:49.082535-03:00"
+ },
+ {
+  "id": "2df5b83faf",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Año Nuevo Chino 2027: arranca el 6 de febrero y lo maneja la Cabra de Fuego",
+  "resumen": "El Año Nuevo Chino 2027 empieza el 6 de febrero y se extiende hasta el 25 de enero de 2028. Según el horóscopo chino, el ciclo está regido por la Cabra de Fuego.",
+  "cuerpo": "La celebración, también conocida como Año Nuevo Lunar o Festival de la Primavera, es la fiesta más importante de China y se festeja en muchos países del mundo. A diferencia del calendario occidental, que se guía por el sol, el chino es lunisolar: la fecha depende tanto de la fase de la luna como de la época del año.\n\nSegún el horóscopo chino, la Cabra es el signo más femenino y se la asocia con la sensibilidad, la creatividad y la inspiración. Valora mucho el hogar y la familia, y se la suele describir como amable, elegante y armoniosa. Con el elemento Fuego, se le suma decisión y calidez.\n\nEn esta lectura, el año pone el foco en los vínculos, el trabajo en equipo y la solidaridad. La Cabra también se asocia con la capacidad de recuperarse y salir fortalecida frente a los desafíos.\n\nA diferencia de la astrología occidental, el signo chino depende del año de nacimiento y no del mes. Cada animal se repite cada 12 años, y el ciclo completo tiene doce animales. El elemento se define por la terminación del año, así que dos personas con el mismo animal pueden tener elementos distintos.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/horoscopo/horoscopo-chino-2027/ano-nuevo-chino-2027-fecha-de-inicio-animal-significado-y-todo-lo-que-hay-que-saber-nid27122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T09:36:49.082535-03:00"
+ },
+ {
   "id": "1c92c82d79",
   "region": "sanjuan",
   "provincia": "",
