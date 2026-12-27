@@ -1,5 +1,140 @@
 [
  {
+  "id": "6e244e3f73",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "Zulli advierte que la apertura del transporte fluvial golpearía el empleo",
+  "resumen": "El diputado nacional correntino Zulli criticó el rumbo económico del Gobierno y anticipó un año difícil. Según dijo, la apertura del transporte por ríos podría afectar puestos de trabajo.",
+  "cuerpo": "También habló de la soberanía, y dejó picando la idea de que el tema no es solo de plata sino de quién controla qué en el país.\n\nZulli además se animó a adelantar que el año que viene viene complicado. Según su análisis, el año electoral va a estar marcado por el ajuste y por el aumento de la deuda.\n\nPor ahora, el planteo se queda en la advertencia del legislador, sin medidas concretas anunciadas en los textos que llegaron a la redacción.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398479-zulli-advirtio-por-empleo-y-soberania-el-ano-que-viene-sera-complicado"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T00:42:15.820568-03:00"
+ },
+ {
+  "id": "635ce5a572",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Viedma cerró el año con presupuesto aprobado y pide más bombeo para el agua de lluvia",
+  "resumen": "El intendente Marcos Castro hizo un balance positivo de la gestión y adelantó nuevas obras de asfalto para el año que viene. También habló de cambios en cómo se financia la ciudad.",
+  "cuerpo": "Según el intendente de Viedma, Marcos Castro, el presupuesto municipal y la ordenanza tarifaria para el próximo año ya están aprobados. Con eso, la ciudad también podrá tomar un crédito en el sistema financiero, algo que él considera clave para tener margen de maniobra.\n\nEn cuanto a obras, Castro contó que la primera etapa del plan de pavimentación completó 17 cuadras y que en enero podría arrancar una segunda etapa, con entre 18 y 20 cuadras más. También mencionó la terminal de ómnibus, el Centro Cultural y la Ruta Provincial 51, financiados por la CAF, además de dos nodos de seguridad y la iluminación con tecnología LED.\n\nEl agua de lluvia sigue siendo un problema. El municipio compró una bomba nueva para la estación de bombeo de Los Fresnos e hizo trabajos en Globito Azul y Parque Independencia, pero el intendente reconoció que las últimas tormentas volvieron a mostrar las limitaciones de la ciudad. Dijo que las estaciones tienen que funcionar a pleno para que el agua baje más rápido.\n\nSobre los fondos, Castro admitió que la Nación aportó cada vez menos y que hoy el peso mayor recae en el municipio y en la provincia. No dio porcentajes exactos. Como ejemplo, explicó que el transporte urbano no tiene subsidios provinciales ni nacionales, solo compensaciones municipales, y que sin ese aporte el boleto costaría unos 5.000 pesos.\n\nEl nuevo sistema de transporte público aprobado por el Concejo Deliberante empezaría a funcionar en 2027 y mantendría a las empresas que ya prestan el servicio. Castro también habló del desarrollo energético, que según dijo abre oportunidades para la ciudad.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/politica/marcos-castro-hizo-un-balance-del-ano-en-viedma-obras-recursos-y-el-desafio-de-crecer-con-el-boom-energetico/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T00:42:15.820568-03:00"
+ },
+ {
+  "id": "7e9e0bbafb",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "En Neuquén, habrá una pelea enorme por las 35 bancas de la Legislatura en 2027",
+  "resumen": "El oficialismo de Figueroa presentará once listas para las elecciones del 14 de febrero, y casi todas son colectoras con candidatos propios. La competencia por entrar a la Legislatura promete ser muy ajustada.",
+  "cuerpo": "En Neuquén, la cantidad de listas de candidatos a diputados provinciales que van a competir el 14 de febrero hace que la disputa por los 35 lugares de la Legislatura sea muy fuerte. Según la información, el gobernador Rolando Figueroa tendrá, además de la lista de Comunidad, el apoyo de otros diez espacios políticos. La mayoría son colectoras, es decir, listas con candidatos propios, y solo algunas son listas espejo.\n\nEntre los aliados figuran Primero Neuquén, que encabeza el diputado Claudio Domínguez; el PRO, con la ministra Leticia Esteves al frente; y el Frente Grande, con la ministra de Educación Soledad Martínez como primera candidata. También aparecen el FRIN, con la locutora Celina Barchiesi, y otras fuerzas como Fuerza Neuquina y Federal, Arriba Neuquén y Unión Popular, que tiene como primer candidato al sindicalista Ramón Fernández.\n\nDel lado de Comunidad, la primera candidata a diputada provincial es Luciana Ortiz Luna, y la lista también incluye a Gustavo Coatz y Beatriz Villalobos, entre otros. Avanzar y Nuevo Compromiso Neuquino se presentarán como listas espejo y sumarían votos a Comunidad, aunque tantas colectoras pueden restarle bancas a la lista oficial.\n\nPara entrar a la Legislatura hay que superar un piso de alrededor del 3% de los votos válidos, que según la referencia de las elecciones de 2023 equivalió a unos 12.700 votos. Por otro lado, La Libertad Avanza no presentará candidato a gobernador, pero sí una lista corta de diputados. Además, el exgobernador Jorge Sobisch tendría el respaldo de cuatro listas.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/elecciones-2027-habra-una-fuerte-pelea-ingresar-la-legislatura-neuquina-n1266099"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T00:42:15.820568-03:00"
+ },
+ {
+  "id": "26a748d1f9",
+  "region": "provincias",
+  "provincia": "Catamarca",
+  "titulo": "Catamarca lidera la mejora de sueldos privados, aunque cobra menos que el promedio",
+  "resumen": "Entre enero y septiembre, los sueldos privados de Catamarca le ganaron a la inflación más que en cualquier otra provincia. Pero el sueldo promedio quedó por debajo del nacional.",
+  "cuerpo": "Según un informe de la consultora Politikon Chaco, con datos del Observatorio de Empleo y Dinámica Empresarial de la Secretaría de Trabajo de la Nación, lo que cobran los trabajadores privados registrados en Catamarca subió un 2,3% entre enero y septiembre, comparado con el mismo período de 2025. En ese lapso, el promedio del país bajó un 1,4%. Dicho de otra forma, en la provincia el salario le ganó a la inflación, algo que pasó en muy pocas provincias.\n\nEl empuje viene sobre todo del sector minero, que está entre los que mejor pagan. Pero ojo: es un grupo chico de empleos. Entre ocho y nueve de cada diez puestos privados de la provincia están en rubros que pagan menos que el promedio local. Por eso la consultora advierte que el número general sube más por unos pocos sectores de sueldos altos que por el empleo en general.\n\nEn septiembre, el sueldo bruto promedio de un trabajador privado fue de $1.990.758, unos $377.400 menos que la media nacional de $2.368.158. Eso ubica a la provincia en el puesto 13 entre 25 distritos relevados. San Juan, que también tuvo una suba cercana al 2%, aparece con un promedio de $2.027.234, un poco más arriba que Catamarca. En cambio, la provincia queda por encima de Córdoba y Mendoza.\n\nDentro del Noroeste, Catamarca tiene el sueldo promedio más alto: supera a Salta por unos $26.335 y a Santiago del Estero por $466.158. A eso se suma que, en el primer semestre, la canasta básica total de la región salió entre un 12% y un 16% más barata que la media del país, así que la plata rinde un poco más.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "El Ancasti",
+    "link": "https://www.elancasti.com.ar/politica-y-economia/catamarca-lidero-la-suba-real-del-salario-privado-el-pais-n628709"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T00:42:15.820568-03:00"
+ },
+ {
+  "id": "9e3d9a61f7",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Jimena Barón contó que recibió un trasplante de riñón de su niñera",
+  "resumen": "La actriz habló en redes sobre la operación que se hizo en la Fundación Favaloro. Su donante fue María Trinidad López, la mujer que la cuidó desde chica.",
+  "cuerpo": "Jimena Barón rompió el silencio en sus redes sociales y contó que necesitó un trasplante de riñón para seguir viva. Según dijo en su publicación, lleva tres años atravesando un problema de salud sin hacerlo público.\n\nLa operación se hizo el 21 de diciembre en la Fundación Favaloro. La donante fue María Trinidad López, conocida como Mari, que la cuida desde que la actriz era chica y que hoy también cuida a sus hijos. Barón la eligió como madrina de su hijo menor, Arturo.\n\nEn el mensaje, la actriz dijo que está bien y que quiere agradecer al equipo de la Fundación Favaloro. También contó que se va a tomar un tiempo lejos de las redes para recuperarse.\n\nLa publicación recibió muchos mensajes de cariño y apoyo de sus seguidores. Hasta el momento no hubo partes médicos oficiales de la institución.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/espectaculos/jimena-baron-conto-que-recibio-un-trasplante-de-rinon-y-se-mostro-desde-la-clinica-favaloro-nid26122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/protagonistas/jimena-baron-recibio-de-su-ninera-el-rinon-que-salvo-su-vida-aoivk6E4Lh0q"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-27T00:42:15.820568-03:00"
+ },
+ {
+  "id": "da44763859",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Crecida histórica del río Paraguay: más de 10.000 evacuados en el Litoral",
+  "resumen": "El río Paraguay llegó a un récord de 9,32 metros en Clorinda, Formosa, y hay más de 10.000 desplazados en el Litoral. Varios puertos de cinco provincias siguen en estado de evacuación.",
+  "cuerpo": "En Formosa, la Municipalidad de Clorinda pidió a los vecinos que se autoevacuen de forma preventiva. Según la Prefectura Naval Argentina, el río quedó 3,32 metros por encima de la cota de evacuación, y las filtraciones en los terraplenes de unos 22 kilómetros que protegen la ciudad se multiplicaron con la presión del agua.\n\nLa suba no es solo en Formosa. Según los reportes oficiales, en Chaco hay 2.839 personas desplazadas y otras 1.628 aisladas, y en Corrientes más de 1.000 vecinos tuvieron que dejar sus casas por la suba del Paraná. En Santa Fe y Entre Ríos también hay puertos en estado de evacuación, y en Concordia se cortó el tránsito en la zona baja de la Costanera por el río Uruguay.\n\nEn Tucumán la situación mejoró: la alerta climatológica roja y amarilla terminó hacia las 10:30 de la mañana, y la Ruta 307, que estaba cortada por árboles caídos, volvió a circular después del mediodía. El Gobierno provincial informó que Tucumán ya está fuera de alerta meteorológica, aunque sigue monitoreando la situación.\n\nSi tenés familia o conocidos en el Litoral, lo mejor es seguir los comunicados oficiales de cada municipio y de la Prefectura antes de moverte.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/sociedad/crecida-historica-del-rio-paraguay-mas-de-10.000-personas-evacuadas-en-el-litoral-aAGGU5W0QpcA"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T00:42:15.820568-03:00"
+ },
+ {
   "id": "4a81dcd827",
   "region": "provincias",
   "provincia": "Jujuy",
