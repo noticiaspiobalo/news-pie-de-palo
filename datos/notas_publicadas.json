@@ -1,5 +1,49 @@
 [
  {
+  "id": "4a81dcd827",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "Jujuy despidió el 2026 con música en vivo y DJs en La Viña Sunset",
+  "resumen": "En Jujuy, el sábado 26 de diciembre se hizo La Viña Sunset en el barrio Bajo La Viña, con DJs y bandas locales para cerrar el año.",
+  "cuerpo": "En Jujuy, la gente se juntó este sábado 26 de diciembre en La Viña Sunset, un evento que se hizo en el Rural Sport Center, en el barrio Bajo La Viña. La propuesta arrancó a las 17 y fue para despedir el año con música y buena onda.\n\nEn el escenario pasaron DJ Abril Agostini, El Límite, Tunay y DJ Treekoo. Según la información del evento, Abril Agostini abrió la edición 2026, y después subieron El Límite y el grupo jujeño Tunay, que estuvo a cargo del show central.\n\nLa música cerró con DJ Treekoo, que hizo bailar a todo el público hasta el final de la noche.\n\nSegún lo informado, muchísimos jujeños eligieron esta tarde diferente para cerrar el 2026 a lo grande.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/jujuy/jujuy-despidio-el-2026-al-ritmo-la-vina-sunset-djs-y-bandas-vivo-n300662"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T23:40:58.702178-03:00"
+ },
+ {
+  "id": "1fbdd751a7",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "En Neuquén, una emprendedora hace productos de limpieza biodegradables y artesanales",
+  "resumen": "Julieta, una docente jubilada de Neuquén, fabrica en su casa productos de limpieza sin tóxicos ni perfumes. Hoy los vende en ferias de la región.",
+  "cuerpo": "Julieta tiene 54 años, es docente jubilada de Educación Física y vive en Neuquén. Su emprendimiento se llama Salva Terra, que significa tierra segura o tierra protegida, y nació de una inquietud personal: fijarse qué tienen los productos de limpieza que usa en casa.\n\nEmpezó haciendo pruebas para su familia. Después, las amigas y conocidas le empezaron a pedir sus propios productos, y así llegó la idea de llevarlos a las ferias. En marzo de 2026 decidió ampliar la producción para venderlos de forma más seria.\n\nLa propuesta incluye detergente líquido y sólido, jabón líquido para la ropa, jabón en polvo y pastillas para limpiar el lavarropas, hechas con ácido cítrico y bicarbonato. También hay esponjas vegetales, como alternativa a las sintéticas, y telas enceradas con cera de abejas, que sirven como envoltorios reutilizables.\n\nTodo se hace con componentes biodegradables, sin tóxicos ni perfumes, y con una elaboración sencilla. Si andás buscando opciones más amigables con el planeta para la casa, es una propuesta para tener en cuenta al toque.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/limpieza-sustentable-la-emprendedora-neuquina-que-ofrece-una-alternativa-artesanal-y-biodegradable-el-hogar-n1266002"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T23:40:58.702178-03:00"
+ },
+ {
   "id": "4b6ed01875",
   "region": "sanjuan",
   "provincia": "",
