@@ -1,19 +1,4 @@
 {
- "https://www.diarionorte.com/338813-nochebuena-con-calor-agobiante-en-la-capital-chaquena": {
-  "resumen": {
-   "titulo": "En Chaco, Nochebuena con calor de 37 grados y bajará a 32 para el brindis",
-   "resumen": "En Resistencia, la capital chaqueña, se espera una Nochebuena con calor agobiante. Las temperaturas rondarían los 37 grados este jueves.",
-   "cuerpo": "Para la hora del brindis, el termómetro bajaría hasta los 32 grados. Es un alivio, aunque sigue siendo una noche bien caliente.\n\nAl toque, si vas a salir o a preparar la cena, conviene tomar mucha agua y buscar la sombra o un lugar fresco en las horas más pegadoras.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": [
-    "Nombre que no está en la fuente: chaco, resistencia",
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-24T04:58:30.116666-03:00",
-  "v": 7
- },
  "https://www.eldiarioar.com/mundo/cayetana-alvarez-toledo-dirigente-raices-argentinas-asumio-presidencia-congreso-espanol_1_13757299.html|https://www.perfil.com/politica/cayetana-alvarez-de-toledo-la-hispano-argentina-que-presidira-el-congreso-espanol-aBKlx4I2VXwV": {
   "resumen": {
    "titulo": "Una argentina de madre y ex Buenos Aires preside el Congreso de España",
@@ -4798,6 +4783,32 @@
    "alertas": []
   },
   "cuando": "2026-12-27T04:46:56.685121-03:00",
+  "v": 7
+ },
+ "https://www.perfil.com/politica/encuesta-el-indice-de-confianza-en-el-gobierno-bajo-10-puntos-en-el-ultimo-ano-aKGyy9Y90R5c": {
+  "resumen": {
+   "titulo": "Encuesta: seis de cada diez argentinos evalúan mal al Gobierno de Milei",
+   "resumen": "Una encuesta de Proyección Consultores muestra que la mala opinión sobre la gestión nacional subió casi 10 puntos en lo que va de 2026. Tiene que ver con cómo se siente la gente con el rumbo del país.",
+   "cuerpo": "Según un relevamiento de Proyección Consultores hecho con más de 1.200 personas de todo el país, el 57,2% calificó como malo o muy malo al Gobierno nacional de Javier Milei. Solo el 37,4% lo vio bien o muy bien.\n\nLa mala evaluación subió casi 10 puntos en este año. Tuvo un pico en mayo, con 58,5%, y el piso fue en enero, con 47,6%. Casi 5 puntos de esa suba se dieron en los últimos dos meses.\n\nLa encuesta también preguntó cómo impactaron las políticas en la vida personal o familiar: el 64,2% dijo que fue negativo y el 28,9% que fue positivo. Además, el 57,9% sostuvo que el Gobierno tiene poca o ninguna capacidad para resolver los problemas del país.\n\nEl estudio se hizo con personas mayores de 16 años de todo el país, con un margen de error de entre 2,66% y 2,82%, según el mes relevado.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-27T05:37:15.737227-03:00",
+  "v": 7
+ },
+ "https://www.perfil.com/sociedad/entre-la-esperanza-y-el-agotamiento-radiografia-del-estado-de-animo-de-los-argentinos-aJTT89Z0zzXz": {
+  "resumen": {
+   "titulo": "Argentinos cierran 2026 entre la esperanza y el cansancio, según una encuesta de la UBA",
+   "resumen": "Una encuesta de la UBA muestra que mucha gente termina el año con ganas de mejorar, pero con la plata justa. Cuatro de cada diez dicen que los ingresos no les alcanzaron.",
+   "cuerpo": "La investigación fue hecha por el Observatorio de Psicología Social Aplicada de la Facultad de Psicología de la UBA, dirigido por Gustavo González. Se hizo con encuestas online a 1.402 personas desde los 16 años, en todo el país, con un nivel de confianza del 95%.\n\nLa palabra que más eligieron fue \"esperanza\", pero también aparecen \"agotamiento\", \"preocupación\" y \"decepción\". Sobre cómo les fue en 2026 frente a 2025, el 45% dijo que mejor para ellos y su familia, y el 44% dijo que peor. Casi un 12% no notó cambios.\n\nLo que mejor valoran son las relaciones familiares, con un 64% de opiniones positivas. En cambio, la salud mental (43%) y el estado de ánimo general (42%) quedaron entre las peores puntuadas. La economía personal fue la única área donde las opiniones negativas (43%) superaron a las positivas.\n\nEn lo económico, solo el 24% logró llegar a fin de año y ahorrar. Otro 36% le alcanzó justo, sin poder juntar reservas. Además, el 19% tuvo que endeudarse y el 11% usó sus ahorros.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-27T05:37:19.550928-03:00",
   "v": 7
  }
 }

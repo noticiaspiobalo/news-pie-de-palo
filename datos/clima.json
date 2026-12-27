@@ -1,9 +1,9 @@
 {
- "hora": "2026-12-27T04:46-03:00",
+ "hora": "2026-12-27T05:36-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 22,
+   "temp": 21,
    "estado": "Despejado"
   },
   {
@@ -44,7 +44,7 @@
   {
    "nombre": "Catamarca",
    "temp": 19,
-   "estado": "Despejado"
+   "estado": "Niebla"
   },
   {
    "nombre": "Neuquén",
@@ -58,17 +58,17 @@
   },
   {
    "nombre": "La Plata",
-   "temp": 16,
+   "temp": 15,
    "estado": "Despejado"
   },
   {
    "nombre": "Posadas",
-   "temp": 24,
+   "temp": 23,
    "estado": "Nublado"
   },
   {
    "nombre": "Resistencia",
-   "temp": 23,
+   "temp": 22,
    "estado": "Nublado"
   },
   {
