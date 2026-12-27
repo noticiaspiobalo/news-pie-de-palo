@@ -1,59 +1,59 @@
 {
- "hora": "2026-12-27T18:00-03:00",
+ "hora": "2026-12-27T18:59-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 35,
+   "temp": 34,
    "estado": "Casi despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 33,
+   "temp": 32,
    "estado": "Despejado"
   },
   {
    "nombre": "San Luis",
-   "temp": 31,
-   "estado": "Nublado"
+   "temp": 30,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Córdoba",
-   "temp": 26,
+   "temp": 25,
    "estado": "Despejado"
   },
   {
    "nombre": "Santa Fe",
-   "temp": 28,
+   "temp": 27,
    "estado": "Despejado"
   },
   {
    "nombre": "Tucumán",
-   "temp": 26,
+   "temp": 25,
    "estado": "Nublado"
   },
   {
    "nombre": "Jujuy",
    "temp": 18,
-   "estado": "Llovizna"
+   "estado": "Nublado"
   },
   {
    "nombre": "Santiago del Estero",
-   "temp": 27,
+   "temp": 26,
    "estado": "Nublado"
   },
   {
    "nombre": "Catamarca",
-   "temp": 28,
+   "temp": 27,
    "estado": "Algo nublado"
   },
   {
    "nombre": "Neuquén",
-   "temp": 36,
-   "estado": "Casi despejado"
+   "temp": 35,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Viedma",
-   "temp": 28,
+   "temp": 29,
    "estado": "Despejado"
   },
   {
@@ -63,22 +63,22 @@
   },
   {
    "nombre": "Posadas",
-   "temp": 30,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Resistencia",
-   "temp": 30,
+   "temp": 29,
    "estado": "Algo nublado"
   },
   {
+   "nombre": "Resistencia",
+   "temp": 29,
+   "estado": "Casi despejado"
+  },
+  {
    "nombre": "Corrientes",
-   "temp": 30,
+   "temp": 29,
    "estado": "Algo nublado"
   },
   {
    "nombre": "CABA",
-   "temp": 24,
+   "temp": 23,
    "estado": "Despejado"
   }
  ]
