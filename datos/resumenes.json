@@ -4722,5 +4722,46 @@
   },
   "cuando": "2026-12-27T02:37:25.008837-03:00",
   "v": 7
+ },
+ "https://www.diarioepoca.com/1398522-regatas-salio-a-la-ruta-para-visitar-a-obera-tc": {
+  "resumen": {
+   "titulo": "Regatas juega en Oberá este domingo buscando seguir su racha ganadora",
+   "resumen": "El equipo correntino visita a Oberá, en Misiones, con la idea de seguir ganando y llegar bien al clásico del martes.",
+   "cuerpo": "El objetivo principal es estirar la racha de triunfos que viene teniendo. Además, el cuerpo técnico quiere ajustar ideas y juego para llegar en buena forma al clásico del martes.\n\nEs un partido que sirve para sumar confianza antes de una fecha importante para el club.",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: misiones",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-27T03:40:42.573453-03:00",
+  "v": 7
+ },
+ "https://www.eldia.com/septimo-dia/la-plata-de-los-noventa-reconstruida-a-traves-de-la-ausencia-de-un-amigo-septimo-dia_1798348534": {
+  "resumen": {
+   "titulo": "Una novela platense reconstruye los noventa a partir de la desaparición de un amigo",
+   "resumen": "María Laura Grillo publicó Yo no me morí, una novela que arranca con la ausencia de Manuel, un chico que desaparece antes de cumplir veinte años en La Plata.",
+   "cuerpo": "La historia gira en torno a Manuel, que se esfuma antes de llegar a los veinte. Su falta no cierra nada: es el disparador de un libro en el que varios amigos recuerdan al protagonista desde distintos lugares, como Santiago, Clara, la Flaca y Fede.\n\nCada personaje tiene su versión. Hablan de la última vez que lo vieron, de los días que pasaron juntos, de las bandas que escuchaban, de los partidos en la cancha y de los primeros amores. Con esas piezas se arma una memoria colectiva que intenta darle forma a lo que falta.\n\nLa Plata de los noventa aparece como telón de fondo y también como un lugar cargado de recuerdos. Las costumbres, los puntos de encuentro y la música de una generación que todavía no sabía que estaba creciendo se meten en la trama sin desviar el eje.\n\nEl libro fue editado por Orsai, tiene 115 páginas y cuesta $30.000. Según la reseña, el epílogo es uno de sus puntos más fuertes. Es una lectura especialmente cercana para quienes vivieron su adolescencia entre los ochenta y los noventa, sobre todo en la capital bonaerense.",
+   "categoria": "cultura",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-27T03:40:48.909701-03:00",
+  "v": 7
+ },
+ "https://www.perfil.com/arte-cultura/los-banistas-a2rQw2b3Yqhz": {
+  "resumen": {
+   "titulo": "Una novela de Alejandro Bellotti sobre un médico que deja todo en Arraial do Cabo",
+   "resumen": "Alejandro Bellotti publicó un texto de viaje y ficción sobre Esteban, un médico que deja su vida atrás y se instala en Arraial do Cabo, Brasil.",
+   "cuerpo": "El texto, firmado por Alejandro Bellotti en la sección de Arte y Cultura, arranca con bañistas corriendo hacia la última luz del día en la playa de Arraial do Cabo. Desde ahí se mete en la cabeza de Esteban, un hombre que, según el relato, se recibió de médico en la UBA, pensaba casarse y, tras la muerte de su padre, recibió una herencia importante.\n\nEl personaje decide cortar con su vida anterior y se pone a pensar sobre el conocimiento, la experiencia y las palabras, con referencias a Locke, Hume y Aristóteles. Sus reflexiones van de epigramas cortos a discusiones largas sobre el lenguaje.\n\nEl núcleo de la historia es un verano en Arraial, donde el protagonista y otros pasajeros salen en un yate y escriben una novela colectiva. El texto plantea esa experiencia como una especie de escape del mundo conocido.\n\nEs un relato literario, sin datos de interés práctico para San Juan. Lo que se publica es la ficción y sus ideas, no hechos informativos.",
+   "categoria": "cultura",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: brasil"
+   ]
+  },
+  "cuando": "2026-12-27T03:40:52.356284-03:00",
+  "v": 7
  }
 }
