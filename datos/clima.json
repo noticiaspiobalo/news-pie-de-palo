@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-27T14:25-03:00",
+ "hora": "2026-12-27T14:57-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
@@ -29,11 +29,11 @@
   {
    "nombre": "Tucumán",
    "temp": 26,
-   "estado": "Nublado"
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Jujuy",
-   "temp": 22,
+   "temp": 23,
    "estado": "Nublado"
   },
   {
@@ -53,8 +53,8 @@
   },
   {
    "nombre": "Viedma",
-   "temp": 32,
-   "estado": "Despejado"
+   "temp": 33,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "La Plata",
@@ -63,7 +63,7 @@
   },
   {
    "nombre": "Posadas",
-   "temp": 32,
+   "temp": 31,
    "estado": "Llovizna"
   },
   {
