@@ -1,5 +1,51 @@
 [
  {
+  "id": "778e96de45",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Manchester United salió del descenso al ganarle 2 a 0 a Nottingham Forest",
+  "resumen": "El equipo de Pochettino se sacó de encima la zona roja de la Premier League con dos goles en el segundo tiempo. Era un respiro grande para el club y para el entrenador argentino.",
+  "cuerpo": "Para el United no era un partido más: necesitaba sumar sí o sí para dejar el fondo de la tabla. Venció 2 a 0 a Nottingham Forest en Old Trafford, con goles de Youri Tielemans a los 47 minutos y de Marcus Rashford a los 51.\n\nCon el triunfo llegó a los 14 puntos, pasó a Fulham y dejó de estar en los últimos tres puestos, aunque esa posición todavía depende de lo que pase en el partido entre Crystal Palace y Arsenal.\n\nEl resultado también le trae alivio a Mauricio Pochettino, que venía de perder cinco de sus primeros seis partidos de liga al frente del equipo. Antes de este encuentro, el United tenía 11 puntos en 16 fechas, y no le había ganado a ningún rival que hubiera jugado la Premier League la temporada anterior.\n\nEn el primer tiempo el equipo dominó, pero le costó meter el gol: hubo un tanto de Mount anulado por posición adelantada, y el marcador siguió en cero hasta el descanso. Después, en menos de cinco minutos, el partido se dio vuelta.\n\nLo que viene ahora es sostener esta reacción en la próxima fecha para alejarse del fondo de la tabla.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/futbol/manchester-united-respira-vencio-a-nottingham-forest-salio-del-descenso-y-le-dio-un-alivio-a-nid27122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/deportes/manchester-united-salio-del-descenso-en-que-puesto-quedo-tras-ganarle-a-nottingham-forest-a2wKF0G4aLGZ"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-27T16:30:03.706368-03:00"
+ },
+ {
+  "id": "babf6c5295",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "En Camerún, una estampida en un recital dejó al menos 21 muertos",
+  "resumen": "En Camerún, al menos 21 personas murieron aplastadas durante una estampida en un concierto de rap en Yaundé. Hay unos 31 heridos, y las autoridades se comprometieron a dar detalles de lo ocurrido.",
+  "cuerpo": "En Camerún, en la ciudad de Yaundé, al menos 21 personas murieron en una estampida ocurrida a última hora del sábado durante un concierto del rapero franco-congoleño Tiakola. Según las autoridades, otras 31 personas resultaron heridas, en su mayoría en estado no crítico.\n\nLa mayoría de los afectados eran jóvenes. El evento se hacía en el Estadio Militar de Ngoa-Ekelle, donde miles de seguidores intentaban entrar por accesos estrechos. Un testigo de 19 años contó que la revisión de entradas se hacía una por una, que la gente se impacientó y que los de atrás empezaron a empujar. Otro joven relató que había gente pegada a las paredes.\n\nEn el lugar quedaron bolsos, zapatos y ropa tirados. Familias llegaron a la morgue del hospital de Yaundé para reconocer a sus hijos, y varios padres estuvieron buscando a sus chicos sin poder comunicarse con ellos.\n\nEl ministro de Administración Territorial dijo que se activaron medidas de emergencia para asistir a las víctimas y que el Gobierno preparaba un comunicado con las circunstancias exactas del hecho. Por su parte, los organizadores del concierto de Tiakola en Costa de Marfil, la semana pasada, hablaron de \"perturbaciones\" y anunciaron una revisión de sus protocolos de seguridad.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/el-mundo/tragedia-en-camerun-estaban-por-entrar-a-un-concierto-hubo-una-estampida-y-al-menos-21-personas-nid27122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T16:30:03.706368-03:00"
+ },
+ {
   "id": "dc15db668d",
   "region": "sanjuan",
   "provincia": "",

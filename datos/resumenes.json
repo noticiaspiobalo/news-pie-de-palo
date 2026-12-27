@@ -5042,5 +5042,70 @@
   },
   "cuando": "2026-12-27T15:36:21.820395-03:00",
   "v": 7
+ },
+ "https://www.diariopanorama.com/noticia/577609/tragedia-barrio-aeropuerto-hombre-murio-electrocutado-mientras-instalaba-aire-acondicionado": {
+  "resumen": {
+   "titulo": "Un hombre murió electrocutado mientras instalaba un aire acondicionado en Santiago del Estero",
+   "resumen": "Un hombre de 47 años murió tras recibir una descarga eléctrica mientras instalaba un aire acondicionado en el barrio Aeropuerto, en la ciudad capital santiagueña.",
+   "cuerpo": "En Santiago del Estero, un hombre de 47 años perdió la vida la noche del sábado 26 de diciembre, mientras hacía trabajos de instalación de un aire acondicionado en el barrio Aeropuerto de la ciudad capital.\n\nPersonal del Servicio de Emergencias y Accidentología de Santiago del Estero (SEASE) llegó al lugar y constató que el hombre ya no tenía signos vitales.\n\nLa Comisaría Comunitaria N° 49, de la Departamental N° 1 Norte, intervino y lleva adelante las actuaciones para esclarecer las circunstancias en las que se produjo el hecho. Por ahora no se informaron las causas exactas de la descarga.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-27T16:30:16.145169-03:00",
+  "v": 7
+ },
+ "https://www.diarioepoca.com/1398533-el-correntino-flaco-lopez-compite-con-paredes-y-messi": {
+  "resumen": {
+   "titulo": "El correntino Flaco López está entre los nominados al premio al mejor jugador",
+   "resumen": "El delantero correntino de Palmeiras compite con Messi y Paredes por un premio al mejor jugador. El ganador se conocerá el 31 de diciembre.",
+   "cuerpo": "",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)",
+    "Sin texto completo propio: sale solo el resumen"
+   ]
+  },
+  "cuando": "2026-12-27T16:30:18.587170-03:00",
+  "v": 7
+ },
+ "https://www.primeraedicion.com.ar/nota/101172539/posadas-mellizas-bebes-homicidio-detenido-chacra-252/": {
+  "resumen": {
+   "titulo": "En Posadas, un hombre mató a uno de sus bebés mellizos y dejó grave al otro",
+   "resumen": "Un hombre mató a uno de sus hijos mellizos, bebés prematuros, y hirió de gravedad al otro en una vivienda de Posadas. El detenido está a disposición de la Justicia.",
+   "cuerpo": "En Misiones, en una casa de la calle 100 de Posadas, un hombre atacó a sus dos hijos mellizos, que nacieron prematuros el 24 de noviembre. Según la denuncia de la madre, de 23 años, la pelea con el padre empezó por la falta de comida en el hogar y terminó con los bebés tirados entre los muebles de la habitación.\n\nLa mujer logró sacarlos de la casa y los llevó primero al Hospital Favaloro en un auto particular. Por la gravedad, los derivaron de urgencia al Hospital de Pediatría de Posadas. Según fuentes policiales, el varón murió. La niña sigue internada con pronóstico reservado.\n\nLa Policía informó que el hombre, de 24 años, fue ubicado por el Comando Táctico Especial Oeste y quedó detenido. Efectivos de la Comisaría de la Mujer de la Zona Oeste, de la Comisaría Decimotercera, de Homicidios y de Policía Científica trabajan en la casa para reconstruir lo pasado.\n\nPor orden judicial, Cibercrimen secuestró los celulares de la madre y del detenido para analizarlos. La mujer recibe asistencia y contención psicológica. El hombre quedó imputado por homicidio calificado por el vínculo y lesiones graves calificadas.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-27T16:30:21.704681-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/deportes/futbol/manchester-united-respira-vencio-a-nottingham-forest-salio-del-descenso-y-le-dio-un-alivio-a-nid27122026/|https://www.perfil.com/deportes/manchester-united-salio-del-descenso-en-que-puesto-quedo-tras-ganarle-a-nottingham-forest-a2wKF0G4aLGZ": {
+  "resumen": {
+   "titulo": "Manchester United salió del descenso al ganarle 2 a 0 a Nottingham Forest",
+   "resumen": "El equipo de Pochettino se sacó de encima la zona roja de la Premier League con dos goles en el segundo tiempo. Era un respiro grande para el club y para el entrenador argentino.",
+   "cuerpo": "Para el United no era un partido más: necesitaba sumar sí o sí para dejar el fondo de la tabla. Venció 2 a 0 a Nottingham Forest en Old Trafford, con goles de Youri Tielemans a los 47 minutos y de Marcus Rashford a los 51.\n\nCon el triunfo llegó a los 14 puntos, pasó a Fulham y dejó de estar en los últimos tres puestos, aunque esa posición todavía depende de lo que pase en el partido entre Crystal Palace y Arsenal.\n\nEl resultado también le trae alivio a Mauricio Pochettino, que venía de perder cinco de sus primeros seis partidos de liga al frente del equipo. Antes de este encuentro, el United tenía 11 puntos en 16 fechas, y no le había ganado a ningún rival que hubiera jugado la Premier League la temporada anterior.\n\nEn el primer tiempo el equipo dominó, pero le costó meter el gol: hubo un tanto de Mount anulado por posición adelantada, y el marcador siguió en cero hasta el descanso. Después, en menos de cinco minutos, el partido se dio vuelta.\n\nLo que viene ahora es sostener esta reacción en la próxima fecha para alejarse del fondo de la tabla.",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-27T16:30:28.386002-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/el-mundo/tragedia-en-camerun-estaban-por-entrar-a-un-concierto-hubo-una-estampida-y-al-menos-21-personas-nid27122026/": {
+  "resumen": {
+   "titulo": "En Camerún, una estampida en un recital dejó al menos 21 muertos",
+   "resumen": "En Camerún, al menos 21 personas murieron aplastadas durante una estampida en un concierto de rap en Yaundé. Hay unos 31 heridos, y las autoridades se comprometieron a dar detalles de lo ocurrido.",
+   "cuerpo": "En Camerún, en la ciudad de Yaundé, al menos 21 personas murieron en una estampida ocurrida a última hora del sábado durante un concierto del rapero franco-congoleño Tiakola. Según las autoridades, otras 31 personas resultaron heridas, en su mayoría en estado no crítico.\n\nLa mayoría de los afectados eran jóvenes. El evento se hacía en el Estadio Militar de Ngoa-Ekelle, donde miles de seguidores intentaban entrar por accesos estrechos. Un testigo de 19 años contó que la revisión de entradas se hacía una por una, que la gente se impacientó y que los de atrás empezaron a empujar. Otro joven relató que había gente pegada a las paredes.\n\nEn el lugar quedaron bolsos, zapatos y ropa tirados. Familias llegaron a la morgue del hospital de Yaundé para reconocer a sus hijos, y varios padres estuvieron buscando a sus chicos sin poder comunicarse con ellos.\n\nEl ministro de Administración Territorial dijo que se activaron medidas de emergencia para asistir a las víctimas y que el Gobierno preparaba un comunicado con las circunstancias exactas del hecho. Por su parte, los organizadores del concierto de Tiakola en Costa de Marfil, la semana pasada, hablaron de \"perturbaciones\" y anunciaron una revisión de sus protocolos de seguridad.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-27T16:30:32.090020-03:00",
+  "v": 7
  }
 }
