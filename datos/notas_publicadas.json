@@ -1,5 +1,139 @@
 [
  {
+  "id": "37c4ccfeb0",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Trabajo, el deseo que más se repite entre los sanjuaninos para el 2027",
+  "resumen": "Al arrancar el año, la gente de San Juan pone el empleo en primer lugar entre sus pedidos. Lo que más se escucha es conseguir laburo o estabilidad.",
+  "cuerpo": "Con el cambio de año llegan los deseos, y en San Juan el más repetido es tener trabajo. Conseguir un empleo, mejorar la situación laboral o tener algo de estabilidad económica aparece como la gran ilusión de muchos vecinos para el 2027.\n\nTambién se mencionan otras cosas que pesan en el día a día: la salud, el bienestar de la familia, la tranquilidad y poder sacar adelante proyectos que quedaron pendientes. Para varios, el año que viene es la chance de arrancar de nuevo y ponerse objetivos más claros.\n\nEl contexto económico, según se describe, no es fácil, y por eso el trabajo se vuelve el pedido más fuerte de la lista. Entre todos los anhelos, el empleo es el que más se repite al mirar hacia el año que empieza.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/un-nuevo-ano-nuevas-esperanzas-que-quieren-los-sanjuaninos-para-el-2027_1798393829"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T18:00:35.240630-03:00"
+ },
+ {
+  "id": "1492dfd7b1",
+  "region": "provincias",
+  "provincia": "Santa Fe",
+  "titulo": "Desde enero, para retirar remedios del PAMI te van a pedir el DNI",
+  "resumen": "El PAMI cambia cómo se retiran los medicamentos: desde el 1° de enero de 2027, las farmacias tienen que registrar el DNI de quien los retira. La cobertura no cambia.",
+  "cuerpo": "Según informó el Ministerio de Salud de la Nación, a partir del 1° de enero de 2027 el PAMI va a implementar en todo el país un sistema de validación digital para el retiro de medicamentos. Las farmacias deberán registrar el DNI de la persona que retira los envases, ya sea el titular o alguien autorizado por él.\n\nLa medida también apunta a dejar de lado, de a poco, los troqueles y comprobantes en papel. Para eso habrá un período de transición, con los dos sistemas funcionando a la vez, hasta el 30 de junio de 2027.\n\nLa resolución que lo establece es la 638/2026, firmada por el ministro de Salud, Mario Iván Lugones. Desde el organismo aclararon que el cambio es informático: los porcentajes de cobertura y los requisitos médicos siguen igual.\n\nSi jubilados o afiliados al PAMI retiran remedios en una farmacia de Santa Fe o de cualquier otra provincia, en los próximos meses conviene tener el DNI a mano al momento de buscar la medicación.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "UNO Santa Fe",
+    "link": "https://www.unosantafe.com.ar/santa-fe/pami-cambia-el-retiro-medicamentos-el-1-enero-como-funciona-la-validacion-digital-dni-n10299765.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T18:00:35.240630-03:00"
+ },
+ {
+  "id": "a27f4d41b3",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Desde 2027 el PAMI pide identificarse para retirar medicamentos y deja de lado los papeles",
+  "resumen": "Desde el 1 de enero de 2027, las farmacias de todo el país van a registrar quién retira los remedios del PAMI, y los troqueles en papel se van a ir eliminando de a poco.",
+  "cuerpo": "La norma también prevé un período de transición hasta el 30 de junio de 2027, en el que van a convivir el sistema digital y los comprobantes físicos. Los afiliados tendrán que tener la receta electrónica vigente y mostrar el DNI y la credencial de PAMI. Si retira un familiar o una persona de confianza, deberá presentar su propio documento y tener la autorización digital correspondiente. No hace falta tener celular, porque habrá métodos alternativos de validación.\n\nLos porcentajes de descuento no cambian: 100% para tratamientos especiales y afiliados del Subsidio por Razones Sociales, entre 50% y 80% para patologías crónicas y agudas, y 40% para medicamentos de uso eventual.\n\nEl tema llega en un momento difícil para las farmacias de La Plata, que, según el Colegio de Farmacéuticos local, tienen problemas con los pagos de PAMI e IOMA y con la reposición de mercadería. Un referente del colegio había advertido que el sistema todavía no estaba listo para implementarse. Se supo que hay faltantes de medicamentos por esas demoras.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/pami-cambia-el-retiro-de-remedios-en-medio-de-reclamos-en-farmacias-la-ciudad_1798404119"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T18:00:35.240630-03:00"
+ },
+ {
+  "id": "1b7826c898",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "En Centenario, operativos de alcohol al volante: hubo 36 autos secuestrados",
+  "resumen": "En Centenario, los controles de alcoholemia del fin de semana dieron varios positivos y un récord de 1,98 gramos de alcohol en sangre. Se secuestraron vehículos en la zona del Casco Viejo.",
+  "cuerpo": "En Neuquén, la ciudad de Centenario tuvo operativos de control de alcoholemia en la zona de bares del Casco Viejo durante el fin de semana. Según informaron las autoridades, participaron efectivos policiales junto a inspectores de tránsito y la División Tránsito de Villa Obrera.\n\nSegún el balance de las autoridades, se detectaron varios conductores con alcohol en sangre y se secuestraron 36 vehículos en total. En uno de los controles, un conductor dio 1,98 gramos de alcohol en sangre, y en otro procedimiento del domingo se registraron nueve positivos, con un máximo de 1,68 gramos.\n\nLas autoridades indicaron que los reclamos por ruidos molestos en la zona bajaron desde que empezaron los operativos. También se recordó un caso de finales de noviembre, con 2,59 gramos por litro de sangre, que había encendido las alarmas.\n\nEl dato que se repite es que los positivos subieron en poco tiempo, y los controles siguen en la zona. Para quienes salen de noche, la recomendación es clara: si vas a manejar, no tomes alcohol.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/centenario-continua-alcoholemias-positivas-119-gramos-alcohol-sangre-el-record-la-noche-n1266387"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T18:00:35.240630-03:00"
+ },
+ {
+  "id": "f5de6ebc52",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Mar del Plata amaneció con el agua rosada por una invasión de camarones",
+  "resumen": "Un domingo, miles de camarones pequeños llegaron a la costa céntrica de Mar del Plata y tiñeron el agua de rosa. Según especialistas, es un fenómeno que se repite en distintos puntos de la costa.",
+  "cuerpo": "El fenómeno se vio en las playas céntricas de Mar del Plata, desde el espigón cerca del Torreón del Monje hasta la zona de Las Toscas, y en menor medida cerca del Hotel NH Provincial y el Casino Central. Los camarones se acumularon sobre la orilla y les dieron ese color rosado al agua y a la arena.\n\nEl guardavidas Maximiliano Prensky contó que el día anterior ya se habían visto las primeras señales y que el domingo a la mañana fue igual o más. Los animales están vivos, y los chicos se acercaron a juntarlos en baldecitos como si fueran bichitos de estudio.\n\nPaula Moriondo Danovaro, del Instituto Nacional de Investigación y Desarrollo Pesquero (Inidep), explicó que se trata de la especie Peisos petrunkevitchi, que vive en grandes cantidades en el Mar Argentino y suele alimentarse cerca de la costa. Según dijo, cuando hay mucho viento o cambios en las corrientes, estos animales pueden quedar varados en la playa.\n\nLa especie también se usa en algunas recetas de cocina de mar, pero la misma especialista recomendó no comerlos, ya que no está claro en qué condiciones quedaron en la orilla.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/sociedad/puede-volver-a-pasar-el-dia-que-el-agua-de-tino-de-color-rosado-en-mar-del-plata-por-una-invasion-de-nid27122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T18:00:35.240630-03:00"
+ },
+ {
+  "id": "11c6790d87",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Copa Argentina 2027: el premio al campeón sube, pero la entrada popular sube más",
+  "resumen": "La AFA subió 32% el premio del campeón de la Copa Argentina 2027, mientras la entrada general de Primera casi duplicó su precio en el último año. El esfuerzo económico vuelve a caer sobre los hinchas.",
+  "cuerpo": "Según el boletín oficial de la AFA del 18 de diciembre, el premio del campeón de la Copa Argentina 2027 aumentó 32%. Un equipo de Primera que gane el torneo acumularía $655.512.000 entre el pago por participar y los premios de cada fase. El año pasado, Boca se llevó $496.600.000 por el título.\n\nLos premios se fijan en pesos y la inflación interanual que informó el Indec fue de 31,9%, así que el aumento quedó en línea con la inflación. El problema es el precio de las entradas: la general popular para mayores de 12 años pasó de $30.000 a $60.000 en un año, y así se va a cobrar al comienzo de la temporada, según la AFA.\n\nEn marzo, el premio del campeón equivalía a 12.415 entradas populares de Primera. Con los nuevos valores, la cuenta baja a 10.925, un 12% menos. En dólares también bajó: entre 2012 y 2017 los campeones se llevaron entre US$507.000 y US$835.000 al cambio oficial de cada época.\n\nOtro punto que se marca es la sede de los partidos. Muchas veces los hinchas tienen que recorrer cientos de kilómetros hasta para ver un partido de 32avos de final. Acompañar al equipo, en resumen, se hace cada vez más caro.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/futbol/la-copa-argentina-entre-los-premios-devaluados-y-el-creciente-esfuerzo-economico-de-los-hinchas-nid27122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T18:00:35.240630-03:00"
+ },
+ {
   "id": "e632398f4b",
   "region": "provincias",
   "provincia": "Neuquén",
