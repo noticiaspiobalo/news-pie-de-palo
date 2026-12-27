@@ -1,5 +1,94 @@
 [
  {
+  "id": "324d240b67",
+  "region": "cuyo",
+  "provincia": "",
+  "titulo": "Mendoza: domingo caluroso, con máxima de 35 grados y poco viento",
+  "resumen": "Para este domingo en Mendoza se espera un día caluroso, con poca nubosidad y máxima de 35 grados. La mínima llegaría a los 20.",
+  "cuerpo": "Según el pronóstico de Contingencias Climáticas, el cielo va a estar despejado casi todo el día en Mendoza. Los vientos vienen del sur y van girando hacia el noreste.\n\nDesde Aemsa informaron que las condiciones de estabilidad atmosférica se mantienen, así que no se esperan cambios bruscos en el tiempo.\n\nLa temperatura máxima prevista es de 35 grados y la mínima de 20. En alta montaña el cielo también estaría poco nuboso en la cordillera.\n\nComo siempre en esta época, conviene hidratarse y evitar la exposición al sol en las horas de más calor.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/el-tiempo-en-mendoza-cuanto-calor-hara-este-domingo-3/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T07:10:12.221574-03:00"
+ },
+ {
+  "id": "e0c8a162cf",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Cerro Catedral en flor: qué plantas ver en el verano de Bariloche",
+  "resumen": "En el cerro Catedral, las flores cambian según la altura y el verano es la mejor época para verlas. Entre noviembre y febrero aparece la mayoría de las especies.",
+  "cuerpo": "En Río Negro, el cerro Catedral, en Bariloche, reúne distintos ambientes naturales entre los 1.030 metros de la base y los 2.388 de la cumbre. Cada zona tiene sus propias flores y tiempos de floración, y la floración avanza de abajo hacia arriba: mientras en los sectores bajos algunas flores se van, en las alturas recién se abren otras.\n\nSegún lo que informó la bióloga Marcela Ferreyra, que relevó 111 montañas patagónicas, en esas montañas hay 550 especies nativas de alta montaña, 69 de ellas solo en ese ambiente. El Catedral fue de los cerros más recorridos en ese trabajo.\n\nNo hace falta subir en telesilla para empezar. En la base aparecen margaritas blancas, lupinos violetas y rosados, y retamas amarillas. Entre los árboles, en el bosque, están el notro, declarado Flor Andina de Río Negro, el chilco, que atrae a los colibríes, y el amancay, que entre diciembre y marzo puede cubrir amplios sectores del suelo del bosque.\n\nPor encima de los 1.900 metros el bosque queda atrás, hay más viento y frío, y las plantas se adaptan creciendo al ras del suelo o entre las rocas. Si subís, mirá al piso: hay mucho para descubrir.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/voy-turismo/el-cerro-catedral-en-flor-que-descubrir-en-la-montana-durante-el-verano-en-bariloche/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T07:10:12.221574-03:00"
+ },
+ {
+  "id": "bfe0a71ac7",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "La acuicultura argentina crece fuerte, pero el área perdió jerarquía en Agricultura",
+  "resumen": "La producción de acuicultura del país pasó de 2.000 toneladas en 2020 a 15.540 en 2025, y se estima que supere las 18.000 este año. Mientras tanto, el área que la maneja bajó de rango dentro del Gobierno nacional.",
+  "cuerpo": "Según los datos del indicador estadístico nacional, la acuicultura argentina tuvo en cinco años el mayor salto de su historia: de 2.000 toneladas en 2020 a 15.540 en 2025. Una estimación extraoficial habla de superar las 18.000 toneladas al cierre de 2026. Casi ninguna actividad del país creció tanto en tan poco tiempo.\n\nA nivel mundial, la FAO informó que la producción acuícola llegó a 141 millones de toneladas, con un valor en origen de US$391.000 millones, y que representa el 60% de las proteínas acuáticas para consumo humano. Es una industria madura, que necesita capital, tecnología y conocimiento, y que en Argentina todavía tiene poco peso frente a lo que el país podría aprovechar.\n\nEn el plano institucional se avanzó con la reglamentación de la Ley Nacional de Acuicultura 27.231, el régimen de fomento y el Programa Nacional, además de un sistema de estadísticas, un registro de establecimientos y un fondo nacional para el sector. En la Patagonia Norte, la trucha arcoíris ganó lugar en el mercado interno y avanza en el exterior, con cultivo sin antibióticos ni vacunas.\n\nHay preocupación porque la reciente decisión de bajar la jerarquía del área dentro de Agricultura no tiene en cuenta el potencial del sector. Río Negro y Neuquén impulsan una agenda regional de desarrollo sustentable, y Tierra del Fuego reglamentó su propia ley acuícola.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/economia/campo/acuicultura-argentina-2026-un-ciclo-que-finaliza-entre-el-avance-productivo-y-un-retroceso-nid27122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T07:10:12.221574-03:00"
+ },
+ {
+  "id": "18612ee8cc",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Cuatro porciones de cereales integrales por día: qué dice la nutricionista de Harvard",
+  "resumen": "Una nutricionista de Harvard propone llegar a cuatro porciones diarias de cereales integrales, el máximo que fijan las guías de Estados Unidos. Además explica cómo reconocer un pan o una tortilla que sea realmente integral.",
+  "cuerpo": "Para saber si un producto es integral no alcanza con leer frases como \"12 granos\" o \"multigrano\", porque la receta puede tener harina refinada. Hay que mirar la lista de ingredientes: si lo primero que aparece es \"whole grain\" o \"whole wheat\", es integral. Si dice \"enriched wheat flour\", se trata de harina de trigo refinada.\n\nSegún datos de los Centros para el Control y la Prevención de Enfermedades de Estados Unidos, entre 2013 y 2016 los adultos hispanos eran el grupo que menos integrales comía: representaban el 11,1% de sus cereales, frente al 15,8% del total de adultos. Los hogares de menores ingresos llegaban al 12%.\n\nEn cuanto a la tortilla de maíz, el Departamento de Agricultura de Estados Unidos la considera integral cuando el maíz está nixtamalizado, un proceso que se reconoce en el envase con la frase \"ground corn treated with lime\".",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/estados-unidos/massachusetts/kathy-mcmanus-nutricionista-de-harvard-el-objetivo-es-consumir-cuatro-porciones-de-cereales-nid27122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T07:10:12.221574-03:00"
+ },
+ {
   "id": "4ca078c83f",
   "region": "pais",
   "provincia": "",

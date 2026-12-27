@@ -1,40 +1,4 @@
 {
- "https://www.elsol.com.ar/mendoza/el-tiempo-en-mendoza-se-mantiene-el-efecto-zonda-para-nochebuena/": {
-  "resumen": {
-   "titulo": "Nochebuena con viento Zonda en Mendoza y alerta amarilla en la cordillera",
-   "resumen": "En Mendoza, el Servicio Meteorológico Nacional mantiene la alerta amarilla por viento Zonda para la noche de Nochebuena. Las zonas más afectadas están en la precordillera y la cordillera.",
-   "cuerpo": "Para la Nochebuena, el Servicio Meteorológico Nacional dejó activada la alerta amarilla por viento Zonda en varias zonas de la provincia vecina. Las áreas señaladas son la precordillera de Las Heras y de Luján de Cuyo, la cordillera de San Carlos y de Tunuyán, y la cordillera de Malargüe y de San Rafael, con el aviso para la tarde y la noche.\n\nSegún el pronóstico, el viento llegaría con velocidades de entre 30 y 45 kilómetros por hora, con ráfagas que podrían superar los 70 kilómetros por hora. También se espera que afecte sectores de Uspallata durante la tarde.\n\nEl fenómeno puede reducir la visibilidad, subir la temperatura de golpe y dejar el ambiente muy seco. La máxima prevista es de 31 grados y la mínima de 21, con poca nubosidad y vientos moderados del sur.\n\nDesde Contingencias Climáticas indicaron que la inestabilidad atmosférica se mantiene, así que conviene estar atentos a los cambios durante la jornada.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-24T06:44:42.054434-03:00",
-  "v": 7
- },
- "https://www.eldia.com/la-ciudad/con-el-costo-de-la-nafta-en-alza-cada-vez-mas-automovilistas-miran-al-gnc-la-ciudad_1798091611": {
-  "resumen": {
-   "titulo": "Con la nafta por las nubes, más platenses se pasan al GNC",
-   "resumen": "Las conversiones a GNC subieron más de 60% en el país y la provincia de Buenos Aires lidera. En La Plata la situación varía según el taller.",
-   "cuerpo": "Según datos del ente nacional que regula el gas y la electricidad (Enrege), entre enero y noviembre se hicieron 86.921 conversiones en todo el país, unas 32.878 más que en el mismo tramo del año pasado. Eso es un salto de 61%.\n\nBuenos Aires es la que más se suma: concentró 41.677 equipos instalados, casi la mitad del total nacional, y unos 14.000 más que en 2025. Detrás de esta suba está sobre todo la diferencia de precio. Con datos de YPF, en enero el litro de nafta súper rondaba los $1.594, y en diciembre ya estaba en $2.179. En el mismo período, el metro cúbico de GNC pasó de unos $600 a $849,50.\n\nEn La Plata, los talleres no ven todos lo mismo. Uno de la zona de 43 entre 25 y 26 dice que venía colocando entre 12 y 13 equipos por semana, un ritmo que se sostuvo cinco meses, aunque en diciembre bajó un poco por las fiestas. Un equipo de quinta generación sale unos $1.500.000 con instalación y oblea.\n\nEn un taller de 149 y 76 cuentan entre cuatro y cinco consultas por día, y señalan que la gente compara presupuestos buscando ofertas. Allí el equipo de quinta generación se ofrece por unos $1.800.000. Según calculan, el ahorro supera el 50% y la inversión se podría recuperar en unos cuatro meses.\n\nOtro taller, de 532 entre 17 y 18, estima la diferencia en 65 a 70%. Hay, en cambio, quienes dicen que la actividad está estancada, así que el movimiento no es parejo en toda la ciudad.",
-   "categoria": "economía",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-24T06:44:49.113642-03:00",
-  "v": 7
- },
- "https://www.perfil.com/cordoba/el-dolar-en-cordoba-a-cuanto-cotiza-este-jueves-24-de-diciembre-aqg1C3M5dmo5": {
-  "resumen": {
-   "titulo": "Dólar hoy en Banco Nación: cómo cotiza este 24 de diciembre",
-   "resumen": "El dólar oficial en el Banco Nación se vende a $1.650 y se compra a $1.600 este jueves 24 de diciembre. Un dato útil para quien quiera cambiar moneda antes de las fiestas.",
-   "cuerpo": "Según los valores publicados para este jueves 24 de diciembre, el dólar oficial minorista en el Banco Nación tiene un precio de venta de $1.650 y de compra de $1.600.\n\nUna de las versiones que circulan indica que la venta estaría en $1.655, por lo que conviene chequear la cotización en el momento de operar, porque puede cambiar durante el día.\n\nEs un dato de referencia para quienes necesitan comprar o vender dólares en el banco, sobre todo en estos días de fiestas con movimiento en bancos y casas de cambio.",
-   "categoria": "economía",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-24T06:44:51.490419-03:00",
-  "v": 7
- },
  "https://www.diariodecuyo.com.ar/san-juan/calor-y-viento-del-sudeste-asi-estara-el-tiempo-este-jueves-nochebuena-san-juan-n6591969": {
   "resumen": {
    "titulo": "Nochebuena con calor y viento Sudeste: 34 grados y ráfagas de hasta 59 km/h",
@@ -4839,6 +4803,56 @@
    "alertas": []
   },
   "cuando": "2026-12-27T06:29:55.367648-03:00",
+  "v": 7
+ },
+ "https://www.elsol.com.ar/mendoza/el-tiempo-en-mendoza-cuanto-calor-hara-este-domingo-3/": {
+  "resumen": {
+   "titulo": "Mendoza: domingo caluroso, con máxima de 35 grados y poco viento",
+   "resumen": "Para este domingo en Mendoza se espera un día caluroso, con poca nubosidad y máxima de 35 grados. La mínima llegaría a los 20.",
+   "cuerpo": "Según el pronóstico de Contingencias Climáticas, el cielo va a estar despejado casi todo el día en Mendoza. Los vientos vienen del sur y van girando hacia el noreste.\n\nDesde Aemsa informaron que las condiciones de estabilidad atmosférica se mantienen, así que no se esperan cambios bruscos en el tiempo.\n\nLa temperatura máxima prevista es de 35 grados y la mínima de 20. En alta montaña el cielo también estaría poco nuboso en la cordillera.\n\nComo siempre en esta época, conviene hidratarse y evitar la exposición al sol en las horas de más calor.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-27T07:10:24.791387-03:00",
+  "v": 7
+ },
+ "https://www.rionegro.com.ar/voy-turismo/el-cerro-catedral-en-flor-que-descubrir-en-la-montana-durante-el-verano-en-bariloche/": {
+  "resumen": {
+   "titulo": "Cerro Catedral en flor: qué plantas ver en el verano de Bariloche",
+   "resumen": "En el cerro Catedral, las flores cambian según la altura y el verano es la mejor época para verlas. Entre noviembre y febrero aparece la mayoría de las especies.",
+   "cuerpo": "En Río Negro, el cerro Catedral, en Bariloche, reúne distintos ambientes naturales entre los 1.030 metros de la base y los 2.388 de la cumbre. Cada zona tiene sus propias flores y tiempos de floración, y la floración avanza de abajo hacia arriba: mientras en los sectores bajos algunas flores se van, en las alturas recién se abren otras.\n\nSegún lo que informó la bióloga Marcela Ferreyra, que relevó 111 montañas patagónicas, en esas montañas hay 550 especies nativas de alta montaña, 69 de ellas solo en ese ambiente. El Catedral fue de los cerros más recorridos en ese trabajo.\n\nNo hace falta subir en telesilla para empezar. En la base aparecen margaritas blancas, lupinos violetas y rosados, y retamas amarillas. Entre los árboles, en el bosque, están el notro, declarado Flor Andina de Río Negro, el chilco, que atrae a los colibríes, y el amancay, que entre diciembre y marzo puede cubrir amplios sectores del suelo del bosque.\n\nPor encima de los 1.900 metros el bosque queda atrás, hay más viento y frío, y las plantas se adaptan creciendo al ras del suelo o entre las rocas. Si subís, mirá al piso: hay mucho para descubrir.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-27T07:10:29.237179-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/economia/campo/acuicultura-argentina-2026-un-ciclo-que-finaliza-entre-el-avance-productivo-y-un-retroceso-nid27122026/": {
+  "resumen": {
+   "titulo": "La acuicultura argentina crece fuerte, pero el área perdió jerarquía en Agricultura",
+   "resumen": "La producción de acuicultura del país pasó de 2.000 toneladas en 2020 a 15.540 en 2025, y se estima que supere las 18.000 este año. Mientras tanto, el área que la maneja bajó de rango dentro del Gobierno nacional.",
+   "cuerpo": "Según los datos del indicador estadístico nacional, la acuicultura argentina tuvo en cinco años el mayor salto de su historia: de 2.000 toneladas en 2020 a 15.540 en 2025. Una estimación extraoficial habla de superar las 18.000 toneladas al cierre de 2026. Casi ninguna actividad del país creció tanto en tan poco tiempo.\n\nA nivel mundial, la FAO informó que la producción acuícola llegó a 141 millones de toneladas, con un valor en origen de US$391.000 millones, y que representa el 60% de las proteínas acuáticas para consumo humano. Es una industria madura, que necesita capital, tecnología y conocimiento, y que en Argentina todavía tiene poco peso frente a lo que el país podría aprovechar.\n\nEn el plano institucional se avanzó con la reglamentación de la Ley Nacional de Acuicultura 27.231, el régimen de fomento y el Programa Nacional, además de un sistema de estadísticas, un registro de establecimientos y un fondo nacional para el sector. En la Patagonia Norte, la trucha arcoíris ganó lugar en el mercado interno y avanza en el exterior, con cultivo sin antibióticos ni vacunas.\n\nHay preocupación porque la reciente decisión de bajar la jerarquía del área dentro de Agricultura no tiene en cuenta el potencial del sector. Río Negro y Neuquén impulsan una agenda regional de desarrollo sustentable, y Tierra del Fuego reglamentó su propia ley acuícola.",
+   "categoria": "economía",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-27T07:10:33.124068-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/estados-unidos/massachusetts/kathy-mcmanus-nutricionista-de-harvard-el-objetivo-es-consumir-cuatro-porciones-de-cereales-nid27122026/": {
+  "resumen": {
+   "titulo": "Cuatro porciones de cereales integrales por día: qué dice la nutricionista de Harvard",
+   "resumen": "Una nutricionista de Harvard propone llegar a cuatro porciones diarias de cereales integrales, el máximo que fijan las guías de Estados Unidos. Además explica cómo reconocer un pan o una tortilla que sea realmente integral.",
+   "cuerpo": "Para saber si un producto es integral no alcanza con leer frases como \"12 granos\" o \"multigrano\", porque la receta puede tener harina refinada. Hay que mirar la lista de ingredientes: si lo primero que aparece es \"whole grain\" o \"whole wheat\", es integral. Si dice \"enriched wheat flour\", se trata de harina de trigo refinada.\n\nSegún datos de los Centros para el Control y la Prevención de Enfermedades de Estados Unidos, entre 2013 y 2016 los adultos hispanos eran el grupo que menos integrales comía: representaban el 11,1% de sus cereales, frente al 15,8% del total de adultos. Los hogares de menores ingresos llegaban al 12%.\n\nEn cuanto a la tortilla de maíz, el Departamento de Agricultura de Estados Unidos la considera integral cuando el maíz está nixtamalizado, un proceso que se reconoce en el envase con la frase \"ground corn treated with lime\".",
+   "categoria": "salud",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-27T07:10:42.050558-03:00",
   "v": 7
  }
 }
