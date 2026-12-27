@@ -1,5 +1,49 @@
 [
  {
+  "id": "4b6ed01875",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Antes de mandar una foto por redes, cuidá qué se ve y a quién le llega",
+  "resumen": "Tras el caso Telegram, un especialista en ciberseguridad de San Juan explica cómo reducir riesgos al compartir imágenes y qué hacer si se difunden sin permiso.",
+  "cuerpo": "Tras el caso Telegram, donde un grupo de hombres compartía fotos íntimas de mujeres sin consentimiento, la preocupación por las imágenes en redes creció en San Juan y en el país. Nahuel Rivero, fundador del estudio Nexarys, habló de los riesgos y de cómo prevenir abusos.\n\nPrimero, asumí que al enviar una foto perdés el control: lo que mandás es una copia que cualquiera puede guardar, reenviar o modificar. Pensá quién la va a ver, porque un perfil abierto o un grupo grande multiplican el alcance. Y mirá el fondo: el frente de tu casa, la escuela de tus hijos, una patente o un documento pueden dar pistas de más.\n\nLos archivos originales suelen guardar fecha y ubicación, y si se mandan como documento esos datos pueden viajar igual. Si aparece otra persona, necesitás su permiso, y si es menor, también el de su madre, padre o responsable. Revisá la nube, los álbumes compartidos y los permisos de las apps sobre tu galería, y desconfiá de los filtros o avatares que piden fotos sin explicar para qué.\n\nCon imágenes íntimas, Rivero advirtió que no hay riesgo cero: lo que existe puede filtrarse o robarse. La opción de ver una sola vez tampoco frena una captura desde otro celular. Si igual decidís compartir, evitá la cara, tatuajes o cualquier detalle que identifique. Aun así, la responsabilidad es de quien difunde sin permiso.\n\nSi algo se viraliza, hay que denunciar en cada plataforma y pedir a la Justicia que ordene bajarlo. Para la denuncia judicial, guardá el enlace donde aparece y pedí a las compañías tecnológicas que eliminen los datos personales. Lo que ya fue reenviado o descargado no se borra desde tu celular.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/ciberseguridad-en-la-vida-diaria-senales-de-alerta-y-claves-para-evitar-abusos-digitales-en-san-juan_1798326894"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T22:49:12.529297-03:00"
+ },
+ {
+  "id": "5e19740169",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Choque en Eldorado deja a un bebé de siete meses con heridas graves en la cabeza",
+  "resumen": "Un choque entre una camioneta y una moto en la avenida Córdoba de Eldorado dejó heridos a cinco personas, entre ellas un bebé que quedó con una lesión grave en la cabeza.",
+  "cuerpo": "El accidente ocurrió el sábado por la tarde en la avenida Córdoba, en Eldorado, cuando chocaron una camioneta Fiat Fiorino y una motocicleta Zanella de 150 cilindradas. Las causas todavía se investigan.\n\nEn la camioneta viajaban un hombre de 39 años, dos mujeres de 35 y 33 y dos chicos de nueve y tres años. En la moto iban un hombre de 29, una mujer de 32 y el bebé de siete meses.\n\nSegún el informe médico, el bebé tuvo varios golpes en la cara y la frente, y una lesión grave en la cabeza con un hundimiento en el hueso frontal derecho. El motociclista tiene una fractura en la tibia derecha y la mujer, una fractura en el codo derecho. Los tres que iban en la moto fueron llevados al hospital local y, pese a la gravedad, están fuera de peligro.\n\nAmbos conductores pasaron el test de alcoholemia y dieron negativo. La Justicia ordenó abrir la causa y los dos fueron notificados. La Comisaría Seccional Primera, de la Unidad Regional III, se encarga de reconstruir cómo pasó todo.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172440/un-bebe-de-siete-meses-sufrio-graves-lesiones-en-un-choque-en-eldorado/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-26T22:49:12.529297-03:00"
+ },
+ {
   "id": "af197ae2df",
   "region": "provincias",
   "provincia": "Corrientes",
