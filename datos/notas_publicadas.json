@@ -1,5 +1,125 @@
 [
  {
+  "id": "5c55b3ee40",
+  "region": "provincias",
+  "provincia": "Córdoba",
+  "titulo": "Inundaciones en el Litoral: Nación manda ayuda y 19.500 millones en ATN a cinco provincias",
+  "resumen": "El Gobierno nacional envió funcionarios y fuerzas federales al Litoral por las inundaciones. Córdoba está entre las cinco provincias que reciben fondos de emergencia.",
+  "cuerpo": "En Córdoba no hay inundaciones como las de Corrientes y Chaco, pero la provincia figura entre las cinco que recibirán fondos de asistencia del Gobierno nacional por la emergencia.\n\nKarina Milei encabezó el domingo una reunión de emergencia con los gobernadores de Corrientes y Chaco, Juan Pablo Valdés y Leandro Zdero, y después sobrevoló las zonas anegadas. Según el relato de las fuentes, unas 2.000 personas tuvieron que dejar sus casas en Corrientes, sobre todo en Itatí, Paso de la Patria y San Luis del Palmar. En Paso de la Patria, alrededor del 80% de la localidad quedó bajo el agua, según dijo el gobernador Valdés.\n\nDel lado nacional, el operativo suma más de 2.000 efectivos de fuerzas federales y Fuerzas Armadas en Corrientes, Chaco y Formosa, y se van a sumar otros 300 entre las dos primeras provincias. El Ministerio de Defensa puso 100 camas a disposición de los evacuados en Puerto Vilelas.\n\nEl Gobierno informó que en 2026 destinó 75.500 millones de pesos a provincias afectadas por contingencias climáticas, y que entregó más de 207.000 bienes de primera necesidad. Las crecidas están vinculadas al fenómeno El Niño, según las fuentes.\n\nHay datos que todavía se están confirmando sobre la cantidad de afectados en otras zonas del país.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Cba24n",
+    "link": "https://www.cba24n.com.ar/argentina/inundaciones-en-el-litoral--karina-milei-viajo-a-corrientes-con-santilli--presti-y-monteoliva_a6b3117684193f0525cb00856"
+   },
+   {
+    "nombre": "UNO Santa Fe",
+    "link": "https://www.unosantafe.com.ar/santa-fe/las-inundaciones-golpean-al-litoral-karina-milei-viajo-corrientes-coordinar-la-asistencia-n10299777.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-27T19:35:21.816875-03:00"
+ },
+ {
+  "id": "5970e8fdc6",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "El ananá crece en el norte de Misiones con nuevas técnicas para cuidar la fruta",
+  "resumen": "Productores de Comandante Andresito suman tecnologías para tener plantas más sanas y frutos más dulces. El INTA los acompaña con jornadas y recorridas.",
+  "cuerpo": "En Misiones, la producción de ananá sigue creciendo en Comandante Andresito, con técnicas nuevas que mejoran el desarrollo de las plantas y la calidad de la fruta. Según explicaron técnicos del INTA, que acompañan a los productores con jornadas y recorridas por los campos, el objetivo es mejorar las condiciones de cultivo y ganar lugar en más mercados.\n\nUno de los puntos clave es elegir plantines sanos, parejos y bien desarrollados, porque de eso depende que la plantación sea uniforme. También se recomienda descartar los que tengan manchas marrones o signos de enfermedades como la fusariosis.\n\nOtra herramienta que ya se usa en la zona desde hace tres temporadas es el mulching plástico: se preparan camellones, se agregan fertilizantes y dolomita, y se cubren los surcos con plástico. Según el INTA, eso ayuda a controlar malezas, conservar la humedad y cuidar el suelo, además de dar frutos con maduración más pareja y mejor sabor.\n\nLos productores también enfrentan heladas, que obligan a tapar las plantas con tela antihelada todos los años. Además, advierten que la fusariosis puede ser muy agresiva y que prevenirla requiere inversión en insumos y mano de obra.\n\nLa fruta de Andresito se vende en el consumo local y en distintos puntos de Misiones, y algunos productores buscan llegar a otros mercados, como Buenos Aires.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172577/el-anana-avanza-en-el-norte-de-misiones-con-nuevas-tecnologias/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T19:35:21.816875-03:00"
+ },
+ {
+  "id": "b2cdcb1133",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Ya podés jugar a ser intendente de La Plata con un simulador gratis",
+  "resumen": "Salió un juego para compu gratis que te pone en la silla del intendente de La Plata, con 48 meses de mandato para llegar a la elección.",
+  "cuerpo": "Se trata de MuniSim, un simulador que recrea el partido de La Plata sobre un mapa calle por calle, tanto en el casco urbano como en las localidades cercanas. Las calles, las plazas, las escuelas, los hospitales, el Palacio Municipal y los barrios populares están en el mismo lugar que en la realidad.\n\nEl objetivo es gestionar los reclamos de los vecinos, hacer obras, manejar la caja municipal, armar el gabinete y negociar con el Concejo Deliberante y la oposición. El presupuesto arranca cerca del real, unos 462 mil millones de pesos por año, y la inflación te come la plata todos los meses.\n\nSi querés ir de a poco, podés empezar como delegado en una sola localidad, como Lisandro Olmos o Los Hornos, y después pelear por todo el distrito. También hay una partida corta de dos años para cuando tenés poco tiempo.\n\nEl juego tiene nivel de dificultad 3 sobre 5 y se puede jugar con amigos creando una sala y compartiendo un link: gana quien llega mejor posicionado a la elección. Cumplir objetivos habilita fondos de Nación o Provincia, pero prometer una obra y no hacerla te cuesta votos.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/lanzaron-un-juego-gratis-sobre-la-plata-podes-arrancar-como-delegado-en-tu-barrio-y-llegar-a-intendente-la-ciudad_1798408832"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T19:35:21.816875-03:00"
+ },
+ {
+  "id": "1061ccdf33",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Saquearon un camión con 24 mil kilos de salmón en Neuquén y advierten por su venta",
+  "resumen": "Un camión que iba de Chile a Brasil volcó en la Ruta 40 y unas 500 personas se llevaron la carga. Ahora hay alertas por el salmón que se ofrece en redes sin controles sanitarios.",
+  "cuerpo": "El accidente pasó en la noche de Navidad, en la Ruta Nacional 40, cerca de Mariano Moreno, en Neuquén. El camión frigorífico, de la empresa brasileña Eurolog, llevaba 24.000 kilos de salmón. El conductor, su esposa y su hijo de 3 años, todos brasileños, fueron atendidos en el hospital local: el chofer tuvo golpes y una fisura en un codo, y los otros dos quedaron en observación.\n\nAl otro día, según el parte de la Policía de la zona, unas 500 personas cruzaron el perímetro y se llevaron la mercadería. La Policía hizo disparos disuasivos al aire, pero no logró contener a la multitud. Según la fuente policial, varios de los que se llevaron el pescado andaban en autos nuevos.\n\nEl riesgo está en que nadie puede garantizar cómo se mantuvo la cadena de frío ni cómo se manipuló el pescado. Por eso, los especialistas advierten que comerlo puede traer problemas de salud.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/volco-un-camion-con-24-mil-kilos-de-salmon-y-los-vecinos-saquearon-la-carga-para-venderla-por-redes_1798409427"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/sociedad/saquearon-un-camion-con-24-mil-kilos-de-salmon-y-advierten-por-su-venta-sin-controles-sanitarios-atDFR7h28jmk"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T19:35:21.816875-03:00"
+ },
+ {
+  "id": "a125bb7848",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Argentina deja entrar buques paraguayos para ayudar con las inundaciones",
+  "resumen": "El Gobierno nacional autorizó excepcionalmente a la Armada de Paraguay a usar aguas y puertos argentinos sobre el río Paraguay para evacuar y asistir a familias afectadas.",
+  "cuerpo": "En Paraguay, las lluvias asociadas al fenómeno de El Niño dejaron al menos 28 muertos y más de 50.000 evacuados. El Gobierno paraguayo declaró el estado de catástrofe climática el 23 de diciembre y puso a las Fuerzas Armadas a reforzar la asistencia.\n\nLa situación más delicada es la de Alberdi, una localidad de unas 7.500 personas frente a Formosa, donde se ordenó una evacuación preventiva porque el río Paraguay podría dejar a la población aislada. Según la información oficial, el río llegó a 9,97 metros, casi igual a su máximo histórico de 1992.\n\nLa emergencia también afecta a Formosa, Chaco, Corrientes, Misiones, Santa Fe y Entre Ríos. En Corrientes, cerca del 80% de Paso de la Patria quedó anegada. Las autoridades advirtieron que la situación podría prolongarse varios meses.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/argentina/por-las-graves-inundaciones-argentina-autorizo-el-ingreso-buques-la-armada-paraguaya-n6592174"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/internacional/argentina-autorizo-el-ingreso-de-buques-paraguayos-para-asistir-a-los-afectados-por-las-inundaciones-aXqYF9W6SYQW"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T19:35:21.816875-03:00"
+ },
+ {
   "id": "82157e165a",
   "region": "sanjuan",
   "provincia": "",
