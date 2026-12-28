@@ -1,5 +1,161 @@
 [
  {
+  "id": "aa510acaaf",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Las ventas en supermercados subieron un poco en octubre, pero siguen abajo que hace un año",
+  "resumen": "Según el INDEC, las ventas en supermercados subieron 0,6% frente a septiembre y cortaron cuatro meses seguidos de caídas. Igual, bajaron 2,2% contra octubre del año pasado.",
+  "cuerpo": "El INDEC informó que las ventas en supermercados crecieron 0,6% en octubre de 2026 respecto de septiembre. Es la primera suba mensual después de cuatro meses seguidos en baja.\n\nEn los autoservicios mayoristas, la cosa fue peor: las ventas bajaron 4,9% contra el año pasado y 0,7% frente a septiembre.\n\nEn cambio, los shoppings tuvieron un buen mes. Sus ventas subieron 8,2% interanual y 2,6% respecto de septiembre.\n\nDesde el organismo señalaron que la actividad comercial del país todavía no logra recuperarse después de las caídas de septiembre, y que el consumo se comporta distinto según el tipo de comercio.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/economia/consumo-en-supermercados-en-octubre-subio-respecto-al-mes-pasado-pero-cayo-en-el-interanual_1798494831"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T19:31:43.207489-03:00"
+ },
+ {
+  "id": "1b8d884967",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "Racing de Villa Mercedes estrena vestuarios y baños con apoyo de Creciendo con tu Club",
+  "resumen": "El gobernador Claudio Poggi inauguró en Villa Mercedes vestuarios, depósito y baños en el club Racing, una obra que el club necesita para habilitar su cancha de fútbol.",
+  "cuerpo": "En San Luis, el gobernador Claudio Poggi encabezó la inauguración de nuevas instalaciones deportivas en el predio de Racing, en Villa Mercedes. Se trata de 60 metros cuadrados cubiertos con vestuarios, un depósito y baños separados para damas y caballeros, además de instalaciones sanitarias y eléctricas.\n\nLa obra se hizo con el programa Creciendo con tu Club, que ofrece dos tipos de ayuda: un aporte mensual para el trabajo técnico y físico de los deportistas, que se renueva cada año según los objetivos cumplidos, y financiamiento para obras de infraestructura. Para acceder, los clubes tienen que estar en regla con lo administrativo y capacitar a sus dirigentes.\n\nDurante el acto, Poggi dijo que la idea es que más chicos y chicas se acerquen a los clubes, y remarcó que un club es un espacio de contención frente a problemas como las adicciones y el uso excesivo de la tecnología.\n\nLa presidenta del club, Fany Peñaloza, explicó que los nuevos espacios son clave para cumplir los requisitos que pide la liga para habilitar la cancha. Entre los próximos pasos mencionó el cierre perimetral, el salón de usos múltiples y el campo de juego.\n\nHoy el club reúne 148 deportistas, 98 de las categorías infantojuveniles y 50 de las mayores, con seis divisiones formativas y futsal.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/28/1247234-el-gobernador-inauguro-los-nuevos-vestuarios-y-sanitarios-de-racing-club-de-villa-mercedes/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T19:31:43.207489-03:00"
+ },
+ {
+  "id": "f653b32e29",
+  "region": "provincias",
+  "provincia": "Catamarca",
+  "titulo": "Aconquija será sede de la primera fecha del Rally Catamarqueño de verano 2027",
+  "resumen": "La organización del Rally Catamarqueño empieza a preparar el calendario de verano 2027, con tres competencias en distintos puntos de la provincia. La primera fecha se haría en Aconquija.",
+  "cuerpo": "La propuesta es un calendario de tres competencias que recorran distintos lugares de la provincia, con pilotos, navegantes y público. La idea es que cada localidad que reciba una fecha tenga movimiento deportivo y turístico.\n\nDurante la visita hubo un encuentro con autoridades locales para avanzar en temas organizativos y en la posibilidad de trabajar juntos para concretar la carrera. La organización agradeció la recepción y el apoyo del intendente Cristian Gutiérrez, del senador Horacio Gutiérrez y del equipo municipal de Aconquija.\n\nPor ahora todavía no hay fechas exactas confirmadas. Según informaron desde la organización, en los próximos días se darían a conocer más novedades sobre el campeonato.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "El Ancasti",
+    "link": "https://www.elancasti.com.ar/deportes/aconquija-recibira-la-primera-fecha-del-rally-catamarqueno-verano-n628799"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T19:31:43.207489-03:00"
+ },
+ {
+  "id": "4f25760705",
+  "region": "provincias",
+  "provincia": "Santa Fe",
+  "titulo": "Crecida del Paraná: suman dos bombas en Colastiné Norte y 398 evacuados en Santa Fe",
+  "resumen": "El Paraná superó el nivel de evacuación en la ciudad de Santa Fe y ya hay 398 personas alojadas en centros municipales. La Municipalidad reforzó el drenaje con equipos de bombeo.",
+  "cuerpo": "En Santa Fe, el río Paraná llegó este lunes a los 5,81 metros en el Puerto local, 11 centímetros por encima del nivel de evacuación, que está en 5,70 metros. Según los registros de Prefectura Naval Argentina, la altura se midió a las 18 horas.\n\nPara reforzar el drenaje, la Municipalidad instaló dos equipos de bombeo en Colastiné Norte, cada uno con capacidad de 600 metros cúbicos por hora. Uno quedó en la zona de Velocidad y Resistencia y el otro en el sector del barrio El Bañado. Además, durante la madrugada se hicieron tareas de bolseo en el terraplén Garello. Todas las compuertas del sistema de defensa siguen cerradas para que el agua de los ríos no entre a las zonas protegidas.\n\nEn cuanto a la asistencia, hay 398 personas alojadas en los tres Centros de Asistencia Integral: 226 mayores y 172 menores. Alto Verde tiene 284 personas, Colastiné Sur 47 y Colastiné Norte 67. También se hizo el traslado de una nueva familia al centro de Colastiné Sur.\n\nEl río Salado, por su parte, se mantiene en 4,82 metros en Recreo, sin cambios respecto de la medición anterior, según datos del Centro de Informaciones Meteorológicas de la FICH-UNL.\n\nLas familias que siguen en sus casas en la zona costera reciben entrega de provisiones, control de plagas y seguimiento sanitario, con trabajo conjunto de áreas municipales y el acompañamiento del Gobierno provincial.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "UNO Santa Fe",
+    "link": "https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-instalaron-dos-bombas-colastine-norte-reforzar-el-drenaje-y-ascienden-398-los-evacuados-santa-fe-n10299975.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T19:31:43.207489-03:00"
+ },
+ {
+  "id": "473a9e8ca4",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "En Jujuy, una familia cuenta cómo vive las fiestas con la pirotecnia sonora",
+  "resumen": "Una mamá de Jujuy contó cómo su hijo, con hipersensibilidad sonora, sufre los fuegos artificiales en Año Nuevo y pidió empatía. Esta Navidad la familia pudo pasar la medianoche en la mesa.",
+  "cuerpo": "En Jujuy, Elizabeth Aybar, mamá de un chico con hipersensibilidad sonora, habló sobre lo que significan las fiestas para su familia. Dijo que el uso de pirotecnia es un desafío para muchas familias que pasan por lo mismo.\n\nSegún relató, antes de la prohibición de la pirotecnia sonora en la provincia tenían que encerrarse en un cuarto o en el baño con su hijo durante la medianoche. Contó que el agua lo relajaba, así que pasaban las 12 con la ducha o el fuentón. También señaló que los fuegos no duraban un rato, sino alrededor de una hora, y que empezaban antes de las 12.\n\nEsta Navidad, en cambio, la familia pudo compartir la medianoche en la mesa, sin tener que encerrarse para evitar los estruendos. Aybar agradeció a los vecinos del barrio 12 de Octubre por no usar pirotecnia y destacó el trabajo de concientización que hacen las familias, las fundaciones y las asociaciones.\n\nDe cara al 31 de diciembre, la familia piensa quedarse en casa y tener preparados los auriculares por si aparecen estruendos. Aybar pidió empatía y que quienes no conocen las consecuencias de la hipersensibilidad auditiva se informen y sumen a las campañas de concientización.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/el-sufrimiento-una-familia-jujena-detras-los-festejos-pirotecnia-n300737"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T19:31:43.207489-03:00"
+ },
+ {
+  "id": "7dc34fd44c",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Economista advierte que el esquema de Milei frena la industria y el empleo",
+  "resumen": "Carolina Mannucci, economista, cuestionó en Ronda de Economistas que sostener un ajuste tan fuerte en el tiempo baja la producción, el trabajo y el bolsillo de la gente.",
+  "cuerpo": "Carolina Mannucci, licenciada en Economía, analizó en Ronda de Economistas el tercer año de gestión de Javier Milei. Según dijo, el Gobierno aplicó un esquema restrictivo para bajar la inflación, con un ancla cambiaria, monetaria y salarial.\n\nLa economista sostuvo que esas medidas pueden dar resultados al principio, pero que cuando se prolongan aparecen bajas en la producción, más desempleo y menos poder adquisitivo. También señaló que menos actividad significa menos recaudación, porque baja lo que se paga por Ganancias y por IVA.\n\nEn el análisis, mencionó la situación de la industria textil, que es el sector con menor uso de su capacidad instalada. Además, advirtió que quienes pierden el trabajo no siempre logran volver a insertarse.\n\nMannucci también cuestionó que las proyecciones oficiales de crecimiento no se hayan visto reflejadas en la producción y el consumo. Y planteó que los beneficios fiscales para empresas extranjeras deberían acompañarse con medidas para la industria nacional, para que compitan en igualdad de condiciones.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/mas-perfil/rdeco-las-consecuencias-del-esquema-economico-de-milei-sobre-la-actividad-y-el-poder-adquisitivo-aOOF86O5sLq8"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T19:31:43.207489-03:00"
+ },
+ {
+  "id": "8369ab9a63",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Milei viaja a Florida para una cena con Trump tras el ataque de EE.UU. a Cuba",
+  "resumen": "Javier Milei viaja esta noche a Estados Unidos para cenar con Donald Trump en Mar-a-Lago, pocas horas después del bombardeo norteamericano a instalaciones militares cubanas.",
+  "cuerpo": "Según la agenda oficial difundida por Presidencia de la Nación, el presidente Javier Milei sale esta noche rumbo a Palm Beach, Florida, y llega a territorio estadounidense el martes a la mañana, hora argentina. La actividad central es una cena de los líderes del Escudo de las Américas, que ofrece Donald Trump en su club privado de Mar-a-Lago.\n\nEl viaje se produce a horas del ataque de Estados Unidos a un astillero en el puerto de La Habana, en la madrugada del lunes. Trump dijo en redes sociales que el objetivo era eliminar el programa ofensivo de drones y misiles de Cuba, y en una conferencia de prensa acusó al régimen cubano de ser una amenaza directa.\n\nDesde el Gobierno argentino no se informó, por ahora, una reunión bilateral entre Milei y Trump. Se espera que el regreso al país sea el miércoles, con llegada a Buenos Aires cerca de las 19.45, justo antes de las fiestas de fin de año.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/milei-profundiza-su-alianza-con-trump-con-un-nuevo-viaje-a-florida-tras-el-ataque-a-cuba/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T19:31:43.207489-03:00"
+ },
+ {
   "id": "597fbf556a",
   "region": "sanjuan",
   "provincia": "",
