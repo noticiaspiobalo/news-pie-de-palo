@@ -1,5 +1,72 @@
 [
  {
+  "id": "161cea8a63",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "Corrientes: unas mil personas se autoevacuaron por la inundación",
+  "resumen": "Por la inundación en la ciudad de Corrientes, unas mil personas dejaron sus casas y se fueron a lo de familiares o conocidos. Además, un barrio quedó sin luz.",
+  "cuerpo": "Según datos oficiales, unas mil personas se autoevacuaron por la inundación en la ciudad de Corrientes. Se están quedando en casas de familiares o allegados.\n\nEn los dos refugios habilitados hay 100 evacuados en total.\n\nEl barrio La Tosquera está sin energía eléctrica por el momento, así que si vivís por ahí, ojo y estate atento a los avisos oficiales.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398548-inundacion-en-la-ciudad-hay-mil-autoevacuados-y-un-barrio-sin-luz"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T00:50:11.106414-03:00"
+ },
+ {
+  "id": "412613c35d",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Bariloche tendrá el presupuesto más alto de las cuatro ciudades grandes de Río Negro en 2027",
+  "resumen": "Bariloche, Roca, Cipolletti y Viedma ya aprobaron cuánto dinero manejarán en 2027. Bariloche lidera con $221.700 millones, un 8,75% más que el año anterior.",
+  "cuerpo": "En Río Negro, las cuatro ciudades más pobladas ya tienen definido cuánto plata van a administrar en 2027, de dónde la van a sacar y en qué la van a gastar. Según el Censo 2022, entre Bariloche, Roca, Cipolletti y Viedma suman unos 389.910 habitantes, y Bariloche es la más grande, con 135.755.\n\nDel lado de los gastos, el 46,98% va a personal y las inversiones de capital representan el 29,7%. Las prioridades que marcó el Ejecutivo municipal son el acceso a la tierra y la vivienda, la infraestructura vial, la descentralización de la administración y la generación de empleo local.\n\nLa comparación entre las cuatro ciudades muestra que cada una tiene estructuras distintas, sobre todo en cuánto recauda por su cuenta y cuánto depende de la plata que llega desde la Provincia y la Nación.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/politica/radiografia-de-los-presupuestos-2027-en-rio-negro-los-numeros-de-las-cuatro-ciudades-mas-grandes/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T00:50:11.106414-03:00"
+ },
+ {
+  "id": "248b1ec485",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Neuquén prepara un parque industrial de 2.000 hectáreas con la meta de 25.000 empleos",
+  "resumen": "La capital neuquina proyecta el parque industrial más grande de Latinoamérica, con obras que arrancan en agosto. Las empresas interesadas van por rubros muy variados, no solo petroleros.",
+  "cuerpo": "En Neuquén, la candidata a intendenta por Primero Neuquén, María Pasqualini, habló del Parque Industrial Capital, un predio de 2.000 hectáreas que, según explicó, sería el más grande de Latinoamérica. El objetivo es aprovechar el auge de Vaca Muerta y generar empleo en la capital provincial durante las próximas décadas.\n\nSegún lo que dijo, el parque va a generar en una primera etapa 25.000 puestos de trabajo. Las obras de infraestructura están previstas para los próximos meses, y la primera demanda concreta de empresas se espera para agosto, cuando las firmas empiecen a construir sus instalaciones.\n\nYa hay compañías que esperan la entrega de lotes, y algunas pidieron 16 hectáreas cada una. Se habló de un volumen grande de inversión privada que se proyecta para la zona.\n\nLo que más llamó la atención es la variedad de rubros interesados. Según los indicadores presentados, alrededor de un 16% sería de gas y petróleo, otro 16% de transporte y logística, otro 16% de construcción, y también hay peso para innovación y tecnología y para comercio. Se pensaba que el sector energético dominaría, pero las solicitudes mostraron una distribución más pareja.\n\nPara la candidata, esa diversidad abre oportunidades a personas que no trabajan solo en el sector petrolero. Hay que tener en cuenta que son proyecciones y planes que todavía se están concretando.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/neuquen-proyecta-el-parque-industrial-mas-grande-latinoamerica-cuales-son-los-rubros-que-quieren-su-lugar-generar-25000-empleos-n1266235"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T00:50:11.106414-03:00"
+ },
+ {
   "id": "db1bda9715",
   "region": "provincias",
   "provincia": "Chaco",
