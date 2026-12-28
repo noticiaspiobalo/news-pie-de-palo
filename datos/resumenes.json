@@ -1,56 +1,4 @@
 {
- "https://www.diarioepoca.com/1398412-el-parana-subio-18-centimetros-en-24-horas-en-goya-y-capital-llego-a-815-metros": {
-  "resumen": {
-   "titulo": "El Paraná sube fuerte en Corrientes: Goya ya tiene 18 centímetros más en un día",
-   "resumen": "En Corrientes el río Paraná sigue creciendo en varios puntos. Goya fue de las localidades donde más subió en las últimas 24 horas.",
-   "cuerpo": "En Corrientes el río Paraná sigue en ascenso en distintos puntos de la provincia. Según los registros de las 14 horas, Goya fue una de las localidades con más suba, con 18 centímetros en apenas un día.\n\nEl dato más grande que se conoce hasta ahora es el de la ciudad de Corrientes Capital, donde el nivel llegó a 8,15 metros.\n\nPor ahora no hay información oficial sobre cuánto puede seguir creciendo el río en los próximos días. Quienes viven cerca de la costa deberían estar atentos a los avisos de las autoridades, así no los agarra de sorpresa.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-25T16:15:36.517648-03:00",
-  "v": 7
- },
- "https://www.rionegro.com.ar/sociedad/policia-de-rio-negro-sumaron-279-nuevos-efectivos-para-reforzar-la-seguridad-en-verano/": {
-  "resumen": {
-   "titulo": "Río Negro suma 279 policías nuevos para reforzar la seguridad en el verano",
-   "resumen": "La provincia de Río Negro incorporó 279 agentes y oficiales recién egresados, que se van a destinar a distintas unidades para reforzar la prevención durante la temporada.",
-   "cuerpo": "En Río Negro, el Gobierno provincial sumó 279 nuevos efectivos a la Policía durante diciembre. Son egresados de cinco institutos de formación, ubicados en Los Menucos, Sierra Grande, Cipolletti, Viedma y Bariloche.\n\nLa idea es que los nuevos agentes y oficiales se destinen a distintas unidades operativas de la provincia, con foco en los operativos de prevención y seguridad durante el verano. En ciudades con mucho movimiento, como Bariloche, el refuerzo busca responder al crecimiento urbano y al flujo constante de turistas.\n\nCon estas incorporaciones, la provincia pretende acompañar el crecimiento demográfico de sus ciudades. La fuerza ya tiene más de 8.500 integrantes en todo el territorio rionegrino.",
-   "categoria": "policiales",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-25T16:15:41.842597-03:00",
-  "v": 7
- },
- "https://www.cba24n.com.ar/cordoba/avanza-un-frente-frio-en-cordoba-y-rige-alerta-por-viento-sur-y-tormentas_a6b2eb61ddfedaf15ab20c147": {
-  "resumen": {
-   "titulo": "Frente frío en Córdoba: alerta por viento sur y tormentas",
-   "resumen": "En Córdoba llega un frente frío y rige una alerta por viento sur y tormentas hacia el cierre de la jornada del viernes.",
-   "cuerpo": "En Córdoba se acerca un frente frío que va a cambiar el tiempo hacia el final del viernes. Según la información disponible, rige una alerta por viento del sur y posibles tormentas en la provincia.\n\nPara San Juan no hay un efecto directo confirmado en lo que se informó, pero si el frente avanza hacia el oeste, cuando baje la temperatura va a sentirse el cambio. Ojo con los cambios bruscos de clima.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-25T16:15:43.922482-03:00",
-  "v": 7
- },
- "https://www.lmneuquen.com/neuquen/navidad-centenario-manejaba-la-moto-borracho-licencia-ni-seguro-n1266251": {
-  "resumen": {
-   "titulo": "En Centenario, un joven manejó borracho y sin licencia la mañana de Navidad",
-   "resumen": "Un motociclista de 22 años fue detenido en pleno centro de Centenario con 2,11 gramos de alcohol en sangre, sin licencia ni seguro. La moto fue secuestrada.",
-   "cuerpo": "En Neuquén, un control policial durante la mañana de Navidad frenó a un motociclista de 22 años que circulaba haciendo maniobras imprudentes. Al identificarlo, los agentes vieron que no tenía licencia de conducir ni seguro obligatorio.\n\nEl procedimiento fue sobre calle Expedicionarios del Desierto, cerca de la Plaza del Bicentenario. Personal de la Comisaría Quinta hizo el test de alcoholemia y dio 2,11 gramos de alcohol por litro de sangre. Después intervino personal de Tránsito de Villa Obrera, que labró varias actas contravencionales y secuestró la motocicleta. Una familiar tuvo que ir a buscarlo.\n\nEl director provincial de Seguridad Vial, Diego Alfonso, contó que los operativos de Navidad empezaron a la 1 de la madrugada del 25 de diciembre y siguieron hasta las 5 o 6 de la mañana. Los puestos cambiaban de lugar para que los conductores no pudieran anticiparse.\n\nAlfonso también cuestionó que se avise por redes sociales y grupos de mensajería dónde están los controles, porque eso permite evitarlos. Explicó que el objetivo no es recaudar, sino evitar que alguien que tomó alcohol maneje y provoque un accidente. Además, pidió pensar en las consecuencias que puede tener para otras personas que usan la misma calle.",
-   "categoria": "policiales",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-25T16:15:47.147265-03:00",
-  "v": 7
- },
  "https://www.diarioepoca.com/1398414-dos-motociclistas-heridos-tras-chocar-contra-un-patrullero-en-corrientes": {
   "resumen": {
    "titulo": "Dos motociclistas heridos tras chocar con un patrullero en Corrientes",
@@ -5639,6 +5587,108 @@
    "alertas": []
   },
   "cuando": "2026-12-28T15:40:51.517953-03:00",
+  "v": 7
+ },
+ "https://www.diariodecuyo.com.ar/san-juan/la-facultad-arquitectura-la-unsj-aprobo-la-creacion-del-programa-museo-faud-n6592258": {
+  "resumen": {
+   "titulo": "La FAUD de la UNSJ crea un museo que arranca en forma virtual en 2027",
+   "resumen": "La Facultad de Arquitectura de la UNSJ aprobó el Programa Museo FAUD, un espacio para guardar y mostrar la producción de la facultad, que empieza online y después se abre en un lugar físico.",
+   "cuerpo": "Desde la facultad informaron que el proyecto busca rescatar y poner en valor obras, planos, maquetas e investigaciones hechas en la unidad académica y en las disciplinas de diseño de la provincia. La idea es que todo ese material no se pierda ni quede guardado en cajones sin registro.\n\nEl museo va a funcionar en dos etapas. Primero nace en un entorno virtual, con inicio previsto para 2027 y un plazo de 18 meses para armar la puesta en marcha y la primera exposición. Después, según indicaron, se expande a un espacio físico.\n\nEntre lo que va a ofrecer hay exposiciones temáticas permanentes, temporales e itinerantes, recorridos virtuales, modelos en 3D de trabajos académicos, fichas explicativas, entrevistas y registros audiovisuales. También habrá recursos pedagógicos y actividades interactivas pensadas para públicos diversos.\n\nLa propuesta apunta a que el visitante no sea solo espectador, sino que participe. El material incluye arquitectura y urbanismo, diseño industrial, gráfico, de indumentaria y textil, multimedial y videojuegos, además de fotos y videos de la historia de la facultad. San Juan es la prioridad, aunque no se pone límite territorial a los contenidos que sumen.",
+   "categoria": "educación",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T16:41:42.735626-03:00",
+  "v": 7
+ },
+ "https://agenciasanluis.com/2026/12/28/1247185-en-menos-de-12-horas-la-provincia-comenzo-la-construccion-de-170-hogares/": {
+  "resumen": {
+   "titulo": "San Luis arranca 170 casas nuevas en un solo día, con trabajo para la construcción",
+   "resumen": "El Gobierno de San Luis empezó la obra de 170 viviendas en distintos puntos de la provincia, en un mismo día. La idea es dar trabajo a los obreros de la construcción y seguir con la política de vivienda.",
+   "cuerpo": "En San Luis, el gobernador Claudio Poggi firmó el lunes la construcción de 20 casas en Los Manantiales y Candelaria, al mediodía. Después de las 14, se inició la obra de 150 viviendas cerca del barrio Mirador del Portezuelo, en el sur de la capital provincial, donde también se proyectan otras 450.\n\nSegún informó el secretario de Política Habitacional, Juan Pablo Torres, la de hoy es una muy buena noticia para la política de vivienda y para los trabajadores de la construcción. Además, Poggi firmó un convenio con la intendenta de Belgrano, Carolina Salinas, para levantar cuatro casas. El municipio pondrá el terreno y se encargará de hacer los trabajos.\n\nTambién se adjudicó la obra de 16 viviendas en Candelaria a la empresa Tragvial, con un plazo de 300 días corridos desde la firma y un anticipo del 30% por parte de la Provincia. El contrato exige priorizar mano de obra local, con atención especial a beneficiarios de planes sociales provinciales.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-28T16:41:50.147788-03:00",
+  "v": 7
+ },
+ "https://agenciasanluis.com/2026/12/28/1247169-junto-con-los-trabajadores-de-la-construccion-poggi-encabezo-el-inicio-de-obra-de-150-viviendas/": {
+  "resumen": {
+   "titulo": "San Luis inicia la obra de 150 viviendas más en la capital provincial",
+   "resumen": "El gobernador Claudio Poggi encabezó el inicio de la construcción de 150 casas del programa Tenemos Futuro en la ciudad de San Luis. Se suman a las 450 que ya están en obra.",
+   "cuerpo": "En San Luis, la obra de 150 viviendas más ya arrancó oficialmente en la ciudad capital, en la zona del barrio Mirador del Portezuelo. Son casas del programa Tenemos Futuro y se suman a las 450 que ya están en ejecución, así que en total habría 600 viviendas en construcción en la ciudad.\n\nSegún explicó el gobernador, la adjudicación empieza con un sorteo y después se verifica que los inscriptos cumplan dos requisitos: tener 10 años de residencia en la provincia y no tener vivienda propia.\n\nPoggi también dijo que la obra va a generar más puestos de trabajo y que, gracias a la ley de Emergencia Habitacional, la mitad del presupuesto de obra pública se va a usar para construir casas. Remarcó que la construcción seguirá hasta que el último inscripto que cumpla los requisitos tenga su casa.\n\nDurante la jornada, el Mandatario compartió un almuerzo con los obreros.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-28T16:41:57.079902-03:00",
+  "v": 7
+ },
+ "https://www.rionegro.com.ar/energia/vmos-en-la-recta-final-weretilneck-confirmo-que-en-unos-dias-comenzara-el-llenado-del-oleoducto-en-rio-negro-4851079/": {
+  "resumen": {
+   "titulo": "Río Negro: en unos días arranca el llenado del oleoducto VMOS en Punta Colorada",
+   "resumen": "El gobernador Weretilneck anunció que pronto empezará a llenarse de petróleo el oleoducto VMOS, que va a sacar crudo por Punta Colorada. La primera exportación está prevista para fines de marzo de 2027.",
+   "cuerpo": "En Río Negro, el gobernador Alberto Weretilneck confirmó que en los próximos días comenzará el llenado del oleoducto Vaca Muerta Oil Sur (VMOS). Lo dijo después de recorrer las obras en Punta Colorada, y aseguró que la provincia pasa a ser clave para las exportaciones de petróleo del país.\n\nEl caño tiene 437 kilómetros, va desde Allen hasta Punta Colorada, y el llenado va a ser gradual porque el petróleo es más denso que el gas. La primera exportación, que se llama first oil, está pensada para fines de marzo de 2027.\n\nEn el mar, ya quedaron fondeadas y en su lugar las dos monoboyas que van a cargar los barcos. Están a unos siete kilómetros de la costa, separadas por dos kilómetros entre sí, y llegaron desde Medio Oriente a comienzos de octubre. La empresa noruega DOF Group sigue con la conexión de los ductos submarinos y las pruebas antes de poner todo en servicio.\n\nLa terminal offshore entra en la última etapa de construcción y se espera que quede operativa el año que viene. Según la información oficial, el sistema va a poder cargar barcos de gran porte, de hasta unos dos millones de barriles por viaje, de a un buque por vez.",
+   "categoria": "economía",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T16:42:00.883710-03:00",
+  "v": 7
+ },
+ "https://www.eldia.com/espectaculos/harry-hole-vuelve-a-netflix-que-se-sabe-de-la-segunda-temporada-y-los-libros-que-inspiraron-la-serie-espectaculos_1798484625": {
+  "resumen": {
+   "titulo": "Harry Hole vuelve a Netflix con una segunda temporada de siete episodios",
+   "resumen": "Netflix confirmó que el policial noruego basado en las novelas de Jo Nesbø tendrá una nueva entrega. El rodaje arrancaría en el verano europeo de 2027, pero todavía no hay fecha de estreno.",
+   "cuerpo": "La plataforma confirmó que la serie \"Jo Nesbø's Detective Hole\" tendrá segunda temporada. La primera, que llegó a la Argentina en marzo, se basó en \"La estrella del diablo\" y se metió entre las diez producciones más vistas de Netflix en más de 80 países.\n\nLa nueva temporada tendrá siete episodios y adaptará \"El Redentor\", la sexta novela de la saga. La historia arranca con el asesinato de un integrante del Ejército de Salvación durante un concierto en una plaza de Oslo, y el detective investigará también la conexión con la guerra en Ucrania.\n\nTobias Santelmann vuelve en el papel de Harry Hole y Pia Tjelta en el de Rakel Fauke. Jo Nesbø sigue como creador y guionista.\n\nSegún lo que se informó, el rodaje empezaría en el verano europeo de 2027. Netflix todavía no anunció cuándo se va a estrenar.\n\nLas novelas, que empezaron en 1997 con \"El murciélago\", ya vendieron más de 60 millones de libros. Se pueden leer por separado, aunque leerlas en orden de publicación ayuda a entender mejor la evolución del personaje.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T16:42:04.325222-03:00",
+  "v": 7
+ },
+ "https://www.unosantafe.com.ar/santa-fe/cuidar-vecinos-y-empleados-la-epe-explico-que-corta-la-luz-zonas-inundadas-y-que-debe-pasar-que-vuelva-el-servicio-n10299919.html": {
+  "resumen": {
+   "titulo": "Por la crecida del Paraná, la EPE corta la luz en zonas inundadas de Santa Fe",
+   "resumen": "La EPE mantiene cortes preventivos de luz en localidades santafesinas por el avance del agua del río Paraná. Recién volverá el servicio cuando bajen las aguas y se revise que todo sea seguro.",
+   "cuerpo": "En Santa Fe, la Empresa Provincial de la Energía (EPE) mantiene cortes preventivos de luz en sectores de varias localidades afectadas por la crecida del río Paraná. La empresa explicó que la medida busca evitar accidentes con electricidad y proteger a los vecinos, a los equipos de rescate y a los trabajadores que están en las zonas anegadas.\n\nEl motivo principal es el riesgo de electrocución. Según explicó la EPE, el agua conduce la electricidad, sobre todo cuando arrastra barro y materia orgánica. Si el agua llega a las conexiones, cajas de medición o cables caídos, puede quedar cargada de electricidad y convertirse en un peligro grave.\n\nA eso se suma el estado de la red. Con los suelos empapados, los postes pierden firmeza, y con las tormentas fuertes y el viento, pueden inclinarse o caer con los cables todavía energizados. Durante los controles, la empresa también detectó casas sin elementos básicos de seguridad, como interruptores diferenciales o puesta a tierra.\n\nLa EPE sostiene guardias y un monitoreo permanente del río y del clima, en coordinación con Protección Civil de la Provincia. Para reconectar, pidió tres cosas: que el agua baje y los terrenos estén secos, que el personal técnico confirme que los postes están firmes y las redes en buen estado, y que cada usuario acredite condiciones mínimas de seguridad en su instalación interna.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T16:42:08.858710-03:00",
+  "v": 7
+ },
+ "https://www.todojujuy.com/jujuy/servicios-municipales-san-salvador-jujuy-el-30-y-31-diciembre-y-1-enero-n300726": {
+  "resumen": {
+   "titulo": "Jujuy: cómo funcionan los servicios municipales en Año Nuevo",
+   "resumen": "La Municipalidad de San Salvador de Jujuy armó un horario especial para el transporte, los cementerios y la basura durante el 30, 31 de diciembre y el 1° de enero.",
+   "cuerpo": "En Jujuy, la Municipalidad de San Salvador avisó cómo van a andar los servicios de la ciudad durante las fiestas de fin de año. La idea es que sepas qué esperar si tenés que moverte, ir al cementerio o sacar la basura.\n\nLa Dirección General de Higiene Urbana explicó cómo se van a prestar la limpieza y la recolección de residuos, tanto los que maneja el municipio como los de la empresa LIMSA S.A. Te piden que respetes los días y horarios que tienen marcados para sacar la basura, así la ciudad se mantiene limpia y ordenada.\n\nEn cuanto a los cementerios, la Dirección correspondiente informó que el 30 y 31 de diciembre, y el 1° de enero, la parte administrativa atiende de 8 a 13 horas. Las visitas están habilitadas de 8 a 18 horas.\n\nSi tenés dudas sobre los horarios o los días de recolección, podés llamar al 388-3131807.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T16:42:15.430933-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026/": {
+  "resumen": {
+   "titulo": "Estados Unidos atacó Cuba y La Habana rompió relaciones con Washington",
+   "resumen": "Estados Unidos atacó instalaciones en La Habana y Cuba cortó sus relaciones diplomáticas con el país del norte. La tensión entre ambos gobiernos subió de golpe.",
+   "cuerpo": "En Cuba, el canciller Bruno Rodríguez Parrilla anunció en conferencia de prensa que el gobierno cortó las relaciones diplomáticas con Estados Unidos por el ataque sufrido en la madrugada del lunes. Dijo que en las próximas horas se va a fijar el plazo para que los funcionarios estadounidenses que viven en la isla se vayan del país.\n\nEl canciller también rechazó que hubiera material militar ofensivo en el lugar atacado, una zona de La Habana con mucha gente, incluidos chicos y pescadores. Según él, las versiones del Departamento de Estado sobre supuestas conversaciones previas son mentiras.\n\nEl presidente cubano Miguel Díaz-Canel, en un discurso transmitido por la televisión estatal, acusó a Estados Unidos de querer exterminar al pueblo cubano y dijo que las fuerzas armadas están en plena preparación para el combate.\n\nSegún se supo, la información que motivó la acción llegó desde fuentes de inteligencia venezolanas, tras la captura de Nicolás Maduro el 3 de enero. Hay versiones distintas sobre si Cuba fabricaba drones de ataque, como sostiene el gobierno estadounidense.",
+   "categoria": "politica",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-28T16:42:19.454858-03:00",
   "v": 7
  }
 }
