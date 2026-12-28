@@ -1,5 +1,187 @@
 [
  {
+  "id": "ca9858d3f5",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Ojo con un link falso para anotarse en los sorteos de Construir Hogar del IPV",
+  "resumen": "El Ministerio de Infraestructura alertó por una página que imita la inscripción a Construir Hogar. Pidió no cargar datos personales en ese enlace.",
+  "cuerpo": "Desde el Ministerio de Infraestructura, Agua y Energía avisaron que circula un enlace que simula ser la vía para anotarse en los sorteos de Construir Hogar, el programa de préstamos del Instituto Provincial de la Vivienda (IPV) para construir en terreno propio.\n\nSegún informaron desde la cartera provincial, esa dirección no es oficial y no tiene relación con Ciudadano Digital, el Ministerio ni el IPV. Por eso pidieron no ingresar al link, no completar formularios con datos personales y no compartirlo con otras personas, para evitar estafas o robos de información.\n\nLos préstamos están pensados para familias que ya tienen terreno y quieren construir su casa, y se empezarían a otorgar a partir de 2027. Por ahora no se informaron las fechas ni la forma de inscripción.\n\nEl Gobierno provincial aclaró que las novedades se van a difundir solo por las redes oficiales del Ministerio, la página web del IPV y comunicaciones oficiales en los medios. Ante cualquier duda, conviene verificar la información en esos canales antes de hacer cualquier trámite.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/alerta-san-juan-advierten-un-link-falso-inscribirse-los-prestamos-construir-hogar-del-ipv-n6592265"
+   },
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/advierten-por-un-link-falso-para-inscribirse-en-los-sorteos-del-ipv-que-deben-tener-en-cuenta-los-sanjuaninos_1798488877"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-28T17:30:46.658506-03:00"
+ },
+ {
+  "id": "7b27eb7f88",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Construí tu Hogar: ya hay casi 700 consultas y el primer sorteo sería en 2027",
+  "resumen": "La operatoria individual para construir viviendas tuvo mucho interés en San Juan. El primer sorteo de beneficiarios podría hacerse entre febrero y marzo de 2027.",
+  "cuerpo": "El programa Construí tu Hogar ya recibió cerca de 700 consultas en poco más de 15 días, algo que sorprendió a las autoridades provinciales, que esperaban una puesta en marcha más gradual. Lo anunció el ministro de Infraestructura, Agua y Energía, Fernando Perea, durante una entrega de viviendas en Albardón.\n\nLa demanda viene de gente que ya tiene terreno propio, pero no cuenta con la plata necesaria para empezar a construir. Por ahora, la Provincia tiene fondos para otorgar 1.000 créditos.\n\nUno de los cambios respecto de la operatoria anterior es que el financiamiento cubre el 100% de la construcción. Así, los beneficiarios no tendrían que poner recursos extra para terminar la obra.\n\nSobre una posible ampliación del cupo, Perea explicó que va a depender de la disponibilidad de fondos. El Ejecutivo quiere asegurar los recursos antes de abrir nuevas convocatorias.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/con-casi-700-consultas-en-casi-3-semanas-anticiparon-cuando-seria-el-primer-sorteo-de-la-operatoria-individual_1798488867"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T17:30:46.658506-03:00"
+ },
+ {
+  "id": "8dd094ecda",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Tres sanjuaninas lideran un relevo mundial de motos de mujeres",
+  "resumen": "Tres moteras de San Juan están arriba del ranking nacional de un desafío internacional que Argentina encabeza. Además, buscan que la provincia reciba un encuentro de moteras en Semana Santa de 2027.",
+  "cuerpo": "Cristina Villanueva, Laura Sánchez y Mónica Román ocupan los primeros puestos de la clasificación nacional del Women Riders World Relay, o Relevo Mundial de Mujeres Motociclistas. Es una iniciativa que busca darle más lugar a las mujeres en el motociclismo, romper prejuicios y juntar a quienes disfrutan de viajar en moto.\n\nSegún los datos del desafío, Argentina lidera el ranking mundial con cerca de 53.600 relevos, por delante de Sudáfrica y Australia. Villanueva suma alrededor de 3.500 relevos, y Sánchez y Román tienen unos 2.000 cada una. Entre las tres aportaron cerca del 14% de las conexiones registradas en el país.\n\nVillanueva, de 44 años, empezó con moto a los 15 y hoy maneja una Yamaha FZ 150. Se enteró del programa a principios de este año y consiguió todos sus relevos sin salir de la provincia, organizando su rutina familiar para encontrarse con otras moteras.\n\nMariana López, embajadora nacional del movimiento, eligió pasar los últimos días del año en San Juan por el protagonismo de las sanjuaninas. También impulsa que la provincia reciba un encuentro internacional de moteras en Semana Santa de 2027.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/orgullo-sanjuanino-las-moteras-que-lideran-un-desafio-mundial-y-buscan-traer-el-cierre-a-la-provincia_1798486987"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T17:30:46.658506-03:00"
+ },
+ {
+  "id": "df6fecf446",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Cuenca del Bermejo: en agosto de 2027 podrían saberse los primeros resultados sobre una posible reserva",
+  "resumen": "La UNSJ y el Gobierno de San Juan empezaron los estudios para confirmar si hay agua subterránea debajo de la Cuenca del Bermejo. Los primeros resultados podrían conocerse hacia agosto de 2027.",
+  "cuerpo": "Desde la Facultad de Ciencias Exactas, Físicas y Naturales estiman que los primeros resultados precisos podrían conocerse hacia agosto de 2027. La primera fase, de geología y geofísica, va a llevar unos seis o siete meses. El trabajo lo hace el Instituto Geofísico Sismológico \"Ing. Fernando Volponi\", junto con especialistas de otras áreas de la facultad.\n\nEl decano Jorge Castro pidió tomarlo con calma, aunque con buenas expectativas: los antecedentes técnicos son alentadores, pero todavía falta respaldarlos con evidencia científica. Si se confirma, el reservorio podría tener un tamaño equivalente a cinco veces el Valle de Tulum.\n\nLa cuenca es una gran depresión sedimentaria entre las sierras de Valle Fértil, Mogna y Pie de Palo. Ocupa entre 25.000 y 30.000 kilómetros cuadrados, y entre 18.000 y 22.000 están en San Juan. Según los antecedentes, su espesor podría llegar a 10 kilómetros, algo que permitiría guardar agua subterránea.\n\nEl gobernador Marcelo Orrego dijo que quieren saber si se pueden aumentar las reservas hídricas para dar más garantías a las futuras generaciones y seguir desarrollando la agricultura.",
+  "categoria": "ciencia",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/cuando-se-sabra-si-hay-una-megareserva-agua-la-cuenca-del-bermejo-la-fecha-clave-que-fijo-la-unsj-n6592259"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T17:30:46.658506-03:00"
+ },
+ {
+  "id": "dc1f32ba33",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "San Luis: cuándo cobran estatales, escuelas privadas, planes y becas",
+  "resumen": "El martes 29 de diciembre cobran los empleados de la administración pública y las escuelas privadas. El miércoles 30 le toca a quienes están en el Plan de Inclusión Social y a los que tienen becas provinciales.",
+  "cuerpo": "En San Luis, el Gobierno provincial pagó el sueldo de todos los trabajadores de la administración pública el martes 29 de diciembre. El mismo día hizo el depósito a las escuelas de gestión privada, autogestionadas y generativas.\n\nEl miércoles 30 de diciembre es el turno de quienes participan del Plan de Inclusión Social o reciben becas provinciales. Entre esos programas se mencionan Jóvenes en Formación, Beca al Mérito, Construyendo Sueños y otros incentivos ligados al deporte.\n\nTambién se informó que desde noviembre cada empleado estatal cobra una suma fija de $100.000, que aparece como un ítem aparte en el recibo de sueldo.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/28/1247223-este-martes-cobraran-sus-haberes-los-agentes-de-la-administracion-publica/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T17:30:46.658506-03:00"
+ },
+ {
+  "id": "cf7de205c5",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Choque en La Banda: una camioneta pasó el semáforo en rojo y destrozó un auto",
+  "resumen": "En La Banda, una camioneta que habría cruzado en rojo chocó contra un auto en Alberdi y Francisco Borges. Nadie quedó herido, según las primeras informaciones.",
+  "cuerpo": "El golpe fue tan fuerte que el auto quedó prácticamente destrozado, aunque por ahora se informó que los cuatro ocupantes de los dos vehículos estaban bien y sin lesiones aparentes. En el auto viajaba solo su conductor, y en la camioneta, tres personas.\n\nDespués del impacto se armó un momento de tensión: ambos conductores se bajaron y, en medio de la calle, el dueño del auto le reclamó al de la camioneta por la maniobra que habría provocado el accidente.\n\nEn el lugar se esperaba la llegada de la policía, que se encargará de averiguar cómo pasó exactamente el siniestro.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577720/violento-accidente-banda-camioneta-embistio-auto-hubo-momentos-tension"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T17:30:46.658506-03:00"
+ },
+ {
+  "id": "4fa45e2a5c",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Encontraron huellas humanas de hasta 2.500 años en Neuquén",
+  "resumen": "En Neuquén hallaron pisadas humanas antiguas en Las Lajas, y los especialistas creen que podría haber rastros todavía más viejos.",
+  "cuerpo": "En Neuquén, en la zona de Las Lajas, se detectaron huellas humanas que tienen entre 1.500 y 2.500 años. Son las primeras pisadas humanas que se encontraron arqueológicamente en la provincia, así que el hallazgo es clave para el patrimonio neuquino.\n\nEl trabajo lo hizo un equipo internacional junto con la Dirección de Patrimonio Cultural de Neuquén y especialistas de universidades de Estados Unidos. Las pisadas están en las orillas de tres lagunas que hoy están secas, en la cuenca del río Agrio. La búsqueda combinó imágenes satelitales, que un algoritmo analizó para marcar posibles huellas, y después drones para confirmarlas en el terreno.\n\nLos investigadores creen que la antigüedad coincide con una época en la que las poblaciones de la zona empezaron a usar cerámica y a preparar harina de maíz. Según se informó, en otros sitios de Neuquén ya se encontraron piedras de moler y restos de maíz y semillas nativas, como algarrobo y alpataco.\n\nAdemás, las huellas quedaron guardadas en los sedimentos y permiten estudiar cómo cambió el paisaje a lo largo del tiempo, incluido el proceso de desertificación de la región. Según se supo, los especialistas no descartan encontrar registros aún más antiguos en la zona.",
+  "categoria": "ciencia",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/argentina/neuquen-detectaron-huellas-humanas-2500-anos-y-sospechan-que-podria-haber-rastros-aun-mas-antiguos-n6592270"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T17:30:46.658506-03:00"
+ },
+ {
+  "id": "7381814d20",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Dólar hoy: a cuánto cotiza el oficial y el blue este lunes 28 de diciembre",
+  "resumen": "El dólar oficial del Banco Nación cerró a $1655 para la venta y el blue a $1720. Las consultoras esperan que la inflación de diciembre sea la más baja para ese mes desde 2016.",
+  "cuerpo": "En el Banco Nación, el dólar oficial quedó en $1605 para comprar y $1655 para vender. El blue, que es el mercado paralelo, se vende a $1720 y se necesitan $172.000 para comprar 100 dólares en ese mercado.\n\nLas consultoras privadas calculan que la suba de precios de diciembre se ubicaría entre 1,5% y 1,8%. Si se confirma, sería la menor para ese mes desde 2016, aunque en fin de año suelen aparecer presiones de precios.\n\nEn noviembre, la inflación medida por el Indec bajó a 1,5%, desde 2,2% en octubre, y acumuló 28,3% en los primeros 11 meses del año. Según las proyecciones de los economistas, 2026 cerraría entre 30,2% y 30,6%, un poco por debajo del 31,5% de 2025.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid28122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T17:30:46.658506-03:00"
+ },
+ {
   "id": "50fa71e498",
   "region": "sanjuan",
   "provincia": "",
