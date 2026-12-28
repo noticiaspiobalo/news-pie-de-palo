@@ -1,5 +1,139 @@
 [
  {
+  "id": "8101d54b23",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Lunes 28 de diciembre: calor fuerte en San Juan, máxima de 37 grados",
+  "resumen": "El Servicio Meteorológico Nacional prevé para este lunes una máxima de 37 grados en San Juan, con cielo algo nublado y sin lluvia. Conviene cuidarse del calor en las horas de la tarde.",
+  "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, la última semana de diciembre arranca con temperaturas altas en la provincia. La máxima llegaría a los 37 grados por la tarde, mientras que por la mañana rondaría los 26 grados y por la noche bajaría a unos 26 grados de nuevo.\n\nEl cielo estaría algo nublado durante todo el día y no se esperan precipitaciones. La probabilidad de lluvia figura en 0%, así que no hay que contar con agua del cielo.\n\nEl viento va a cambiar de dirección a lo largo del día: primero viene del noreste por la mañana, después del sudeste por la tarde y del este a la noche. La velocidad rondaría entre 13 y 22 km/h.\n\nHay versiones distintas sobre la temperatura mínima del día: algunos pronósticos hablan de 20 grados, mientras que otros marcan 26 grados como piso de la jornada. Lo que sí coincide es que va a ser un día para tomar agua, usar sombrero y buscar la sombra al toque.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/mucho-calor-asi-estara-el-tiempo-san-juan-este-lunes-28-diciembre-n6592186"
+   },
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/calor-intenso-en-la-ultima-semana-del-2026-como-estara-el-tiempo-este-lunes-en-san-juan_1798420598"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-28T08:40:45.279890-03:00"
+ },
+ {
+  "id": "3215c3e903",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "El agua vuelve a correr por el río San Juan rumbo a las Lagunas de Guanacache",
+  "resumen": "Después de años de sequía, el deshielo hizo que el agua llegue al puente entre 25 de Mayo y Sarmiento. Es una buena noticia para el sur de la provincia y para los humedales.",
+  "cuerpo": "El agua ya se ve por el cauce del río San Juan, en la zona del puente que separa los departamentos de 25 de Mayo y Sarmiento. Según se pudo ver en un video del sector, hay agua cerca del puente, algo que hacía muchísimo tiempo no pasaba.\n\nLo que está pasando viene de un invierno con muchas nevadas en la cordillera. Con el calor de estos meses, el deshielo empezó a aumentar los caudales de los ríos. En Calingasta, el río Los Patos llegó a superar los 600 metros cúbicos por segundo, algo que no se veía hace al menos tres o cuatro décadas.\n\nEn el río San Juan, el caudal pasó de unos 20 metros cúbicos por segundo a un promedio cercano a 350, con picos de 400. Hidráulica está haciendo maniobras de regulación para administrar esos volúmenes. El agua también volvió a pasar por debajo del puente de Albardón, un tramo que estuvo seco por más de diez años.\n\nLas Lagunas de Guanacache, que comparten San Juan, Mendoza y San Luis y son Sitio Ramsar, son el destino más esperado. Pero el director de Hidráulica, José María Ginestar, ya había advertido en octubre que no iba a ser inmediato: primero el agua tiene que recorrer toda la cuenca, infiltrarse en el terreno y recargar los acuíferos.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/despues-de-anos-de-sequia-el-agua-vuelve-a-avanzar-hacia-las-lagunas-de-guanacache_1798456904"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T08:40:45.279890-03:00"
+ },
+ {
+  "id": "c4d5576373",
+  "region": "cuyo",
+  "provincia": "",
+  "titulo": "En Mendoza, le negaron a un comisario retirado el ascenso retroactivo",
+  "resumen": "El Gobierno de Mendoza no le dio lugar al pedido de un ex comisario para subir de grado con efecto desde 2021. Si quiere insistir, ahora le queda la Justicia.",
+  "cuerpo": "Desde el Ministerio de Seguridad y Justicia confirmaron que no van a ascender con efecto retroactivo a un comisario retirado de la Policía de Mendoza. Eso sí, le dejaron abierta la puerta de los tribunales: por decreto publicado en el Boletín Oficial, el gobernador Alfredo Cornejo aceptó revisar el planteo dentro de los plazos previstos, pero no le dio la razón en lo principal.\n\nEl hombre pedía pasar al grado de comisario inspector con efectos desde 2021. Ya en mayo de 2026 el ministerio había frenado su postulación dentro de las promociones ordinarias de ese año. Él sostiene que la demora lo dejó retirado sin el grado que buscaba y que todavía hay diferencias de sueldo pendientes.\n\nPara cerrar el tema en la provincia, el decreto se respaldó en un dictamen de Asesoría de Gobierno, que entendió que los pasos anteriores respetaron las normas de la fuerza. Desde el Ejecutivo recordaron que ascender en la Policía no es un derecho automático: depende de cupos, necesidades del servicio y de los requisitos de cada convocatoria.\n\nCon esto se termina la vía administrativa en Mendoza. Si el ex comisario quiere seguir reclamando por el ascenso o por los haberes, tiene 30 días corridos desde que le notifiquen la decisión para llevar el caso a la Justicia contencioso-administrativa.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/seguridad-rechazo-el-ascenso-retroactivo-de-un-comisario-retirado/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T08:40:45.279890-03:00"
+ },
+ {
+  "id": "35e0010bb0",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Real y peso chileno: cuánto cuestan hoy para viajar desde Neuquén",
+  "resumen": "Si vas a Brasil o Chile este verano, el cambio que usás para presupuestar cambió poco. Las casas de cambio cobran su propio margen, así que conviene chequear antes de viajar.",
+  "cuerpo": "En Neuquén, las notas de cotización cuentan cuánto vale hoy el real brasileño y el peso chileno en pesos argentinos. Según la referencia oficial del Banco Central de Brasil, un real equivale a unos $287,95, y cada 100 reales salen cerca de $28.795.\n\nPara Chile, la referencia del Banco Central de ese país marca un dólar a 1.015,18 pesos chilenos. Con eso, 1.000 pesos chilenos equivalen a unos $1.606 argentinos, y 10.000 pesos chilenos a $16.058.\n\nPara pasar cualquier precio a pesos, multiplicá la cifra en reales por 287,95 o la de pesos chilenos por 1,6058. Si querés saber cuántos dólares son, dividí por 5,68 en el caso de Brasil o por 1.015,18 en el de Chile.\n\nOjo que son valores de referencia: los bancos y las casas de cambio aplican su propio margen, y la cotización cambia durante el día. Antes de cambiar plata para un viaje grande, conviene verificarla en el momento.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/real-brasil-hoy-vivo-cotizaciones-minuto-minuto"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T08:40:45.279890-03:00"
+ },
+ {
+  "id": "3e63814377",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Ruta 151 en Río Negro: arrancan arreglos desde el 4 de enero y una obra profunda en febrero",
+  "resumen": "El gobernador de Río Negro anunció nuevas etapas para la Ruta 151, con trabajos desde el 4 de enero y una intervención de fondo en febrero entre Cipolletti y Medanito.",
+  "cuerpo": "En Río Negro, el gobernador Alberto Weretilneck anticipó cómo sigue el arreglo de la Ruta Nacional 151. Según explicó, desde el 4 de enero se van a reforzar las tareas de mantenimiento y reparación entre la rotonda del tercer puente, en Cipolletti, y el límite con La Pampa.\n\nPara febrero está previsto un trabajo más profundo en el tramo que va desde la rotonda del tercer puente hasta Medanito. Esa obra tendrá financiamiento de Fonplata, un organismo de financiamiento regional.\n\nWeretilneck dijo que la provincia se hizo cargo de los trabajos desde que consideró que faltaban respuestas del Gobierno nacional. Reconoció que la calzada mejoró, aunque todavía hay deformaciones y mucho para hacer en las banquinas.\n\nEl gobernador también planteó que hace falta garantizar recursos para el mantenimiento permanente de la ruta, así las mejoras no quedan en obras puntuales.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/politica/rio-negro-confirmo-cuando-empezaran-las-obras-mas-profundas-en-la-ruta-151-los-tramos-y-plazos-4850265/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T08:40:45.279890-03:00"
+ },
+ {
+  "id": "ca14fd0fa2",
+  "region": "provincias",
+  "provincia": "Santa Fe",
+  "titulo": "Lluvias y río crecido: reducen la calzada en la autopista Rosario-Santa Fe y hay paso alternado en la ruta 1",
+  "resumen": "Por la lluvia y la crecida de los ríos, la autopista Rosario-Santa Fe tiene menos calzada a la altura de Arocena y la ruta provincial 1 tiene paso alternado en Saladero Cabal.",
+  "cuerpo": "En Santa Fe, las lluvias de los últimos días y la crecida de los cursos de agua complicaron varios caminos de la provincia. La autopista Rosario-Santa Fe sigue con la calzada reducida a la altura de Arocena, en el departamento San Jerónimo, porque hay agua sobre el asfalto. Según el reporte de la Agencia Provincial de Seguridad Vial, a las 6.30 del lunes 28 de diciembre la restricción seguía en el kilómetro 103, en sentido hacia Rosario, después del desborde del arroyo Colastiné.\n\nEn ese tramo hay un operativo para bajar la velocidad y avisar a los conductores sobre el estado de la calzada. Desde la agencia piden respetar las indicaciones del personal vial, el balizamiento y manejar con mucho cuidado.\n\nEl río Paraná también sigue subiendo. Ese mismo lunes, a las 6, llegó a 5,76 metros en el Puerto de Santa Fe, según Prefectura Naval Argentina, y superó el nivel de evacuación de 5,70 metros.\n\nPor otro lado, en la ruta provincial 1, a la altura de Saladero Cabal, hay paso alternado de vehículos porque el agua ocupa media calzada y se están haciendo tareas de bombeo.\n\nPara estar al tanto del tránsito en tiempo real, conviene seguir la cuenta de la agencia en X. Y si querés ver las acciones del Gobierno provincial frente al fenómeno de El Niño, están publicadas en el sitio oficial de Santa Fe.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "UNO Santa Fe",
+    "link": "https://www.unosantafe.com.ar/santa-fe/lluvias-y-crecida-los-rios-reducen-la-calzada-arocena-y-hay-paso-alternado-la-ruta-1-n10299807.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T08:40:45.279890-03:00"
+ },
+ {
   "id": "4aad707390",
   "region": "sanjuan",
   "provincia": "",
