@@ -1,5 +1,73 @@
 [
  {
+  "id": "db1bda9715",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "Chaco despide a Luis Landriscina con una caravana de cenizas",
+  "resumen": "Las cenizas del reconocido narrador chaqueño Luis Landriscina recorren la provincia en un último homenaje. La comitiva hace una parada en Resistencia y sigue hasta Villa Ángela.",
+  "cuerpo": "El recorrido seguiría esta noche, con una nueva parada prevista alrededor de las 22 en el mismo punto de Resistencia. Se informó además que la llegada a Villa Ángela está prevista para las 2 de la madrugada del lunes.\n\nLandriscina es recordado como un narrador muy querido por los chaqueños, y su despedida está siendo acompañada por vecinos de distintas localidades a lo largo del trayecto.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/339010-resistencia-le-dio-el-ultimo-adios-a-luis-landriscina"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T23:50:06.146862-03:00"
+ },
+ {
+  "id": "8a28f5e109",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Nexo Fest Santiago: anime, videojuegos y cosplay llenaron el Fórum en su primera jornada",
+  "resumen": "En Santiago del Estero, el Nexo Fest arrancó con mucha gente en el Centro de Convenciones Fórum. Sigue este lunes 28 de diciembre con entrada libre y gratuita.",
+  "cuerpo": "En Santiago del Estero, el domingo se hizo la primera jornada del Nexo Fest Santiago en el Centro de Convenciones Fórum. Desde el mediodía llegaron familias, jóvenes y grupos de amigos a un evento pensado para los fans del anime, los videojuegos, los cómics y la cultura geek.\n\nEl plato fuerte fueron los cosplayers, que llegaron caracterizados como sus personajes favoritos, con vestuarios, maquillajes y accesorios bien trabajados. También hubo espacios de videojuegos con competencias, concursos y exhibiciones de cosplay, propuestas de K-pop, stands comerciales y un patio gastronómico con comida de la cocina oriental.\n\nQuienes no llegaron el domingo todavía pueden ir este lunes 28 de diciembre, de 12 a 21, con entrada libre y gratuita.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577636/a-puro-color-diversion-multitud-vivio-primera-jornada-nexo-fest-forum"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T23:50:06.146862-03:00"
+ },
+ {
+  "id": "7963c63b19",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Neuquén va a levantar siete edificios nuevos del Registro Civil en 2027",
+  "resumen": "La provincia planea gastar casi 10.000 millones de pesos en sedes del Registro Civil en 11 localidades. Busca que cada vecino haga sus trámites en su propia comunidad.",
+  "cuerpo": "Según anunció el Gobierno neuquino, la inversión total prevista para 2027 es de 9.852.134.000 pesos. El plan incluye la construcción de siete edificios nuevos por unos 9.000 millones de pesos y la renovación de otras cuatro sedes que ya existen.\n\nLos cuatro edificios más caros se levantarían en Chos Malal, Cutral Co, Zapala y Andacollo, con 1.600 millones de pesos cada uno. San Patricio del Chañar tendría una sede de 1.050 millones, y Plottier y Centenario, de 775 millones cada una.\n\nEn cuanto a las refacciones, Picún Leufú y Vista Alegre recibirían 240 millones de pesos cada una, mientras que Cutral Co tendría una segunda intervención de 200 millones y Rincón de los Sauces una obra de monto similar. La idea es mejorar la accesibilidad y las condiciones de los lugares de trabajo.\n\nDesde el Ministerio de Gobierno, Mujeres y Derechos Humanos explicaron que el objetivo es achicar un déficit de infraestructura que viene de hace años. El subsecretario de Gobierno y Justicia, Juan Grandi, sostuvo que la obra busca que cada neuquino pueda tramitar en su localidad sin tener que moverse.\n\nEl organismo informó que en 2026 hizo más de 115 mil trámites en la provincia, entre gestiones presenciales, operativos del Registro Civil Móvil, el Maletín Portátil y actas digitales emitidas por la Oficina Virtual. La directora provincial, Mariana Núñez, dijo que la planificación para 2027 busca acompañar esa demanda con edificios pensados para cada localidad.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/registro-civil-neuquen-construira-siete-edificios-nuevos-y-renovara-otras-cuatro-sedes-n1266409"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T23:50:06.146862-03:00"
+ },
+ {
   "id": "98f93c61e0",
   "region": "sanjuan",
   "provincia": "",
