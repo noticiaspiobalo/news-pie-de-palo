@@ -1,5 +1,72 @@
 [
  {
+  "id": "98f93c61e0",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Entre megainversiones y cierres: cómo le fue a la economía sanjuanina en 2026",
+  "resumen": "Minería y farmacéutica crecieron con inversiones grandes, mientras textil y calzado sufrieron pérdida de puestos. Un repaso de los contrastes del año.",
+  "cuerpo": "Este año la economía de San Juan tuvo dos caras bien marcadas. Por un lado, llegaron inversiones fuertes y empresas que amplían planta y suman gente. Por el otro, varias fábricas redujeron personal o directamente bajaron la persiana.\n\nLa obra más grande fue la del Grupo Adium, en la planta que antes era del ex laboratorio Rafo. Según informó el secretario de Industria y Comercio, Alejandro Martín, el proyecto costó 60 millones de dólares, ya está terminado y se inaugurará en los primeros meses de 2027. La idea es sumar 150 puestos de trabajo y aumentar la producción alrededor de un 30%.\n\nEl movimiento también se vio en el rubro de la minería. Se construyó el cuarto horno de Calera San Juan, con una inversión cercana a los 50 millones de dólares, y llegaron laboratorios que analizan muestras de minerales. Entre ellos están Lenor, sobre la Ruta 40, Bureau Veritas en el Parque Industrial de Chimbas y Geomin Lab en Pocito. Todos juntos hablan de decenas de empleos nuevos.\n\nTambién hubo obras en empresas de servicios que trabajan para la minería, como la remodelación de Sandvik y una nueva nave de Finning CAT, que duplicó la superficie de su predio. Según explicó Tomás Bidegain, gerente de Relaciones Institucionales de esa empresa, las siguientes inversiones se irán haciendo según avancen los proyectos mineros.\n\nDel otro lado quedaron el sector textil, el calzado y algunos comercios minoristas, que sintieron la crisis con más fuerza y tuvieron que achicar planteles. Hay que mirar el cierre de 2026 con este mapa: crecen los rubros ligados a la minería, pero la pérdida de empleo tradicional sigue siendo un tema para San Juan.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/economia/de-las-megainversiones-al-freno-del-empleo-textil-las-dos-caras-de-la-industria-y-comercio-sanjuanino-en-2026_1798077016"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T22:58:31.700983-03:00"
+ },
+ {
+  "id": "383093e1e7",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Cuyo está en el sexto lugar del bienestar en el país, según un estudio",
+  "resumen": "Un estudio de la Universidad de San Andrés y OSDE midió qué tan bien se siente la gente en cada región del país. Cuyo quedó sexta entre ocho zonas.",
+  "cuerpo": "Cuyo, que incluye a San Juan, Mendoza y San Luis, obtuvo 3,24 puntos. Es una leve mejora frente a noviembre, cuando había sacado 3,21, aunque la diferencia es tan chica que no alcanza para hablar de un cambio real. El sur del país encabezó la lista con 3,54 puntos, seguido de cerca por la región Centro.\n\nEl relevamiento no tiene un puntaje separado para San Juan, así que no se puede saber en qué lugar quedó la provincia adentro de Cuyo. Los resultados son una aproximación a la percepción de cada región y no un ranking definitivo de dónde se vive mejor.\n\nOtro dato que llama la atención es que la Generación Z, los más jóvenes, tuvo el nivel de bienestar más bajo, con 3,03 puntos. Según el estudio, en ese grupo el 70% dijo haber sentido estrés.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/el-mapa-del-bienestar-argentina-donde-se-sienten-mejor-las-personas-y-que-lugar-ocupa-cuyo-n6592185"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T22:58:31.700983-03:00"
+ },
+ {
+  "id": "cc4df15faf",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Arranca la última semana del 2026 con calor fuerte en San Juan",
+  "resumen": "Según el Servicio Meteorológico Nacional, este lunes la máxima en San Juan llegaría a los 37 grados. El cielo estará algo nublado y el viento irá cambiando de dirección durante el día.",
+  "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, este lunes la temperatura mínima sería de 20 grados y la máxima llegaría a los 37. Hay días así en que conviene quedarse a la sombra y tomar agua a cada rato.\n\nEl cielo se mantendría algo nublado durante todo el día, sin cambios grandes en la nubosidad. Para el viento, el pronóstico marca varios cambios: de madrugada viene del norte, por la mañana gira hacia el noroeste, por la tarde llega del sudeste y de noche se instala desde el este.\n\nDe todo esto sale una jornada calurosa, con temperaturas cercanas a los 40 grados en algunos momentos y un cielo parcialmente cubierto. Ojo que la información oficial sobre el resto de la semana no quedó completa en el texto que llegó, así que conviene seguir los próximos pronósticos.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/calor-intenso-en-la-ultima-semana-del-2026-como-estara-el-tiempo-este-lunes-en-san-juan_1798420598"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T22:58:31.700983-03:00"
+ },
+ {
   "id": "ac48618707",
   "region": "provincias",
   "provincia": "Misiones",
