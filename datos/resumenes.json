@@ -1,32 +1,4 @@
 {
- "https://www.diariopanorama.com/noticia/577373/maxima-36-probables-tormentas-hacia-noche-asi-estara-tiempo-este-viernes-25-diciembre-2026": {
-  "resumen": {
-   "titulo": "Santiago del Estero: máxima de 36 grados y chaparrones de noche en Navidad",
-   "resumen": "En Santiago del Estero el calor sigue fuerte este viernes, con 36 grados de máxima y sensación térmica de más de 40. Según el Servicio Meteorológico Nacional, de noche puede haber chaparrones.",
-   "cuerpo": "En Santiago del Estero, el día de Navidad arranca con un calor muy fuerte. Según el Servicio Meteorológico Nacional, la máxima llegará a 36 grados, pero la sensación térmica va a superar holgadamente los 40.\n\nEl organismo nacional indicó que durante el día no se esperan lluvias. Sin embargo, aclaró que hay inestabilidad y que podrían caer chaparrones en horas de la noche, así que conviene tenerlo en cuenta si hay planes al aire libre.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-25T07:39:21.045912-03:00",
-  "v": 7
- },
- "https://www.lanacion.com.ar/propiedades/construccion-y-diseno/compran-aviones-abandonados-y-los-transforman-en-hoteles-uno-por-uno-los-casos-que-sorprenden-por-su-nid25122026/": {
-  "resumen": {
-   "titulo": "Convierten aviones viejos en hoteles: casos de Suecia, Costa Rica y Alaska",
-   "resumen": "Aviones que dejaron de volar están siendo transformados en alojamientos de lujo en distintos países. Los casos cuentan con habitaciones, terrazas y vistas panorámicas.",
-   "cuerpo": "En Suecia, cerca del aeropuerto de Estocolmo-Arlanda, un Boeing 747-200 funciona como hotel desde 2008, cuando fue trasladado hasta su ubicación actual. Se lo conoce como Jumbo Stay y tiene 33 habitaciones con 76 camas. La cabina de los pilotos quedó convertida en una suite con instrumentos originales.\n\nLos precios van desde unos 450 coronas suecas por una cama en dormitorio compartido, hasta 1895 coronas, cerca de US$179, por una suite con baño privado.\n\nEn Alaska, el instructor de vuelo Jon Kotwicki compró un Douglas DC-6, un DC-9 y un Boeing 727 para convertirlos en alojamientos. Cada avión le costó entre US$600.000 y US$800.000, contando desguace y traslado. Los planes son alquilarlos en plataformas como Airbnb, a precios de entre US$200 y US$700 por noche.\n\nEn Costa Rica, un Boeing 727 de 1965 que estaba abandonado en el aeropuerto de San José quedó en manos de Allan Templeton, que lo consiguió sin costo. Se invirtieron unos US$300.000 en desmontarlo, trasladarlo y remodelarlo. Hoy está a 15 metros del suelo, con vista a las playas del Pacífico.\n\nLa nota no es de San Juan ni tiene un efecto directo en la provincia; es una curiosidad sobre proyectos en otros países.",
-   "categoria": "otros",
-   "exclusiva": false,
-   "alertas": [
-    "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use"
-   ]
-  },
-  "cuando": "2026-12-25T07:39:24.803136-03:00",
-  "v": 7
- },
  "https://www.diariodecuyo.com.ar/san-juan/en-jachal-inauguraron-obras-mayor-seguridad-y-mejor-calidad-vida-los-vecinos-n6592024": {
   "resumen": {
    "titulo": "En Jáchal inauguraron pavimento, luces y plazoletas nuevas para los vecinos",
@@ -5312,6 +5284,126 @@
    "alertas": []
   },
   "cuando": "2026-12-28T06:52:03.005149-03:00",
+  "v": 7
+ },
+ "https://www.tiempodesanjuan.com/mineria/san-juan-protagonista-de-una-nueva-etapa-de-la-mineria-argentina_1798453653": {
+  "resumen": {
+   "titulo": "San Juan busca ser protagonista de la nueva etapa de la minería argentina",
+   "resumen": "Una consultora de ingeniería y medio ambiente que trabaja en los grandes proyectos mineros de la provincia habla de un momento de crecimiento para San Juan. Dice que hay oportunidades para empleo especializado y proveedores locales.",
+   "cuerpo": "Según la empresa Knight Piésold Argentina, San Juan tiene recursos minerales importantes y proyectos de gran escala que le dan chances de ganar peso en el mapa minero internacional. Entre los proyectos que se mencionan están Vicuña, Los Azules, El Pachón, Altar, Gualcamayo, Veladero y Hualilán.\n\nLa compañía, que tiene presencia en la provincia desde 2005 y oficinas en San Juan, Mendoza y Santa Cruz, asegura que trabaja con más de 300 personas en Argentina en tareas de ingeniería, medio ambiente y gerenciamiento. Según contó, durante 2026 sumó más de 130 incorporaciones y destinó más de 11.100 horas a capacitación.\n\nAlejandro Demonte, gerente general de la empresa, señaló que el desafío es acompañar este crecimiento con planificación y responsabilidad, para que los proyectos dejen valor sostenible. Desde la empresa también ven que las perspectivas para 2027 abren un nuevo horizonte para la provincia, aunque advierten que van a requerir experiencia y conocimiento aplicado.",
+   "categoria": "minería",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T07:46:58.099715-03:00",
+  "v": 7
+ },
+ "https://www.diariodecuyo.com.ar/san-juan/mucho-calor-asi-estara-el-tiempo-san-juan-este-lunes-28-diciembre-n6592186|https://www.diariodecuyo.com.ar/san-juan/sigue-el-calor-san-juan-asi-estara-el-clima-este-domingo-27-diciembre-n6592160": {
+  "resumen": {
+   "titulo": "Calor fuerte en San Juan: el lunes 28 llega a 37 grados",
+   "resumen": "El Servicio Meteorológico Nacional prevé para este lunes 28 de diciembre una máxima de 37°C en San Juan, con cielo algo nublado y sin lluvia.",
+   "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, la mañana arranca con unos 26°C y el momento más caluroso llega por la tarde, cuando el termómetro sube hasta los 37°C. El viento va de noreste a sudeste, con velocidades de entre 13 y 22 km/h.\n\nLa probabilidad de lluvia es de 0%, así que no se esperan precipitaciones en toda la jornada. De noche la temperatura baja hasta los 26°C, con viento del este.\n\nEl domingo 27 también viene con calor. Según los mismos datos oficiales, la máxima será de 35°C, con cielo parcialmente nublado y sin lluvias previstas, y de noche bajará hasta los 28°C.\n\nSi vas a estar al aire libre, tomá agua, buscá la sombra y ojo con las horas de más sol. Y al toque, si tenés que hacer algo, mejor a la mañana temprano.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T07:47:00.611463-03:00",
+  "v": 7
+ },
+ "https://www.tiempodesanjuan.com/san-juan/el-mecanico-que-desde-san-juan-se-gano-un-lugar-en-el-cielo-a-43-anos-del-asteroide-mannucci_1798069302": {
+  "resumen": {
+   "titulo": "Un mecánico de San Juan tiene un asteroide con su nombre desde 1983",
+   "resumen": "En diciembre de 1983 la Unión Astronómica Internacional le puso Mannucci a un asteroide descubierto en El Leoncito. El homenaje fue para el técnico que mantenía los telescopios de la provincia.",
+   "cuerpo": "El asteroide fue descubierto el 13 de junio de 1975 desde la estación El Leoncito, en la cordillera sanjuanina, y tenía solo un código numérico hasta que recibió el nombre del técnico. Según las fuentes, el pedido salió del Observatorio Astronómico Félix Aguilar ante el centro internacional que se encarga de nombrar estos cuerpos celestes.\n\nEdgardo Mannucci no era astrónomo ni daba clases. Trabajaba como mecánico de instrumentos de precisión, y su trabajo silencioso fue clave para la astronomía argentina. Hay versiones distintas sobre su lugar de origen: algunas lo ubican en Santa Fe, y el titular de la época lo presentaba como astrónomo sanjuanino, aunque se había radicado en San Juan de muy joven.\n\nPara reconstruir esa historia se consultó a Carlos Eduardo López, exdirector del observatorio que trabajó treinta años en el seguimiento de asteroides en Barreal, y a Mario Reynaldo Cesco, técnico observador que participó en varios observatorios de la provincia desde muy chico. Ambos recuerdan los primeros años de los telescopios en San Juan.\n\nEl homenaje terminó siendo un reconocimiento a toda una generación de pioneros que impulsaron la astronomía provincial con mucho esfuerzo.",
+   "categoria": "ciencia",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T07:47:03.833746-03:00",
+  "v": 7
+ },
+ "https://www.elsol.com.ar/mendoza/mendoza-deposito-mas-de-25-mil-millones-a-los-municipios-para-que-cierren-el-ano/": {
+  "resumen": {
+   "titulo": "Mendoza giró más de $25 mil millones a sus municipios para cerrar el año",
+   "resumen": "La provincia transfirió casi $25.500 millones a las 18 comunas para sostener el funcionamiento diario en diciembre. Es por la caída de la plata que llega desde Nación.",
+   "cuerpo": "El grueso del envío, $22.269.735.254, sale de la recaudación de impuestos nacionales, Ingresos Brutos y Sellos. Además, se sumaron otros $3.197.692.242 de Financiamiento Educativo, que los municipios pueden usar para infraestructura, programas y actividades vinculadas a las escuelas. Ambas partidas corresponden a la primera quincena de diciembre.\n\nAntes de que los fondos quedaran disponibles, se descontaron $1.127.623.686,48 de la cuota principal. Ese dinero se usó para pagar los aportes personales y patronales de noviembre al SIPA, la Caja de Seguro Mutual y OSEP, de la gente que trabaja en cada comuna.\n\nLa plata está pensada para que las intendencias puedan pagar sueldos, servicios y obras en todo Mendoza durante las últimas semanas del año.",
+   "categoria": "economía",
+   "exclusiva": false,
+   "alertas": [
+    "Cifra que no está en la fuente: 25500",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-28T07:47:07.655186-03:00",
+  "v": 7
+ },
+ "https://www.cba24n.com.ar/deportes/atenas-se-llevo-el-duelo-cordobes-y-cerro-el-ano-con-una-victoria-en-oliva_a6b323bed8faba766302f4ee6": {
+  "resumen": {
+   "titulo": "Atenas le ganó a Independiente en Oliva y cerró el año con su décimo triunfo",
+   "resumen": "En Córdoba, Atenas venció 78-69 a Independiente en el Gigante de la Ruta 9 y sumó su victoria número 10 en la Liga Nacional.",
+   "cuerpo": "Con este resultado, Atenas llegó a su décimo triunfo en la Liga Nacional y cerró el año en los primeros puestos de la tabla.\n\nPara los que siguen el básquet de la provincia de San Juan, es un duelo cordobés que sirve para ver cómo viene el campeonato, aunque el encuentro no tiene un efecto directo acá.",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "alertas": [
+    "Cifra que no está en la fuente: 10",
+    "Nombre que no está en la fuente: cordoba",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-28T07:47:09.793567-03:00",
+  "v": 7
+ },
+ "https://www.diarionorte.com/339014-un-bebe-se-descompenso-y-fue-auxiliado-de-urgencia-por-policias": {
+  "resumen": {
+   "titulo": "Policías chaqueños salvaron a un bebé de un año que se descompensó",
+   "resumen": "Un nene de un año y dos meses tuvo fiebre, falta de aire y deshidratación, y la Policía lo trasladó al hospital. Después lo derivaron al Pediátrico de Resistencia, donde evolucionó bien.",
+   "cuerpo": "Después, el chiquito fue derivado al Pediátrico de Resistencia, donde su cuadro fue mejorando.\n\nEl caso se conoció por la rápida respuesta de la fuerza en ese momento tan complicado para la familia.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: policia",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-28T07:47:11.971277-03:00",
+  "v": 7
+ },
+ "https://www.eldia.com/policiales/ordenan-a-una-mujer-desocupar-la-casa-que-compartia-con-su-expareja-policiales_1798433189": {
+  "resumen": {
+   "titulo": "La Plata: ordenan a una mujer dejar la casa que compartía con su expareja",
+   "resumen": "Un juzgado de familia de La Plata le dio la vivienda a un hombre, que es el dueño del terreno, aunque la mujer vivía ahí con el hijo de ambos. Ella tiene 30 días hábiles para irse.",
+   "cuerpo": "El Juzgado de Familia Nº 8 de La Plata hizo lugar al reclamo de un hombre que quería recuperar una propiedad que está a su nombre y que seguía ocupada por su expareja, integrante del Servicio Penitenciario bonaerense. Ambos tienen un hijo de 8 años en común.\n\nLa sentencia, firmada por el juez Mauro Javier Cerdá, le atribuyó el uso de la casa al hombre y le dio a la mujer un plazo de 30 días hábiles, desde que la resolución quede firme, para mudarse y sacar sus cosas. Según el expediente, no habría sido apelada.\n\nEl hombre sostuvo que la casa es suya desde antes de que empezaran a vivir juntos, en 2016, y que la convivencia terminó en 2022. Contó que tuvo que pagar alquiler y después mudarse con su hijo a la casa de sus padres por problemas económicos.\n\nLa mujer se opuso. Reconoció que el terreno estaba a nombre de su expareja, pero dijo que la construcción y las mejoras se hicieron con plata de los dos, por lo que pidió que le reconocieran la mitad de lo construido y poder quedarse hasta cobrarlo.\n\nEl juez entendió que, como pasaron más de dos años desde que terminó la convivencia, ya no aplica la protección prevista en el Código Civil y Comercial para atribuir el hogar. Hay versiones distintas sobre cómo sigue el reclamo económico entre ambos.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T07:47:15.539458-03:00",
+  "v": 7
+ },
+ "https://www.lmneuquen.com/neuquen/un-paraiso-agua-y-sombra-plena-estepa-zapala-abrio-la-temporada-el-bosque-comunal-n1266411": {
+  "resumen": {
+   "titulo": "Zapala abrió la temporada de piletas en el Bosque Comunal con una entrada de $5.000",
+   "resumen": "El Bosque Comunal de Zapala inauguró la temporada 2026-2027 con más de 300 personas. Hasta el 31 de diciembre la entrada diaria cuesta $5.000 y desde el 1 de enero sube a $8.000.",
+   "cuerpo": "En Neuquén, en Zapala, el Bosque Comunal ya tiene pileta para el verano. El domingo 27 de diciembre se inauguró la temporada 2026-2027 con más de 300 personas, y el intendente Carlos Koopmann, que está de licencia política, se dio su clásico chapuzón junto a un grupo de chicos. La apertura formal la hizo Lucrecia Meier, vicepresidenta primera del Concejo Deliberante y al frente del Ejecutivo municipal.\n\nEl predio tiene dos piletas de mediana profundidad y un piletín para los más chicos, con guardavidas, enfermería, seguridad y mantenimiento. Desde la Secretaría de Deportes contaron que se instaló una bomba nueva para todo el lugar y que el agua es prácticamente mineral.\n\nLa entrada diaria cuesta $5.000 hasta el 31 de diciembre, con promociones familiares y para jubilados. Desde el 1 de enero pasa a $8.000, con descuentos que se mantienen. En el ingreso también hay emprendedores con tortas fritas y productos para el mate.\n\nEl Bosque Comunal está sobre la Ruta Provincial 13, a pocos minutos del centro, camino a Villa Pehuenia. Tiene sombra, parrillas, camping, canchas y tres piletas para pasar el día sin viajar a otra localidad.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T07:47:18.468597-03:00",
+  "v": 7
+ },
+ "https://www.eldiarioar.com/mundo/granma-diario-oficial-cubano-condeno-ataque-estados-unidos-habana_1_13761464.html|https://www.lanacion.com.ar/el-mundo/asi-anuncio-el-granma-el-periodico-del-partido-comunista-cubano-el-ataque-de-estados-unidos-nid28122026/": {
+  "resumen": {
+   "titulo": "Estados Unidos atacó zonas del puerto de La Habana y Cuba lo denuncia",
+   "resumen": "Fuerzas militares de Estados Unidos atacaron instalaciones en el puerto de La Habana, según informó el diario oficial cubano. Cuba habla de violación de su soberanía.",
+   "cuerpo": "Del lado de Estados Unidos, el presidente Donald Trump explicó que la operación buscaba neutralizar un supuesto programa de armamento ofensivo. Según su versión, se destruyó una instalación militar y un astillero naval, donde se construían y probaban drones de ataque que, para Washington, representan una amenaza. Trump habló de 32 bombas utilizadas en el operativo.\n\nEl secretario de Defensa, Pete Hegseth, respaldó esa versión y advirtió que cualquier represalia cubana tendría una respuesta militar contundente.\n\nEl representante de Cuba ante la ONU, Ernesto Soberón, calificó el ataque de atentado inaceptable y aseguró que la isla no representa ninguna amenaza para Estados Unidos ni para otro país.\n\nHasta ahora no se informaron víctimas, y no hay una evaluación independiente de los daños ni de las armas que Washington dice haber destruido.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-28T07:47:25.329951-03:00",
   "v": 7
  }
 }

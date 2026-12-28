@@ -1,5 +1,115 @@
 [
  {
+  "id": "4aad707390",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "San Juan busca ser protagonista de la nueva etapa de la minería argentina",
+  "resumen": "Una consultora de ingeniería y medio ambiente que trabaja en los grandes proyectos mineros de la provincia habla de un momento de crecimiento para San Juan. Dice que hay oportunidades para empleo especializado y proveedores locales.",
+  "cuerpo": "Según la empresa Knight Piésold Argentina, San Juan tiene recursos minerales importantes y proyectos de gran escala que le dan chances de ganar peso en el mapa minero internacional. Entre los proyectos que se mencionan están Vicuña, Los Azules, El Pachón, Altar, Gualcamayo, Veladero y Hualilán.\n\nLa compañía, que tiene presencia en la provincia desde 2005 y oficinas en San Juan, Mendoza y Santa Cruz, asegura que trabaja con más de 300 personas en Argentina en tareas de ingeniería, medio ambiente y gerenciamiento. Según contó, durante 2026 sumó más de 130 incorporaciones y destinó más de 11.100 horas a capacitación.\n\nAlejandro Demonte, gerente general de la empresa, señaló que el desafío es acompañar este crecimiento con planificación y responsabilidad, para que los proyectos dejen valor sostenible. Desde la empresa también ven que las perspectivas para 2027 abren un nuevo horizonte para la provincia, aunque advierten que van a requerir experiencia y conocimiento aplicado.",
+  "categoria": "minería",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/mineria/san-juan-protagonista-de-una-nueva-etapa-de-la-mineria-argentina_1798453653"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T07:46:32.110815-03:00"
+ },
+ {
+  "id": "aa8722a92a",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Calor fuerte en San Juan: el lunes 28 llega a 37 grados",
+  "resumen": "El Servicio Meteorológico Nacional prevé para este lunes 28 de diciembre una máxima de 37°C en San Juan, con cielo algo nublado y sin lluvia.",
+  "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, la mañana arranca con unos 26°C y el momento más caluroso llega por la tarde, cuando el termómetro sube hasta los 37°C. El viento va de noreste a sudeste, con velocidades de entre 13 y 22 km/h.\n\nLa probabilidad de lluvia es de 0%, así que no se esperan precipitaciones en toda la jornada. De noche la temperatura baja hasta los 26°C, con viento del este.\n\nEl domingo 27 también viene con calor. Según los mismos datos oficiales, la máxima será de 35°C, con cielo parcialmente nublado y sin lluvias previstas, y de noche bajará hasta los 28°C.\n\nSi vas a estar al aire libre, tomá agua, buscá la sombra y ojo con las horas de más sol. Y al toque, si tenés que hacer algo, mejor a la mañana temprano.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/mucho-calor-asi-estara-el-tiempo-san-juan-este-lunes-28-diciembre-n6592186"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T07:46:32.110815-03:00"
+ },
+ {
+  "id": "8d5c12ffef",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Un mecánico de San Juan tiene un asteroide con su nombre desde 1983",
+  "resumen": "En diciembre de 1983 la Unión Astronómica Internacional le puso Mannucci a un asteroide descubierto en El Leoncito. El homenaje fue para el técnico que mantenía los telescopios de la provincia.",
+  "cuerpo": "El asteroide fue descubierto el 13 de junio de 1975 desde la estación El Leoncito, en la cordillera sanjuanina, y tenía solo un código numérico hasta que recibió el nombre del técnico. Según las fuentes, el pedido salió del Observatorio Astronómico Félix Aguilar ante el centro internacional que se encarga de nombrar estos cuerpos celestes.\n\nEdgardo Mannucci no era astrónomo ni daba clases. Trabajaba como mecánico de instrumentos de precisión, y su trabajo silencioso fue clave para la astronomía argentina. Hay versiones distintas sobre su lugar de origen: algunas lo ubican en Santa Fe, y el titular de la época lo presentaba como astrónomo sanjuanino, aunque se había radicado en San Juan de muy joven.\n\nPara reconstruir esa historia se consultó a Carlos Eduardo López, exdirector del observatorio que trabajó treinta años en el seguimiento de asteroides en Barreal, y a Mario Reynaldo Cesco, técnico observador que participó en varios observatorios de la provincia desde muy chico. Ambos recuerdan los primeros años de los telescopios en San Juan.\n\nEl homenaje terminó siendo un reconocimiento a toda una generación de pioneros que impulsaron la astronomía provincial con mucho esfuerzo.",
+  "categoria": "ciencia",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/el-mecanico-que-desde-san-juan-se-gano-un-lugar-en-el-cielo-a-43-anos-del-asteroide-mannucci_1798069302"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T07:46:32.110815-03:00"
+ },
+ {
+  "id": "e4ea9b2ca3",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "La Plata: ordenan a una mujer dejar la casa que compartía con su expareja",
+  "resumen": "Un juzgado de familia de La Plata le dio la vivienda a un hombre, que es el dueño del terreno, aunque la mujer vivía ahí con el hijo de ambos. Ella tiene 30 días hábiles para irse.",
+  "cuerpo": "El Juzgado de Familia Nº 8 de La Plata hizo lugar al reclamo de un hombre que quería recuperar una propiedad que está a su nombre y que seguía ocupada por su expareja, integrante del Servicio Penitenciario bonaerense. Ambos tienen un hijo de 8 años en común.\n\nLa sentencia, firmada por el juez Mauro Javier Cerdá, le atribuyó el uso de la casa al hombre y le dio a la mujer un plazo de 30 días hábiles, desde que la resolución quede firme, para mudarse y sacar sus cosas. Según el expediente, no habría sido apelada.\n\nEl hombre sostuvo que la casa es suya desde antes de que empezaran a vivir juntos, en 2016, y que la convivencia terminó en 2022. Contó que tuvo que pagar alquiler y después mudarse con su hijo a la casa de sus padres por problemas económicos.\n\nLa mujer se opuso. Reconoció que el terreno estaba a nombre de su expareja, pero dijo que la construcción y las mejoras se hicieron con plata de los dos, por lo que pidió que le reconocieran la mitad de lo construido y poder quedarse hasta cobrarlo.\n\nEl juez entendió que, como pasaron más de dos años desde que terminó la convivencia, ya no aplica la protección prevista en el Código Civil y Comercial para atribuir el hogar. Hay versiones distintas sobre cómo sigue el reclamo económico entre ambos.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/policiales/ordenan-a-una-mujer-desocupar-la-casa-que-compartia-con-su-expareja-policiales_1798433189"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T07:46:32.110815-03:00"
+ },
+ {
+  "id": "638481e75c",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Zapala abrió la temporada de piletas en el Bosque Comunal con una entrada de $5.000",
+  "resumen": "El Bosque Comunal de Zapala inauguró la temporada 2026-2027 con más de 300 personas. Hasta el 31 de diciembre la entrada diaria cuesta $5.000 y desde el 1 de enero sube a $8.000.",
+  "cuerpo": "En Neuquén, en Zapala, el Bosque Comunal ya tiene pileta para el verano. El domingo 27 de diciembre se inauguró la temporada 2026-2027 con más de 300 personas, y el intendente Carlos Koopmann, que está de licencia política, se dio su clásico chapuzón junto a un grupo de chicos. La apertura formal la hizo Lucrecia Meier, vicepresidenta primera del Concejo Deliberante y al frente del Ejecutivo municipal.\n\nEl predio tiene dos piletas de mediana profundidad y un piletín para los más chicos, con guardavidas, enfermería, seguridad y mantenimiento. Desde la Secretaría de Deportes contaron que se instaló una bomba nueva para todo el lugar y que el agua es prácticamente mineral.\n\nLa entrada diaria cuesta $5.000 hasta el 31 de diciembre, con promociones familiares y para jubilados. Desde el 1 de enero pasa a $8.000, con descuentos que se mantienen. En el ingreso también hay emprendedores con tortas fritas y productos para el mate.\n\nEl Bosque Comunal está sobre la Ruta Provincial 13, a pocos minutos del centro, camino a Villa Pehuenia. Tiene sombra, parrillas, camping, canchas y tres piletas para pasar el día sin viajar a otra localidad.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/un-paraiso-agua-y-sombra-plena-estepa-zapala-abrio-la-temporada-el-bosque-comunal-n1266411"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T07:46:32.110815-03:00"
+ },
+ {
   "id": "18d8e89f35",
   "region": "sanjuan",
   "provincia": "",
