@@ -1,18 +1,4 @@
 {
- "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-realineamiento-con-eeuu-va-a-provocar-que-recuperemos-las-nid25122026/": {
-  "resumen": {
-   "titulo": "Milei y el streamer Rosemblat: la charla que más ruido hizo en redes y el pedido de juicio político",
-   "resumen": "La entrevista de Milei con el streamer opositor Pedro Rosemblat fue lo más comentado en redes del año, y el diputado Esteban Paulón va a ampliar su pedido de juicio político por sus dichos sobre $LIBRA.",
-   "cuerpo": "Según la consultora Ad Hoc, la charla que el Presidente le dio al streamer opositor Pedro Rosemblat generó más conversación digital que cualquier otro tema sobre él en lo que va del año, incluso más que su encuentro con el papa León XIV en noviembre.\n\nEl diputado nacional Esteban Paulón anunció que va a ampliar su pedido de juicio político contra Javier Milei después de esa entrevista, por lo que dijo sobre el caso $LIBRA.\n\nEn paralelo, se cayó la sesión que iba a tratar el acuerdo de comercio e inversiones recíprocas con Estados Unidos, conocido como ARTI. Eso dejó al descubierto las diferencias entre Patricia Bullrich y la Casa Rosada, y también generó ruido en la bancada radical, donde todavía buscan entender qué hizo Eduardo Vischi.",
-   "categoria": "política",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-25T01:47:14.831534-03:00",
-  "v": 7
- },
  "https://www.lanacion.com.ar/estados-unidos/california/por-primera-vez-en-california-decenas-de-serpientes-criadas-en-cautiverio-vuelven-a-su-habitat-nid24122026/": {
   "resumen": {
    "titulo": "En California liberan por primera vez serpientes criadas en cautiverio para salvar a su especie",
@@ -5262,6 +5248,32 @@
    "alertas": []
   },
   "cuando": "2026-12-28T00:50:34.379063-03:00",
+  "v": 7
+ },
+ "https://www.diariopanorama.com/noticia/577644/tiempo-santiago-estero-para-este-lunes-28-diciembre-2026-semana-ano-nuevo-comienza-maxima-30-c": {
+  "resumen": {
+   "titulo": "Santiago del Estero arranca la semana de Año Nuevo con 30 grados y tormentas posibles el martes",
+   "resumen": "El Servicio Meteorológico Nacional anticipa calor en Santiago del Estero hasta el fin de año. Hay chances de tormentas aisladas el martes a la noche.",
+   "cuerpo": "En Santiago del Estero, el Servicio Meteorológico Nacional prevé para este lunes 28 de diciembre un día con bastante nubosidad, temperaturas en subida y sin lluvias a la vista. La mínima sería de 18 grados y la máxima de 30, con vientos del norte.\n\nPara el martes 29 el calor sube todavía más: la mínima sería de 22 grados y la máxima de 34. Hacia la noche podrían aparecer tormentas aisladas, con probabilidades de entre el 10 y el 40 por ciento, según el organismo.\n\nEl pronóstico extendido marca 32 grados para el miércoles y 30 para el jueves 31, último día del año. Para el viernes 1 de enero, el primer día de 2027, se esperan 35 grados de máxima y 22 de mínima.\n\nEn resumen, la semana viene calurosa, así que conviene tomar mucha agua y cuidarse en los festejos.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T01:58:43.885876-03:00",
+  "v": 7
+ },
+ "https://www.eldia.com/informacion-general/arrancan-los-controles-con-drones-en-las-rutas-a-la-costa-que-faltas-pueden-detectar-informacion-general_1798371995": {
+  "resumen": {
+   "titulo": "Buenos Aires suma drones con IA y radares para controlar las rutas a la Costa",
+   "resumen": "Desde este lunes hay controles con drones en las rutas a la Costa bonaerense, y el 4 de enero arranca el operativo completo. El celular al volante y las maniobras peligrosas se multan.",
+   "cuerpo": "En la provincia de Buenos Aires, el Gobierno bonaerense pondrá en marcha un operativo de seguridad vial para el receso de verano, con el objetivo de prevenir accidentes y detectar infracciones en tiempo real. Los controles arrancan este lunes en una etapa de prueba, y el lunes 4 de enero se activa el despliegue completo.\n\nEl uso del celular al volante, circular por la banquina, no usar cinturón y las maniobras peligrosas van a tener multa. También podrían sancionar irregularidades en las patentes. Tomar mate, comer o beber mientras se maneja, en principio, tendrá solo advertencia, siempre que no afecte la conducción.\n\nA eso se suman 48 radares de velocidad homologados en las rutas 2, 11, 36 y 63, con puntos específicos en cada tramo. Además, la Autopista Buenos Aires-La Plata tendrá cuatro tótems electrónicos preventivos en Avellaneda, el puente Las Flores y el puente de Villa Elisa.\n\nEl operativo tendrá más de 100 agentes en el despliegue. Si vas a la Costa en estas fiestas, ojo con el celular y la velocidad, porque el control va a estar en todo el camino.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-28T01:58:58.131016-03:00",
   "v": 7
  }
 }
