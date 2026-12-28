@@ -1,19 +1,19 @@
 {
- "hora": "2026-12-28T01:58-03:00",
+ "hora": "2026-12-28T02:57-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 26,
+   "temp": 25,
    "estado": "Despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 24,
+   "temp": 23,
    "estado": "Despejado"
   },
   {
    "nombre": "San Luis",
-   "temp": 23,
+   "temp": 22,
    "estado": "Despejado"
   },
   {
@@ -28,43 +28,43 @@
   },
   {
    "nombre": "Tucumán",
-   "temp": 20,
+   "temp": 19,
    "estado": "Algo nublado"
   },
   {
    "nombre": "Jujuy",
-   "temp": 16,
-   "estado": "Nublado"
+   "temp": 15,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Santiago del Estero",
-   "temp": 22,
+   "temp": 21,
    "estado": "Algo nublado"
   },
   {
    "nombre": "Catamarca",
-   "temp": 22,
+   "temp": 21,
    "estado": "Despejado"
   },
   {
    "nombre": "Neuquén",
-   "temp": 28,
+   "temp": 26,
    "estado": "Despejado"
   },
   {
    "nombre": "Viedma",
-   "temp": 26,
-   "estado": "Casi despejado"
+   "temp": 25,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "La Plata",
-   "temp": 20,
+   "temp": 19,
    "estado": "Despejado"
   },
   {
    "nombre": "Posadas",
    "temp": 26,
-   "estado": "Llovizna"
+   "estado": "Nublado"
   },
   {
    "nombre": "Resistencia",
@@ -74,12 +74,12 @@
   {
    "nombre": "Corrientes",
    "temp": 25,
-   "estado": "Nublado"
+   "estado": "Llovizna"
   },
   {
    "nombre": "CABA",
    "temp": 21,
-   "estado": "Despejado"
+   "estado": "Algo nublado"
   }
  ]
 }

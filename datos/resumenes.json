@@ -1,18 +1,4 @@
 {
- "https://www.lanacion.com.ar/estados-unidos/california/por-primera-vez-en-california-decenas-de-serpientes-criadas-en-cautiverio-vuelven-a-su-habitat-nid24122026/": {
-  "resumen": {
-   "titulo": "En California liberan por primera vez serpientes criadas en cautiverio para salvar a su especie",
-   "resumen": "Un zoológico soltó 62 culebras jóvenes en San Mateo, en un plan para recuperar una especie que está en peligro de extinción. Todavía no hay datos de cuántas sobreviven.",
-   "cuerpo": "El método se llama head-starting: los animales se crían protegidos durante su etapa más frágil y se sueltan cuando ya tienen un tamaño que les permite defenderse de los depredadores y competir por comida. Antes de la liberación, cada serpiente pasó por un análisis genético para definir dónde iba a vivir.\n\nEn el programa participan organismos federales y estatales de pesca, vida silvestre y parques nacionales. Según el zoológico, la especie figura desde 1967 en la primera lista federal de especies amenazadas, y hoy quedarían apenas un par de miles de ejemplares silvestres. Por seguridad, los lugares exactos de la suelta no se difunden.\n\nEl zoológico ya cría más de 130 serpientes nacidas en 2026, que se planean soltar en 2027. Los equipos van a monitorear las poblaciones, aunque todavía no se conocen datos de supervivencia de las 62 liberadas.\n\nPara sacarla de la lista, la meta es tener al menos diez poblaciones reproductoras autosostenibles de 200 ejemplares cada una, mantenidas durante 15 años seguidos, según un informe del USGS de 2024. Ese mismo trabajo, que es un modelo con supuestos simplificados, indica que las sueltas sostenidas durante 15 o 20 años dan mejores resultados que las de cinco o diez.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-25T02:46:10.622548-03:00",
-  "v": 7
- },
  "https://www.lanacion.com.ar/estados-unidos/washington/cambian-los-beneficios-para-los-trabajadores-de-amazon-a-partir-del-1-de-enero-de-2027-nid24122026/": {
   "resumen": {
    "titulo": "Amazon ampliará la cobertura médica para sus temporarios desde 2027",
@@ -5274,6 +5260,30 @@
    ]
   },
   "cuando": "2026-12-28T01:58:58.131016-03:00",
+  "v": 7
+ },
+ "https://www.eldia.com/la-ciudad/los-momos-ya-tienen-su-propio-archivo-digital-la-ciudad_1798415205": {
+  "resumen": {
+   "titulo": "Un archivo web reúne los muñecos de fin de año de La Plata",
+   "resumen": "Un fotógrafo creó una página donde los vecinos pueden subir fotos y datos de los más de 1600 muñecos que se quemaron en La Plata desde los años 50.",
+   "cuerpo": "En La Plata, la tradición de armar muñecos para quemar en fin de año ya tiene su propio archivo digital. Se trata de momoslaplata.com.ar, una página creada por Nicolás Castez, fotógrafo y desarrollador de videojuegos, para juntar fotos, datos, anécdotas y recuerdos de cada edición.\n\nSegún lo que contó Castez, la tradición empezó en la década del 50, cuando un vecino armó un muñeco en homenaje a un jugador de Cambaceres. Desde entonces se estima que la ciudad vio nacer unos 1.600 muñecos, y para este año ya hay 19 inscriptos.\n\nEl sitio arrancó con una primera versión en 2012 y busca funcionar como una especie de Wikipedia, donde los vecinos y los grupos de creadores pueden completar y corregir datos, subir imágenes y sumar información antes, durante y después de la quema. Tiene un buscador por esquina, nombre o año, y una sección llamada Momotrón para explorar todos los muñecos registrados.\n\nDe cara a la próxima quema, Castez invitó a la gente a sumar sus fotos y recuerdos en la web o en el Instagram @momoslaplata.com.ar. La idea es que el archivo crezca con la participación de todos.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T02:58:03.883957-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/politica/mariano-recalde-propuso-que-el-subte-de-la-ciudad-de-buenos-aires-sea-gratis-nid27122026/|https://www.perfil.com/politica/recalde-propuso-que-el-subte-sea-gratis-en-la-ciudad-y-jorge-macri-lo-cruzo-ya-no-venden-espejitos-de-colores-a-nadie-aPNMK7p7K4Wp": {
+  "resumen": {
+   "titulo": "Recalde propone subte gratis en la Ciudad y Jorge Macri le responde",
+   "resumen": "El senador Mariano Recalde adelantó que el PJ trabaja en una propuesta para que el subte porteño sea gratuito, financiada por la Ciudad. Jorge Macri respondió que nada es gratis.",
+   "cuerpo": "El senador nacional Mariano Recalde, que aparece como posible candidato a jefe de Gobierno porteño de cara a 2027, dijo que el PJ trabaja en una propuesta para que el subte de Buenos Aires sea gratuito y lo pague la Ciudad. Según sus palabras, hoy el Estado ya pone mucha plata para sostener el subte y le cobra a la gente un pasaje alto comparado con el colectivo.\n\nRecalde sostuvo que la idea es viable con una buena política tributaria y que hay ciudades grandes del mundo que ya lo tienen. También planteó que parte de los recursos de la Ciudad se pierden en corrupción, acusación que no fue probada en los textos.\n\nEl jefe de Gobierno porteño, Jorge Macri, respondió en la red social X que nada es gratis y que todo se paga con impuestos. Recalde contestó que el PRO lleva dos décadas gobernando la Ciudad y que el subte tiene poca expansión en los últimos años.\n\nEl cruce escaló y Macri cerró la discusión con una frase sobre la inseguridad en otros distritos y una referencia al kirchnerismo. Hasta ahora la propuesta no tiene detalles de costos ni de cómo se financiaría.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-28T02:58:07.233716-03:00",
   "v": 7
  }
 }
