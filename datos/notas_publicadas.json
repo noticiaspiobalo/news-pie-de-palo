@@ -1,5 +1,117 @@
 [
  {
+  "id": "18d8e89f35",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Carne seca sanjuanina: un emprendimiento que suma sabores y ya tiene fans",
+  "resumen": "Virginia Varela y su papá elaboran beef jerky en San Juan, un producto poco conocido en la provincia que ya tiene buena aceptación. Planean sumar nuevos sabores en 2027.",
+  "cuerpo": "Un emprendimiento familiar de San Juan empezó a producir carne seca estilo americano, conocida como beef jerky, algo que casi no se consigue para consumo interno en la provincia. Se llama Kallpa Andina y lo llevan adelante Virginia Varela y su papá, según contaron.\n\nLa carne seca es una forma antigua de conservar la carne que, en los departamentos más alejados del Gran San Juan, se usaba bastante, sobre todo en los pueblos originarios. Hoy son pocos los que la hacen para vender acá.\n\nEl proceso lleva cortes como peceto o nalga, que tienen poca grasa para que no se enrancie. La carne se marina con condimentos y especias durante varias horas, después se seca en un deshidratador con temperatura controlada y se corta y envasa. Todo el proceso demora unos tres días.\n\nHoy hay tres variedades: tradicional, picante y ahumada. Esta última es la preferida de los clientes, según comentó Virginia. Como la respuesta fue buena, la idea es sumar otros sabores durante 2027 y ampliar de a poco la propuesta.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/carne-seca-la-nueva-propuesta-gastronomica-que-conquista-paladares-y-nacio-la-mano-una-sanjuanina-n6592125"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T06:51:33.728165-03:00"
+ },
+ {
+  "id": "22edcc283e",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "En San Juan nacen cada vez menos bebés y se casan más parejas",
+  "resumen": "El Registro Civil provincial mostró más casamientos, menos divorcios y una nueva baja en los nacimientos durante este año. También subieron las defunciones.",
+  "cuerpo": "Según los datos que compartió la Dirección de Registro Civil de San Juan, en lo que va del año se registraron 8.330 nacimientos en la provincia, hasta el corte del informe dos semanas antes de cerrar el 2026. Eso significa 207 nacimientos menos que el año pasado, una caída del 2,4%. El año pasado se habían anotado 8.537 y en 2024, 8.805.\n\nEn cambio, los matrimonios siguieron subiendo, mientras que las uniones convivenciales despertaron menos interés. El organismo también informó que los trámites se hicieron tanto en la oficina central de la Capital como en las delegaciones de los departamentos, y que la presencia en operativos en el territorio ayudó a acercar el servicio a la gente.\n\nEn el otro extremo, las defunciones registradas en la provincia subieron: hubo 5.356 este año, 109 más que los 5.247 del 2025. Hay que recordar que en 2024 se habían registrado 5.859.\n\nLa baja de nacimientos no es solo de San Juan: según un estudio de la Universidad Austral, la natalidad en Argentina cayó un 40% desde 2014. A nivel nacional, el Ministerio de Salud informó que las defunciones de 2025 bajaron un 6%, aunque todavía no hay datos actuales del país para este año.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/el-ano-del-registro-civil-numeros-mas-matrimonios-menos-divorcios-y-sigue-baja-la-natalidad-san-juan-n6592021"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T06:51:33.728165-03:00"
+ },
+ {
+  "id": "5c64040334",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Bomberos de San Juan: en 2026 bajaron las intervenciones, pero subieron los incendios de casas",
+  "resumen": "Hasta el 21 de diciembre hubo 2.983 intervenciones, unas 17% menos que en 2025. Los incendios en viviendas, ligados a quemas de pastizales, crecieron casi 39%.",
+  "cuerpo": "El dato que llama la atención es el de los incendios estructurales, es decir, los que afectan edificios o viviendas. Pasaron de 507 en 2025 a 704 este año. Desde la fuerza vinculan ese aumento sobre todo a fuegos en casas originados por quemas de pastizales, que además dejaron pérdidas materiales importantes en distintos puntos de la provincia.\n\nEn cambio, los incendios forestales y de vegetación bajaron: 1.666 y 181 este año, frente a 1.928 y 223 en 2025.\n\nEn rescates de personas hubo un aumento, con 142 operativos (138 en 2025), en casos vehiculares, en altura, en agua o en pozos. También hubo 42 rescates de animales, contra 21 el año anterior. Según se explicó, podría estar relacionado con más autos circulando y con personas que llegan a zonas alejadas y no conocen el camino.\n\nDesde Bomberos remarcaron que las estadísticas se leen según el tipo de siniestro y la temporada, así que no conviene sacar una conclusión general de un solo número.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/bomberos-san-juan-y-el-2026-casi-3000-intervenciones-el-dato-llamativo-que-se-esconde-detras-los-numeros-n6591822"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T06:51:33.728165-03:00"
+ },
+ {
+  "id": "ce5501ecf4",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Relevamiento Emprendedor: cuántos emprendimientos hay en San Juan y qué piden",
+  "resumen": "El Ministerio de Producción, Trabajo e Innovación hizo un primer corte de un relevamiento de emprendimientos en San Juan. Muestra dónde están, a qué se dedican y qué les falta para crecer.",
+  "cuerpo": "Según el primer corte del Relevamiento Emprendedor, que se hizo el 19 de octubre, se registraron 2.445 emprendimientos en los 19 departamentos de la provincia. De los 1.858 perfiles que ya están completos, 1.322 son proyectos que están en marcha.\n\nCapital es el departamento con más registros, con 523 emprendimientos completos. Sarmiento e Iglesia también tienen una cantidad alta en relación con su población. En cambio, Ullum, 25 de Mayo, Valle Fértil, Angaco y 9 de Julio son los que menos inscripciones tuvieron.\n\nLa mayoría de los perfiles completos, el 62%, pertenece a emprendimientos liderados por mujeres. Por rubro, la gastronomía lidera con 535 proyectos, seguida por comercio con 507, industria con 173 y servicios profesionales con 140. Minería tiene 23 proyectos anotados, y desde el Ministerio dijeron que quieren darle más impulso el año que viene.\n\nLo que más piden los emprendedores es acceso a financiamiento: el 73,5% dijo que lo necesita para arrancar, sostenerse o crecer. También pidieron capacitaciones, sobre todo en marketing (76,7%) y finanzas (58,7%).",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/relevamiento-emprendedor-numeros-departamentos-mas-registros-rubros-que-pican-punta-y-principales-demandas-del-sector-n6591716"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T06:51:33.728165-03:00"
+ },
+ {
+  "id": "284f1a6b8e",
+  "region": "cuyo",
+  "provincia": "",
+  "titulo": "Mendoza arranca la semana con calor fuerte y tormentas hacia la noche en el sur",
+  "resumen": "Mendoza tiene un lunes caluroso, con máximas de 35 a 36 grados y chances de tormentas en el sur provincial a la noche. Es un dato útil para los cuyanos que se mueven por la región.",
+  "cuerpo": "Según el pronóstico de Contingencias Climáticas, el día va a ser caluroso y con poca nubosidad, con vientos leves del noreste. La temperatura máxima llegaría a los 35 o 36 grados, y la mínima bajaría hasta los 17 grados.\n\nEn cambio, el Aemsa indicó que en el sur de la provincia hay condiciones de inestabilidad atmosférica, así que podrían aparecer tormentas hacia la noche.\n\nEn la alta montaña, en tanto, se espera poca nubosidad en la cordillera. Ojo con el calor si vas a estar al aire libre en las horas de más sol.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/el-tiempo-en-mendoza-un-lunes-al-horno-y-vuelven-las-tormentas-en-esta-zona/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T06:51:33.728165-03:00"
+ },
+ {
   "id": "6e1a357100",
   "region": "provincias",
   "provincia": "Buenos Aires",
