@@ -1,70 +1,70 @@
 {
- "hora": "2026-12-28T08:40-03:00",
+ "hora": "2026-12-28T09:47-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 25,
+   "temp": 28,
    "estado": "Despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 23,
+   "temp": 25,
    "estado": "Despejado"
   },
   {
    "nombre": "San Luis",
-   "temp": 23,
+   "temp": 26,
    "estado": "Despejado"
   },
   {
    "nombre": "Córdoba",
-   "temp": 22,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Santa Fe",
-   "temp": 22,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Tucumán",
-   "temp": 21,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Jujuy",
-   "temp": 16,
-   "estado": "Nublado"
-  },
-  {
-   "nombre": "Santiago del Estero",
-   "temp": 23,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Catamarca",
    "temp": 24,
    "estado": "Despejado"
   },
   {
+   "nombre": "Santa Fe",
+   "temp": 24,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Tucumán",
+   "temp": 23,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Jujuy",
+   "temp": 19,
+   "estado": "Nublado"
+  },
+  {
+   "nombre": "Santiago del Estero",
+   "temp": 26,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Catamarca",
+   "temp": 26,
+   "estado": "Despejado"
+  },
+  {
    "nombre": "Neuquén",
-   "temp": 25,
+   "temp": 28,
    "estado": "Casi despejado"
   },
   {
    "nombre": "Viedma",
-   "temp": 26,
+   "temp": 28,
    "estado": "Casi despejado"
   },
   {
    "nombre": "La Plata",
-   "temp": 21,
-   "estado": "Nublado"
+   "temp": 22,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Posadas",
    "temp": 25,
-   "estado": "Tormenta"
+   "estado": "Chaparrones"
   },
   {
    "nombre": "Resistencia",
@@ -73,13 +73,13 @@
   },
   {
    "nombre": "Corrientes",
-   "temp": 24,
+   "temp": 25,
    "estado": "Llovizna"
   },
   {
    "nombre": "CABA",
-   "temp": 21,
-   "estado": "Nublado"
+   "temp": 22,
+   "estado": "Casi despejado"
   }
  ]
 }
