@@ -1,5 +1,72 @@
 [
  {
+  "id": "ac48618707",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "En Oberá, una mujer de 78 años se perdió al volver a casa y la Policía la ayudó a reencontrarse con su familia",
+  "resumen": "Una mujer de 78 años salió a caminar de madrugada, se desorientó y no sabía volver. La Policía la ubicó y la reunió con su sobrino cerca del mediodía.",
+  "cuerpo": "En Oberá, Misiones, una vecina llamó al 911 cerca de las 11 de la mañana para avisar que una adulta mayor había llegado hasta su casa, en el barrio Norte, sobre la calle Mar del Plata.\n\nAl llegar, efectivos de la Comisaría Cuarta hablaron con la mujer, de 78 años, que contó que había salido a caminar de madrugada y que, en algún momento, se perdió y no recordaba el camino de regreso.\n\nMientras la asistían y la acompañaban, los policías hicieron averiguaciones y conversaron con vecinos de la zona hasta dar con su sobrino, que confirmó que su tía vivía con él.\n\nFinalmente, los uniformados concretaron el reencuentro familiar. Según informó la Policía, la mujer no tenía lesiones ni se quejaba de dolencias, y quedó al cuidado de su sobrino.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172638/obera-perdio-el-rumbo-de-regreso-a-casa-y-la-policia-la-ayudo-a-reencontrarse-con-su-familia/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T21:55:01.422038-03:00"
+ },
+ {
+  "id": "ad8d22db90",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Una joven recibió 44 puntos en la cara tras un ataque con botella en Villa Gesell",
+  "resumen": "En Villa Gesell, una mujer de 32 años fue detenida por atacar con una botella a una joven en la madrugada de Navidad. La mujer es oriunda de Santiago del Estero.",
+  "cuerpo": "La joven, que vive en Mar del Plata, tuvo que recibir 44 puntos de sutura en el rostro. En un video que grabó para contar lo que pasó, dijo que por muy poco no perdió la vista. También pidió que las personas que estaban en el lugar se presenten a declarar.\n\nLa mujer detenida tiene 32 años y, según se supo, es oriunda de Santiago del Estero y estaba en Villa Gesell trabajando durante la temporada de verano. Quedó a disposición de la Justicia.\n\nLa víctima también desmintió versiones que hablaban de una pelea entre amigas por un hombre. Dijo que no conocía a la mujer y que nunca había tenido contacto con ella antes de esa noche.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577633/hoy-agradezco-no-estar-ciega-relato-joven-denuncio-santiaguena-atacarla-botella"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T21:55:01.422038-03:00"
+ },
+ {
+  "id": "62aa7389f6",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "En Corrientes, la Policía refuerza los controles por la crecida del Paraná",
+  "resumen": "La Policía de Corrientes hace recorridas diarias en zonas afectadas por la creciente del río Paraná. El objetivo es evitar robos y cuidar las casas de las familias que tuvieron que dejarlas.",
+  "cuerpo": "En Corrientes, la Policía mantiene operativos todos los días en distintos sectores golpeados por la crecida del río Paraná. Los agentes recorren barrios y zonas afectadas por el agua.\n\nSegún informaron las autoridades, el trabajo apunta a prevenir delitos en un momento en que muchas familias tuvieron que salir de sus casas. La idea es que las viviendas y las pertenencias que quedaron atrás estén cuidadas.\n\nPara San Juan, la noticia no tiene un efecto directo, pero sirve para ver cómo se organiza la seguridad en otras provincias cuando hay una emergencia de este tipo.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398544-la-policia-de-corrientes-sostiene-operativos-diarios-ante-la-emergencia-hidrica"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T21:55:01.422038-03:00"
+ },
+ {
   "id": "3e5bcd6c64",
   "region": "sanjuan",
   "provincia": "",
