@@ -1,5 +1,94 @@
 [
  {
+  "id": "425f3178bb",
+  "region": "provincias",
+  "provincia": "Córdoba",
+  "titulo": "Habrá cortes de luz programados en Córdoba este martes",
+  "resumen": "La EPEC anunció cortes de luz programados este martes en varias localidades de Córdoba, para hacer trabajos de mantenimiento.",
+  "cuerpo": "En Córdoba, la EPEC, la empresa de energía de la provincia, va a hacer cortes de luz programados este martes. Los cortes son para hacer tareas de mantenimiento en la red eléctrica.\n\nLa interrupción va a afectar a varias localidades de la provincia. Según la información oficial, el servicio se va a cortar por un rato mientras se hacen los trabajos.\n\nSi vivís en Córdoba o tenés familia allá, conviene revisar el cronograma completo que publica la empresa para saber si te toca. Así te organizás con tiempo y no te agarra de sorpresa.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Cba24n",
+    "link": "https://www.cba24n.com.ar/cordoba/realizan-cortes-de-luz-programados-por-epec-este-martes-en-cordoba_a6b337582cd83240d506ba6ec"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T06:21:32.095887-03:00"
+ },
+ {
+  "id": "00b4aa80a3",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Estados Unidos atacó Cuba y la ONU dice que el ataque es ilegal",
+  "resumen": "Trump ordenó un ataque militar contra Cuba desde Mar-a-Lago, con el argumento de un supuesto programa de drones y misiles. El Gobierno cubano lo condenó y dice que no hubo muertos.",
+  "cuerpo": "Según el texto, el ataque de Estados Unidos contra Cuba se hizo en la madrugada del lunes, hora local. La Casa Blanca lo justificó en un supuesto \"programa ofensivo de drones y misiles\" de la isla, pero solo mostró unas fotos de drones sin fecha ni origen confirmado.\n\nDesde el Gobierno cubano informaron que ningún cubano murió y que un militar resultó herido. El presidente Miguel Díaz-Canel dijo en la red X que el pretexto es falso y que Cuba no desarrolló armas ofensivas para atacar a Estados Unidos.\n\nTrump también amenazó con una ofensiva \"devastadora\" si Cuba responde y advirtió que podría haber más bombardeos si la isla no cambia su sistema político. La ONU, por su parte, señaló que el ataque es ilegal y viola el derecho internacional.\n\nEl senador Bernie Sanders lo criticó con dureza: dijo que Cuba no representa un riesgo para la seguridad de Estados Unidos y que este tipo de ataques puede generar más inestabilidad en el mundo.\n\nEl hecho se da en un contexto de tensión, con la operación en Venezuela y la captura de Nicolás Maduro en enero como antecedentes que se mencionan en las fuentes.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/mundo/trump-lanza-cuba-nuevo-ataque-ilegal-huida-adelante_1_13763265.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T06:21:32.095887-03:00"
+ },
+ {
+  "id": "ffa09f81ce",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Por qué cuesta creer que los drones cubanos sean una amenaza para EE.UU",
+  "resumen": "Donald Trump justificó un bombardeo a un astillero naval en Cuba con un supuesto programa de drones y misiles, pero las pruebas que mostró son muy flojas.",
+  "cuerpo": "Según Trump, el bombardeo nocturno a un astillero naval en Cuba se hizo para frenar el programa ofensivo de drones y misiles de La Habana, al que describió como una amenaza para Estados Unidos. Lo dijo en su red Truth Social, donde publicó imágenes de un par de misiles, unas docenas de pequeños drones marítimos y algunos drones chicos de ala en delta.\n\nEl lunes, Trump aseguró que esos drones podían llegar a Estados Unidos \"en cuestión de minutos\", pero no mostró pruebas. Hace unos meses, fuentes estadounidenses le contaron a un portal de noticias que Cuba había comprado más de 300 drones a Rusia e Irán, según información clasificada de inteligencia.\n\nSegún el International Institute for Strategic Studies, un centro de estudios estadounidense, el ejército cubano es chico y casi todo su equipamiento viene de la época soviética. Se dice que tiene unos ocho aviones de combate, aunque no está claro cuántos pueden volar.\n\nUn ex agente de inteligencia de Estados Unidos en América Latina opinó que la idea de drones ofensivos cubanos es una invención de Estados Unidos. Además, Cuba es un país pobre de unos 10 millones de habitantes, que ya sufre un bloqueo estadounidense sobre el combustible.\n\nSegún las primeras informaciones de Estados Unidos, aviones F-35 atacaron cuatro edificios desde fuera del espacio aéreo cubano. Por eso, mucha gente se pregunta por qué Cuba iniciaría una guerra que no podría sostener.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/mundo/creible-drones-cubanos-sean-amenaza-eeuu-dice-trump_129_13763261.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T06:21:32.095887-03:00"
+ },
+ {
+  "id": "8a4ad6fee3",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Trump, el caso Epstein y Cuba: la historia detrás de la pelea en EE.UU",
+  "resumen": "El Congreso de EE.UU. dejó sin efecto el veto de Trump a la ley que va a publicar los documentos del caso Epstein. Mientras tanto, el presidente volvió a hablar de Cuba, y hay quienes creen que quiere tapar el tema.",
+  "cuerpo": "Trump y Epstein fueron amigos durante mucho tiempo. En 2002 Trump llegó a decir de él que le gustaban las mujeres lindas, y muchas bastante jóvenes. Después se distanció y lo echó de Mar-a-Lago antes de que lo arrestaran por primera vez.\n\nJusto desde esa semana volvieron a aparecer las amenazas de Trump contra Cuba. Políticos demócratas y algunos medios sospechan que el presidente usa temas de política exterior para que no se hable de Epstein, un asunto que lo incomoda. Epstein se suicidó en la cárcel en 2019, y el caso todavía tiene zonas oscuras mezcladas con teorías de conspiración.\n\nTrump había prometido que EE.UU. dejaría de meterse en guerras eternas, pero desde que volvió al poder en 2025 autorizó ataques militares contra ocho países, entre ellos Venezuela y Cuba. Según la nota, el secuestro de Nicolás Maduro también forma parte de esa política en la región.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/mundo/trump-cuba-segunda-guerra-epstein_129_13763246.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T06:21:32.095887-03:00"
+ },
+ {
   "id": "c3c1847c0c",
   "region": "provincias",
   "provincia": "Chaco",
