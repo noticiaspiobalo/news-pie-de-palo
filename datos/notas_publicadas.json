@@ -1,5 +1,122 @@
 [
  {
+  "id": "91c3fe1678",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Martes con 36 grados en San Juan y posibles tormentas de noche",
+  "resumen": "El Servicio Meteorológico Nacional prevé un martes 29 de diciembre con calor fuerte y viento del sur. Hacia la noche podrían aparecer algunas tormentas aisladas.",
+  "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, la máxima en San Juan llegaría a los 36 grados este martes 29 de diciembre. A la mañana el cielo estaría algo nublado, con unos 25 grados y viento del sur de entre 13 y 22 kilómetros por hora, con ráfagas que podrían llegar a los 50.\n\nDe tarde el calor se siente más fuerte, con 36 grados y cielo parcialmente nublado. Para ese horario no se esperan lluvias, pero el viento del sur sigue soplando con la misma intensidad.\n\nLa noche es la parte a seguir de cerca: la inestabilidad aumenta y podrían caer tormentas aisladas, con una probabilidad de precipitación de entre el 10% y el 40%. La temperatura bajaría hasta los 30 grados.\n\nComo dato de contexto, San Juan tiene clima desértico, con lluvias escasas y grandes diferencias de temperatura entre el día y la noche. Si vas a estar al aire libre, tomá agua y cuidá los horarios de más sol.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/calor-viento-y-posibles-tormentas-asi-estara-el-tiempo-san-juan-este-martes-29-diciembre-n6592291"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T08:16:55.461181-03:00"
+ },
+ {
+  "id": "d8c24bd19d",
+  "region": "cuyo",
+  "provincia": "",
+  "titulo": "Mendoza consiguió el aval de Nación para pedir US$225 millones en créditos",
+  "resumen": "Mendoza ya tiene el respaldo nacional para tomar dos préstamos internacionales por US$225 millones. El dinero todavía no llegó, pero el trámite avanza.",
+  "cuerpo": "El más grande es un préstamo de hasta US$150 millones del BID, que se va a usar para mejorar la seguridad hídrica: agua potable, tratamiento de cloacas y obras como el colector de Colonia Segovia, en Guaymallén, o el sistema cloacal de Villa Tulumaya, en Lavalle. Según el BID, unas 858.000 personas tendrían mejoras en cloacas y unas 73.500 en agua potable.\n\nEl otro crédito, de hasta US$75 millones, lo da la CAF y es para el programa EDUTEC, que busca mejorar escuelas con infraestructura, tecnología y formación docente en unas 3.000 escuelas de los 18 departamentos. Calculan que lo van a aprovechar unos 527.600 personas entre estudiantes, docentes y equipos técnicos.\n\nAclaración importante: que Nación dé el aval no significa que la plata ya haya entrado. Si Mendoza no pagara, Nación podría descontar el monto de la coparticipación que le corresponde a la Provincia. Ambos préstamos ya habían sido aprobados por la Legislatura provincial.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/el-gobierno-nacional-dio-aval-a-mendoza-para-endeudarse-por-us225-millones/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T08:16:55.461181-03:00"
+ },
+ {
+  "id": "9c24fedbec",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "En Bariloche ya hay 12 estudios clínicos en marcha para acceder gratis a tratamientos nuevos",
+  "resumen": "Un centro de Bariloche de la CNEA se consolidó como el único habilitado para estudios clínicos en la Patagonia Andina. Los pacientes pueden acceder a tratamientos innovadores sin costo.",
+  "cuerpo": "En Río Negro, la Fundación Intecnus, dependiente de la Comisión Nacional de Energía Atómica y ubicada en Bariloche, se consolidó como el único centro habilitado para desarrollar estudios clínicos en la Patagonia Andina. Un estudio clínico es una investigación en la que se prueba si un medicamento nuevo es seguro y funciona antes de que llegue a todo el mundo.\n\nSegún la Cámara Argentina de Especialidades Medicinales, entre enero y septiembre de 2026 la Anmat aprobó 291 estudios de farmacología clínica en el país, un 36% más que el año anterior. Intecnus participa en este tipo de estudios desde 2021, cuando empezó con dos. Hoy tiene doce en marcha y tres más esperando aprobación.\n\nHasta ahora trabajaron con pacientes con cáncer de pulmón y de mama, enfermedades renales y en estudios de diagnóstico por imágenes. Están evaluando sumar neurología, gastroenterología y neumonología.\n\nEl médico Pablo Rucci, responsable del área de Investigación Clínica del centro, explicó que cada paciente firma un consentimiento informado, evaluado por comités de ética nacionales, provinciales y locales, y que tiene un seguimiento más cercano que en un tratamiento habitual. Además, señaló que todos reciben el tratamiento base, aunque el resultado del medicamento en estudio no esté garantizado.\n\nLos estudios en oncología duran entre 3 y 5 años y, por ahora, ninguno terminó en Bariloche, así que todavía no hay resultados publicados de esos casos.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/sociedad/bariloche-se-suma-a-la-investigacion-clinica-internacional-ya-hay-12-estudios-en-marcha/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T08:16:55.461181-03:00"
+ },
+ {
+  "id": "b5a01649ae",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Estados Unidos atacó La Habana y la ONU convocó una reunión de emergencia",
+  "resumen": "Estados Unidos bombardeó instalaciones militares y un astillero en La Habana, y el Consejo de Seguridad de la ONU se reúne de urgencia por el tema.",
+  "cuerpo": "El Consejo de Seguridad de la ONU se reúne este martes a las 15 (hora de Nueva York) después de que Rusia y China pidieran una sesión urgente. El embajador cubano ante la ONU rechazó los argumentos de Washington y negó que Cuba tuviera armas ofensivas para atacar a Estados Unidos. Estados Unidos tiene poder de veto, así que podría frenar cualquier resolución que no le guste.\n\nEl alto comisionado de Derechos Humanos de la ONU, Volker Türk, calificó el ataque como una violación del derecho internacional y pidió el fin del bloqueo y un diálogo para resolver las diferencias. El secretario general de la ONU, António Guterres, también lo condenó y pidió máxima moderación a ambos gobiernos.\n\nEl canciller de Italia, Antonio Tajani, dijo ante el Senado que las preocupaciones de Estados Unidos deben tratarse según el derecho internacional y que el mundo no necesita otro conflicto.\n\nCuba enfrenta desde hace décadas problemas para abastecerse de alimentos: cultiva unos tres millones de hectáreas de más de 6,6 millones disponibles y gasta unos US$2000 millones por año en importarlos, según la FAO. Por ahora, lo que se sabe es que el escenario está abierto y nadie puede anticipar el próximo movimiento.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-la-habana-rompio-relaciones-con-washington-y-trump-no-descarto-nid29122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/internacional/reunion-de-emergencia-del-consejo-de-seguridad-de-la-onu-tras-el-ataque-de-estados-unidos-a-cuba-aZk2v0e0GvXI"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T08:16:55.461181-03:00"
+ },
+ {
+  "id": "b9e9c0768b",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Dólar oficial cerró el lunes en $1655 para la venta en el Banco Nación",
+  "resumen": "El dólar oficial cerró el lunes a $1605 para comprar y $1655 para vender en el Banco Nación. El blue se vendió a $1720.",
+  "cuerpo": "Según el Banco Nación, el dólar oficial cerró la jornada del lunes con un precio de compra de $1605 y de venta de $1655. Ese mismo día, el dólar blue se vendió a $1720.\n\nLas cotizaciones de este martes 29 de diciembre en el Banco Nación también rondan esos valores. Se informó que la venta se ubica en $1655, mientras que la compra aparece en $1600 o $1605, según la fuente consultada.\n\nPara quienes quieran cambiar pesos por dólares en San Juan, conviene tener en cuenta que los precios pueden variar entre bancos y casas de cambio, así que es buena idea consultar antes de ir.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid29122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-a-cuanto-cotiza-este-martes-29-de-diciembre-aiAxr7C0OHA6"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-29T08:16:55.461181-03:00"
+ },
+ {
   "id": "2686e5bf9f",
   "region": "sanjuan",
   "provincia": "",

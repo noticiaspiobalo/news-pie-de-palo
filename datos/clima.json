@@ -1,9 +1,9 @@
 {
- "hora": "2026-12-29T07:18-03:00",
+ "hora": "2026-12-29T08:16-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 24,
+   "temp": 27,
    "estado": "Despejado"
   },
   {
@@ -13,52 +13,52 @@
   },
   {
    "nombre": "San Luis",
-   "temp": 22,
+   "temp": 24,
    "estado": "Despejado"
   },
   {
    "nombre": "Córdoba",
-   "temp": 22,
+   "temp": 24,
    "estado": "Despejado"
   },
   {
    "nombre": "Santa Fe",
-   "temp": 22,
+   "temp": 24,
    "estado": "Despejado"
   },
   {
    "nombre": "Tucumán",
-   "temp": 21,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Jujuy",
-   "temp": 15,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Santiago del Estero",
-   "temp": 24,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Catamarca",
    "temp": 23,
    "estado": "Despejado"
   },
   {
-   "nombre": "Neuquén",
-   "temp": 18,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Viedma",
+   "nombre": "Jujuy",
    "temp": 19,
    "estado": "Despejado"
   },
   {
+   "nombre": "Santiago del Estero",
+   "temp": 26,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Catamarca",
+   "temp": 26,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Neuquén",
+   "temp": 20,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Viedma",
+   "temp": 20,
+   "estado": "Despejado"
+  },
+  {
    "nombre": "La Plata",
-   "temp": 24,
+   "temp": 25,
    "estado": "Despejado"
   },
   {
@@ -74,11 +74,11 @@
   {
    "nombre": "Corrientes",
    "temp": 24,
-   "estado": "Tormenta"
+   "estado": "Chaparrones"
   },
   {
    "nombre": "CABA",
-   "temp": 23,
+   "temp": 24,
    "estado": "Despejado"
   }
  ]
