@@ -1,5 +1,211 @@
 [
  {
+  "id": "8dc54e4d9b",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Milei viajó a Florida para cenar con Trump y vuelve el miércoles",
+  "resumen": "El Presidente llegó a Estados Unidos para una visita corta con una cena de líderes en Palm Beach. Mientras tanto, en el país se frena la agenda local.",
+  "cuerpo": "Javier Milei aterrizó en Florida este martes, en una escala breve de su agenda oficial en Estados Unidos. Según informó el Gobierno, la noche es la parte central: a las 20 está previsto que participe de la recepción a los líderes invitados, y media hora después de la foto de familia.\n\nLa cena principal empieza a las 20:45 y la encabeza Donald Trump en Mar-a-Lago, su club privado y residencia en Palm Beach. Es una nueva edición del Escudo de las Américas, un espacio que agrupa a países latinoamericanos alineados con Washington. Se espera que Milei se saque una foto con el mandatario estadounidense.\n\nEl viaje se da en un contexto marcado por la intervención de Estados Unidos en Cuba, algo que la Casa Rosada celebró. El avión llegó al aeropuerto de Palm Beach a las 6:27 de la mañana, hora local.\n\nLa vuelta está prevista para el miércoles 30 de diciembre, a las 11, con llegada a Buenos Aires a las 19:45. Mientras tanto, en el país la agenda queda en pausa: el oficialismo confirmó que no habrá reunión de mesa política y tampoco la conferencia de prensa de los martes a cargo del vocero Adrián Ravier.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/milei-llego-a-ee-uu-para-un-nuevo-encuentro-con-trump-tras-la-intervencion-en-cuba_1798546048"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/javier-milei-llego-a-estados-unidos-para-un-nuevo-encuentro-con-trump-en-medio-de-la-crisis-con-cuba-aniel5C7iJlS"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-29T10:31:53.864601-03:00"
+ },
+ {
+  "id": "f706f27dcb",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Techint ya se instaló en San Juan y va detrás de los contratos de la minería",
+  "resumen": "La constructora de Paolo Rocca ya tiene presencia en la provincia y quiere quedarse con obras para los grandes proyectos de cobre y litio. Por ahora no se sabe dónde funciona su oficina.",
+  "cuerpo": "La empresa Techint Ingeniería y Construcción terminó de desembarcar en San Juan, algo que ya se venía anticipando desde abril, cuando sus ejecutivos visitaron la provincia y hablaron con el gobierno. Ahora la compañía apunta a ganarse un lugar entre las grandes mineras que trabajan con cobre y litio.\n\nSegún se informó, Techint creó una dirección de minería que cubre Argentina, Chile y Perú, y estará encabezada por Ricardo Juan. La idea es entrar desde las primeras etapas de cada proyecto, con estudios e ingeniería, para después pelear las obras grandes de construcción. Su fuerte son la infraestructura y los sistemas de agua.\n\nLa plata que se espera mover en la minería explica el interés. Hasta 2036 se proyectan inversiones de al menos 44.923 millones de dólares en seis proyectos de cobre y diez de litio, y el cobre concentra el 83% de ese monto, algo clave para San Juan.\n\nTodavía quedan dudas: no se informó oficialmente la ubicación de la oficina local ni cuántas personas trabajan en ella. Además, se espera que los proyectos demanden caminos, plantas, instalaciones eléctricas, ductos y campamentos, entre otras obras.",
+  "categoria": "minería",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/mineria/techint-ya-se-instalo-en-san-juan-y-va-por-los-contratos-millonarios-de-la-mineria_1798551077"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T10:31:53.864601-03:00"
+ },
+ {
+  "id": "b39af7870c",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Con el calor y el agua de riego, subieron los alacranes: cómo evitarlos en casa",
+  "resumen": "Salud pidió cuidarse de los alacranes, que se meten en las casas en esta época. Mantener limpio y controlar las cucarachas, su comida, ayuda a que no se acerquen.",
+  "cuerpo": "Con el calor y las lluvias, y con el agua que corre por las acequias y los cauces, es más fácil que aparezcan alacranes o escorpiones en las casas y en sus alrededores. Buscan lugares oscuros, secos y tranquilos donde esconderse y tener comida.\n\nDesde el Ministerio de Salud recuerdan que se alimentan sobre todo de cucarachas. Por eso, mantener los ambientes limpios y combatir estos insectos reduce las chances de que los alacranes se acerquen a la vivienda.\n\nSi alguien es picado, el dolor puede ser fuerte, con ardor, enrojecimiento y adormecimiento en la zona. En algunos casos aparecen también contracciones musculares, vómitos y mucha salivación.\n\nLa recomendación es no automedicarse ni esperar a que aparezcan más síntomas: ante una picadura, conviene consultar al médico enseguida.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/alerta-por-alacranes-en-san-juan-que-hacer-para-evitar-que-se-escondan-en-tu-casa_1798548616"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T10:31:53.864601-03:00"
+ },
+ {
+  "id": "683db1d889",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Concejo de Chimbas cambió el Presupuesto 2027 y le quitó poder a la intendenta",
+  "resumen": "El Concejo aprobó con nueve votos cambios al presupuesto de la intendenta Daniela Rodríguez y le sacó la facultad de mover partidas sin autorización. Si ella veta, la mayoría tiene votos para insistir.",
+  "cuerpo": "En una sesión del Concejo Deliberante de Chimbas, los ediles aprobaron el Presupuesto 2027 con varias modificaciones que recortan partidas que la intendenta había previsto y mudan esos fondos a otros destinos. El respaldo fue de nueve de los diez concejales, así que si la intendenta decide vetar la ordenanza, el Legislativo tiene los votos para insistir.\n\nUno de los cambios más importantes es que el Ejecutivo ya no puede reorganizar partidas por su cuenta sin consultar al cuerpo. Además, se eliminaron los viáticos, que tenían $17.455.480 asignados y quedaron en cero. El equipo de ciclismo municipal bajó de $317.867.932 a unos $180 millones, y la compra del predio conocido como \"Chacareros\" pasó de $347.820.000 a cerca de $180 millones. También se tocó la partida de transferencias a instituciones religiosas, que tenía $31.540.888.\n\nLa sesión tuvo otro revés para la intendenta: antes del presupuesto, el Concejo rechazó por nueve votos contra uno volver a cobrar la Tasa de Servicios sobre Inmuebles. Según lo que se había planteado públicamente, el monto promedio rondaba los $5.000.\n\nLa mayoría estuvo integrada por concejales peronistas ligados al exintendente Fabián Gramajo, junto a otros bloques. Hay versiones distintas sobre si hubo conversaciones previas con la Intendencia para proponer cambios, pero esos planteos no prosperaron.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/que-cambio-en-el-presupuesto-2027-de-chimbas-recortes-aumentos-y-limites-para-mover-partidas_1798547246"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T10:31:53.864601-03:00"
+ },
+ {
+  "id": "419c16febc",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Alerta por tormentas el martes y viento fuerte el miércoles en San Juan",
+  "resumen": "Hay alerta amarilla por tormentas en cinco departamentos el martes 29 y después ráfagas de viento sur el miércoles 30. Conviene estar atentos porque se vienen dos días de cuidado.",
+  "cuerpo": "Según el Servicio Meteorológico Nacional, el martes 29 de diciembre hay alerta amarilla por tormentas en 25 de Mayo, Angaco, Caucete, San Martín y Valle Fértil. Se esperan lluvias fuertes en poco tiempo, con acumulados de entre 20 y 40 milímetros, además de rayos, posible granizo y ráfagas que podrían pasar los 70 km/h.\n\nPara el miércoles 30 de diciembre, los mismos cinco departamentos quedan con alerta amarilla por viento. El viento va a llegar del sur con velocidades de entre 40 y 60 km/h, pero las ráfagas podrían superar los 90 km/h, que es el dato que más llama la atención.\n\nEn criollo: primero tormenta, después viento fuerte. Si vas a estar en la calle o en el campo, mejor asegurá objetos sueltos y fijate el pronóstico en los canales oficiales antes de salir.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/san-juan-alerta-amarilla-anuncian-tormentas-fuertes-y-rafagas-mas-70-kmh-n6592298"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T10:31:53.864601-03:00"
+ },
+ {
+  "id": "6b34bc80fe",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "El Registro Civil de San Luis cerró 2026 con más de 128.000 trámites",
+  "resumen": "El Registro Civil de San Luis hizo un balance de su año: más de 128.000 prestaciones, con más atención en el interior y más documentos digitalizados.",
+  "cuerpo": "En San Luis, la dirección del Registro Civil y Capacidad de las Personas, que depende del Ministerio de Gobierno, cerró 2026 con más de 128.000 prestaciones registradas hasta el 23 de diciembre. El trabajo lo sostuvieron 280 agentes en 68 oficinas de la provincia.\n\nDe esos trámites, 46.164 fueron DNI y 4.988 pasaportes. También se registraron 4.150 nacimientos, 3.562 defunciones, 978 matrimonios (17 de ellos igualitarios), 914 uniones convivenciales (siete igualitarias) y 502 divorcios. Se emitieron 64.370 actas, 41.849 en papel y 22.521 digitales.\n\nUno de los ejes fue llevar el servicio al territorio: se hicieron 44 operativos de documentación, 25 de ellos entre septiembre y diciembre en escuelas rurales, y 163 trámites a domicilio. Además, se abrió una nueva seccional en Lavaisse, que no tenía este servicio, y se implementó el turno tarde en Quines, Juana Koslay y Unión.\n\nEn cuanto a novedades, el programa \"Tardes Respetuosas\" se extendió a toda la provincia y desde el 1 de octubre volvió la libreta de familia. Por otro lado, durante el año se digitalizaron 394.700 registros, y el acumulado llegó a 916.100, cerca del 60% del archivo general.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/29/1247404-el-registro-civil-de-san-luis-cierra-2026-con-mas-de-128-000-prestaciones/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T10:31:53.864601-03:00"
+ },
+ {
+  "id": "ed64fccc03",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Cuánto sale ir en colectivo a El Cóndor y La Lobería desde Viedma este verano",
+  "resumen": "En Viedma, el colectivo a los balnearios tendrá tarifas distintas para vecinos y visitantes, con cuatro salidas diarias durante la temporada 2026/2027.",
+  "cuerpo": "En Río Negro, la Municipalidad de Viedma dejó armado el esquema de transporte a los balnearios para la temporada de verano 2026/2027. La normativa que lo regula es la Ordenanza 9361, publicada en el Boletín Oficial Municipal, y también fija tarifas y horarios.\n\nEl boleto general para ir desde Viedma a El Cóndor cuesta $8.800, mientras que los residentes pagan $4.400. Para La Lobería, el pasaje es de $12.200 para no residentes y $6.100 para residentes. También hay tarifa estudiantil: $2.200 para El Cóndor y $3.050 para La Lobería.\n\nLa temporada va desde el 1 de diciembre hasta el último día de febrero. De lunes a viernes habrá cuatro salidas desde la terminal de Viedma hacia El Cóndor, a las 8, 14, 18 y 21. Los regresos desde El Cóndor serán a las 9, 15, 19 y 22.\n\nLos sábados, domingos y feriados también habrá cuatro frecuencias. Una de ellas, la que sale de Viedma a las 14, llega hasta El Cóndor a las 15 y sigue hasta La Lobería. Las otras tres mantienen el recorrido habitual a El Cóndor, con salidas a las 9, 18 y 21.\n\nEl recorrido a La Lobería queda incluido en la concesión de la empresa Ceferino, dentro de la reorganización del transporte público municipal.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/voy-turismo/cuanto-cuesta-ir-a-el-condor-y-la-loberia-en-colectivo-desde-viedma-y-que-horarios-habra-en-verano/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T10:31:53.864601-03:00"
+ },
+ {
+  "id": "829f13a7be",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Antes de salir de viaje, revisá la VTV y los neumáticos en Posadas",
+  "resumen": "En Posadas creció la demanda para hacer la VTV por las vacaciones. Desde la planta advierten que muchos autos llegan con fallas que pueden impedir que aprueben la revisión.",
+  "cuerpo": "En Misiones, con el receso de verano y el movimiento de turistas, subió la cantidad de gente que se acerca a hacer la Verificación Técnica Vehicular en Posadas. Según contó el director de la VTV Posadas, Danielo Vicente, en los últimos días la concurrencia fue muy alta y en diciembre casi no hubo turnos libres.\n\nVicente indicó que los precios vigentes desde el 1 de enero de 2026 son de $71.000 para automóviles y $82.800 para camionetas. También dijo que entre el 20% y el 25% de los autos revisados tiene observaciones, y que en los casos más graves el vehículo directamente no pasa.\n\nEntre las fallas que pueden llevar a un rechazo mencionó pérdidas de líquido de frenos, problemas en las rótulas y deficiencias en suspensión y dirección. En vehículos grandes, dijo, también aparecen problemas en los frenos neumáticos, algo que considera especialmente delicado.\n\nSi el auto recibe una calificación condicional, la normativa da 30 días corridos para arreglar lo que falla y volver a revisarlo. Ese plazo vence de forma fija y no se puede modificar.\n\nAntes de viajar, Vicente recomendó controlar la presión y la profundidad de los neumáticos, sobre todo si se viaja con equipaje o muchas personas, y tener cuidado con cubiertas gastadas cuando llueve.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101172942/vacaciones-seguridad-vial-fallas-vehiculo-vtv-verificacion/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T10:31:53.864601-03:00"
+ },
+ {
+  "id": "d8728a8726",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Hallan muerto a un abogado de Deán Funes en el baúl de un Audi en Córdoba",
+  "resumen": "Diego Britos, de 40 años, apareció asesinado de un disparo en la cabeza dentro de un auto abandonado en la capital cordobesa. La Policía busca a los responsables y no hay detenidos.",
+  "cuerpo": "El cuerpo de Diego Britos fue encontrado la noche del lunes 28 de diciembre dentro del baúl de un Audi TT blanco, en la calle Unquillo al 700, en barrio Hipólito Yrigoyen, en la ciudad de Córdoba. Según los primeros informes, tenía un disparo en la cabeza hecho a corta distancia y signos de golpes. Vecinos habían avisado a la Policía por el auto, que tenía una ventanilla rota.\n\nBritos tenía 40 años, era padre de dos hijos y trabajaba junto a su padre, Ricardo, en un estudio jurídico de San José de la Dormida. Su familia denunció la desaparición horas antes del hallazgo. Según lo que se reconstruyó, la mañana del lunes había hecho trámites en los tribunales de Deán Funes, vinculados a un desalojo.\n\nLa investigación está a cargo de la Fiscalía de Distrito 3, Turno 4. Los investigadores analizan si lo mataron en otro lugar y después trasladaron el cuerpo, y también revisan cámaras de seguridad y testimonios de vecinos. Por ahora no se confirmó si el crimen tiene relación con su trabajo.\n\nEn Deán Funes se hicieron rastrillajes en la zona de Bombero Medina y Ramón Vivas, cerca de la ruta nacional 60, buscando el celular del abogado y posibles pistas. Hasta ahora no hubo detenciones ni personas imputadas. El cuerpo fue llevado a la morgue para la autopsia.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/seguridad/cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi-nid29122026/"
+   },
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/conmocion-en-cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi_1798539226"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/cordoba/cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi-adSqy0u7AHiR"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-29T10:31:53.864601-03:00"
+ },
+ {
   "id": "430093b258",
   "region": "sanjuan",
   "provincia": "",

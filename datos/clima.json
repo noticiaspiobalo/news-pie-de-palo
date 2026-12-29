@@ -1,84 +1,84 @@
 {
- "hora": "2026-12-29T09:09-03:00",
+ "hora": "2026-12-29T10:31-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 29,
+   "temp": 31,
    "estado": "Despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 27,
-   "estado": "Algo nublado"
+   "temp": 28,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "San Luis",
-   "temp": 25,
+   "temp": 28,
    "estado": "Casi despejado"
   },
   {
    "nombre": "Córdoba",
-   "temp": 26,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Santa Fe",
-   "temp": 25,
-   "estado": "Algo nublado"
-  },
-  {
-   "nombre": "Tucumán",
-   "temp": 25,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Jujuy",
-   "temp": 20,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Santiago del Estero",
-   "temp": 27,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Catamarca",
    "temp": 28,
    "estado": "Despejado"
   },
   {
+   "nombre": "Santa Fe",
+   "temp": 27,
+   "estado": "Casi despejado"
+  },
+  {
+   "nombre": "Tucumán",
+   "temp": 28,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Jujuy",
+   "temp": 23,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Santiago del Estero",
+   "temp": 30,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Catamarca",
+   "temp": 30,
+   "estado": "Despejado"
+  },
+  {
    "nombre": "Neuquén",
-   "temp": 21,
+   "temp": 24,
    "estado": "Despejado"
   },
   {
    "nombre": "Viedma",
-   "temp": 20,
+   "temp": 21,
    "estado": "Despejado"
   },
   {
    "nombre": "La Plata",
-   "temp": 26,
+   "temp": 28,
    "estado": "Despejado"
   },
   {
    "nombre": "Posadas",
-   "temp": 25,
-   "estado": "Chaparrones"
+   "temp": 27,
+   "estado": "Tormenta"
   },
   {
    "nombre": "Resistencia",
-   "temp": 24,
+   "temp": 27,
    "estado": "Tormenta"
   },
   {
    "nombre": "Corrientes",
-   "temp": 25,
-   "estado": "Chaparrones"
+   "temp": 27,
+   "estado": "Tormenta"
   },
   {
    "nombre": "CABA",
-   "temp": 25,
+   "temp": 29,
    "estado": "Despejado"
   }
  ]
