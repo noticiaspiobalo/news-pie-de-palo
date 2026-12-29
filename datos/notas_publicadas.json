@@ -1,5 +1,96 @@
 [
  {
+  "id": "c3c1847c0c",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "Amnistía Internacional pidió prevención por las inundaciones en el Chaco",
+  "resumen": "La organización Amnistía Internacional puso el foco en las inundaciones en Chaco y reclamó políticas de prevención. Advirtió que los fenómenos climáticos extremos golpean distinto a cada comunidad.",
+  "cuerpo": "En Chaco, las inundaciones volvieron a poner en primer plano el reclamo por medidas de prevención. Según informó la organización, Amnistía Internacional llamó la atención sobre la situación en la provincia.\n\nLa organización sostuvo que los fenómenos climáticos extremos no afectan a todas las comunidades de la misma manera. Hay grupos que sufren más los daños y tienen menos herramientas para recuperarse.\n\nPor eso, el pedido es que los gobiernos trabajen en políticas de prevención que tengan en cuenta a quienes están más expuestos. Por ahora, no se informaron nuevos datos sobre la cantidad de afectados ni sobre medidas concretas.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/339084-amnistia-puso-el-foco-en-las-inundaciones-del-chaco-y-reclamo-politicas-de-prevencion"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T05:04:13.340481-03:00"
+ },
+ {
+  "id": "a7c7b71301",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Santilli y Bianco se cruzan por 2027 y la pelea por la gobernación bonaerense ya arrancó",
+  "resumen": "El jefe de Gabinete nacional, Diego Santilli, y el ministro de Gobierno bonaerense, Carlos Bianco, se tiraron críticas por la carrera electoral hacia 2027 en la provincia de Buenos Aires.",
+  "cuerpo": "En Buenos Aires, la carrera hacia 2027 empezó a calentarse. Diego Santilli, a quien La Libertad Avanza proyecta para pelear la gobernación, dijo que el año que viene buscará terminar con lo que llamó el \"modelo cubano\" del gobierno de Axel Kicillof. También lo describió como una \"anarquía\", con problemas de seguridad y falta de agua potable y cloacas. Santilli dijo que está dispuesto a encabezar la propuesta libertaria en el distrito más grande del país, y que va a acompañar al Presidente en lo que él disponga.\n\nSantilli también comparó la situación bonaerense con localidades como Bahía Blanca y San Nicolás, donde hubo inversiones industriales, y criticó que la Provincia les cargue más impuestos a los sectores productivos en lugar de bajarlos.\n\nLa respuesta llegó desde La Plata. Carlos Bianco, en su conferencia de prensa de los lunes, reclamó por las transferencias cortadas y las obras públicas paradas, y cuestionó que el jefe de Gabinete no conteste notas ni pedidos de la provincia. Bianco advirtió que los bonaerenses lo van a tener presente cuando Santilli salga a hacer campaña.\n\nBianco también marcó que Santilli pasó por distintas fuerzas políticas y ahora se presenta como ultralibertario. El cruce se da en un contexto de tensión entre Nación y Provincia por seguridad, reparto de recursos y financiamiento de obras. Según la Provincia, se perdieron o dejaron de percibir 31,6 billones de pesos desde que asumió Milei, aunque no hay más detalles sobre cómo se calculó.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/politica-y-economia/bianco-confirmo-el-dialogo-entre-kicillof-y-maximo-y-volvio-a-cruzar-a-santilli-politica-y-economia_1798476895"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T05:04:13.340481-03:00"
+ },
+ {
+  "id": "13f4949d58",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Incendio en Río Grande: murieron una cantante, su hija y su nieto",
+  "resumen": "En Río Grande, Tierra del Fuego, un incendio en una casa dejó tres muertos: la cantante Leticia Franco, su hija de 11 años y su nieto de 4. Por ahora no hay señales de que haya sido intencional.",
+  "cuerpo": "El fuego se desató el domingo cerca de las 14 en una casa de la calle ARA General Belgrano al 700, en el barrio El Milagro, de la Margen Sur. El aviso llegó al 911 y enseguida fueron al lugar la Policía y los bomberos. Cuando terminaron de apagarlo y de remover los escombros, encontraron los tres cuerpos.\n\nEl jefe de Bomberos de la Policía provincial, comisario inspector Cristian Sepúlveda, explicó que las dotaciones llegaron en menos de cinco minutos y que tardaron entre ocho y diez en dominar las llamas, después de forzar la puerta principal, que estaba trabada por dentro con la alarma activada. Según él, el fuego arrancó debajo de una cama en una habitación, no se usaron acelerantes y no aparecieron fallas en el gas ni en la luz. También señaló que el humo acumulado pudo hacer perder la orientación para encontrar la salida, y que la casa tenía rejas en las ventanas.\n\nFuentes judiciales indicaron que los primeros peritajes no apuntan a un incendio intencional y que el origen todavía no está confirmado. Otra versión cuenta que la Policía Científica no vio puertas ni ventanas forzadas. Hay informaciones distintas sobre si se van a hacer autopsias: una dice que no se ordenaron y otra que sí. La causa está en manos del juzgado de turno de la feria de verano, con el juez Raúl Sahade y la fiscal Mónica Macri.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/sociedad/tragedia-en-rio-grande-una-reconocida-cantante-local-murio-junto-a-una-hija-de-11-y-un-nieto-de-4-al-nid28122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/sociedad/incendio-en-rio-grande-murio-la-cantante-leticia-la-china-franco-de-39-anos-junto-a-su-hija-y-su-nieto-aVar62a25c1s"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-29T05:04:13.340481-03:00"
+ },
+ {
+  "id": "c911dd3ae0",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Difundieron el video del ataque con botella a una mujer en un bar de Villa Gesell",
+  "resumen": "Las cámaras del bar Sutton registraron la agresión a Martina Cantale en Nochebuena, que sufrió más de 40 puntos de sutura en el rostro. La agresora quedó detenida.",
+  "cuerpo": "Según la denuncia de Cantale, el conflicto empezó cuando le pidió a Catherina Melanie Cajal, de 32 años, que se corriera porque la estaba empujando. Cajal la insultó y la golpeó con una botella en la cara. Esa secuencia aparece en los primeros segundos del video.\n\nLa agresión le provocó heridas que requirieron 44 puntos de sutura en el rostro. Tras el ataque, Cajal se fue de la escena y la pareja de la víctima pidió ayuda para llevarla a atención médica. Cajal fue detenida y la causa quedó caratulada como lesiones graves.\n\nCantale publicó un video en Instagram para agradecer el apoyo recibido y contó que decidió bajar la exposición pública para dedicarse a la causa judicial. También expresó su temor a que la agresora sea liberada.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/sociedad/se-conocieron-las-imagenes-del-brutal-ataque-a-una-mujer-que-recibio-un-botellazo-en-la-cara-en-un-nid29122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T05:04:13.340481-03:00"
+ },
+ {
   "id": "4b5d6cd126",
   "region": "pais",
   "provincia": "",
