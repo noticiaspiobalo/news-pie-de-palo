@@ -1,5 +1,49 @@
 [
  {
+  "id": "b1d02751ad",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Calor y 34 grados hoy en Santiago del Estero, con tormentas que llegan de noche",
+  "resumen": "El Servicio Meteorológico Nacional anticipa un martes caluroso que se pone inestable hacia la noche, y un miércoles con tormentas fuertes en la antesala de Año Nuevo.",
+  "cuerpo": "Según el Servicio Meteorológico Nacional, el último martes del año arranca con cielo mayormente nublado y una mínima de 22 grados. Por la tarde el termómetro llega a 34, así que se va a sentir bastante el calorcito.\n\nLa inestabilidad se empieza a notar recién cerca de la noche, cuando podrían caer tormentas aisladas. La probabilidad de lluvia va del 10% al 40%, y la temperatura baja a unos 30 grados.\n\nEl miércoles 30 de diciembre es el día más complicado. El organismo pronostica tormentas fuertes desde la madrugada hasta la tarde, con chances de lluvia entre el 40% y el 70%. Además, a la tarde el viento gira hacia el sur, con ráfagas que podrían llegar a los 59 km/h. La máxima sería de 32 grados.\n\nHacia la noche del miércoles la temperatura baja hasta los 24 grados y las lluvias pierden fuerza, aunque todavía puede haber algún chaparrón. Conviene estar atentos al pronóstico si tenés planes para esos días.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577755/tiempo-santiago-estero-para-este-martes-29-diciembre-2026-calor-34c-maxima-posibles-tormentas-hacia-noche"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T02:24:37.270326-03:00"
+ },
+ {
+  "id": "e52f874342",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Estados Unidos atacó Cuba y cancela vuelos a la isla con repercusiones en la región",
+  "resumen": "Estados Unidos hizo un ataque militar contra Cuba y la FAA prohibió a sus aerolíneas sobrevolar la isla. Analistas advierten que la inestabilidad podría afectar a toda la región.",
+  "cuerpo": "En Cuba, el presidente Donald Trump confirmó un ataque militar de Estados Unidos y dijo que la operación destruyó las armas ofensivas del país caribeño. Es la confrontación más directa entre ambos países desde la invasión de Bahía de Cochinos en 1961.\n\nLa Administración Federal de Aviación de Estados Unidos prohibió temporalmente a aerolíneas, pilotos y aviones con registro estadounidense sobrevolar el espacio aéreo cubano. American Airlines canceló sus vuelos entre Venezuela y Miami ese mismo día, lo que complica la conectividad de la región.\n\nLa isla tiene cerca de 10 millones de habitantes que ya venían con un fuerte deterioro en sus condiciones de vida por sanciones económicas adicionales. Analistas advierten que una mayor inestabilidad podría convertirse rápido en una emergencia regional.\n\nEl ministro de Asuntos Exteriores de China, Wang Yi, condenó los ataques y dijo que su país apoya a Cuba en la defensa de su soberanía. Hay posturas distintas sobre la legalidad de la operación, y se sabe que Trump no buscó la aprobación del Congreso.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-la-habana-rompio-relaciones-con-washington-y-trump-no-descarto-nid29122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T02:24:37.270326-03:00"
+ },
+ {
   "id": "efe5874f5d",
   "region": "sanjuan",
   "provincia": "",
