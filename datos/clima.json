@@ -1,14 +1,14 @@
 {
- "hora": "2026-12-29T02:24-03:00",
+ "hora": "2026-12-29T03:48-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 28,
+   "temp": 27,
    "estado": "Despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 28,
+   "temp": 26,
    "estado": "Despejado"
   },
   {
@@ -18,17 +18,17 @@
   },
   {
    "nombre": "Córdoba",
-   "temp": 22,
+   "temp": 21,
    "estado": "Despejado"
   },
   {
    "nombre": "Santa Fe",
-   "temp": 23,
+   "temp": 22,
    "estado": "Despejado"
   },
   {
    "nombre": "Tucumán",
-   "temp": 23,
+   "temp": 21,
    "estado": "Despejado"
   },
   {
@@ -38,22 +38,22 @@
   },
   {
    "nombre": "Santiago del Estero",
-   "temp": 25,
+   "temp": 24,
    "estado": "Despejado"
   },
   {
    "nombre": "Catamarca",
-   "temp": 25,
+   "temp": 24,
    "estado": "Despejado"
   },
   {
    "nombre": "Neuquén",
-   "temp": 20,
+   "temp": 19,
    "estado": "Despejado"
   },
   {
    "nombre": "Viedma",
-   "temp": 22,
+   "temp": 20,
    "estado": "Despejado"
   },
   {
@@ -64,7 +64,7 @@
   {
    "nombre": "Posadas",
    "temp": 24,
-   "estado": "Llovizna"
+   "estado": "Nublado"
   },
   {
    "nombre": "Resistencia",
@@ -73,12 +73,12 @@
   },
   {
    "nombre": "Corrientes",
-   "temp": 25,
-   "estado": "Tormenta"
+   "temp": 24,
+   "estado": "Chaparrones"
   },
   {
    "nombre": "CABA",
-   "temp": 24,
+   "temp": 23,
    "estado": "Despejado"
   }
  ]

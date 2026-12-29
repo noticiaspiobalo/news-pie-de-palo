@@ -1,56 +1,4 @@
 {
- "https://www.eldia.com/policiales/crimen-en-la-nochebuena-de-la-plata-mato-a-su-padre-a-punaladas-y-quedo-detenido-policiales_1798203600": {
-  "resumen": {
-   "titulo": "Navidad trágica en La Plata: un hombre de 64 años murió a manos de su hijo",
-   "resumen": "En La Plata, un hombre de 64 años fue asesinado a puñaladas por su hijo de 25 durante la Nochebuena. El acusado quedó detenido y su caso va a incluir una evaluación de salud mental.",
-   "cuerpo": "En La Plata, la Nochebuena terminó con un parricidio que dejó conmocionado a todo el barrio San Carlos. Según informaron voceros del caso, Diego Richard Flores de Souza, de 64 años y de nacionalidad uruguaya, murió apuñalado dentro de su casa, en la zona de 49 entre 143 y 144.\n\nSe supo que el joven estaría mal de salud mental: voceros del caso indicaron que padece esquizofrenia. Esto deberá ser evaluado por profesionales para saber si comprendía lo que hacía y si podía dirigir sus acciones. Tener este diagnóstico no significa, por sí solo, que la persona sea inimputable.\n\nTambién se supo que familiares presentes en la casa señalaron que no sería la primera vez que el joven intentaba matar a su padre. Los investigadores deberán confirmar si existían antecedentes concretos de violencia.\n\nLa causa está a cargo del fiscal Álvaro Garganta, de la UFI N° 16 de La Plata. El hijo quedó aprehendido y a disposición de la Justicia, acusado de homicidio agravado por el vínculo.",
-   "categoria": "policiales",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-26T02:33:25.702997-03:00",
-  "v": 7
- },
- "https://www.diarioepoca.com/1398443-detuvieron-a-un-hombre-al-recuperar-una-moto-y-un-televisor": {
-  "resumen": {
-   "titulo": "En Corrientes detuvieron a un hombre y recuperaron una moto y un televisor robados",
-   "resumen": "En Corrientes la Policía detuvo a un hombre y recuperó una moto y un televisor que habían sido robados. Un sospechoso se escapó durante uno de los allanamientos.",
-   "cuerpo": "En Corrientes, los operativos se hicieron en la capital de la provincia, en Paso de los Libres y en Santa Rosa. Según informaron las fuentes oficiales, en esos procedimientos se detuvo a un hombre y se recuperaron los objetos denunciados.\n\nEntre lo recuperado también apareció una cartera que le habían robado a una mujer mayor. Se trata de un hecho que afectó directamente a una vecina de la provincia y que ahora tiene una parte de sus pertenencias de vuelta.\n\nEn una de las requisas, el sospechoso logró escapar antes de que lo atraparan. No se informaron más datos sobre esa persona en los textos disponibles.\n\nPor ahora, la información que circula no detalla la cantidad de allanamientos ni si hay más personas investigadas.",
-   "categoria": "policiales",
-   "exclusiva": false,
-   "alertas": [
-    "Nombre que no está en la fuente: policia"
-   ]
-  },
-  "cuando": "2026-12-26T02:33:28.391323-03:00",
-  "v": 7
- },
- "https://www.diariodecuyo.com.ar/argentina/por-las-inundaciones-el-gobierno-le-giro-19500-millones-cinco-provincias-afectadas-n6592049|https://www.perfil.com/sociedad/inundaciones-por-el-nino-el-gobierno-giro-19.500-millones-y-un-temporal-golpeo-tucuman-aeLYN2x3Jo4I": {
-  "resumen": {
-   "titulo": "El Gobierno giró $19.500 millones a cinco provincias por las inundaciones de El Niño",
-   "resumen": "Nación mandó ATN a Córdoba, Formosa, Misiones, Chaco y Corrientes por las crecidas. En diciembre ya suma $32.500 millones y el fenómeno seguiría hasta marzo de 2027.",
-   "cuerpo": "Según se informó desde el Gobierno nacional, los nuevos envíos de Aportes del Tesoro Nacional (ATN) suman $19.500 millones. Córdoba recibió $5.000 millones, Formosa, Misiones y Chaco $4.000 millones cada una, y Corrientes $2.500 millones. Son fondos para las provincias golpeadas por las lluvias y las crecidas de los ríos.\n\nCon este giro, el total de ATN de diciembre llega a $32.500 millones. Antes, el 9 de diciembre se habían repartido $13.000 millones entre Misiones, Santa Fe, Corrientes y Jujuy. Corrientes y Misiones ya recibieron dos envíos en el mes.\n\nUn dato que llamó la atención es que Formosa, gobernada por Gildo Insfrán, recibió ATN por primera vez en lo que va de la gestión de Javier Milei, según datos de la consultora Politikon Chaco. Desde el inicio de 2026, los ATN totalizan $235.500 millones repartidos entre 16 provincias, con Misiones como la más beneficiada.\n\nEl fenómeno de El Niño empezó este año y se espera que dure hasta marzo de 2027, con más lluvias, tormentas fuertes y riesgo de inundaciones en gran parte del país. En el norte, se sumaron alertas meteorológicas en varias provincias.\n\nEn Tucumán, un temporal en la Nochebuena dejó calles anegadas, cortes de luz y familias aisladas, y un chico de 12 años murió electrocutado. Las lluvias superaron los 200 milímetros en algunas localidades de la provincia.",
-   "categoria": "economía",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-26T02:33:32.136870-03:00",
-  "v": 7
- },
- "https://www.lanacion.com.ar/el-mundo/guerra-en-ucrania-rusia-lanzo-un-poderoso-ataque-contra-kiev-tras-el-alto-al-fuego-por-navidad-nid25122026/|https://www.perfil.com/internacional/tras-la-tregua-de-navidad-rusia-lanzo-misiles-contra-kiev-la-capital-de-ucrania-aZeEP9R9wlf6": {
-  "resumen": {
-   "titulo": "Rusia atacó Kiev con misiles apenas terminó la tregua de Navidad",
-   "resumen": "Después del alto el fuego por Navidad, Rusia lanzó misiles balísticos contra la capital de Ucrania, que dejaron cortes de luz y de agua.",
-   "cuerpo": "En Ucrania, Rusia lanzó una serie de ataques con misiles balísticos contra Kiev, la capital, apenas terminó el primer alto el fuego pactado por las fiestas. Según informó el alcalde Vitali Klitschko, la ciudad quedó bajo ataque y pidió a la población que se quede en los refugios. Los bombardeos provocaron cortes de luz y de agua.\n\nEn la región de Donetsk, el gobernador Vadim Filashkin informó que las fuerzas rusas bombardearon 13 localidades en las últimas 24 horas. En Sloviansk, a unos 15 kilómetros del frente, un ataque con drones dejó un muerto y un herido, y en la aldea cercana de Malotaranivka murió otra persona. En total, se informaron dos muertos y seis heridos en la región.\n\nEl Ministerio de Defensa ruso acusó a Ucrania de violar el cese de combates en 3556 ocasiones. Desde Ucrania, en cambio, se dijo que el alto el fuego casi se respetó, con incidentes menores en el frente, aunque ahora los ataques volvieron con fuerza.\n\nEl enviado estadounidense Jared Kushner, que participa de las negociaciones, expresó en la red social X su deseo de que la paz dure. Por su parte, Zelensky propuso que no se reanuden las hostilidades después de las treguas, pero el Kremlin dijo que el cese al fuego seguía en curso. Según se supo, Moscú no aceptó extender la pausa.\n\nLas próximas treguas de 48 horas están previstas del 31 de diciembre al 2 de enero, por Año Nuevo, y del 6 al 8 de enero, por la Navidad ortodoxa.",
-   "categoria": "otros",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-26T02:33:35.843721-03:00",
-  "v": 7
- },
  "https://www.eldia.com/politica-y-economia/el-pj-ante-el-desafio-de-ordenar-la-disputa-por-la-sucesion-de-kicillof-politica-y-economia_1798258391": {
   "resumen": {
    "titulo": "El PJ bonaerense busca ordenar la pelea por la sucesión de Kicillof",
@@ -5765,6 +5713,44 @@
    "alertas": []
   },
   "cuando": "2026-12-29T02:25:16.141242-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/seguridad/estaba-todo-oscuro-no-se-veian-burbujas-ni-una-mano-dijo-un-amigo-de-facundo-herrera-el-joven-que-nid28122026/": {
+  "resumen": {
+   "titulo": "Buscan en el río Luján a un joven de 22 años que cayó de un barco en Tigre",
+   "resumen": "Desde la madrugada del lunes, Prefectura busca a Facundo Herrera, de 22 años, que se cayó al agua en el río Luján durante una fiesta de fin de año. Su paradero sigue sin confirmarse.",
+   "cuerpo": "Facundo tiene 22 años y, de acuerdo con lo que se informó, estaba en un festejo de fin de año con compañeros de trabajo. Al caer no tenía chaleco salvavidas. Vestía una remera beige con el número 8 en bordó y un pantalón corto beige.\n\nLa búsqueda arrancó poco después del aviso, con embarcaciones y personal especializado. Durante la mañana del lunes se sumaron buzos y medios aéreos para revisar más sectores del río.\n\nSegún se contó, uno de los participantes de la salida describió que el agua estaba muy oscura y que no se veía nada en el momento de la caída. Además, el padre del joven dijo que su hijo no sabe nadar.\n\nHasta el cierre de esta nota, no hay novedades confirmadas sobre el paradero de Facundo. El operativo sigue en marcha.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-29T03:48:43.895774-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/politica/milei-y-bullrich-con-la-primera-vuelta-en-la-mira-de-los-canones-electorales-nid29122026/": {
+  "resumen": {
+   "titulo": "Milei apunta a ganar en primera vuelta como en 2019: cómo funciona la regla del 45%",
+   "resumen": "El oficialismo busca repetir la lógica electoral de 2019 para ganar la presidencia sin balotaje, con más del 45% de los votos. Hay dudas por el contexto internacional.",
+   "cuerpo": "Desde el oficialismo, según se ve en la nota, se mira con ganas la elección presidencial de 2019, cuando la fórmula de Alberto Fernández y Cristina Kirchner ganó en primera vuelta con 48,1% contra 40,3% de Mauricio Macri.\n\nLa regla que se menciona es la del artículo 97 de la Constitución: si la fórmula más votada supera el 45% de los votos afirmativos válidos, gana sin necesidad de segunda vuelta, aunque la diferencia con la que sigue sea menor a 10 puntos.\n\nEn el mismo análisis aparece otra lectura de 2019: la derrota sorpresiva del oficialismo macrista en las PASO, que según se cuenta preocupa a parte del entorno de Patricia Bullrich.\n\nEl contexto también pesa. Se señala que la incertidumbre internacional, con el conflicto en Cuba y el avance de la inteligencia artificial, puede afectar a la economía en un año electoral.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-29T03:48:47.742805-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/sociedad/el-caudal-es-monstruoso-las-12-horas-dramaticas-de-paso-de-la-patria-que-continua-bajo-el-agua-y-sin-nid28122026/": {
+  "resumen": {
+   "titulo": "Paso de la Patria, bajo el agua: el Paraná dejó 80% de la ciudad inundada",
+   "resumen": "Una crecida histórica del Paraná en Corrientes tiene a Paso de la Patria bajo el agua y sin saber cuándo va a bajar. El verano, la principal fuente de trabajo, ya se perdió para muchos.",
+   "cuerpo": "En Corrientes, la ciudad de Paso de la Patria lleva una semana con inundaciones. Según la intendencia, entre el 80% y el 85% del pueblo está bajo el agua en algún grado, y el nivel del río llegó a 8,8 metros sobre la base del Paraná en solo 12 horas. Hay vecinos que hablan de 8,9 metros.\n\nLa crecida es la segunda más grande de la historia del lugar y está a muy pocos metros de romper el récord. El Instituto Nacional del Agua informó que el río dejó de subir, pero los vecinos dicen que el agua sigue creciendo en algunas calles.\n\nComerciantes, guías de pesca y familias intentan salvar lo que pueden. Muchos viven del turismo de verano, que este año se perdió casi por completo. Hay quienes ya piensan en vender el auto para aguantar algunos meses.\n\nEn toda la región, la emergencia lleva casi tres semanas, con inundaciones en Paraguay y el Litoral argentino. Del otro lado de la frontera se reportaron 23 muertes por ahogamiento o electrocución tras el temporal del 8 de diciembre.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-29T03:48:51.479723-03:00",
   "v": 7
  }
 }

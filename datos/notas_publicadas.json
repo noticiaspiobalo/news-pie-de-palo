@@ -1,5 +1,72 @@
 [
  {
+  "id": "4b5d6cd126",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Buscan en el río Luján a un joven de 22 años que cayó de un barco en Tigre",
+  "resumen": "Desde la madrugada del lunes, Prefectura busca a Facundo Herrera, de 22 años, que se cayó al agua en el río Luján durante una fiesta de fin de año. Su paradero sigue sin confirmarse.",
+  "cuerpo": "Facundo tiene 22 años y, de acuerdo con lo que se informó, estaba en un festejo de fin de año con compañeros de trabajo. Al caer no tenía chaleco salvavidas. Vestía una remera beige con el número 8 en bordó y un pantalón corto beige.\n\nLa búsqueda arrancó poco después del aviso, con embarcaciones y personal especializado. Durante la mañana del lunes se sumaron buzos y medios aéreos para revisar más sectores del río.\n\nSegún se contó, uno de los participantes de la salida describió que el agua estaba muy oscura y que no se veía nada en el momento de la caída. Además, el padre del joven dijo que su hijo no sabe nadar.\n\nHasta el cierre de esta nota, no hay novedades confirmadas sobre el paradero de Facundo. El operativo sigue en marcha.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/seguridad/estaba-todo-oscuro-no-se-veian-burbujas-ni-una-mano-dijo-un-amigo-de-facundo-herrera-el-joven-que-nid28122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T03:48:20.178366-03:00"
+ },
+ {
+  "id": "b09f254920",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Milei apunta a ganar en primera vuelta como en 2019: cómo funciona la regla del 45%",
+  "resumen": "El oficialismo busca repetir la lógica electoral de 2019 para ganar la presidencia sin balotaje, con más del 45% de los votos. Hay dudas por el contexto internacional.",
+  "cuerpo": "Desde el oficialismo, según se ve en la nota, se mira con ganas la elección presidencial de 2019, cuando la fórmula de Alberto Fernández y Cristina Kirchner ganó en primera vuelta con 48,1% contra 40,3% de Mauricio Macri.\n\nLa regla que se menciona es la del artículo 97 de la Constitución: si la fórmula más votada supera el 45% de los votos afirmativos válidos, gana sin necesidad de segunda vuelta, aunque la diferencia con la que sigue sea menor a 10 puntos.\n\nEn el mismo análisis aparece otra lectura de 2019: la derrota sorpresiva del oficialismo macrista en las PASO, que según se cuenta preocupa a parte del entorno de Patricia Bullrich.\n\nEl contexto también pesa. Se señala que la incertidumbre internacional, con el conflicto en Cuba y el avance de la inteligencia artificial, puede afectar a la economía en un año electoral.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/milei-y-bullrich-con-la-primera-vuelta-en-la-mira-de-los-canones-electorales-nid29122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T03:48:20.178366-03:00"
+ },
+ {
+  "id": "bfcc5e7390",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Paso de la Patria, bajo el agua: el Paraná dejó 80% de la ciudad inundada",
+  "resumen": "Una crecida histórica del Paraná en Corrientes tiene a Paso de la Patria bajo el agua y sin saber cuándo va a bajar. El verano, la principal fuente de trabajo, ya se perdió para muchos.",
+  "cuerpo": "En Corrientes, la ciudad de Paso de la Patria lleva una semana con inundaciones. Según la intendencia, entre el 80% y el 85% del pueblo está bajo el agua en algún grado, y el nivel del río llegó a 8,8 metros sobre la base del Paraná en solo 12 horas. Hay vecinos que hablan de 8,9 metros.\n\nLa crecida es la segunda más grande de la historia del lugar y está a muy pocos metros de romper el récord. El Instituto Nacional del Agua informó que el río dejó de subir, pero los vecinos dicen que el agua sigue creciendo en algunas calles.\n\nComerciantes, guías de pesca y familias intentan salvar lo que pueden. Muchos viven del turismo de verano, que este año se perdió casi por completo. Hay quienes ya piensan en vender el auto para aguantar algunos meses.\n\nEn toda la región, la emergencia lleva casi tres semanas, con inundaciones en Paraguay y el Litoral argentino. Del otro lado de la frontera se reportaron 23 muertes por ahogamiento o electrocución tras el temporal del 8 de diciembre.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/sociedad/el-caudal-es-monstruoso-las-12-horas-dramaticas-de-paso-de-la-patria-que-continua-bajo-el-agua-y-sin-nid28122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T03:48:20.178366-03:00"
+ },
+ {
   "id": "b1d02751ad",
   "region": "provincias",
   "provincia": "Santiago del Estero",
