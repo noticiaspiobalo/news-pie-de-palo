@@ -1,5 +1,243 @@
 [
  {
+  "id": "3265600461",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Jubilaciones suben 1,52% en enero: la mínima queda en $460.694,41",
+  "resumen": "La ANSES oficializó un aumento del 1,52% para jubilaciones, pensiones y asignaciones familiares en enero. Con el bono de $70.000, la jubilación mínima pasa de $530.000.",
+  "cuerpo": "El aumento sale de la inflación del último mes y se aplica a todas las jubilaciones y pensiones del sistema previsional. Según la Resolución 347/2026 de la ANSES, publicada en el Boletín Oficial, la jubilación mínima queda en $460.694,41 y la máxima en $3.100.037,10.\n\nA la mínima se le suma el bono extraordinario de $70.000 que confirmó el Gobierno para quienes cobran los haberes más bajos, así que quienes cobran la mínima llegan a $530.694,41. La Pensión Universal para el Adulto Mayor queda en $368.555,53 y la Prestación Básica Universal en $210.746,66.\n\nEl mismo porcentaje se aplica a las asignaciones familiares, según la Resolución 349/2026. La Asignación Universal por Hijo y la Asignación Universal por Embarazo pasan a $165.554, y la asignación por hijo del primer rango de ingresos queda en $82.789.\n\nOjo que las familias con ingresos mayores a $3.393.624 quedan afuera del cobro de asignaciones familiares. Los nuevos montos rigen para los pagos de enero de 2027.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/economia/oficializaron-el-aumento-de-las-jubilaciones-y-asignaciones-para-el-mes-de-enero-de-cuanto-sera-el-haber-minimo_1798625524"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/argentina/jubilaciones-y-asignaciones-oficializaron-un-aumento-del-152-enero-y-asi-quedan-los-montos-n6592406"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-30T09:42:24.544433-03:00"
+ },
+ {
+  "id": "e7a7898819",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Subió el caudal del río Jáchal: piden no meterse al cauce por ningún motivo",
+  "resumen": "Desde el municipio de Jáchal pidieron a la gente que no se acerque al lecho del río, porque el agua subió y el cauce avanza con más fuerza de lo habitual.",
+  "cuerpo": "El Centro de Operaciones de Emergencias Municipales de Jáchal emitió un comunicado pidiendo a los vecinos y a quienes lleguen al departamento que no ingresen al río bajo ninguna circunstancia. La razón es el aumento del caudal, que se da por un mayor volumen de agua liberado desde el dique Cuesta del Viento, según explicaron desde el municipio.\n\nEl comunicado está firmado por Marcelo Clavel, subrogante de la Dirección del COEM, y remarca que el agua avanza con más fuerza y en un volumen mayor al que se veía antes. Desde el municipio advirtieron que el riesgo alcanza tanto a personas como a animales.\n\nTambién se supo que varios vecinos se acercaron a la zona para ver la crecida, algo que las autoridades pidieron evitar. Desde el COEM llamaron a la responsabilidad de toda la comunidad y a cumplir las recomendaciones de seguridad para prevenir accidentes.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/aumento-el-caudal-del-rio-jachal-y-evitar-inconvenientes-piden-no-ingresar-al-cauce-ninguna-circunstancia-n6592411"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T09:42:24.544433-03:00"
+ },
+ {
+  "id": "72efffa263",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Espejo respondió a Kuchen y dice que la Municipalidad de Jáchal está a derecho",
+  "resumen": "El intendente de Jáchal, Matías Espejo, contestó la acusación del arquitecto Guillermo Kuchen por una deuda millonaria del municipio.",
+  "cuerpo": "Uno de los puntos fue la intervención en las salas velatorias municipales, inauguradas en junio de 2025. Según el intendente, hay un monto pendiente de unos 3 millones de pesos que no se pagó porque los trabajos no se terminaron como estaba acordado. También mencionó trabajos en la Ciudad de los Niños, donde faltaría completar la certificación del techado de uno de los salones.\n\nEl tercer caso es un inmueble privado donde funcionaba ADEL, un predio que no es del municipio. Según Espejo, las obras empezaron con reparaciones en la losa y después se sumaron otras tareas que tampoco quedaron terminadas, lo que habría traído problemas a los dueños.\n\nEspejo separó el reclamo económico de las diferencias personales con Kuchen, y dijo que ya le envió cartas documento por los agravios. Remarcó que, en lo institucional, todas las actuaciones están a derecho.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/politica/espejo-le-respondio-a-kuchen-tras-la-acusacion-por-una-deuda-del-municipio-de-jachal-estamos-a-derecho_1798632734"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T09:42:24.544433-03:00"
+ },
+ {
+  "id": "42586d20d9",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "En Nueva Escocia, análisis confirman botulismo en perros y descartan agroquímicos",
+  "resumen": "Estudios oficiales confirmaron botulismo tipo C en tres perros de un campo de Nueva Escocia, en San Luis. No encontraron agroquímicos en el agua ni en la tierra.",
+  "cuerpo": "En San Luis, las pruebas hechas después de una denuncia por animales muertos en un campo de Nueva Escocia dieron el resultado: los tres perros que estaban enfermos tenían botulismo tipo C. Según informó el Ministerio de Desarrollo Productivo Sustentable, esa es la toxina que los afectó.\n\nLa denuncia hablaba de un avión que habría sobrevolado el lugar, de aves muertas y de perros con síntomas graves. Después de la inspección, los controles marcaron varios problemas en el establecimiento: agua estancada en los bebederos, aves sueltas, corrales de cerdos con mucha basura y falta de inscripción en el registro de productores. También encontraron carbón en la comida de las aves, algo tóxico para ellas.\n\nLos análisis de agua y suelo no detectaron ninguno de los más de 100 agroquímicos buscados. Además, los controles de la sangre de los perros dieron dentro de lo normal, lo que también descarta una intoxicación por químicos.\n\nDesde el ministerio remarcaron que, ante una sospecha así, conviene hacer la denuncia en el organismo competente para que se pueda investigar qué pasó.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/30/1247794-el-ministerio-de-desarrollo-comunico-los-resultados-de-los-estudios-sobre-el-caso-de-nueva-escocia/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T09:42:24.544433-03:00"
+ },
+ {
+  "id": "931c12ed7a",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "Villa Mercedes fue sede de un encuentro nacional de brigadistas de emergencia",
+  "resumen": "En San Luis, la Zona de Actividades Logísticas de Villa Mercedes recibió una jornada nacional de capacitación para brigadistas, profesionales y estudiantes.",
+  "cuerpo": "La formación se hizo en la Zona de Actividades Logísticas (ZAL) de Villa Mercedes, un predio que depende del ministerio de Desarrollo Productivo Sustentable de la provincia. Diez instructores estuvieron a cargo, y también participaron representantes de Primeros Auxilios Laborales, del CEEMAP de Villa Mercedes y del Servicio de Emergencias Médicas de la Provincia (SEMPRO).\n\nEl eje fue saber qué hacer en el arranque de un incidente, cuando todavía no llegó el cuerpo de Bomberos. Se vieron temas como el Sistema de Comando de Incidentes, cómo organizar los recursos disponibles y cómo comunicarse durante una intervención.\n\nLa parte práctica se hizo en distintos sectores del predio. Hubo ejercicios de control de incendios con equipos de protección y respiración autónoma, búsqueda y rescate en espacios cerrados, maniobras en altura y simulacros sanitarios. Para eso usaron locomotoras, vagones y un camión bitren, y también hubo una práctica de reanimación cardiopulmonar con 20 muñecos de entrenamiento.\n\nEn una de las simulaciones se mostró el uso de un dron con sensor térmico para obtener imágenes durante una búsqueda. La ingeniera María Eugenia Corso, del INTI, dio una charla sobre seguridad contra incendios en edificios, con foco en los materiales y sistemas constructivos.\n\nDesde la organización remarcaron que el objetivo es que los equipos se entrenen en situaciones reales y se coordinen mejor. Desde la ZAL señalaron que el predio puede albergar actividades de alcance nacional sin dejar de lado su función logística habitual.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/30/1247786-la-zona-de-actividades-logisticas-fue-sede-del-encuentro-nacional-de-brigadas-de-emergencias/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T09:42:24.544433-03:00"
+ },
+ {
+  "id": "a0a2ce5c1f",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Lucas Páez buscará la reelección como intendente de Senillosa con el apoyo de Figueroa",
+  "resumen": "El intendente de Senillosa, Lucas Páez, lanzó su candidatura a seguir en el cargo, con el respaldo del gobernador Rolando Figueroa y más de 2 mil personas en el acto.",
+  "cuerpo": "En Neuquén, el intendente de Senillosa, Lucas Páez, presentó oficialmente su candidatura a la reelección. El lanzamiento fue el martes en el gimnasio del Ex Obreros del Chocón, con la lista 191 de Comunidad, que también tendrá el apoyo de otras cinco colectoras. Sebastián Ortiz encabeza la lista de candidatos a concejales.\n\nEl gobernador Rolando Figueroa acompañó el acto y dijo que Páez se enfocó en hacer las obras que hacían falta: viviendas, gas en los barrios y escuelas. También llamó a seguir trabajando en equipo.\n\nPáez destacó como logros la inauguración de la Escuela 369, la primera escuela primaria nueva en 45 años, y la recuperación del CFP 34. Además, mencionó obras de gas para 520 familias del barrio CH y 60 de Costa de Limay, y que Senillosa llegó a 100 cuadras de asfalto con la meta de 200.\n\nComo próximas prioridades, el intendente nombró completar los servicios básicos en barrios y asentamientos, nuevas soluciones habitacionales y el paseo costero, con una primera etapa de casi cuatro kilómetros que ya fue incorporada al presupuesto provincial 2027.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/con-rolando-figueroa-comunidad-impulso-lucas-paez-la-reeleccion-como-intendente-senillosa-n1266738"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T09:42:24.544433-03:00"
+ },
+ {
+  "id": "c483faf8bb",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "En Viedma arrancan en enero las obras de la ruta al aeropuerto",
+  "resumen": "Desde la primera semana de enero empieza la repavimentación de la ruta que une Viedma con el aeropuerto, con un plazo de doce meses. Es una obra financiada con un préstamo de CAF.",
+  "cuerpo": "En Río Negro, en la capital Viedma, la provincia va a repavimentar y reacondicionar las rutas provinciales 1 y 51, que conectan la ciudad con el aeropuerto Gobernador Castello. Son 4,3 kilómetros que hoy están bastante deteriorados.\n\nLa obra costará 5.403 millones de pesos, unos 3,26 millones de dólares, y la hace la unión transitoria de las empresas Ingeniería y Arquitectura y Oriente Construcciones. El plazo es de doce meses. Según informó el gobierno provincial, el obrador ya se instaló y los trabajos arrancan en la primera semana de enero.\n\nEl proyecto también incluye dos rotondas, una en la intersección de las dos rutas y otra en el cruce de la ruta 51 con la avenida Perón. Además habrá iluminación, un derivador hacia el barrio Aeropuerto, señalización y un nuevo cruce para el ingreso al aeropuerto. También se pavimentará el acceso a la planta de combustible.\n\nLa zona es de rápida expansión y allí están el Distrito Sur, varios desarrollos privados, la Escuela de Cadetes de la Policía, el autódromo y el Penal N° 1. Por eso la obra es clave para mejorar la circulación.\n\nLa repavimentación forma parte de un paquete de 14 obras financiadas por CAF por más de 241.900 millones de pesos. Según datos oficiales, la provincia ya pagó casi 50.000 millones de pesos en anticipos y certificados, y el organismo hizo cuatro desembolsos por más de 47 millones de dólares, el último a comienzos de diciembre.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/politica/en-viedma-la-pavimentacion-de-la-ruta-al-aeropuerto-ya-tiene-obrador-y-se-inicia-en-enero-4851964/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T09:42:24.544433-03:00"
+ },
+ {
+  "id": "2b5e69dab7",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Un temporal de granizo y lluvia dejó inundaciones y cortes de luz en Córdoba capital",
+  "resumen": "Una fuerte tormenta con granizo golpeó la ciudad de Córdoba el martes a la noche. El río Suquía se desbordó, hubo cortes de luz y se cortó la Costanera.",
+  "cuerpo": "En Córdoba, un temporal con granizo, lluvia intensa y ráfagas de viento cayó el martes a la noche sobre la capital. Según la Municipalidad, en la zona del sudoeste se acumularon 43,6 milímetros de agua en menos de una hora, entre las 20:35 y las 21:10.\n\nLa Costanera fue el punto más complicado. Por el aumento repentino del caudal del río Suquía, la Municipalidad cortó la circulación en varios tramos, como medida preventiva. En un video que circuló en redes se ve una camioneta arrastrada por la corriente cerca del puente Maldonado. Todavía no se sabe cómo llegó ahí ni si había gente adentro.\n\nTambién hubo problemas con la luz en varios barrios. La Empresa Provincial de Energía de Córdoba (Epec) informó que ya normalizó el servicio en algunos sectores, pero en otros seguían los trabajos. Además, la gente reportó caída de árboles, calles anegadas y destrozos en autos estacionados por el granizo.\n\nEl Servicio Meteorológico Nacional mantuvo alertas por tormentas para el miércoles en la ciudad de Córdoba y el norte de la provincia, y se esperaba un descenso de temperatura. Ojo si andás por esa zona, conviene estar atento a los avisos.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/sociedad/un-fuerte-temporal-azoto-cordoba-caida-de-granizo-arboles-derribados-inundaciones-y-cortes-en-la-nid29122026/"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/argentina/un-fuerte-temporal-granizo-azoto-cordoba-inundaciones-cortes-luz-y-una-camioneta-arrastrada-el-rio-n6592398"
+   },
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/un-fuerte-temporal-de-granizo-y-lluvia-azoto-a-cordoba-inundaciones-cortes-de-luz-y-una-camioneta-arrastrada-por-el-rio_1798626300"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-30T09:42:24.544433-03:00"
+ },
+ {
+  "id": "e30f19360c",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Dólar hoy: cómo arrancó el miércoles 30 de diciembre el oficial y el blue",
+  "resumen": "El dólar oficial se vende a $1655 en el Banco Nación y el blue a $1720. Te contamos los precios y qué tener en cuenta si estás pensando en ahorrar.",
+  "cuerpo": "El dólar oficial cerró el martes en el Banco Nación con $1605 para comprar y $1655 para vender. Según las cotizaciones que se conocieron esta mañana, el precio de venta se mantiene en ese valor para el miércoles 30 de diciembre.\n\nEl dólar paralelo, o blue, se compra a $1700 y se vende a $1720. Su precio suele conocerse un poco más tarde que el oficial, cuando las financieras y cuevas del centro porteño empiezan a marcar sus valores, entre las 11 y las 11.30.\n\nTambién se informó que el riesgo país, el indicador que calcula JP Morgan, está en 794 puntos. Por otro lado, la criptomoneda Ether cotiza a US$1551,79.\n\nLos precios cambian durante el día, así que conviene chequear la cotización en el momento en que la necesites.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid30122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-a-cuanto-cotiza-este-miercoles-30-de-diciembre-aQnL19L1x0Gj"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T09:42:24.544433-03:00"
+ },
+ {
+  "id": "15324a1980",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Encontraron sin vida a Facundo Herrera, el joven que cayó de un yate en el río Luján",
+  "resumen": "Facundo Herrera, de 22 años, cayó de un yate durante una fiesta de fin de año y su cuerpo apareció tras el operativo de búsqueda. Su padre pide que se aclare si se cayó o lo empujaron.",
+  "cuerpo": "Según el reporte oficial, el patrón de la embarcación, Sebastián Emilio Botarda, avisó a Prefectura que habían perdido contacto visual con Facundo a las 00.30. El operativo de búsqueda arrancó a la 1, con buzos, embarcaciones y medios aéreos. Una fuente de la investigación señaló que la corriente en la zona era muy fuerte.\n\nHay versiones distintas sobre cuánta gente viajaba en el yate: algunos testimonios hablan de 18 personas y otros de más de 20. También se supo que había 25 salvavidas disponibles. Un amigo de Facundo afirmó que no había chalecos para todos y cuestionó la demora en la coordinación del operativo por diferencias de jurisdicción. Además, negó que hubiera habido una pelea antes de la caída.\n\nEl padre del joven, José Luis Herrera, habló tras el hallazgo, conmocionado. Dijo que no sabe si se cayó o lo empujaron, y pidió justicia y que se aclaren los hechos. Contó que su hijo no sabía nadar y no tenía chaleco, y que quiere hablar con el capitán del barco, que según él le dijo que el yate venía muy rápido.\n\nLa causa está a cargo de la fiscalía de Rincón de Milberg-Tigre Centro, que ahora tomará las medidas correspondientes. El cuerpo sería trasladado a la morgue y todavía no hay detalles del entierro.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/seguridad/hallaron-el-cuerpo-de-facundo-herrera-el-joven-desaparecido-tras-caer-de-un-barco-en-el-rio-lujan-nid30122026/"
+   },
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/encontraron-el-cuerpo-de-facundo-herrera-el-joven-que-era-buscado-de-manera-intensa-tras-caer-al-rio-lujan_1798629383"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T09:42:24.544433-03:00"
+ },
+ {
   "id": "89a77a1642",
   "region": "sanjuan",
   "provincia": "",
