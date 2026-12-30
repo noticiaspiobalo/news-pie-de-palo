@@ -1,5 +1,27 @@
 [
  {
+  "id": "9d44c0c191",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Kicillof reunió a intendentes: defenderán las PASO y volverán a pedir reelecciones indefinidas",
+  "resumen": "El gobernador bonaerense cerró el año con sus intendentes del MDF. Acordaron sostener las primarias provinciales y retomar en febrero la discusión sobre las reelecciones de los jefes comunales.",
+  "cuerpo": "En Buenos Aires, el gobernador Axel Kicillof juntó a unos 40 intendentes y funcionarios de su espacio, el Movimiento Derecho al Futuro, en un almuerzo en La Plata para hacer el balance del año político. El encuentro se hizo el lunes en el local de La Patria es el Otro, la agrupación que conduce Andrés Larroque.\n\nEl grupo acordó defender que las PASO sigan existiendo en la provincia. Las PASO son las primarias que se hacen antes de las elecciones para elegir candidatos. Kicillof ya había dicho que está a favor de mantenerlas.\n\nOtro tema que quedó pendiente es la reelección indefinida de los intendentes. La idea no se pudo aprobar este año, sobre todo por diferencias dentro del propio peronismo. Según se supo, el oficialismo quiere volver a discutirla en febrero, aunque todavía necesita acuerdos en la Legislatura y mejorar la relación con La Cámpora.\n\nEl espacio también busca disputar la sucesión del gobernador con candidatura propia, ya que Kicillof no puede volver a ser reelegido. Tampoco hay todavía una candidatura de consenso para el año que viene. Por otro lado, el gobernador seguirá recorriendo provincias durante 2027, aunque no formalizó una candidatura presidencial.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/politica-y-economia/kicillof-cierra-filas-con-intendentes-por-las-paso-politica-y-economia_1798610089"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T03:52:42.941370-03:00"
+ },
+ {
   "id": "9e55311d71",
   "region": "provincias",
   "provincia": "Buenos Aires",
@@ -18371,26 +18393,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-23T05:50:26.712987-03:00"
- },
- {
-  "id": "1e95cdf4e6",
-  "region": "pais",
-  "titulo": "Quienes quieran la ciudadanía de EE.UU. tendrán que declarar sus redes sociales desde 2027",
-  "resumen": "Desde el 19 de enero de 2027, el Uscis pedirá los nombres de usuario de redes sociales a quienes buscan la naturalización. Un abogado de inmigración recomienda declarar todas las cuentas y cuidar lo que se publica.",
-  "cuerpo": "El Servicio de Ciudadanía e Inmigración de Estados Unidos (Uscis) actualizó el Formulario N-400, el que se usa para pedir la ciudadanía. Ahora, quienes tienen green card y quieren naturalizarse deben informar los nombres de usuario que usaron en los últimos cinco años en Facebook, X e Instagram. Según el organismo, la medida busca reforzar las investigaciones de seguridad nacional y detectar posibles fraudes.\n\nLas fechas son clave. A partir del 19 de enero de 2027, el Uscis solo va a aceptar la edición del 30 de enero de 2026 del formulario, que se publicó el 16 de diciembre pasado. Las versiones anteriores se rechazan si se presentan de forma electrónica o si el sello postal tiene esa fecha o una posterior.\n\nDesde esa misma fecha, no habrá rechazo automático si alguien no informa su usuario de redes, pero sí hay que completar todo con información precisa. Lo que falte puede demorar el trámite, pedir una revisión extra o llevar a otra acción del organismo. El Uscis aclaró que sus oficiales solo miran contenido de acceso público y que quienes hicieron la capacitación requerida son los habilitados para evaluarlo.\n\nUn abogado de inmigración, Martín Quiroz, habló sobre el tema y aconseja declarar todas las cuentas y usar las redes con cuidado. Según su mirada, conviene prestar atención a publicaciones sobre comunismo, al apoyo a países con políticas distintas a las de Estados Unidos, como Corea del Norte, y a críticas muy duras al pueblo de Israel.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/estados-unidos/migraciones/martin-quiroz-abogado-de-inmigracion-sobre-el-nuevo-requisito-del-uscis-hay-que-manejar-las-redes-nid20122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T03:48:57.220600-03:00"
  }
 ]
