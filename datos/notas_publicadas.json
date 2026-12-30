@@ -1,5 +1,72 @@
 [
  {
+  "id": "82f8f4d09c",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "SUBE: en enero sube el saldo negativo permitido y cuesta más la tarjeta",
+  "resumen": "Desde el 5 de enero de 2027 se puede viajar con hasta $2.000 en negativo, y desde el 1 de enero la tarjeta física sale $2.800. Aplica en todo el país, también en San Juan.",
+  "cuerpo": "Los cambios en la tarjeta SUBE llegan a partir de 2027 y valen para todo el país, así que quienes viajan en colectivo por San Juan también los van a sentir. Según informó el Ministerio de Gobierno, con una disposición de Nación Servicios, el saldo de emergencia sube a un tope de $2.000 en negativo. La idea es que, cuando se te acaba la plata, igual puedas subir al colectivo y recién pagues ese monto en tu próxima recarga.\n\nPor otro lado, el plástico también se encarece. Desde el 1 de enero, Nación Servicios actualizó el precio de la tarjeta física en los puntos de venta habilitados, que pasa a costar $2.800.\n\nPara no quedarte sin viaje, la recarga se puede hacer en forma presencial en los lugares habilitados o de manera electrónica, con la app SUBE, cajeros automáticos, homebanking o billeteras virtuales. Si cargás de forma electrónica, tenés que acreditar el saldo antes de viajar o al momento de hacerlo, ya sea apoyando la tarjeta en el celular con NFC o usando Carga a Bordo, avisando antes al chofer.\n\nTambién podés pagar el pasaje sin tarjeta física: con tarjetas de crédito, débito o prepagas sin contacto adheridas, o con celulares y relojes inteligentes que tengan NFC asociados a esas tarjetas.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/cambios-la-tarjeta-sube-enero-sube-el-saldo-negativo-y-el-precio-del-plastico-n6592456"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T17:36:09.470348-03:00"
+ },
+ {
+  "id": "0bdf0e01ba",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "Llega el gas natural a Papagayos: una obra para más de 200 familias",
+  "resumen": "El gobernador Claudio Poggi puso en marcha la obra que traerá gas natural a Papagayos. Son más de 8 kilómetros de redes y la inversión supera los $1.600 millones.",
+  "cuerpo": "En San Luis, el gobernador Claudio Poggi dio inicio a una obra que va a llevar gas natural a Papagayos y beneficiar a más de 200 familias de la localidad. Según informó el Gobierno provincial, se construirá una planta reguladora y más de 8 kilómetros de redes de distribución.\n\nLa obra tiene un plazo de ejecución de 270 días y una inversión de más de $1.600 millones. Desde el Gobierno explicaron que la planta va a estar sobre el gasoducto de alta presión que recorre la Ruta Provincial N°1, lo que permitirá conectar la red local.\n\nLa subdirectora de Infraestructura Energética, María Celia Molina, señaló que inicialmente se prevé instalar más de 220 servicios domiciliarios, y que la infraestructura permitirá sumar conexiones a futuro. También indicó que las redes son de polietileno de alta densidad y que, una vez terminados los trabajos, las veredas quedarán reparadas.\n\nEl intendente José Luis Gauna celebró el inicio de la obra y dijo que va a ser un antes y un después para la localidad. Poggi, por su parte, lamentó que hayan pasado ocho años de espera.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/30/1248055-poggi-inicio-la-obra-que-llevara-gas-natural-a-mas-de-200-familias-de-papagayos/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T17:36:09.470348-03:00"
+ },
+ {
+  "id": "6ea3bbf460",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Familias y turistas rumbo a Bariloche desde Retiro para Año Nuevo",
+  "resumen": "En la previa de fin de año, la terminal de Retiro se llena de gente que viaja a Bariloche y otros puntos del país para pasar las fiestas con su familia o disfrutar de vacaciones.",
+  "cuerpo": "En Río Negro, Bariloche se convierte en uno de los destinos más buscados para estas fechas. Desde la terminal de Retiro, en Buenos Aires, salen los servicios de larga distancia que llevan a turistas y a gente que tiene familia en la Patagonia.\n\nEntre los pasajeros hay una familia brasileña que vive hace tres años en Argentina y pasará las vacaciones en la ciudad rionegrina. También viajan quienes regresan a su lugar de origen, como un hombre que vive en Bariloche y vuelve para las fiestas, y una mujer de Buenos Aires que visita a sus hijos y nietos durante todo el año.\n\nOtros viajeros tienen planes más largos. Una pareja de franceses se dirige a Epuyén, en la zona cordillerana de Río Negro, donde construye una casa y alterna sus estadías entre Francia y Argentina, sin fecha definida para instalarse.\n\nSegún lo que contaron los pasajeros, los precios en la ciudad son variados: algunos los consideran caros, pero otros dicen que varias cosas cuestan lo mismo que en Buenos Aires o incluso menos.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/sociedad/de-brasil-y-francia-a-bariloche-nos-encanta-aca-las-razones-para-viajar-desde-buenos-aires-4854224/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T17:36:09.470348-03:00"
+ },
+ {
   "id": "3b27dcdc18",
   "region": "sanjuan",
   "provincia": "",
@@ -18530,131 +18597,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-23T18:13:37.988614-03:00"
- },
- {
-  "id": "ca3192ac94",
-  "region": "sanjuan",
-  "titulo": "Milei citó el plan de alfabetización lanzado en la Casa de Sarmiento, en San Juan",
-  "resumen": "En una entrevista en Casa Rosada, el presidente Javier Milei volvió a poner a San Juan en el centro: habló del plan de alfabetización presentado en la casa natal de Sarmiento y de los resultados que, según dijo, llegaron dos años después.",
-  "cuerpo": "Lo que más nos toca es que el Presidente mencionó a San Juan en plena charla con el periodista Pedro Rosemblat. Según Milei, el Plan Nacional de Alfabetización se lanzó acá, en la casa natal de Domingo Faustino Sarmiento, y los resultados de las pruebas Aprender aparecieron dos años después.\n\nEl acto fue el 4 de julio de 2024. Estuvieron funcionarios nacionales y autoridades educativas provinciales, y Milei habló de la crisis educativa argentina y de la necesidad de reforzar la alfabetización. En la entrevista relacionó la presentación con el Día del Maestro, pero se aclaró que esa fecha se conmemora cada 11 de septiembre y que el lanzamiento no se hizo ese día.\n\nPor ahora, lo dicho no trae detalles nuevos sobre cómo seguirá el plan en la provincia, así que conviene estar atentos a los anuncios oficiales.",
-  "categoria": "educación",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/politica/por-que-milei-nombro-a-san-juan-en-la-entrevista-del-momento-con-pedro-rosemblat_1798056855"
-   },
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/entrevista-de-javier-milei-y-pedro-rosemblat-en-vivo-hora-temas-y-donde-verla-nid23122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T17:30:01.626994-03:00"
- },
- {
-  "id": "91d4c7d4b6",
-  "region": "sanjuan",
-  "titulo": "Milei y Rosemblat: cruce por jubilados, canasta básica y el caso Andis",
-  "resumen": "En una entrevista en vivo desde la Casa Rosada, el presidente Javier Milei habló de los jubilados, los intentos de golpe que dice que sufrió y el caso Andis. Sobre su hermana Karina, sostuvo que los audios con supuestas coimas son falsos y que quienes la calumniaron deberán…",
-  "cuerpo": "En una entrevista en vivo desde la Casa Rosada con Pedro Rosemblat, transmitida por streaming, el presidente Javier Milei arrancó con el tema de los jubilados. Ante las preguntas sobre la respuesta policial en las marchas de los miércoles, Milei dijo que es falso que se les pegue y que el orden es un valor.\n\nTambién habló de los intentos de golpe de Estado, que según el presidente ya suman siete, y de su apoyo al pedido de juicio político contra Alberto Fernández en 2022. Milei negó que quienes critican su gestión sean aliados suyos.\n\nHacia el final hubo un fuerte cruce por el caso de la Agencia Nacional de Discapacidad (Andis). Milei le recriminó al entrevistador haber instalado la acusación contra su hermana, Karina Milei, por un audio que trascendió con un supuesto 3% de coimas en el organismo. El presidente aseguró que esos audios son falsos y que quienes mintieron y calumniaron a Karina deberán enfrentarse con ella en la Justicia.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/politica/milei-nego-que-la-hayamos-pegado-a-los-jubilados_1798054078"
-   },
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/el-fuerte-cruce-entre-milei-y-rosemblat-por-la-corrupcion-en-la-andis-gracias-a-vos-le-cantaron-alta-nid23122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T17:30:01.626994-03:00"
- },
- {
-  "id": "5fc81cc31c",
-  "region": "cuyo",
-  "titulo": "Mendoza busca quedarse con dos tramos de la Ruta 40 y condiciona el traspaso a un crédito…",
-  "resumen": "El ministro Natalio Mema dijo que la Provincia espera una autorización para el traspaso de la Ruta 40 entre enero y febrero, pero solo si consigue financiamiento para las obras. La negociación incluye el tramo hasta San Juan y el sector entre Malargüe y Neuquén.",
-  "cuerpo": "Según el ministro de Gobierno, Infraestructura y Desarrollo Territorial de Mendoza, Natalio Mema, la Provincia quiere hacerse cargo de dos sectores de la Ruta Nacional 40 que hoy dependen de Nación: el tramo entre Lavalle y San Juan y el que conecta Malargüe con Neuquén.\n\nMema explicó que Nación prioriza el tramo hasta San Juan, pero que el gobierno mendocino pide los dos. El principal obstáculo es el costo, sobre todo en el sur, donde los 82 kilómetros entre Malargüe y Neuquén demandarían una inversión importante. Por eso la Provincia evalúa acceder a un crédito internacional.\n\nEl funcionario anticipó que podría haber novedades en enero o febrero, aunque aclaró que la autorización quedaría condicionada a tener el financiamiento asegurado. La idea es no asumir nuevas responsabilidades sobre rutas nacionales sin los recursos para terminar las obras.\n\nLa discusión viene desde hace varios meses. Hay versiones distintas sobre los plazos y el alcance del traspaso, así que conviene seguirlo de cerca, sobre todo si tenés que viajar por la 40 en el sur o hacia el Valle de Uco.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/mendoza/mendoza-negocia-el-traspaso-de-la-ruta-40-y-espera-novedades-para-febrero/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T17:30:01.626994-03:00"
- },
- {
-  "id": "e96cbdb66e",
-  "region": "cuyo",
-  "titulo": "Mendoza posterga a febrero la reforma de la ley de acceso a la información pública",
-  "resumen": "El oficialismo mendocino frenó hasta febrero el tratamiento del proyecto que cambia la Ley 9070, mientras consulta a empresarios sobre la versión modificada en Diputados. Desde el Senado ya empezó el análisis con funcionarios y especialistas.",
-  "cuerpo": "Lo más importante para el lector de acá: la votación de la reforma a la Ley 9070 de Acceso a la Información Pública se corrió hasta febrero, cuando vuelva el Legislativo del receso. Según fuentes oficialistas, el debate público se fue por el proyecto original y no por la versión que ya pasó por la Cámara baja, con cambios que todavía no se conocen bien.\n\nLa pausa, según explicaron desde el oficialismo, sirve para juntar devoluciones del sector privado. Hubo una reunión con representantes empresariales, entre ellos referentes de la FEM, UCIM, ACOVI, AEM, ACDE, UIM y CEM, a quienes se les entregó el texto con las modificaciones para que lo revisen antes del regreso del receso.\n\nMientras tanto, la comisión de Legislación y Asuntos Constitucionales del Senado siguió con el estudio. Recibió al procurador general de la Suprema Corte, Alejandro Gullé, y a funcionarios de Acceso a la Información Pública y de la Oficina de Ética Pública. Gullé sostuvo que el acceso a los datos públicos tiene que convivir con otros derechos, como la privacidad de las personas.\n\nDesde el área de Acceso a la Información Pública se planteó que los nuevos requisitos buscan agilizar los pedidos y dejar claro qué organismo debe responder, algo que hoy genera problemas con identidades no ratificadas. El proyecto también suma el principio de buena fe para quienes piden información y para los organismos, y mantiene la gratuidad del acceso, con un arancel limitado al costo de reproducción si corresponde.\n\nEn lo procedimental, la reforma reafirma el trámite electrónico a través de la Ventanilla Única de Atención Ciudadana. Por ahora, lo que se sabe es que el tema sigue abierto hasta febrero.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/mendoza/postergan-hasta-febrero-la-reforma-de-la-ley-de-acceso-a-la-informacion-publica/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T17:30:01.626994-03:00"
- },
- {
-  "id": "aac3ceec32",
-  "region": "pais",
-  "titulo": "Milei y Rosemblat: la entrevista en Casa Rosada arrancó pasadas las 16 y se vio en vivo…",
-  "resumen": "El presidente Javier Milei recibió al streamer Pedro Rosemblat en la Casa Rosada para un mano a mano que se transmitió en vivo por el canal de YouTube del conductor. La charla empezó cerca de las 16:15 y estaba pensada para unos 40 minutos.",
-  "cuerpo": "La idea surgió de un cruce en redes. Milei había compartido videos hechos con inteligencia artificial en los que aparecían Rosemblat y otros periodistas, y el conductor lo desafió en su programa. El 17 de diciembre, el Presidente respondió por X invitándolo a una nota en la Casa Rosada. Fuentes oficiales dijeron que la decisión fue personal de Milei, aunque la consultó con Santiago Caputo y con su equipo de comunicación.\n\nAl arrancar, el tema central fueron los jubilados y las protestas. Milei rechazó que se reprima a los adultos mayores, defendió el accionar de las fuerzas de seguridad y dijo que muchas movilizaciones tuvieron infiltrados. También sostuvo que los pedidos de juicio político contra su gobierno fueron intentos de golpe, algo que no está confirmado por ningún organismo.\n\nSobre el poder de compra, el Presidente no respondió de forma directa a la pregunta y citó el valor de la canasta básica total, que ubicó en 500 mil pesos. Afirmó que los jubilados tienen el doble de ingresos que cuando asumió su gobierno.\n\nHay versiones distintas sobre cómo se leyó el encuentro: desde el Ejecutivo se lo presentó como un gesto de apertura a públicos no afines, mientras que otros sectores lo vieron como una confrontación más en las redes.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/a-que-hora-es-la-entrevista-de-javier-milei-con-pedro-rosemblat-hoy-nid23122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/entretenimiento/asi-comenzo-la-entrevista-en-vivo-de-pedro-rosemblat-a-javier-milei-en-la-casa-rosada-aa4iT3W2J3o3"
-   },
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/el-pais/en-vivo-segui-la-entrevista-de-javier-milei-con-pedro-rosemblat/"
-   },
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/politica/javier-milei-dara-entrevista-mano-mano-pedro-rosemblat-casa-rosada-prohibio-temas-n6591872"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T17:30:01.626994-03:00"
  }
 ]
