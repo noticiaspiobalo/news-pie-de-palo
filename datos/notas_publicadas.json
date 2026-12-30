@@ -1,5 +1,72 @@
 [
  {
+  "id": "036b6f1c5a",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "En Buenos Aires, los alumnos de secundaria que deban más de cuatro materias tendrán que recursarlas",
+  "resumen": "La provincia cambió las reglas de la secundaria sin repitencia: quien quede con más de cuatro materias pendientes deberá recursarlas. El cambio empieza el año que viene.",
+  "cuerpo": "En la provincia de Buenos Aires, el Consejo General de Cultura y Educación aprobó una modificación al régimen de secundaria que quedó en pie desde 2025, cuando se eliminó la repitencia tradicional de todo el año. Ahora, si un alumno acumula más de cuatro materias pendientes, tendrá que recursarlas.\n\nEl motivo del cambio es un informe presentado ante el organismo, que mostró que algunos estudiantes llegan a deber hasta 17 materias y que solo uno de cada diez termina la secundaria sin pendientes. La votación tuvo siete votos a favor, dos en contra y una ausencia.\n\nDesde la Dirección General de Cultura y Educación explicaron que se mantienen dos principios: una materia aprobada no se vuelve a cursar y nadie transita las instancias de recuperación solo. Además, el año que viene será de transición y las nuevas reglas se aplicarán plenamente en 2028.\n\nLos alumnos con hasta cuatro materias sin aprobar deberán rendir ante comisiones evaluadoras institucionales en la primera semana después del receso invernal. Dentro del consejo, integrantes de la oposición votaron en contra y habían presentado una propuesta alternativa que trasladaba la recuperación al período ordinario, bajo responsabilidad del docente.",
+  "categoria": "educación",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/la-provincia-modifico-el-regimen-academico-del-secundario-vuelven-las-mesas-de-examen-la-ciudad_1798570563"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T06:43:17.652221-03:00"
+ },
+ {
+  "id": "54959d6c12",
+  "region": "provincias",
+  "provincia": "Córdoba",
+  "titulo": "Temporal con granizo en Córdoba: cómo fue, en imágenes",
+  "resumen": "Un temporal con granizo sorprendió a conductores y peatones en Córdoba, y circularon muchas imágenes del momento. Todavía no se conocen con precisión los daños.",
+  "cuerpo": "En Córdoba se registró un temporal con granizo que tomó por sorpresa a quienes estaban en la calle y manejando. La caída de hielo y la fuerza del viento llamaron la atención de la gente, que empezó a compartir fotos y videos del momento.\n\nLa información disponible se basa sobre todo en esas imágenes, que muestran el paso de la tormenta por distintos puntos de la provincia. Por ahora no hay un balance oficial completo de las consecuencias, así que no se pueden dar cifras de daños, heridos ni afectados.\n\nPara San Juan, por lo que se sabe hasta ahora, no hay un efecto directo que informar. Si cambia el panorama o llegan datos oficiales de lo que dejó el temporal, lo vamos a contar.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Cba24n",
+    "link": "https://www.cba24n.com.ar/cordoba/en-imagenes--asi-fue-el-paso-del-temporal-con-granizo-en-cordoba_a6b34c5272f7c311d85b1419f"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T06:43:17.652221-03:00"
+ },
+ {
+  "id": "d807a9a7c9",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Epicuro y la trampa de querer siempre más: la calma está en lo que ya tenés",
+  "resumen": "El filósofo griego Epicuro, de hace más de dos mil años, sigue siendo citado para pensar el deseo de acumular. Su idea es que la paz llega al reconocer lo esencial.",
+  "cuerpo": "Una frase atribuida a Epicuro vuelve a circular en redes y en medios como una respuesta a la comparación constante y a las compras impulsivas. Según el texto, quien no valora lo que tiene como su mayor riqueza vive insatisfecho, aunque tenga mucho.\n\nEpicuro nació en Samos en el 341 a. C. y murió en Atenas en el 270 a. C. Fundó una comunidad llamada El Jardín, donde convivían ciudadanos, mujeres y esclavos, lejos del poder y la ostentación. Su filosofía no era una invitación al exceso, sino a la moderación, buscando la tranquilidad del alma y la ausencia de dolor físico.\n\nPara lograrlo, proponía revisar los impulsos antes de seguirlos. Distinguía entre deseos necesarios, como comer sencillo, tener un techo o sentir afecto; deseos naturales pero no necesarios; y deseos vanos, ligados a la fama o a acumular sin límite. Cuando el deseo vano manda, según esta idea, ninguna fortuna alcanza, porque la meta se corre cada vez que se la alcanza.\n\nOtro aspecto central es el valor que le daba a la amistad como sostén de una vida buena, en contraste con la idea de que los objetos dan seguridad. Leída hoy, la propuesta invita a prestar atención a lo que ya se tiene antes de buscar más.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/lifestyle/el-que-no-considera-lo-que-tiene-como-la-riqueza-mas-grande-es-desdichado-la-leccion-del-filosofo-nid29122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T06:43:17.652221-03:00"
+ },
+ {
   "id": "9cf376d264",
   "region": "sanjuan",
   "provincia": "",
