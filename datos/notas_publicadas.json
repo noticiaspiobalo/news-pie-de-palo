@@ -1,5 +1,149 @@
 [
  {
+  "id": "e514faf511",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "Cortaderas tendrá 16 casas del programa Tenemos Futuro en un terreno cerca de la plaza",
+  "resumen": "La Provincia y el municipio de Cortaderas firmaron un convenio para empezar a construir las primeras 16 viviendas del programa Tenemos Futuro, con obra a cargo de la Municipalidad.",
+  "cuerpo": "En San Luis, el Gobierno provincial y la Municipalidad de Cortaderas firmaron un acta compromiso para levantar las primeras 16 casas del programa Tenemos Futuro en el pueblo. Las obras arrancarían en los próximos meses.\n\nSegún informó el Gobierno, el terreno está sobre calle Alberdi y Sánchez Reynafe, a dos cuadras de la plaza central. La tierra fue donada por el municipio a la Provincia, que ya aceptó la donación por decreto. En este caso, la Municipalidad se encargará de construir las viviendas.\n\nEl gobernador Claudio Poggi remarcó que la obra va a generar movimiento económico y puestos de trabajo en la localidad. También dijo que la mano de obra, los insumos y los materiales serían de la zona.\n\nLa intendenta comisionada, Macarena Benítez, contó que conseguir el terreno les costó bastante. Las casas se entregarían por sorteo a familias que las necesiten.\n\nPoggi también recomendó a Benítez asesorarse con intendentes de localidades vecinas que ya tienen experiencia en este tipo de obras.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/30/1248088-el-gobierno-y-el-municipio-de-cortaderas-firmaron-un-convenio-para-construir-16-casas-en-el-pueblo/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T18:32:08.868352-03:00"
+ },
+ {
+  "id": "0450ccffa7",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "Corrientes: asisten a 18 familias aisladas en La Tosquera por la crecida del Paraná",
+  "resumen": "En Corrientes, equipos del Gobierno provincial y de la Municipalidad llegaron a la zona ribereña de La Tosquera con comida, remedios y repelentes para familias aisladas por el avance del río Paraná.",
+  "cuerpo": "Según informó el Gobierno de la provincia, la asistencia alcanzó a 18 familias que siguen en sus casas pese a que el agua del río Paraná avanza sobre la zona ribereña.\n\nLos equipos de distintas áreas del Gobierno provincial trabajaron junto con la Municipalidad de Corrientes para llevar alimentos, medicamentos y repelentes hasta el lugar.\n\nAdemás, se brindó atención sanitaria a las personas que permanecen en sus viviendas, ya que el aislamiento complica el acceso a los servicios básicos.\n\nPara quienes viven en zonas bajas del litoral, estas situaciones se repiten cada vez que el río sube, así que seguir de cerca la información oficial es clave.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398740-la-provincia-asistio-a-18-familias-aisladas-en-la-tosquera"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T18:32:08.868352-03:00"
+ },
+ {
+  "id": "9e0a5fd3f7",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "El BCRA habilita cobrar antes las ventas con tarjeta: qué cambia para los comercios de Río Negro",
+  "resumen": "Desde ahora los comercios pueden adelantar la plata de sus ventas con tarjeta en un registro digital. Cada local decide si acepta alguna de las ofertas que reciba.",
+  "cuerpo": "En Río Negro y Neuquén, el nuevo sistema del Banco Central alcanza a los cupones de todas las tarjetas de crédito emitidas en el país, tanto bancarias como no bancarias, siempre que la compra se haya hecho dentro de la Argentina.\n\nHasta ahora, la plata de una venta con crédito tardaba entre ocho y 18 días en llegar, según el rubro y el tipo de negocio. Muchos comercios tenían que resignar una parte del importe para pagar mercadería, proveedores, sueldos o alquiler. Con el Registro de Derechos de Cobro, el comerciante puede ver cuánto tiene para cobrar y pedir ofertas de adelanto a distintos financiadores como bancos, fintech y proveedores de crédito.\n\nSegún explicó el BCRA, el sistema busca que haya más competencia entre quienes adelantan el dinero, con la idea de que bajen las tasas que pagan los comercios. Cuando un local acepta una oferta, cobra el monto acordado y cede al financiador el derecho a cobrar el cupón en la fecha prevista. En las ventas en cuotas, cada pago puede negociarse por separado.\n\nPor ejemplo, con 10 cupones por $1.000.000 a 10 días hábiles, una oferta de $985.000 le costaría al comercio $15.000, mientras que una de $970.000 le costaría $30.000. La decisión de adelantar es voluntaria, aunque el registro sí es obligatorio.\n\nLas empresas procesadoras de pagos también tienen nuevas obligaciones de informar los cupones al sistema, sin que el mostrador cambie su forma de cobrar.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/economia/nuevo-registro-digital-del-bcra-para-adelantar-cobro-de-tarjetas-que-pasara-con-los-comercios-de-neuquen-y-rio-negro-4854675/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T18:32:08.868352-03:00"
+ },
+ {
+  "id": "e9a4132e37",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "La Justicia frenó la derogación del Estatuto del Periodista para los casos en juego",
+  "resumen": "Un juez laboral suspendió el fin del Estatuto del Periodista que iba a regir desde el 1 de enero. La medida vale solo para las partes del juicio hasta que haya sentencia definitiva.",
+  "cuerpo": "La Justicia Nacional del Trabajo suspendió la derogación del Estatuto del Periodista Profesional y del régimen de empleados administrativos de empresas periodísticas, que iba a empezar a regir el 1 de enero de 2027 por la reforma laboral del Gobierno nacional. La decisión la tomó el juez subrogante Sergio Raúl Micheloud, del Juzgado del Trabajo N° 27, a pedido del Sindicato de Prensa de Buenos Aires (SiPreBA).\n\nLa suspensión rige solo para las partes que están en el juicio, no para todos los periodistas del país, y se mantiene hasta que haya una sentencia de fondo. El juez no decidió todavía si las derogaciones son constitucionales, que es la discusión central.\n\nEl Estatuto, de 1946, fija una jornada de 36 horas semanales y suma seis sueldos a la indemnización por despido sin causa. Según el juez, esos derechos, junto con las licencias y las vacaciones, podían perderse si la norma caía antes de una sentencia.\n\nEl frente legislativo había quedado trabado: en Diputados, una prórroga no alcanzó los dos tercios necesarios para tratarse sobre tablas el 22 de diciembre. Por eso el caso pasó a la Justicia, que tiene un trámite rápido, aunque la medida es provisoria y puede cambiar si aparecen nuevos elementos.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/la-justicia-suspendio-la-derogacion-del-estatuto-del-periodista-nid30122026/"
+   },
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/suspenden-la-derogacion-del-estatuto-del-periodista-que-regia-desde-enero_1798664276"
+   },
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/politica/justicia-laboral-suspendio-derogacion-estatuto-periodista_1_13767190.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-30T18:32:08.868352-03:00"
+ },
+ {
+  "id": "e8fc9cd3ec",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Milei subió una foto con Trump y Bukele y les tiró a los opositores",
+  "resumen": "El Presidente compartió una imagen de la cumbre en Florida y apuntó contra la izquierda por su respaldo al ataque de Estados Unidos a Cuba. Milei vuelve hoy al país.",
+  "cuerpo": "El posteo también se hizo viral por un error gramatical: escribió \"satisfacerá\" cuando el futuro correcto es \"satisfará\". Lo que más ruido hizo, de todos modos, fue el respaldo que Milei le expresó a Trump por la ofensiva militar de Estados Unidos contra Cuba.\n\nEsa postura generó fuertes críticas de dirigentes del peronismo y de la izquierda. El martes, organizaciones políticas, sindicales y sociales se juntaron frente a la Embajada de Estados Unidos en Buenos Aires para mostrar su solidaridad con el pueblo cubano.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/milei-publico-una-foto-junto-a-trump-y-bukele-y-apunto-a-la-oposicion-no-han-llorado-lo-suficiente_1798665977"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/milei-publico-la-foto-con-trump-y-bukele-y-un-error-gramatical-se-volvio-viral-aCSTx9N92NYc"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T18:32:08.868352-03:00"
+ },
+ {
+  "id": "d8a7c669e4",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Milei y Zamora se cruzaron por un video viejo del Presidente bailando",
+  "resumen": "El senador Zamora criticó a Milei por bailar en medio de las inundaciones, pero el Presidente respondió que el video es de marzo y de Nueva York. Se cruzaron fuerte en redes.",
+  "cuerpo": "El senador nacional por Santiago del Estero, Gerardo Zamora, compartió en X un video donde se ve al Presidente bailando y lo acusó de festejar en Mar-a-Lago mientras medio país está inundado. Las inundaciones afectan a varias provincias del Litoral, como Santa Fe, Corrientes, Formosa, Chaco, Misiones y Entre Ríos, por el fenómeno de El Niño, y dejaron a miles de familias aisladas.\n\nMilei contestó también en X que el video es de marzo y de Nueva York, cuando fue a una gala de la comunidad judía durante su visita a esa ciudad. Según explicó el Gobierno, la secuencia ya circulaba meses atrás y volvió a aparecer en las últimas horas, mientras el Presidente estaba en Florida con Donald Trump en la cumbre del Escudo de las Américas.\n\nEn su respuesta, el Presidente le dijo a Zamora que lo acusaba de usar la tragedia con fines políticos y criticó la influencia de su familia en Santiago del Estero. También cuestionó que el senador hablara ahora de la infraestructura hídrica del país.\n\nDespués, Zamora publicó otro mensaje en el que reconoció que había compartido datos equivocados sobre la fecha y el lugar del video, y agradeció la aclaración.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/fuerte-cruce-entre-javier-milei-y-gerardo-zamora-por-un-viejo-video-del-presidente-bailando-en-nid30122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/el-cruce-entre-milei-y-gerardo-zamora-por-un-video-del-presidente-bailando-a3Fdb3D0zwPX"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-30T18:32:08.868352-03:00"
+ },
+ {
   "id": "82f8f4d09c",
   "region": "sanjuan",
   "provincia": "",
@@ -18505,97 +18649,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-23T19:07:15.945356-03:00"
- },
- {
-  "id": "3f41fd76b6",
-  "region": "cuyo",
-  "titulo": "Navidad y Año Nuevo: cómo cuidar a tu perro o gato de los fuegos y la comida",
-  "resumen": "Durante las Fiestas, el veterinario Mario Lombino recomienda armar un espacio tranquilo para la mascota, no dejarla salir y mantenerle su comida habitual, sin sobras de la mesa. Los fuegos y los ruidos pueden provocar miedo y hasta escapadas, incluso en animales que casi nunca…",
-  "cuerpo": "Si tenés perro o gato, las fiestas de fin de año suelen ser un cambio grande para ellos: mucha gente, música y fuegos artificiales. Por eso, lo primero que recomienda el veterinario es preparar un lugar tranquilo y seguro dentro de la casa donde el animal pueda refugiarse cuando empiecen los festejos.\n\nSegún explicó, conviene elegir una habitación con las ventanas cerradas, una radio encendida a volumen moderado para amortiguar los ruidos de afuera y un colchón con cojines para que pueda esconderse. También es bueno sacar los objetos frágiles que se puedan romper si la mascota se mueve de golpe.\n\nSi alguien de la familia se queda en casa, puede acompañarla en ese espacio y transmitirle calma. Si hay que salir, se mencionó la posibilidad de un ansiolítico un par de horas antes del momento de más ruido, pero solo con indicación veterinaria previa y nunca con medicamentos para personas ni cambiando dosis por cuenta propia.\n\nOtro punto clave son las escapadas. El miedo a las explosiones puede hacer que un animal salga corriendo, incluso uno que nunca se fue de casa. En perros, la recomendación es mantenerlos dentro de la casa con las puertas cerradas, y en gatos, cerrar puertas y ventanas y asegurarles un refugio.\n\nPor último, con la comida de la mesa navideña hay que ser firmes. Según el veterinario, la respuesta sobre qué alimentos pueden comer es todos, así que lo mejor es mantener la dieta habitual y no sumar sobras de la cena.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/mendoza/navidad-y-ano-nuevo-como-cuidar-a-las-mascotas-de-la-pirotecnia-y-la-comida/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T18:13:37.988614-03:00"
- },
- {
-  "id": "95091eaa70",
-  "region": "pais",
-  "titulo": "Ángel de Brito dejó Bondi tras no llegar a un acuerdo para 2027",
-  "resumen": "El conductor anunció en redes que su etapa en el canal de streaming terminó, luego de despedirse en el aire con un brindis y dejar abierta la posibilidad de volver. Según su propio mensaje, no hubo acuerdo para el año próximo.",
-  "cuerpo": "Ángel de Brito anunció que no seguirá en Bondi, el canal de streaming, después de haber cerrado el programa Ángel responde con un brindis y un saludo que sonaba a promesa de reencuentro.\n\nHoras más tarde, el periodista publicó en sus redes que su último día en el canal había sido ese miércoles y que no se habían puesto de acuerdo para el próximo año. En X fue más directo: \"No hubo acuerdo. Terminé hoy lamentablemente\".\n\nLa salida se da en medio de un cambio en la productora que originó el canal. Se conoció que el Grupo Octubre, encabezado por Víctor Santa María, acordó la compra del 100% de Mandarina Contenidos, empresa que también incluye a Bondi, y que Mariano Chihade asumió como director ejecutivo de elnueve.\n\nTambién se supo que De Brito venía evaluando propuestas de América TV, donde se emite LAM, y de elnueve. Por ahora no hay un anuncio oficial sobre en qué canal seguirá LAM en 2027.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/espectaculos/personajes/angel-de-brito-anuncio-su-salida-de-bondi-no-hubo-acuerdo-nid23122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/entretenimiento/angel-de-brito-anuncio-su-salida-del-canal-de-streaming-bondi-no-hubo-acuerdo-anzFC6o6IHFF"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-23T18:13:37.988614-03:00"
- },
- {
-  "id": "797cab1047",
-  "region": "pais",
-  "titulo": "Chile cerró la mina Los Bronces tras el derrame que contaminó el Mapocho y afectó el agua…",
-  "resumen": "El ente regulador minero chileno ordenó parar la operación de la mina de Anglo American hasta que cumpla medidas de seguridad, y el Gobierno dice que solo una se cumplió de manera parcial. Mientras tanto, organizaciones ambientalistas piden evaluar el cierre definitivo.",
-  "cuerpo": "Lo más pesado para la gente de Santiago es el agua: los vertidos de ácido en el Mapocho obligaron a cerrar seis plantas potabilizadoras y a buscar agua de otro río y de napas subterráneas para abastecer a tres distritos del este de la capital.\n\nEl ministro de Minería, Daniel Mas, explicó que el regulador Sernageomin fiscalizó si la empresa había cumplido con cuatro medidas urgentes y que solo una quedó parcialmente cumplida. Por eso se dispuso la clausura de la operación hasta que se cumplan todas.\n\nEn paralelo, el director ejecutivo de la compañía, Duncan Wanblad, declaró durante unas cinco horas ante la Fiscalía como investigado. Según el fiscal Manuel Zará, no se pidió por ahora ninguna medida cautelar para impedir que salga del país.\n\nDesde organizaciones ambientalistas y de derechos humanos, más de cincuenta entidades pidieron evaluar el cierre definitivo de la mina y sostienen que el derrame no fue un hecho imprevisto. La empresa y las autoridades atribuyen parte de lo ocurrido a un deshielo excepcional vinculado a El Niño.\n\nLa ministra de Medio Ambiente, Francisca Toledo, reconoció que la recuperación del río podría demorar años. Para San Juan, es un caso para seguir de cerca por el manejo del agua y de la minería en la región.",
-  "categoria": "minería",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/el-mundo/chile-ordena-el-cierre-de-la-mina-de-anglo-american-que-contamino-el-rio-mapocho-nid23122026/"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/latinoamerica/organizaciones-ambientalistas-chile-exigieron-cierre-definitivo-mina-contamino-rio-mapocho_1_13756316.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-23T18:13:37.988614-03:00"
- },
- {
-  "id": "b4975f2dee",
-  "region": "pais",
-  "titulo": "Una diputada con raíces argentinas presidirá el Congreso de España",
-  "resumen": "Cayetana Álvarez de Toledo, del Partido Popular, fue elegida presidenta del Congreso de los Diputados con 186 votos sobre 350 y con el apoyo de Vox y UPN. Desde el arranque marcó como eje de su gestión la defensa del español como lengua común.",
-  "cuerpo": "El miércoles, en la sesión constitutiva de la XVI Legislatura, tras las elecciones generales de fines de noviembre, la diputada del PP superó la mayoría absoluta de 176 votos. Obtuvo el respaldo de los 133 diputados del PP, los 52 de Vox y el representante de UPN, mientras que la socialista Francina Armengol sumó 157 y hubo siete votos en blanco.\n\nEn su primer discurso planteó que el español funciona como lengua común y que compartir un idioma no alcanza por sí solo para sostener la democracia. Su mensaje apuntó al uso de las lenguas cooficiales en el recinto, algo habilitado desde 2023 con traducción simultánea, y se espera que genere tensiones con catalanes, gallegos e independentistas, que defienden sus idiomas como parte de la identidad.\n\nLa primera fricción llegó enseguida: una diputada de EH Bildu juró en euskera y la presidenta le pidió que explicara qué había dicho, porque los auriculares de traducción todavía no estaban activos. Por otro lado, se informó del cese del secretario general del Congreso, Fernando Galindo, a quien se vincula con la tramitación de la ley de amnistía, cuestionada por constitucionalistas. Pepa Millán, hasta ahora portavoz de Vox, fue elegida vicepresidenta primera.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/mas-perfil/rdc-la-dirigente-de-origen-argentino-cayetana-alvarez-de-toledo-llego-a-la-presidencia-del-congreso-de-espana-anQac6K98VtS"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/mundo/cayetana-alvarez-toledo-dirigente-raices-argentinas-asumio-presidencia-congreso-espanol_1_13757299.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T18:13:37.988614-03:00"
  }
 ]
