@@ -1,5 +1,50 @@
 [
  {
+  "id": "ab600f4d82",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Buenos Aires lidera la pérdida de empresas y empleos industriales en el país",
+  "resumen": "Según un informe de la Confederación Económica bonaerense, cerraron 1.588 industrias en la provincia y se perdieron más de 53.000 puestos de trabajo. La caída pega fuerte en todo el país.",
+  "cuerpo": "La provincia de Buenos Aires es la que más empresas y empleos perdió en el país. Entre enero y septiembre de este año dejaron de funcionar 9.452 empleadores, lo que da una caída del 5,6% y un promedio de nueve negocios que cierran por día.\n\nOtro problema es la demanda. Según el mismo relevamiento, el 39,7% de las empresas vendió menos productos físicos, y en el comercio la proporción sube al 45,6%.\n\nEl informe, que reúne datos oficiales y un relevamiento propio sobre 242 empresas de 15 provincias, marca que el país tiene la menor cantidad de empleadores registrados desde julio de 2007.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/politica-y-economia/se-perdieron-1-588-empresas-y-mas-de-53-000-puestos-de-trabajo-politica-y-economia_1798585918"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T04:58:45.116914-03:00"
+ },
+ {
+  "id": "8648b4648d",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "Un incidente con un convoy de carga reabre el debate sobre el puente Belgrano en Chaco",
+  "resumen": "En Chaco, un convoy de carga tuvo un incidente cerca del puente General Manuel Belgrano, que une con Corrientes. El hecho volvió a poner en duda la seguridad de esa obra.",
+  "cuerpo": "En Chaco, cerca del puente General Manuel Belgrano, que conecta esa provincia con Corrientes, un convoy de carga protagonizó un incidente recientemente.\n\nEl caso reabrió la discusión sobre qué tan seguro es el puente y sobre la necesidad de tener respuestas concretas de las autoridades.\n\nPor ahora, el material disponible no detalla qué pasó exactamente con el camión ni si hubo heridos, así que conviene esperar más información oficial para saber el alcance real del problema.\n\nPara quienes cruzan seguido entre Chaco y Corrientes, el tema es de interés directo, porque ese puente es una vía clave para el tránsito diario.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/339135-la-seguridad-del-puente-general-belgrano"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T04:58:45.116914-03:00"
+ },
+ {
   "id": "9d44c0c191",
   "region": "provincias",
   "provincia": "Buenos Aires",

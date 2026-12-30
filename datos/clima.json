@@ -1,19 +1,19 @@
 {
- "hora": "2026-12-30T03:52-03:00",
+ "hora": "2026-12-30T04:58-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 27,
+   "temp": 26,
    "estado": "Despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 23,
-   "estado": "Casi despejado"
+   "temp": 21,
+   "estado": "Llovizna"
   },
   {
    "nombre": "San Luis",
-   "temp": 23,
+   "temp": 21,
    "estado": "Despejado"
   },
   {
@@ -23,12 +23,12 @@
   },
   {
    "nombre": "Santa Fe",
-   "temp": 23,
-   "estado": "Chaparrones"
+   "temp": 22,
+   "estado": "Tormenta"
   },
   {
    "nombre": "Tucumán",
-   "temp": 24,
+   "temp": 23,
    "estado": "Despejado"
   },
   {
@@ -38,17 +38,17 @@
   },
   {
    "nombre": "Santiago del Estero",
-   "temp": 27,
-   "estado": "Casi despejado"
+   "temp": 26,
+   "estado": "Despejado"
   },
   {
    "nombre": "Catamarca",
    "temp": 26,
-   "estado": "Casi despejado"
+   "estado": "Despejado"
   },
   {
    "nombre": "Neuquén",
-   "temp": 16,
+   "temp": 15,
    "estado": "Despejado"
   },
   {
@@ -73,12 +73,12 @@
   },
   {
    "nombre": "Corrientes",
-   "temp": 25,
+   "temp": 24,
    "estado": "Tormenta"
   },
   {
    "nombre": "CABA",
-   "temp": 24,
+   "temp": 23,
    "estado": "Nublado"
   }
  ]
