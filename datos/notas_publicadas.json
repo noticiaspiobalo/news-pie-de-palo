@@ -1,5 +1,117 @@
 [
  {
+  "id": "2a260aef38",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Corte de luz breve en varios barrios del Gran San Juan",
+  "resumen": "Se cortó la energía en distintas zonas del Gran San Juan por unos pocos minutos. El servicio volvió enseguida y no hubo daños reportados.",
+  "cuerpo": "Vecinos de varias zonas del Gran San Juan se quedaron sin luz de un momento a otro, en varias casas al mismo tiempo. Al principio costó saber qué pasaba, pero el corte duró muy poco.\n\nA los pocos minutos la electricidad volvió y todo quedó normal en los sectores que se habían quedado sin servicio.\n\nHasta ahora no se informaron daños en artefactos eléctricos ni problemas derivados de la interrupción. No hay datos oficiales sobre la causa del corte en la información disponible.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/hubo-cortes-de-luz-en-distintos-puntos-del-gran-san-juan_1798595073"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T22:54:19.367621-03:00"
+ },
+ {
+  "id": "3247682283",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Exportaciones de San Juan: minería manda y la olivicultura crece, pero el frío pega fuerte",
+  "resumen": "El director de Comercio Exterior de la provincia hizo un balance del año: la minería sigue siendo lo que más se vende afuera y el olivo lidera el crecimiento. Las heladas y el corte del paso Cristo Redentor complicaron los envíos.",
+  "cuerpo": "La minería sigue siendo el motor de las exportaciones sanjuaninas. Según explicó el director de Comercio Exterior de la provincia, Adrián Alonso, explica entre el 85% y el 86% de la carga que sale de San Juan: de cada 100 camiones exportados, 85 llevan minerales y unos 71 transportan cal. Como novedad, la plata empezó a aparecer por separado en los registros de lingotes, y no solo junto con el oro.\n\nEn la agroindustria, la olivicultura fue la que más creció, con una recuperación promedio del 33%. También le fue bien a los jugos concentrados y a las frutas y hortalizas congeladas. En la industria, la producción de medicamentos aporta más de 80 millones de dólares en ventas a más de 20 países, aunque el sector farmacéutico tuvo una baja interanual por problemas logísticos.\n\nEl clima también dejó marcas. El corte del paso Cristo Redentor, que estuvo cerrado 36 días seguidos, golpeó fuerte a los envíos de cal, ya que entre el 80% y el 90% de ese producto va a la minería chilena. Además, las heladas tardías, el granizo y el viento Zonda afectaron a la uva de mesa y a la uva de doble propósito.\n\nLo que viene preocupa más: se estima que la producción de aceitunas tendrá una caída igual o mayor al 30% en la campaña 2026/2027, por las heladas y por la alternancia natural de rendimiento del olivo. Lo mismo podría pasar con el pistacho y la almendra.\n\nDesde la provincia se remarcó que la unificación de las estadísticas locales, hecha junto con el Instituto de Investigaciones Económicas y Estadísticas y la Cámara de Comercio Exterior, permite ver mejor qué pasa en cada cadena productiva.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/economia/comercio-exterior-de-san-juan-los-sectores-que-impulsan-las-ventas-el-impacto-climatico-y-la-agenda-2027_1798582647"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T22:54:19.367621-03:00"
+ },
+ {
+  "id": "79487d65c1",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "La Punta pavimentó ocho cuadras en el barrio 600 Viviendas y sigue con el plan",
+  "resumen": "El gobernador Claudio Poggi y el intendente Luciano Ayala inauguraron el tramo en La Punta, parte de un plan de 23 cuadras en seis barrios. El municipio anunció que el próximo semestre serán 50.",
+  "cuerpo": "La inauguración se hizo el martes por la noche en el barrio 600 Viviendas, dentro del programa \"Construyendo con tu Pueblo\". Es un fondo común entre la Provincia y cada municipio para hacer obras públicas.\n\nEl tramo forma parte de un plan que abarca los barrios Licitación I y II, 600 Viviendas y los módulos 12, 13 y 15, con un total de 23 cuadras. Según informó el intendente, el convenio ya fue renovado para el primer semestre de 2027 y la cantidad de cuadras se duplicará.\n\nAyala remarcó que las calles se volvían intransitables con la lluvia y que la obra también genera trabajo y movimiento en el barrio. En el mismo acto se presentó un camión 0 kilómetros para el servicio de recolección domiciliaria de residuos.\n\nPoggi recordó que las familias del 600 Viviendas se anotaron en los antiguos planes habitacionales \"Progreso\" y \"Sueños\". Dijo que en el barrio ya llegó el gas natural y que hace seis meses no tenía ni pavimento ni gas.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/29/1247759-la-ciudad-de-la-punta-inauguro-ocho-cuadras-de-pavimento-en-el-barrio-600-viviendas/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T22:54:19.367621-03:00"
+ },
+ {
+  "id": "0ff81f9042",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Alerta por crecida del Río de la Plata: esperan 1,40 metros por encima de lo normal",
+  "resumen": "El Servicio de Hidrografía Naval alertó por una crecida del Río de la Plata en la noche del miércoles 30 y la madrugada del jueves 31 de diciembre. Puede haber anegamientos en zonas bajas de la costa.",
+  "cuerpo": "En Buenos Aires, el Servicio de Hidrografía Naval emitió una alerta por una crecida del Río de la Plata que abarca la Ciudad de Buenos Aires y las costas del norte y sur del Conurbano bonaerense, incluidas las de Berisso y Ensenada.\n\nSegún el informe del Centro de Prevención de Crecidas, dependiente del Ministerio de Defensa, el agua va a estar 1,40 metros por encima de lo que marcan las tablas de mareas. En el Puerto La Plata se espera una altura de 2,90 metros a las 22 del miércoles. En el Puerto de Buenos Aires, el nivel llegaría a 3 metros a la medianoche, y en San Fernando, esa misma altura se prevé para la 1 de la madrugada del jueves.\n\nLa crecida está asociada a una sudestada, un viento que dificulta que el agua del río salga hacia el océano y hace que se acumule en la costa bonaerense.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/alerta-por-crecida-del-rio-de-la-plata-anticipan-una-altura-de-2-90-metros-en-la-region-la-ciudad_1798595516"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T22:54:19.367621-03:00"
+ },
+ {
+  "id": "802197b338",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Juntos Somos Río Negro hace balance del año y mira las próximas elecciones",
+  "resumen": "El partido oficialista rionegrino cerró el año con una reunión virtual de su mesa ejecutiva y ya puso la mira en las primeras elecciones de 2027 en Catriel y Maquinchao.",
+  "cuerpo": "En Río Negro, la mesa ejecutiva de Juntos Somos Río Negro hizo su última reunión del año de forma virtual. Según el partido, el 2026 estuvo marcado por el trabajo en equipo, el orden interno y la búsqueda de un rumbo de largo plazo.\n\nEn la reunión se habló de las próximas elecciones en Catriel, donde el referente local es Claudio González, y en Maquinchao. Son las primeras citas electorales del año que viene.\n\nEl balance destacó que en los últimos seis meses hubo reuniones periódicas de la mesa ejecutiva y de la Asamblea, se presentaron las 33 mesas locales y se inauguraron locales partidarios. También se remarcó que cada mes ministros del Gobierno provincial fueron a las mesas locales para acercar la gestión al partido.\n\nEl presidente del partido, Rodrigo Buteler, habló de un año de mucho trabajo colectivo y de fortalecer la estructura. Facundo López, presidente de la Asamblea, puso el foco en seguir pensando el futuro de la provincia con una mirada integral. Por su parte, Marcos Castro dijo que Río Negro atraviesa grandes transformaciones y que el desafío es llevar esos cambios a oportunidades concretas en cada localidad.\n\nAgustín Ríos valoró la decisión del gobernador Alberto Weretilneck de impulsar el recambio generacional con nuevos espacios de participación.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/politica/juntos-somos-rio-negro-balance-orden-institucional-y-mirada-al-futuro-4853170/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Título con gancho, conviene reescribirlo",
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-29T22:54:19.367621-03:00"
+ },
+ {
   "id": "1b9266353a",
   "region": "sanjuan",
   "provincia": "",
@@ -18139,26 +18251,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-22T22:55:44.284051-03:00"
- },
- {
-  "id": "795a736427",
-  "region": "sanjuan",
-  "titulo": "Varsavsky participa en la compra de El Sosneado y propone cambios para el agro mendocino",
-  "resumen": "El empresario Martín Varsavsky participa en la compra de la estancia El Sosneado, de 328.400 hectáreas en San Rafael, junto al Grupo Broda. Según su análisis en redes sociales, Mendoza perdió más de la mitad de sus productores agrícolas entre 2015 y 2025, y él plantea medidas…",
-  "cuerpo": "El empresario tecnológico Martín Varsavsky quedó vinculado a la compra de la estancia El Sosneado, un campo de 328.400 hectáreas en el departamento de San Rafael, Mendoza. La operación se concretó con acciones de la Sociedad Minera Argentina (Sominar), en alianza con el Grupo Broda, de los hermanos Joaquín y Santiago Barbera. Varsavsky ya tiene el campo vecino Wamani, de 32.000 hectáreas.\n\nDesde sus redes sociales, Varsavsky habló del deterioro del agro mendocino. Según el registro provincial de uso de la tierra, entre 2015 y 2025 se perdió más de la mitad de los productores agrícolas y la mitad de la superficie con frutales. Él contó que muchos productores tienen que arrancar viñedos viejos porque las cuentas ya no cierran.\n\nPara el empresario, los problemas vienen de varios frentes: baja del consumo mundial de vino, impacto del clima, costos impositivos y logísticos por la distancia a los puertos, y falta histórica de crédito adecuado. Mendoza tiene ventajas naturales como la alta radiación solar, el clima seco, el agua de deshielo y la posibilidad de producir en contraestación frente al hemisferio norte. Según él, la provincia debería medir la agricultura por dólares producidos por metro cúbico de agua, y no por hectáreas plantadas.\n\nVarsavsky también cuestionó la siembra de nubes con aviones y cañones antigranizo. Citó un estudio de 2020 del Conicet y la Universidad Nacional de Cuyo, que analizó 60 años de datos en Mendoza y no encontró evidencia estadística de una reducción significativa del granizo. Según su visión, la única protección comprobada son las mallas antigranizo, que cuestan unos 18.000 dólares por hectárea, y las soluciones deberían adaptarse al microclima de cada finca. El extracto no detalla los cinco pilares de reconversión que mencionó.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/politica/compro-mas-de-300-000-hectareas-y-dio-5-tips-para-transformar-mendoza_1797978087"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-22T21:57:25.471934-03:00"
  }
 ]
