@@ -1,5 +1,75 @@
 [
  {
+  "id": "7a2286a201",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "Skené cerró un año récord con estrenos, funciones y proyectos en el exterior",
+  "resumen": "El colectivo teatral correntino Skené terminó un año con mucha actividad: cinco estrenos y más de 75 artistas en escena. También tuvo trabajos audiovisuales y alianzas con empresas privadas.",
+  "cuerpo": "También se mencionan producciones audiovisuales para campañas de alcance nacional y acuerdos con privados, algo poco común para un colectivo de teatro independiente.\n\nAdemás, se supo que el grupo tuvo presencia fuera del país, con una proyección hacia Alemania. Los detalles de esa parte no se precisaron en la información disponible.\n\nLa noticia muestra cómo un grupo que arrancó con los corsos llegó a moverse en más frentes, sin depender solo de la escena local.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398691-de-los-corsos-a-alemania-skene-cerro-un-ano-historico-de-expansion"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T01:47:57.759522-03:00"
+ },
+ {
+  "id": "ffbc1e5e85",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Alerta amarilla por tormentas en Santiago para este miércoles, con granizo y ráfagas de hasta 90 km/h",
+  "resumen": "El Servicio Meteorológico Nacional mantiene una alerta amarilla por tormentas fuertes para nueve departamentos santiagueños. Mañana de temporal y después mejora para el fin de año.",
+  "cuerpo": "Según el organismo, se esperan tormentas de intensidad variable, algunas fuertes, con lluvias intensas en poco tiempo, posible granizo, ráfagas de hasta 90 km/h y mucha actividad eléctrica. La acumulación prevista ronda los 30 a 70 milímetros, y en algún punto podría superar ese valor.\n\nEn la Capital, la temperatura máxima llegaría a 30 °C y la mínima a 23 °C. Hacia la tarde el cielo se despejaría bastante, con poca chance de lluvia, aunque el viento del sur sería fuerte. Por la noche, sin lluvias y con unos 27 °C.\n\nPara el jueves 31, el pronóstico marca cielo parcialmente nublado, sin lluvias en todo el día, con mínima de 21 °C y máxima de 31 °C. Para la cena de fin de año, el SMN prevé unos 27 °C y viento del noreste de hasta 22 km/h, sin ráfagas. Si tenés planes al aire libre, va a estar bien para el brindis.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577878/tiempo-santiago-estero-para-este-miercoles-30-diciembre-2026-alerta-amarilla-tormentas-fuertes-maxima-30-c"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T01:47:57.759522-03:00"
+ },
+ {
+  "id": "863ac451c7",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Milei respaldó a Trump contra Cuba en una cena en Mar-a-Lago",
+  "resumen": "En la cena del Escudo de las Américas, Milei apoyó las acciones de Estados Unidos contra Cuba y la llamó una dictadura asesina. Su postura contrasta con la de varios países de la región.",
+  "cuerpo": "Milei había dicho que no viajaba a la cena con Donald Trump, pero cambió de opinión después de que le avisaran que la Casa Blanca lo quería al lado del anfitrión en la foto oficial. Según reportes, el viaje se confirmó poco antes de una ofensiva de Estados Unidos sobre instalaciones militares en La Habana.\n\nEn su discurso, el presidente argentino dijo que Cuba es un factor de desestabilización y de terror en la región, y expresó su total apoyo a las acciones que tomó y que prepara Trump. También calificó al gobierno de la isla como una dictadura asesina y habló de una herida profunda desde los años 70, cuando, según sostuvo, en Cuba se entrenó a terroristas que secuestraron, torturaron y mataron personas en Argentina.\n\nDel lado de Estados Unidos, Trump dijo que mantienen contactos constantes con representantes cubanos a través de Marco Rubio, jefe de la diplomacia, y que quieren ver una Cuba libre. Explicó que el ataque apuntó a depósitos donde, según su versión, se armaban drones, misiles y sumergibles explosivos, y que investigan el origen de ese equipamiento. Afirmó que no murió nadie en el operativo y advirtió que su paciencia no es ilimitada.\n\nHay posturas distintas en la región: mientras Argentina se alinea con Washington, otros países como Brasil, México y la mayoría de los del Caribe critican las acciones de Estados Unidos contra Cuba.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/milei-se-sienta-a-la-mesa-de-mar-a-lago-tras-el-ataque-a-cuba-a88X48A2HkQ8"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/politica/milei-respaldo-trump-la-cena-del-escudo-las-americas-cuba-ha-sido-un-factor-terror-la-region-n6592394"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-30T01:47:57.759522-03:00"
+ },
+ {
   "id": "6a07af90cb",
   "region": "sanjuan",
   "provincia": "",
@@ -18298,27 +18368,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-23T02:41:36.515838-03:00"
- },
- {
-  "id": "38119f7617",
-  "region": "pais",
-  "titulo": "La Corte frenó una nueva reelección de Insfrán en Formosa y él respondió",
-  "resumen": "La Corte Suprema declaró inconstitucional la cláusula que permitía a Gildo Insfrán buscar un noveno mandato consecutivo en Formosa, y el fallo también alcanza al vicegobernador Eber Solís. El gobernador contestó con un comunicado en el que prioriza la asistencia por el fenómeno…",
-  "cuerpo": "Desde San Juan el impacto directo es, por ahora, nulo, pero es un caso de política nacional que vale la pena seguir de cerca. Según el máximo tribunal, la cláusula transitoria de la Constitución formoseña era un recurso para esquivar un fallo de 2024 que ya había invalidado la reelección indefinida en esa provincia.\n\nInsfrán respondió con un comunicado dirigido a los habitantes de la provincia. Dijo que su prioridad ahora es asistir a las familias afectadas por el fenómeno hídrico que golpea la región, y que las cuestiones electorales se discutirán el año que viene. También cuestionó que el fallo tenga, según él, argumentos políticos discutibles, y afirmó que sienta un precedente peligroso para el federalismo.\n\nEn el mensaje también reivindicó su trayectoria con la frase \"nunca me doblegué ante los poderosos\" y defendió el llamado Modelo Formoseño. Criticó además al poder central de Buenos Aires por haber decidido durante mucho tiempo sobre la provincia desde lejos.\n\nLo que viene es la discusión electoral de 2027 en Formosa, que el propio gobernador dice que se va a definir en las urnas.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/gildo-insfran-respondio-al-fallo-de-la-corte-nunca-me-doblegue-a-los-poderosos-nid23122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T01:44:20.168861-03:00"
  }
 ]
