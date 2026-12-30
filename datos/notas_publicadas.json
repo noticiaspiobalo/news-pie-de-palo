@@ -1,5 +1,164 @@
 [
  {
+  "id": "84bbe30bc6",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "El agua de lluvia bajó de los cerros y llegó a Valle Fértil",
+  "resumen": "Después de la tormenta del martes, corrientes de agua bajaron de las sierras de Valle Fértil, algo que los vecinos celebraron. Acá la lluvia es clave porque alimenta los ríos del departamento.",
+  "cuerpo": "Después de la tormenta de la tarde y la noche del martes, el miércoles por la mañana empezaron a bajar corrientes importantes desde los cerros de Valle Fértil. Se vio sobre todo en la zona de La Majadita, y los vecinos lo celebraron.\n\nEn Valle Fértil el agua que alimenta los ríos viene de la lluvia que cae en las sierras. Eso es distinto de otros departamentos de San Juan, donde los ríos reciben el agua del deshielo de la nieve de la cordillera. Los ríos del departamento son de régimen aluvional, o sea, suben cuando llueve fuerte. Entre los principales están el San Agustín, Las Tumanas, Astica y del Potrero.\n\nEl departamento venía con dificultades por la falta de lluvias, así que cualquier llegada de agua pesa. Mientras tanto, en buena parte de la provincia el agua viene bajando de la cordillera por el deshielo, después de las intensas nevadas del invierno, y llegó incluso al sudeste, a las Lagunas de Guanacache.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/ahora-el-agua-llego-a-valle-fertil-la-bendicion-de-dios_1798644494"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T12:41:06.791773-03:00"
+ },
+ {
+  "id": "10c9d3fa55",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Vino en crisis y pistacho en alza: cómo viene el agro sanjuanino",
+  "resumen": "El secretario de Agricultura de San Juan hizo un balance del año: la uva tiene problemas para venderse, mientras el pistacho y el olivo crecen. Las heladas golpearon fuerte.",
+  "cuerpo": "Según el secretario de Agricultura, Ganadería y Agroindustria, Miguel Moreno, la vitivinicultura atraviesa su momento más difícil. Los viñateros ya saben que van a tener problemas para vender la uva a las bodegas, por los precios bajos y porque la gente consume menos alcohol en todo el mundo.\n\nEn cambio, el pistacho y la olivicultura muestran señales de crecimiento y buscan abrirse camino en mercados internacionales. Las heladas, en tanto, pegaron fuerte a la vitivinicultura y a la producción de olivos. El Niño, que preocupaba por lluvias intensas y granizo, todavía no tuvo el impacto que se temía.\n\nDesde el Gobierno provincial anunciaron una línea de créditos por $13.000 millones para cosecha y acarreo, y prórrogas en los vencimientos de créditos de las agencias provinciales. También se pidió la declaración de emergencia agropecuaria, que ahora se trabaja para que la validé la Nación.\n\nPara diversificar, el programa Vitivinicultura 360 apunta a aumentar el uso de mosto concentrado, con un proyecto de cambio en la Ley de Impuestos Internos que ya está en el Senado. Además, se busca fortalecer la producción de pasas y reconvertir variedades de uva de mesa, con la participación de empresas de genética junto a INASE y SENASA.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/economia/el-vino-en-crisis-el-pistacho-de-fiesta-el-balance-del-agro-sanjuanino_1798643735"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T12:41:06.791773-03:00"
+ },
+ {
+  "id": "c78de916c5",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "En San Luis, el barrio La Vecindad ya tiene luz con una obra de más de $350 millones",
+  "resumen": "El gobernador Claudio Poggi inauguró la obra eléctrica en La Vecindad, un barrio de la capital puntana donde viven 140 familias. También anunció alarmas ciudadanas y la regularización de los lotes.",
+  "cuerpo": "El mandatario también pidió a los vecinos que cuiden lo que se hizo. Mencionó que romper un transformador cuesta $200 millones y recordó que, semanas atrás, un patrullero resultó apedreado en la zona.\n\nEn cuanto a lo que viene, el presidente de la asociación vecinal pidió mejorar el alumbrado de las calles y el Gobierno dijo que lo evaluará en los próximos días y dará una respuesta en enero. Además, desde la cartera de Seguridad instalarán alarmas ciudadanas conectadas al 911, y el objetivo final es regularizar los lotes, que hoy están en terrenos fiscales.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/30/1247836-hoy-el-estado-esta-presente-aqui-en-el-barrio-ayudando-a-mejorar-la-calidad-de-vida/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T12:41:06.791773-03:00"
+ },
+ {
+  "id": "1619705c19",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Incendio de restos de madera en Rincón de los Sauces dio pelea nueve horas",
+  "resumen": "Un fuego grande consumió una pila de madera cerca del aeropuerto de Rincón de los Sauces, en Neuquén. Cuatro bomberos recibieron asistencia médica por el humo.",
+  "cuerpo": "En Neuquén, un incendio de restos de madera mantuvo en alerta a los equipos de emergencia de Rincón de los Sauces durante varias horas. Según contó el director de Defensa Civil, Carlos Escobar, el fuego arrancó alrededor de las 19 y el trabajo se extendió por unas nueve horas.\n\nLas llamas avanzaron sobre una gran acumulación de material en un predio cercano al aeropuerto. Participaron 17 bomberos, bomberos voluntarios, personal municipal, equipos de Obras y Servicios y camiones cisterna para llevar agua. El viento complicó las tareas, pero no hubo que pedir refuerzos a otras localidades.\n\nCuatro efectivos necesitaron atención por la inhalación de humo y por el golpe de calor del fuego. Fueron atendidos con una ambulancia y personal del hospital local. Empresas de la zona también aportaron agua.\n\nSegún Defensa Civil, el fuego no llegó a las instalaciones del aeropuerto, porque el viento soplaba en otra dirección. Escobar aclaró que el episodio no tuvo nada que ver con el basural de la ciudad.\n\nTodavía no se sabe qué originó el incendio. Hay versiones distintas sobre cómo empezó, y una de las posibilidades es que alguien lo haya provocado. Por ahora no hay confirmación y la situación deberá aclararse.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/un-voraz-incendio-consumio-toneladas-madera-cerca-del-aeropuerto-rincon-los-sauces-trabajaron-nueve-horas-n1266786"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T12:41:06.791773-03:00"
+ },
+ {
+  "id": "417b86a570",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "Chaco en alerta naranja por tormentas, pero el tiempo mejoraría para Año Nuevo",
+  "resumen": "El Servicio Meteorológico Nacional anticipa lluvias fuertes en Resistencia esta tarde y noche. Según el pronóstico, el jueves 31 el clima mejoraría y no se esperan lluvias para la noche de fin de año.",
+  "cuerpo": "La buena noticia es que las condiciones empezarían a mejorar en la mañana del jueves 31. Para ese día se pronostica una temperatura máxima de 30 grados.\n\nDe acuerdo con el pronóstico, no hay lluvias previstas para la celebración de fin de año. Si te toca estar en la calle esta noche, conviene estar atento a los avisos del clima.\n\nAunque el panorama para Año Nuevo es más tranquilo, el pronóstico puede cambiar, así que vale la pena revisarlo antes de salir.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/339171-resistencia-bajo-alerta-naranja-por-tormentas-pero-el-tiempo-mejoraria-para-recibir-el-ano-nuevo"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T12:41:06.791773-03:00"
+ },
+ {
+  "id": "288e0d9763",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Alerta por crecida del Río de la Plata en Berisso y Ensenada para fin de año",
+  "resumen": "El Servicio de Hidrografía Naval advirtió que el agua del Río de la Plata subirá la noche del miércoles 30 de diciembre y podría afectar zonas bajas de Berisso y Ensenada.",
+  "cuerpo": "La causa es una sudestada: vientos fuertes del sudeste empujan el agua hacia la costa y no la dejan salir al océano. Qué tan grande sea la crecida depende de cuánto duren y qué tan fuertes sean esos vientos.\n\nComo coincide con los festejos de fin de año y mucha gente va a clubes, campings y la ribera, se pide no acercarse a la costa para mirar la crecida, no estacionar en zonas inundables y seguir las indicaciones de municipios y equipos de emergencia. También conviene guardar objetos de patios, revisar desagües y tener vías de salida pensadas.\n\nEl aviso sigue vigente mientras duren las condiciones meteorológicas que la generaron.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/informacion-general/alerta-por-una-crecida-del-rio-de-la-plata-durante-el-fin-de-ano-informacion-general_1798644140"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T12:41:06.791773-03:00"
+ },
+ {
+  "id": "8d1e552ac4",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Temporal de granizo y lluvia en Córdoba: inundaciones, cortes de luz y un auto llevado por el río",
+  "resumen": "En Córdoba, una tormenta con granizo dejó calles anegadas, barrios sin luz y una camioneta arrastrada por la crecida del río Suquía. Se pidieron cortes en la Costanera por el riesgo.",
+  "cuerpo": "La tormenta llegó la noche del martes, después de un día de mucho calor, cuando entró un frente frío. En pocas horas cayó una lluvia muy fuerte acompañada de granizo, viento y actividad eléctrica. Según las estaciones meteorológicas, en el campo experimental de la UCC se juntaron 43,6 milímetros de agua entre las 20:35 y las 21:10. En Ciudad Universitaria se midieron 34,4 milímetros y cerca de Villa Argentina, 27,6. También llovió fuerte en Cañada del Sauce, La Lagunilla y Alta Gracia.\n\nLa crecida del Suquía obligó a la Municipalidad de Córdoba a cortar el tránsito en varios tramos de la Costanera, como medida preventiva para quienes circulaban cerca del río. Lo que más llamó la atención fue una Volkswagen Amarok blanca que se movía dentro del cauce, cerca del puente Maldonado. Todavía no se sabe cómo terminó ahí el vehículo ni si había personas adentro.\n\nLa luz también se cortó en varios barrios. La Empresa Provincial de Energía de Córdoba informó que ya volvió el servicio en Residencial San Roque, Ameghino Norte, Los Granados y sectores de Manantiales, mientras seguían los trabajos en Villa Adela, Las Playas, Villa Aspacia y Estación Flores. Hubo reclamos de otras zonas de la ciudad.\n\nEl Servicio Meteorológico Nacional mantuvo las alertas para el miércoles: naranja por tormentas en la ciudad de Córdoba y el norte provincial, y amarilla por vientos en el resto de la provincia. Se esperaba una baja de temperatura.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/argentina/un-fuerte-temporal-granizo-azoto-cordoba-inundaciones-cortes-luz-y-una-camioneta-arrastrada-el-rio-n6592398"
+   },
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/un-fuerte-temporal-de-granizo-y-lluvia-azoto-a-cordoba-inundaciones-cortes-de-luz-y-una-camioneta-arrastrada-por-el-rio_1798626300"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-30T12:41:06.791773-03:00"
+ },
+ {
   "id": "db0bc970aa",
   "region": "provincias",
   "provincia": "Jujuy",
@@ -426,7 +585,7 @@
   "fuentes": [
    {
     "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/seguridad/hallaron-el-cuerpo-de-facundo-herrera-el-joven-desaparecido-tras-caer-de-un-barco-en-el-rio-lujan-nid30122026/"
+    "link": "https://www.lanacion.com.ar/seguridad/hablo-el-padre-de-facundo-herrera-el-joven-que-murio-en-el-rio-lujan-y-le-hizo-un-pedido-al-capitan-nid30122026/"
    },
    {
     "nombre": "Tiempo de San Juan",
@@ -18545,188 +18704,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-23T13:40:28.894113-03:00"
- },
- {
-  "id": "251666d512",
-  "region": "sanjuan",
-  "titulo": "Bullrich publicó un video jugando al truco y dejó abierta una candidatura en 2027",
-  "resumen": "La senadora Patricia Bullrich subió a sus redes un video con una partida de truco, la frase \"Nos vemos en 2027\" y una placa con la fecha 10 de diciembre de 2027. Desde su entorno evitaron confirmar si se trata de un lanzamiento electoral.",
-  "cuerpo": "La senadora nacional de La Libertad Avanza publicó en su cuenta de X un video con el título \"Quiero, vale cuatro\". En las imágenes se la ve jugando al truco en su despacho del Senado y, al final, ingresando a la Casa Rosada con un fuerte operativo de seguridad. Una placa negra marca la fecha \"10 de diciembre de 2027\" y el mensaje cierra con \"Nos vemos en 2027\".\n\nEl video tiene de fondo la canción \"Ganar\", de Lali Espósito y Miranda. Desde el entorno de Bullrich dijeron que quieren mantener la ambigüedad y no precisar si es un anticipo de candidatura.\n\nLa publicación aparece en un momento de tensión entre la senadora y el Gobierno nacional, después de que se cayera la sesión en el Senado que iba a tratar el acuerdo comercial con Estados Unidos (ARTI). Según se supo, también circula la versión de que el presidente Javier Milei evaluaría que Bullrich lo acompañe en la fórmula de 2027, algo que no está oficializado.\n\nHay versiones distintas sobre si la senadora ya habría recibido esa propuesta. Por ahora, La Libertad Avanza no definió su fórmula para las elecciones de 2027 y las negociaciones siguen abiertas.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/politica/quiero-vale-cuatro-el-nuevo-y-sugestivo-video-de-patricia-bullrich_1798038861"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/patricia-bullrich-agita-la-carrera-presidencial-con-un-nuevo-spot-jugando-al-truco-quiero-vale-cuatro-aeVUm3N3mnz2"
-   },
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/politica/quiero-vale-cuatro-patricia-bullrich-publico-un-video-jugando-al-truco-y-agito-una-posible-candidatura-2027-n6591889"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-23T12:39:53.015139-03:00"
- },
- {
-  "id": "db492e54e2",
-  "region": "sanjuan",
-  "titulo": "Nutripack renovado: qué recibe cada familia sanjuanina con hijos hasta los dos años",
-  "resumen": "El Ministerio de Salud de San Juan lanzó la nueva versión de Nutripack, con alimentos reales, suplementos de DHA y material educativo para más de 8.000 beneficiarios. Para acceder hay que estar al día con los controles médicos y la vacunación.",
-  "cuerpo": "Si tenés un bebé o estás embarazada en la provincia, esto te toca de cerca. Según informó el Gobierno provincial, el programa cambió su formato: ahora se entregan alimentos de verdad, pensados para cada etapa del crecimiento, en lugar de los esquemas anteriores. La idea es que las familias cocinen en casa y sumen variedad de sabores y texturas a la mesa diaria.\n\nLa propuesta también incluye acompañamiento. Cada familia recibe material sobre nutrición, cuidados de la salud, crianza y juego. Las embarazadas y las puérperas hasta cinco meses después del parto suman suplementación con DHA, un ácido graso omega-3 que el Ministerio considera clave en esa etapa.\n\nPara retirar el módulo hace falta tener al día el control de embarazo o el Control Integral de Salud, el control nutricional, el calendario de vacunación completo y la receta electrónica. La entrega se hace todos los meses para embarazadas y puérperas, y cada dos meses para chicos de seis a veintitrés meses, en centros de salud y hospitales de la provincia. Quedan excluidos los hospitales Dr. Guillermo Rawson y Dr. Marcial Quiroga.",
-  "categoria": "salud",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/san-juan/lanzan-en-san-juan-el-nuevo-nutripack-alimentos-reales-y-acompanamiento-integral-para-la-primera-infancia_1798040194"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T12:39:53.015139-03:00"
- },
- {
-  "id": "591a757ef9",
-  "region": "sanjuan",
-  "titulo": "Caso Mary Riveros: la condena de 1984 por el crimen de su hijo en 9 de Julio",
-  "resumen": "En diciembre de 1984 la Justicia condenó a Estela Mary Riveros a 15 años de prisión por ahogar a su hijo de 1 año y 8 meses en un canal de 9 de Julio. Un año después la pena se redujo a 14 años y, en 1989, la misma mujer apareció en otro crimen grave, el de su amante.",
-  "cuerpo": "El hecho ocurrió el 25 de abril de 1980 en Las Chacritas, en 9 de Julio. Según lo que surge de la causa, la mujer llevó al nene hasta el canal La Majadita y lo empujó a la corriente mientras él jugaba al borde del agua.\n\nAl principio la acusación fue de homicidio agravado por el vínculo y por alevosía, y la pena esperable era prisión perpetua. El juez, al evaluar las circunstancias del crimen y la vida de la acusada, consideró que existían atenuantes extraordinarios y fijó 15 años. Un año después, la condena quedó en 14 años.\n\nSe supo que la mujer tuvo una infancia muy dura: nació en 1955 en Santa Lucía, perdió a sus padres siendo muy chica y pasó por un internado a los 16 años. Después se fue a Buenos Aires, trabajó como empleada doméstica y volvió a San Juan con su hijo, sin casa ni trabajo.\n\nCinco años después, su nombre volvió a aparecer en una causa policial por el crimen de su amante, cometido junto con dos cómplices. Por eso el caso sigue siendo recordado en la provincia.",
-  "categoria": "policiales",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/san-juan/mary-la-sanjuanina-condenada-por-arrojar-a-su-hijo-a-un-canal_1797980832"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T12:39:53.015139-03:00"
- },
- {
-  "id": "f4f0ac0069",
-  "region": "sanjuan",
-  "titulo": "Jáchal avanza con el cierre perimetral de la sede de la UNSJ con materiales donados por…",
-  "resumen": "El municipio de Jáchal, la UNSJ y la empresa Veladero acordaron la entrega de materiales para levantar el cierre perimetral de la sede universitaria en el departamento. Cada institución pone una parte: el municipio el movimiento de suelo y la logística, la universidad la mano de…",
-  "cuerpo": "Según informaron las partes, el municipio de Jáchal, la Universidad Nacional de San Juan y la empresa Veladero firmaron un acuerdo de colaboración para avanzar con el cierre perimetral de la sede universitaria en la localidad.\n\nEl reparto quedó así: el municipio se encarga del movimiento de suelo y la logística, la UNSJ pone la mano de obra y Veladero aporta los materiales necesarios para hacer el trabajo.\n\nEl proyecto se presentó a través del Comité de Desarrollo Comunitario, el espacio que la empresa tiene para vincularse con la comunidad y las instituciones intermedias del departamento. La entrega de materiales se hizo en la Delegación Valles Sanjuaninos de la UNSJ, con representantes del Ejecutivo municipal, de la universidad y de la empresa.",
-  "categoria": "educación",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/alianza-estrategica-jachal-entregan-materiales-el-cierre-perimetral-la-sede-la-unsj-n6591902"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T12:39:53.015139-03:00"
- },
- {
-  "id": "25403e8503",
-  "region": "sanjuan",
-  "titulo": "Salió un nuevo envío de uva de mesa sanjuanina a Rusia: tres contenedores desde el…",
-  "resumen": "El Frigorífico Zonda despachó tres contenedores refrigerados de 40 pies con uva de mesa Superior Seedless rumbo a Rusia, con fruta de viñedos de Albardón y Carpintería. Según el Gobierno provincial, la exportación busca sostener el crecimiento de la uva de mesa de San Juan en…",
-  "cuerpo": "Según informó el Gobierno de San Juan, el Frigorífico Zonda despachó tres contenedores refrigerados de 40 pies con destino a Rusia. La carga es uva de mesa de la variedad Superior Seedless, que viene de viñedos de Albardón y Carpintería.\n\nEl secretario de Agricultura, Ganadería y Agroindustria, Miguel Moreno, y el director de Desarrollo Vitivinícola, Juan Carlos Hidalgo, visitaron el frigorífico en el marco del programa Viticultura 360, una iniciativa del Ministerio de Producción, Trabajo e Innovación. El programa busca impulsar el crecimiento de la actividad vitícola a partir de propuestas de los propios productores surgidas en talleres participativos.\n\nDurante la recorrida, Javier García explicó el trabajo de acondicionamiento y preparación de la fruta para exportar. Moreno destacó el buen estado de los pallets, que esperaban la inspección final del SENASA y, después, el despacho de la Dirección General de Aduanas.\n\nEl Gobierno lo presenta como una oportunidad para seguir fortaleciendo la uva de mesa sanjuanina y ampliar su presencia en mercados internacionales, en línea con la exportación como pilar del desarrollo productivo que impulsa el gobernador Marcelo Orrego.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/economia/san-juan-concreto-una-nueva-exportacion-de-uva-de-mesa-a-rusia_1798036749"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T12:39:53.015139-03:00"
- },
- {
-  "id": "56b02409f8",
-  "region": "cuyo",
-  "titulo": "El Metrotranvía al aeropuerto probablemente no llegue para la Vendimia, según el Gobierno…",
-  "resumen": "El ministro Natalio Mema dijo que las obras podrían terminar hacia mediados de marzo, pero que las pruebas técnicas podrían demorar unas semanas más. Por el antecedente del tramo recién inaugurado, la llegada del servicio a Gabrielli para la Fiesta de la Vendimia aparece como…",
-  "cuerpo": "Desde el Gobierno de Mendoza marcaron que, por ahora, no se puede asegurar que la extensión del Metrotranvía hasta el aeropuerto Francisco Gabrielli esté funcionando para la Fiesta Nacional de la Vendimia.\n\nEl ministro de Gobierno, Infraestructura y Desarrollo Territorial, Natalio Mema, calculó que los trabajos podrían quedar listos a mediados de marzo. Aclaró que después hace falta un tiempo de pruebas técnicas y operativas antes de abrirlo al público, y que en el tramo que se acaba de inaugurar esa etapa llevó casi 40 días.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/mendoza/mema-descarto-que-el-metrotranvia-llegue-al-aeropuerto-antes-de-vendimia/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T12:39:53.015139-03:00"
- },
- {
-  "id": "c0d5f933d5",
-  "region": "pais",
-  "titulo": "Incendio de un árbol navideño en Beirut en medio de bloqueos de Hezbollah",
-  "resumen": "Un árbol de Navidad de Beirut quedó destruido por un incendio durante una jornada de bloqueos de seguidores de Hezbollah, que protestan contra el plan del gobierno libanés para desarmar al grupo. El comité del movimiento negó haber provocado el fuego.",
-  "cuerpo": "Lo que pasó fue en la madrugada del miércoles: el árbol de la Plaza de los Mártires, en el centro de Beirut, se prendió fuego y quedó reducido a la estructura de metal. Según fuentes de seguridad, fue la movilización más grande de las más de tres semanas de protestas. Todavía no se confirmó quién lo provocó.\n\nEl comité que organiza las protestas, afiliado a Hezbollah, dijo en un comunicado que las llamas empezaron antes de la marcha y que los mismos manifestantes las apagaron. Hay versiones distintas sobre el origen del fuego, y el movimiento atribuyó la culpa a infiltrados.\n\nLos bloqueos afectaron la ruta al aeropuerto internacional de Beirut: los viajeros que llegaban para las fiestas tuvieron que caminar por la autopista con las valijas hasta encontrarse con sus familias. También hubo cortes en barrios periféricos de mayoría cristiana y en el valle de la Becá.\n\nMientras tanto, el gobierno inauguró el aeropuerto René Mouawad, en Qlayaat, cerca de la frontera con Siria, con la salida de un primer vuelo a El Cairo. El presidente Joseph Aoun lo presentó como un logro nacional. Se espera que la mayoría de los vuelos siga usando el aeropuerto de Beirut.\n\nEl conflicto arrancó a principios de diciembre, cuando el gobierno decidió llevar a juicio ante el máximo tribunal de seguridad a un grupo de hombres acusados de contrabandear explosivos para Hezbollah. El líder del grupo, Naim Qassem, admitió que el cargamento era de la organización. Por ahora no hay un efecto directo para San Juan: es una crisis lejana que muestra la tensión en Medio Oriente.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/el-mundo/incendian-un-gigantesco-arbol-de-navidad-en-el-corazon-de-beirut-en-plena-escalada-de-las-protestas-nid23122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/internacional/incendiaron-un-gigantesco-arbol-de-navidad-en-beirut-en-medio-de-protestas-de-simpatizantes-de-hezbollah-aOXc18r2fDoh"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-23T12:39:53.015139-03:00"
- },
- {
-  "id": "672c5c66ee",
-  "region": "pais",
-  "titulo": "Milei habló de un muro de US$120.000 millones: cómo está compuesto y qué dicen las cuentas",
-  "resumen": "En cadena nacional, el Presidente Javier Milei aseguró que el Gobierno cuenta con un respaldo de US$120.000 millones frente a posibles desestabilizaciones cambiarias. Según lo que informó el propio mandatario, la cifra suma swaps, reservas, superávit comercial, inversiones del…",
-  "cuerpo": "El Presidente dijo en cadena nacional que el Gobierno tiene un \"muro\" de US$120.000 millones para enfrentar cualquier intento desestabilizador, y que el financiamiento de todo 2027 ya está cerrado. Según detalló, el circulante en poder del público asciende a US$18.000 millones y ese monto queda cubierto por el plafón.\n\nLa cifra se arma con seis componentes: US$20.000 millones del swap con Estados Unidos, otros US$20.000 millones del swap con China, US$20.000 millones de reservas compradas por el Banco Central desde las elecciones de 2025, US$30.000 millones de superávit comercial proyectado para 2027, US$15.000 millones de inversiones del RIGI y US$15.000 millones de posiciones en dólar futuro.\n\nCaputo, por su parte, indicó que ya se pidieron US$5.000 millones de la línea con China, de los cuales US$1.800 millones se desembolsaron recientemente, y que el resto llegaría en junio y más adelante. Las reservas del Central acumulan US$17.110 millones en lo que va de 2026, por encima de la meta de US$17.000 millones.\n\nHay lecturas distintas sobre el discurso: mientras el Gobierno lo presenta como una fortaleza, analistas consultados cuestionaron que la cifra sea una proyección hipotética sin metodología explicada. Se supo que el mensaje no trajo anuncios nuevos más allá de los temas que el Presidente venía repitiendo.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/economia/como-se-compone-el-blindaje-por-us120000-millones-que-anuncio-javier-milei-en-la-cadena-nacional-nid23122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/mas-perfil/la-cadena-nacional-de-milei-y-el-supuesto-muro-de-los-120.000-millones-de-dolares-a6h2d3m31e7Q"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T12:39:53.015139-03:00"
  }
 ]
