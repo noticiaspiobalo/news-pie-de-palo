@@ -1,60 +1,60 @@
 {
- "hora": "2026-12-30T19:32-03:00",
+ "hora": "2026-12-30T20:28-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 26,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Mendoza",
-   "temp": 23,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "San Luis",
-   "temp": 22,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Córdoba",
-   "temp": 21,
-   "estado": "Despejado"
-  },
-  {
-   "nombre": "Santa Fe",
-   "temp": 23,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Tucumán",
-   "temp": 27,
-   "estado": "Algo nublado"
-  },
-  {
-   "nombre": "Jujuy",
-   "temp": 21,
-   "estado": "Llovizna"
-  },
-  {
-   "nombre": "Santiago del Estero",
-   "temp": 27,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Catamarca",
-   "temp": 28,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Neuquén",
    "temp": 25,
    "estado": "Despejado"
   },
   {
-   "nombre": "Viedma",
+   "nombre": "Mendoza",
+   "temp": 22,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "San Luis",
    "temp": 20,
-   "estado": "Algo nublado"
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Córdoba",
+   "temp": 20,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Santa Fe",
+   "temp": 22,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Tucumán",
+   "temp": 26,
+   "estado": "Llovizna"
+  },
+  {
+   "nombre": "Jujuy",
+   "temp": 20,
+   "estado": "Chaparrones"
+  },
+  {
+   "nombre": "Santiago del Estero",
+   "temp": 25,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Catamarca",
+   "temp": 27,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Neuquén",
+   "temp": 24,
+   "estado": "Despejado"
+  },
+  {
+   "nombre": "Viedma",
+   "temp": 19,
+   "estado": "Nublado"
   },
   {
    "nombre": "La Plata",
@@ -63,8 +63,8 @@
   },
   {
    "nombre": "Posadas",
-   "temp": 23,
-   "estado": "Lluvia"
+   "temp": 24,
+   "estado": "Llovizna"
   },
   {
    "nombre": "Resistencia",
@@ -73,12 +73,12 @@
   },
   {
    "nombre": "Corrientes",
-   "temp": 25,
+   "temp": 24,
    "estado": "Nublado"
   },
   {
    "nombre": "CABA",
-   "temp": 19,
+   "temp": 18,
    "estado": "Despejado"
   }
  ]
