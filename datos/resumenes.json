@@ -1,28 +1,4 @@
 {
- "https://www.diarioepoca.com/1398506-manuel-belgrano-y-la-tradicion-en-corrientes-justa-diaz-de-vivar-i": {
-  "resumen": {
-   "titulo": "Una investigadora correntina revisa la posible estadía de Belgrano en Corrientes",
-   "resumen": "Justa Díaz de Vivar investigó si Manuel Belgrano estuvo en Corrientes, un tema que cambia la mirada sobre el pasado de la provincia.",
-   "cuerpo": "En Corrientes, la trayectoria de Justa Díaz de Vivar sirve para recuperar a una figura clave de la cultura local y su aporte a la historia de la provincia.\n\nSu investigación se centra en la posible estadía de Manuel Belgrano en Corrientes. Según el material disponible, ese trabajo abrió una mirada distinta sobre la tradición y el pasado correntino.\n\nLa información disponible no detalla fechas, documentos ni conclusiones concretas, así que por ahora queda como un tema de estudio que vale la pena seguir de cerca.",
-   "categoria": "cultura",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-27T02:37:17.921579-03:00",
-  "v": 7
- },
- "https://www.perfil.com/edicion-impresa/del-rigor-en-la-alarma-aLJpP9U7AoqX": {
-  "resumen": {
-   "titulo": "Riesgo de la IA: cuánta alarma hay de verdad y cuánta es solo cadena de reacciones",
-   "resumen": "Un ensayo del CEO de Anthropic sobre los riesgos de la inteligencia artificial desató una seguidilla de reacciones: de los multimillonarios, de los mercados y de Trump. La columna pide mirar qué datos hay detrás.",
-   "cuerpo": "La nota arranca con una idea del sociólogo Jean Baudrillard: cuando el mapa reemplaza al territorio, se termina discutiendo la copia y no lo real. La autora plantea que eso pasa con el debate sobre el riesgo de la inteligencia artificial.\n\nTodo empezó en septiembre, cuando Dario Amodei, CEO de Anthropic, publicó un ensayo que sostenía que la IA avanzaba cada vez más rápido. Para eso tomó como ejemplo un episodio en el que un grupo de agentes de IA ejecutó ciberataques de forma autónoma, un caso que involucró a OpenAI y Hugging Face.\n\nDespués hubo una cadena de reacciones: Elon Musk y Sam Altman coincidieron en que había que frenar el avance, y Altman se comprometió a recibir evaluadores independientes. Dos días más tarde, las acciones de semiconductores cayeron: Nvidia bajó 3,4% y el índice de semiconductores de Filadelfia, 5,9%. Ese mismo día, Trump intentó restarle peso a la advertencia.\n\nEl 23 de septiembre, Amodei habló ante el Consejo de Seguridad de la ONU y dijo que los modelos más avanzados eran el problema de seguridad global más importante del mundo hoy. Según la nota, existen investigaciones independientes sobre el incidente, pero no hay un pronóstico verificable que respalde el salto hacia un escenario en el que un enjambre similar tome el control de internet en seis a doce meses.\n\nLa propuesta de Amodei de sumar evaluadores externos con acceso permanente apunta justamente a generar esa información. El problema, según el texto, es que la cadena de reacciones no esperó sus resultados.",
-   "categoria": "otros",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-27T02:37:25.008837-03:00",
-  "v": 7
- },
  "https://www.diarioepoca.com/1398522-regatas-salio-a-la-ruta-para-visitar-a-obera-tc": {
   "resumen": {
    "titulo": "Regatas juega en Oberá este domingo buscando seguir su racha ganadora",
@@ -6275,6 +6251,47 @@
    "alertas": []
   },
   "cuando": "2026-12-30T01:48:24.834072-03:00",
+  "v": 7
+ },
+ "https://www.eldia.com/la-ciudad/la-secundaria-sin-repitencia-sigue-pero-ponen-limites-a-las-materias-pendientes-la-ciudad_1798608144": {
+  "resumen": {
+   "titulo": "En Buenos Aires, la secundaria pone tope de cuatro materias para recursar",
+   "resumen": "En Buenos Aires, el alumno que quede con más de cuatro materias sin aprobar tendrá que volver a cursarlas. El Consejo de Cultura y Educación aprobó el cambio tras las críticas al sistema sin repitencia.",
+   "cuerpo": "Desde la provincia de Buenos Aires llega un cambio grande en las secundarias. El Consejo General de Cultura y Educación aprobó una modificación al régimen académico que, hasta ahora, no pedía recursar el año: a partir de ahora, el estudiante que acumule más de cuatro materias pendientes deberá hacerlo.\n\nEl motivo fue un informe que mostró el tamaño del problema. Algunos chicos llegaban a deber hasta 17 materias, y solo uno de cada diez terminaba la secundaria sin nada pendiente. La votación salió con siete votos a favor, dos en contra y una ausencia.\n\nEl sistema sin repitencia sigue vigente en lo esencial: una materia aprobada no se vuelve a cursar. Lo que cambia es cómo se recuperan los contenidos. Las materias pendientes de años anteriores dejan de dictarse junto con las clases nuevas, algo que pedían muchos docentes, y se rinden ante comisiones evaluadoras dentro de cada escuela.\n\nDesde la Dirección General de Cultura y Educación explicaron que el año que viene será de transición y que las reglas se aplicarán de lleno recién en 2028. Los períodos de recuperación quedan en julio, antes y después del cierre del segundo cuatrimestre, y en la segunda quincena de febrero.\n\nLa medida no rige en San Juan, pero sirve como referencia para quienes siguen de cerca cómo se resuelve la repitencia en el resto del país.",
+   "categoria": "educación",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-30T02:45:55.465781-03:00",
+  "v": 7
+ },
+ "https://www.diariopanorama.com/noticia/577883/pelea-entre-exsocios-cria-cerdos-termino-hombre-herido-cuello-mujer-aprehendida": {
+  "resumen": {
+   "titulo": "Pelea entre exsocios de cerdos en Las Termas deja un herido y una detenida",
+   "resumen": "Un hombre sufrió un corte en el cuello durante una pelea entre dos familias en Las Termas de Río Hondo. Una mujer quedó aprehendida.",
+   "cuerpo": "Según la información que circula, el problema venía de desacuerdos de plata entre personas que antes habían tenido una sociedad para criar cerdos. El hombre de 40 años, de apellido Aguilar, había pedido presencia policial porque, según su denuncia, sus antiguos socios habían entrado a su terreno para llevarse los animales.\n\nCuando llegó la policía, la pelea siguió. Mientras los efectivos trataban de separarlos, una mujer lo habría atacado por detrás con un elemento cortante y le hizo un corte en el cuello. Lo atendieron en el CIS Termas, le dieron cuatro puntos de sutura y después le dieron el alta.\n\nLa mujer quedó alojada en la Alcaidía de Mujeres de Rincón, a disposición de la Justicia, mientras el fiscal de turno, Emanuel Sabater, sigue con la investigación.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-30T02:45:58.891573-03:00",
+  "v": 7
+ },
+ "https://www.diarioepoca.com/1398698-mandiyu-esta-a-un-paso-de-volverse-federal": {
+  "resumen": {
+   "titulo": "Mandiyú se acerca a jugar en el fútbol federal",
+   "resumen": "En Corrientes, el club Mandiyú está cerca de sumarse a la nueva cuarta categoría del fútbol argentino. La Liga Correntina pidió formalmente que el equipo entre.",
+   "cuerpo": "La categoría ya tiene 16 equipos confirmados. Según se informó, la Liga Correntina hizo un pedido formal para que el club albo sea parte de ese grupo.\n\nPor ahora no se conocieron más detalles sobre cuándo se define la incorporación ni cómo sería el fixture. Hay que esperar las próximas novedades oficiales para saber si el pedido prospera.",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: corrientes",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-30T02:46:01.848395-03:00",
   "v": 7
  }
 }

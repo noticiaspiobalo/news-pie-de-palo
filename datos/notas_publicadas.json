@@ -1,5 +1,50 @@
 [
  {
+  "id": "9e55311d71",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "En Buenos Aires, la secundaria pone tope de cuatro materias para recursar",
+  "resumen": "En Buenos Aires, el alumno que quede con más de cuatro materias sin aprobar tendrá que volver a cursarlas. El Consejo de Cultura y Educación aprobó el cambio tras las críticas al sistema sin repitencia.",
+  "cuerpo": "Desde la provincia de Buenos Aires llega un cambio grande en las secundarias. El Consejo General de Cultura y Educación aprobó una modificación al régimen académico que, hasta ahora, no pedía recursar el año: a partir de ahora, el estudiante que acumule más de cuatro materias pendientes deberá hacerlo.\n\nEl motivo fue un informe que mostró el tamaño del problema. Algunos chicos llegaban a deber hasta 17 materias, y solo uno de cada diez terminaba la secundaria sin nada pendiente. La votación salió con siete votos a favor, dos en contra y una ausencia.\n\nEl sistema sin repitencia sigue vigente en lo esencial: una materia aprobada no se vuelve a cursar. Lo que cambia es cómo se recuperan los contenidos. Las materias pendientes de años anteriores dejan de dictarse junto con las clases nuevas, algo que pedían muchos docentes, y se rinden ante comisiones evaluadoras dentro de cada escuela.\n\nDesde la Dirección General de Cultura y Educación explicaron que el año que viene será de transición y que las reglas se aplicarán de lleno recién en 2028. Los períodos de recuperación quedan en julio, antes y después del cierre del segundo cuatrimestre, y en la segunda quincena de febrero.\n\nLa medida no rige en San Juan, pero sirve como referencia para quienes siguen de cerca cómo se resuelve la repitencia en el resto del país.",
+  "categoria": "educación",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/la-secundaria-sin-repitencia-sigue-pero-ponen-limites-a-las-materias-pendientes-la-ciudad_1798608144"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T02:45:30.189334-03:00"
+ },
+ {
+  "id": "3003a66e51",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Pelea entre exsocios de cerdos en Las Termas deja un herido y una detenida",
+  "resumen": "Un hombre sufrió un corte en el cuello durante una pelea entre dos familias en Las Termas de Río Hondo. Una mujer quedó aprehendida.",
+  "cuerpo": "Según la información que circula, el problema venía de desacuerdos de plata entre personas que antes habían tenido una sociedad para criar cerdos. El hombre de 40 años, de apellido Aguilar, había pedido presencia policial porque, según su denuncia, sus antiguos socios habían entrado a su terreno para llevarse los animales.\n\nCuando llegó la policía, la pelea siguió. Mientras los efectivos trataban de separarlos, una mujer lo habría atacado por detrás con un elemento cortante y le hizo un corte en el cuello. Lo atendieron en el CIS Termas, le dieron cuatro puntos de sutura y después le dieron el alta.\n\nLa mujer quedó alojada en la Alcaidía de Mujeres de Rincón, a disposición de la Justicia, mientras el fiscal de turno, Emanuel Sabater, sigue con la investigación.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577883/pelea-entre-exsocios-cria-cerdos-termino-hombre-herido-cuello-mujer-aprehendida"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T02:45:30.189334-03:00"
+ },
+ {
   "id": "7a2286a201",
   "region": "provincias",
   "provincia": "Corrientes",
@@ -18347,26 +18392,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-23T03:48:57.220600-03:00"
- },
- {
-  "id": "15187deaac",
-  "region": "pais",
-  "titulo": "Milei anunció estabilidad para 2027 y habló de un año de crecimiento en cadena nacional",
-  "resumen": "En cadena nacional, el Presidente agradeció el esfuerzo de la gente en 2026 y prometió estabilidad económica para el próximo año. También dijo que tiene US$120.000 millones para enfrentar intentos desestabilizadores de la oposición.",
-  "cuerpo": "Lo más importante es que el Gobierno anunció que 2027 va a ser, según el Presidente, un año de crecimiento. Milei lo dijo en la cadena nacional de este martes, flanqueado por su Gabinete, y agradeció a la gente por el esfuerzo que hizo durante 2026.\n\nEn ese mismo discurso reconoció que el año que termina no fue bueno para la economía ni para los argentinos, algo que no había admitido con tanta claridad hasta ahora. También habló del \"mayor ajuste de la historia de la humanidad\" y de los sacrificios que pidió a la población.\n\nEl mandatario sostuvo que cuenta con US$120.000 millones para responder a cualquier intento de desestabilización de parte de la oposición. Además, recordó que en 2027 irá por la reelección, y que los votantes decidirán si extienden un mandato más el contrato de confianza firmado en 2023.\n\nPor el lado legislativo, se supo que el Gobierno avanzó con una ley para combatir el juego ilegal, que complementa la nueva ley de ludopatía. Se informó también sobre proyectos de reforma de cabotaje y marina mercante y un marco regulatorio para el mercado de carbono, en línea con los aliados del oficialismo.\n\nTodo esto llega después de la sanción del Presupuesto 2027 y del Súper RIGI. Para San Juan, lo que se viene es seguir de cerca las medidas económicas, sobre todo las que tocan minería y el mercado de carbono, porque ahí es donde más se nota el impacto.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/las-medidas-de-javier-milei-en-vivo-el-presidente-dijo-que-2027-sera-un-ano-de-crecimiento-nid23122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T02:41:36.515838-03:00"
  }
 ]
