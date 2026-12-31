@@ -1,44 +1,4 @@
 {
- "https://www.diarionorte.com/338998-resistencia-despedira-esta-noche-a-luis-landriscina|https://www.diarionorte.com/339010-resistencia-le-dio-el-ultimo-adios-a-luis-landriscina": {
-  "resumen": {
-   "titulo": "Chaco despide a Luis Landriscina con una caravana de cenizas",
-   "resumen": "Las cenizas del reconocido narrador chaqueño Luis Landriscina recorren la provincia en un último homenaje. La comitiva hace una parada en Resistencia y sigue hasta Villa Ángela.",
-   "cuerpo": "El recorrido seguiría esta noche, con una nueva parada prevista alrededor de las 22 en el mismo punto de Resistencia. Se informó además que la llegada a Villa Ángela está prevista para las 2 de la madrugada del lunes.\n\nLandriscina es recordado como un narrador muy querido por los chaqueños, y su despedida está siendo acompañada por vecinos de distintas localidades a lo largo del trayecto.",
-   "categoria": "sociedad",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-27T23:50:22.261944-03:00",
-  "v": 7
- },
- "https://www.diariopanorama.com/noticia/577636/a-puro-color-diversion-multitud-vivio-primera-jornada-nexo-fest-forum": {
-  "resumen": {
-   "titulo": "Nexo Fest Santiago: anime, videojuegos y cosplay llenaron el Fórum en su primera jornada",
-   "resumen": "En Santiago del Estero, el Nexo Fest arrancó con mucha gente en el Centro de Convenciones Fórum. Sigue este lunes 28 de diciembre con entrada libre y gratuita.",
-   "cuerpo": "En Santiago del Estero, el domingo se hizo la primera jornada del Nexo Fest Santiago en el Centro de Convenciones Fórum. Desde el mediodía llegaron familias, jóvenes y grupos de amigos a un evento pensado para los fans del anime, los videojuegos, los cómics y la cultura geek.\n\nEl plato fuerte fueron los cosplayers, que llegaron caracterizados como sus personajes favoritos, con vestuarios, maquillajes y accesorios bien trabajados. También hubo espacios de videojuegos con competencias, concursos y exhibiciones de cosplay, propuestas de K-pop, stands comerciales y un patio gastronómico con comida de la cocina oriental.\n\nQuienes no llegaron el domingo todavía pueden ir este lunes 28 de diciembre, de 12 a 21, con entrada libre y gratuita.",
-   "categoria": "sociedad",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-27T23:50:27.259312-03:00",
-  "v": 7
- },
- "https://www.lmneuquen.com/neuquen/registro-civil-neuquen-construira-siete-edificios-nuevos-y-renovara-otras-cuatro-sedes-n1266409": {
-  "resumen": {
-   "titulo": "Neuquén va a levantar siete edificios nuevos del Registro Civil en 2027",
-   "resumen": "La provincia planea gastar casi 10.000 millones de pesos en sedes del Registro Civil en 11 localidades. Busca que cada vecino haga sus trámites en su propia comunidad.",
-   "cuerpo": "Según anunció el Gobierno neuquino, la inversión total prevista para 2027 es de 9.852.134.000 pesos. El plan incluye la construcción de siete edificios nuevos por unos 9.000 millones de pesos y la renovación de otras cuatro sedes que ya existen.\n\nLos cuatro edificios más caros se levantarían en Chos Malal, Cutral Co, Zapala y Andacollo, con 1.600 millones de pesos cada uno. San Patricio del Chañar tendría una sede de 1.050 millones, y Plottier y Centenario, de 775 millones cada una.\n\nEn cuanto a las refacciones, Picún Leufú y Vista Alegre recibirían 240 millones de pesos cada una, mientras que Cutral Co tendría una segunda intervención de 200 millones y Rincón de los Sauces una obra de monto similar. La idea es mejorar la accesibilidad y las condiciones de los lugares de trabajo.\n\nDesde el Ministerio de Gobierno, Mujeres y Derechos Humanos explicaron que el objetivo es achicar un déficit de infraestructura que viene de hace años. El subsecretario de Gobierno y Justicia, Juan Grandi, sostuvo que la obra busca que cada neuquino pueda tramitar en su localidad sin tener que moverse.\n\nEl organismo informó que en 2026 hizo más de 115 mil trámites en la provincia, entre gestiones presenciales, operativos del Registro Civil Móvil, el Maletín Portátil y actas digitales emitidas por la Oficina Virtual. La directora provincial, Mariana Núñez, dijo que la planificación para 2027 busca acompañar esa demanda con edificios pensados para cada localidad.",
-   "categoria": "otros",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-27T23:50:33.787864-03:00",
-  "v": 7
- },
  "https://www.diarioepoca.com/1398548-inundacion-en-la-ciudad-hay-mil-autoevacuados-y-un-barrio-sin-luz": {
   "resumen": {
    "titulo": "Corrientes: unas mil personas se autoevacuaron por la inundación",
@@ -6269,6 +6229,102 @@
    "alertas": []
   },
   "cuando": "2026-12-30T23:44:51.467329-03:00",
+  "v": 7
+ },
+ "https://www.lmneuquen.com/neuquen/provincia-finalizo-2026-superavit-y-ya-cancelo-el-60-la-deuda-heredada-n1266870": {
+  "resumen": {
+   "titulo": "Neuquén cerró 2026 con superávit y ya pagó el 60% de la deuda heredada",
+   "resumen": "La provincia dice que la deuda pasó de pesar el 83% de los ingresos a cerca del 19%, y que ya canceló buena parte de lo que dejaron las gestiones anteriores.",
+   "cuerpo": "Según la secretaria de Hacienda y Finanzas, Carola Pogliano, el gobierno de Rolando Figueroa estima que los compromisos financieros de 2026 representarán el 19% de los ingresos corrientes, cuando al inicio de la gestión eran el 83%.\n\nPogliano explicó que la provincia canceló cerca del 60% de la deuda heredada de administraciones anteriores y que espera terminar de pagar hacia 2030. También dijo que las tasas de la deuda tomada en esta gestión van del 5 al 7% anual, mientras que antes eran de dos dígitos.\n\nDe los 500 millones de dólares de la emisión internacional, se usaron 100 millones y quedan 400 millones disponibles. Según la funcionaria, los intereses que se pagan se compensan con los que se cobran por colocaciones financieras de esos fondos.\n\nLa secretaria remarcó que el 85% de los recursos provinciales es propio, sobre todo por regalías e impuestos, y solo el 15% viene de la coparticipación federal. Además, dijo que más del 12% del presupuesto va a infraestructura y que las regalías extraordinarias por el alto precio del petróleo ayudaron a financiar obra pública sin usar todo el dinero conseguido afuera.",
+   "categoria": "economía",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-31T00:43:54.207951-03:00",
+  "v": 7
+ },
+ "https://www.diarionorte.com/339190-una-investigadora-de-resistencia-se-perfila-hacia-la-produccion-de-miel-en-polvo": {
+  "resumen": {
+   "titulo": "Una investigadora de Resistencia prepara miel en polvo a partir de productos del monte chaqueño",
+   "resumen": "En Chaco, una investigadora de Resistencia avanza con un proyecto para producir miel en polvo. La idea es ofrecer una alternativa natural del monte chaqueño al azúcar común.",
+   "cuerpo": "Según cuenta ella misma, la idea de fondo es que cada persona pueda tener algo de la región en lugar del típico paquete de azúcar. Por ahora, la información disponible es sobre el proyecto y su orientación, sin detalles de volúmenes, costos ni fechas de comercialización.\n\nEl emprendimiento todavía está en una etapa de desarrollo, así que habrá que seguir de cerca cómo avanza y si llega a instalarse en el mercado.",
+   "categoria": "economía",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: chaco",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-31T00:43:56.850315-03:00",
+  "v": 7
+ },
+ "https://www.diariopanorama.com/noticia/577983/lo-sorprendieron-al-sustraer-rollos-tejido-metalico-intento-escapar-pero-fue-interceptado": {
+  "resumen": {
+   "titulo": "Lo agarraron con tres rollos de alambre robados en Las Termas de Río Hondo",
+   "resumen": "Un hombre de 30 años fue detenido en Las Termas de Río Hondo tras robar tres rollos de tejido metálico de una casa del barrio Los Fierros.",
+   "cuerpo": "La dueña de casa, de 65 años, contó a los policías que el desconocido escapó a pie por calle Tucumán. Con esa descripción, el personal del Escuadrón Táctico Motorizado hizo recorridos por la zona y encontró al sospechoso cerca de las calles Tucumán y Necochea.\n\nAl ver a la policía, el hombre tiró los rollos y quiso huir, pero lo alcanzaron a pocos metros. Se trata de un vecino de 30 años domiciliado en Mendoza, que tiene el alias de \"Chorro\".\n\nPor orden del fiscal de turno, el detenido quedó a disposición de la Justicia, y los rollos recuperados fueron secuestrados. Criminalística y personal de la Comisaría Comunitaria N° 40 también intervinieron en el procedimiento.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-31T00:43:59.677157-03:00",
+  "v": 7
+ },
+ "https://www.cba24n.com.ar/espectaculos/el-museo-juan-de-tejeda-presenta-sus-propuestas-para-enero_a6b2ae6f4e0c419582240cf6f": {
+  "resumen": {
+   "titulo": "El Museo Juan de Tejeda de Córdoba arma su programa para enero",
+   "resumen": "En Córdoba, el Museo Juan de Tejeda presentó sus propuestas para enero, con actividades pensadas para el verano.",
+   "cuerpo": "Entre las propuestas hay muestras de arte religioso, exposiciones temporarias y visitas guiadas para quienes quieran recorrer el lugar en vacaciones.\n\nTambién habrá un recorrido especial por el campanario, una opción distinta para quienes visiten el museo durante el verano.\n\nPor ahora no hay más detalles sobre fechas, horarios o costos de cada actividad, así que conviene consultar directamente al museo antes de ir.",
+   "categoria": "cultura",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: cordoba",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-31T00:44:02.333294-03:00",
+  "v": 7
+ },
+ "https://www.perfil.com/politica/cara-alterada-y-burlas-en-redes-la-foto-con-ia-de-milei-junto-a-trump-y-bukele-que-tapo-el-mensaje-afb6u0X6oxjK|https://www.tiempodesanjuan.com/el-pais/milei-publico-una-foto-junto-a-trump-y-bukele-y-apunto-a-la-oposicion-no-han-llorado-lo-suficiente_1798665977": {
+  "resumen": {
+   "titulo": "Milei subió una foto con Trump y Bukele, pero la cara retocada con IA se llevó la atención",
+   "resumen": "El Presidente publicó en X una foto de la cena en Mar-a-Lago y apuntó contra sus críticos. En redes, sin embargo, el tema fue el retoque digital de su rostro.",
+   "cuerpo": "Javier Milei subió a X una imagen junto a Donald Trump y Nayib Bukele tomada en la cena del Escudo de las Américas, en el club Mar-a-Lago, en Palm Beach, Florida. Con la foto mandó un mensaje a sus críticos: que los \"zurdos y kukas\" no habían llorado lo suficiente.\n\nLa publicación tuvo un efecto que el Gobierno no buscaba. Usuarios de redes notaron que el rostro del Presidente aparecía retocado con inteligencia artificial, y la discusión se corrió de la política exterior hacia ese detalle.\n\nLa cena reunió solo a seis de los 14 invitados. Según el bloque, el objetivo es cuidar cadenas de suministro e infraestructura crítica. Antes, Milei había respaldado el ataque militar de Estados Unidos en Cuba, lo que generó críticas del peronismo y de la izquierda, y una movilización frente a la Embajada de Estados Unidos en Buenos Aires.\n\nEn el mismo tramo de publicaciones, Milei también compartió un video armado con IA en el que aparece bailando junto a Trump y otros funcionarios. Además, tuvo un cruce en X con el senador Gerardo Zamora, que cuestionó un video del Presidente bailando en medio de las inundaciones en Santiago del Estero. Milei respondió que el video era de marzo y de Nueva York.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-31T00:44:06.078535-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/espectaculos/que-dira-wanda-nara-el-album-de-fotos-de-mauro-icardi-y-la-china-suarez-a-puro-lujo-en-nueva-york-nid30122026/|https://www.perfil.com/entretenimiento/el-filoso-album-de-fotos-de-wanda-nara-con-el-que-le-respondio-a-la-china-suarez-donde-quiero-estar-a1ZU70d3Jiwq": {
+  "resumen": {
+   "titulo": "Icardi y la China Suárez muestran su viaje a Nueva York y Wanda Nara responde con fotos",
+   "resumen": "La China Suárez y Mauro Icardi compartieron en redes un viaje romántico a Nueva York, mientras que Wanda Nara publicó un álbum de Punta del Este el mismo día.",
+   "cuerpo": "La China Suárez y Mauro Icardi cerraron el año con un viaje a Nueva York, después de confirmar que esperan un varón para mediados de 2027. Mostraron en sus redes paseos por Manhattan, decoraciones navideñas y lugares famosos como The Plaza Hotel, el árbol del Rockefeller Center y la fachada de Louis Vuitton en la Quinta Avenida.\n\nEn medio de esas postales, la actriz publicó dos fotos desnuda que mostraban el avance de su embarazo, y se llevó buena parte de la atención en las redes.\n\nLa influencer no hizo ninguna referencia directa a la actriz, pero los seguidores notaron la coincidencia de fechas y la comparación se instaló en las redes.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-31T00:44:12.315873-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/seguridad/tragedia-en-mendoza-murio-un-bebe-de-seis-meses-tras-el-vuelco-de-un-auto-en-la-ruta-7-nid30122026/|https://www.tiempodesanjuan.com/mendoza/tragedia-murio-un-bebe-de-seis-meses-al-volcar-el-auto-en-el-que-iba-con-su-familia_1798639234": {
+  "resumen": {
+   "titulo": "En Mendoza, un bebé de seis meses murió tras el vuelco de un auto en la Ruta 7",
+   "resumen": "Un bebé de seis meses murió en La Paz, Mendoza, después de que el auto en el que viajaba con su familia volcó y dio varias vueltas sobre la Ruta Nacional 7.",
+   "cuerpo": "El hecho ocurrió en la madrugada del miércoles, alrededor de las 5.30, a la altura del kilómetro 920 de la Ruta Nacional 7, en el departamento de La Paz. Un Citroën C3 que iba por la calzada se desvió hacia el costado norte, dio varios tumbos y el bebé salió despedido. Lo llevaron de urgencia al Hospital Arturo Illia, pero allí confirmaron que había muerto.\n\nEl conductor estaba consciente y le contó a las autoridades que viajaba de oeste a este cuando perdió el control del vehículo. En el auto había otra mujer, que no tuvo heridas graves. No se informaron detalles sobre el estado de salud de la otra persona que viajaba con ellos.\n\nPersonal de Policía Científica trabajó en el lugar para juntar elementos que ayuden a reconstruir cómo se dio el vuelco. El conductor fue sometido a estudios toxicológicos, cuyos resultados todavía no se conocen.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-31T00:44:25.879606-03:00",
   "v": 7
  }
 }
