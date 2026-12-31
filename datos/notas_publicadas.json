@@ -1,5 +1,95 @@
 [
  {
+  "id": "6881aceaf5",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "AUH: ANSES dio más plazo hasta el 31 de marzo de 2027 para cobrar el 20% retenido",
+  "resumen": "ANSES extendió tres meses el plazo para presentar la Libreta AUH, necesaria para cobrar el 20% de la prestación que quedó retenido durante 2025.",
+  "cuerpo": "La Administración Nacional de la Seguridad Social (ANSES) amplió hasta el 31 de marzo de 2027 la fecha para presentar la Libreta de la Asignación Universal por Hijo. Lo informó el organismo a través de la Resolución 348/2026, publicada en el Boletín Oficial.\n\nLa medida alcanza a las familias que todavía no acreditaron los controles de salud, vacunación y educación de sus hijos. Sin esa presentación no se puede cobrar el 20% que se retiene cada mes y que se acumula durante el año. Según se informó, la prórroga no es un bono ni un aumento: es solo más tiempo para llegar al dinero retenido.\n\nEl trámite es gratuito y se puede hacer desde Mi ANSES o la app. Primero hay que ver si quedan requisitos pendientes en la sección Hijos y, si hace falta, generar el formulario. Después se lleva al colegio o al centro de salud para que lo completen y firmen, y se vuelve a cargar en Mi ANSES.\n\nQuienes ya tengan todo registrado no tienen que hacer nada. Si el sistema muestra que cumplieron con todas las condicionalidades, ya están listos.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/buena-noticia-para-los-beneficiarios-de-la-auh-anses-extendio-un-plazo-clave-para-cobrar-el-20-retenido_1798660522"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/economia/anses-anuncio-una-prorroga-para-los-beneficiarios-de-la-auh-hasta-cuando-podran-cobrar-el-20-retenido-azV248M5QRI8"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-31T09:05:52.807491-03:00"
+ },
+ {
+  "id": "3b9ec65f78",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "La terminal de La Toma estrena fachadas nuevas y cajeros del Banco Nación",
+  "resumen": "Las empresas renovaron las boleterías de la terminal y ya hay dos cajeros automáticos disponibles para los pasajeros. Es parte de una serie de obras que lleva adelante el Gobierno provincial.",
+  "cuerpo": "Si pasás por la terminal de ómnibus de La Toma, en San Luis, vas a notar que cambió de cara. Este miércoles se inauguraron dos cajeros automáticos del Banco Nación y las empresas que operan allí renovaron las fachadas de sus boleterías y locales comerciales.\n\nCarina Albornoz, que atiende la boletería de Blanca Paloma, contó que el cambio le da otro aire al lugar y que ahora cada empresa se distingue mejor de las demás. Desde La Toma, esa firma llega a San Luis, Merlo, San Martín y Villa Mercedes. Por su parte, Sebastián González, de la agencia de Travel Sur y Andesmar, dijo que la idea fue darle identidad propia a la terminal.\n\nLa renovación se suma a obras de los últimos tres años: arreglos en el sistema eléctrico y la iluminación, techos reparados e impermeabilizados, pintura, mantenimiento del aire acondicionado, mejoras en plataformas y dársenas, y cámaras de videovigilancia. Según informó el Gobierno, también se prevé modernizar los sanitarios.\n\nEl secretario de Transporte, Víctor Cianchino, dijo durante el acto que la intención es tener terminales más seguras, modernas y funcionales, y remarcó que son espacios importantes para cada localidad. La administración del lugar está a cargo de Gilda Piñeiro, de la Dirección General de Terminales e Infraestructura.\n\nHoy la terminal recibe unas 300 personas y 30 colectivos por día. Además, tiene 10 locales comerciales, seis dependencias del Estado y cuatro oficinas de Transporte.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/31/1248145-con-boleterias-renovadas-la-terminal-de-la-toma-estrena-una-nueva-imagen/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-31T09:05:52.807491-03:00"
+ },
+ {
+  "id": "1a1e45d957",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "En Chaco, más de 1000 hogares evacuados por la crecida de los ríos",
+  "resumen": "El último parte oficial informó que 3889 personas dejaron sus casas en Chaco por el agua. Los ríos Paraná y Paraguay siguen en niveles críticos.",
+  "cuerpo": "En Chaco, la crecida de los ríos obligó a evacuar a 3889 personas, de 1003 hogares, según el último parte oficial. La cifra incluye a quienes se fueron por su cuenta.\n\nTambién hay 540 familias aisladas, que no pueden salir de sus casas ni llegar fácil a los servicios por el agua que rodea la zona.\n\nEl río Paraná llegó a los 8,10 metros, y el Paraguay sigue en niveles críticos. Por ahora no hay un cálculo de cuándo empezará a bajar.\n\nEs una situación que preocupa en la región, y conviene estar atentos a los próximos partes oficiales para saber cómo sigue.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/339195-el-chaco-despide-el-ano-bajo-agua-mas-de-1000-hogares-evacuados-y-540-aislados"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-31T09:05:52.807491-03:00"
+ },
+ {
+  "id": "d85f9b01d1",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "En Corrientes, un conductor ebrio chocó contra una casa en la capital",
+  "resumen": "Un hombre manejaba con muchísimo alcohol en sangre, perdió el control y se estrelló contra el frente de una vivienda en la ciudad de Corrientes.",
+  "cuerpo": "En Corrientes, un automovilista chocó contra el frente de una casa en la avenida Garay al 474, en la capital provincial, alrededor de las 6 de la mañana de este jueves.\n\nSegún informó personal de Tránsito, el conductor tenía 1,4 gramos de alcohol por litro de sangre, un nivel muy alto que suele hacer perder los reflejos y el control del auto.\n\nEl choque es un recordatorio de lo peligroso que es manejar después de tomar, sobre todo a la mañana temprano, cuando hay menos tránsito y uno se confía de más.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398781-corrientes-conducia-ebrio-perdio-el-control-y-choco-contra-una-casa"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-31T09:05:52.807491-03:00"
+ },
+ {
   "id": "70281ed398",
   "region": "sanjuan",
   "provincia": "",
@@ -18168,139 +18258,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-24T09:44:11.097460-03:00"
- },
- {
-  "id": "170e92092f",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Inmobiliario en San Juan: cómo viene el mercado y qué esperan para 2027",
-  "resumen": "El presidente del Colegio de Corredores Inmobiliarios de San Juan dice que 2026 cerró con menos ventas que 2025, pero con una buena recuperación en la segunda mitad del año. Para 2027 todo depende del dólar.",
-  "cuerpo": "Según Rodolfo Ohannesian, presidente del Colegio de Corredores Inmobiliarios de San Juan, el año pasado se vendieron menos casas y terrenos que en 2025. Igual, en el segundo semestre el mercado se reactivó, sobre todo por los créditos hipotecarios.\n\nEl año 2025 tuvo un arranque fuerte gracias a los préstamos para comprar vivienda lanzados a fines de 2024, que mantuvieron las operaciones altas hasta septiembre. Después, la incertidumbre electoral y la suba del dólar frenaron los negocios hacia el final del año.\n\nLa recuperación de 2026 se explicó por mejores condiciones en los préstamos hipotecarios y por tasas de interés más previsibles, tras las licitaciones vinculadas con ANSES.\n\nPara 2027, que también es año electoral, el dirigente señaló que la cotización del dólar va a ser la variable clave. Según explicó, cualquier salto brusco hace que los compradores se retiren de inmediato, porque los precios en pesos se encarecen.\n\nIgual, Ohannesian se mostró optimista por San Juan. Destacó que la obra pública provincial y las expectativas con la actividad minera podrían darle a la provincia un movimiento propio, parecido al que genera Vaca Muerta en el sur del país.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/economia/el-mercado-inmobiliario-de-san-juan-balance-2025-2026-y-las-expectativas-para-2027_1798075113"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T08:39:31.192343-03:00"
- },
- {
-  "id": "e06edfb787",
-  "region": "cuyo",
-  "provincia": "",
-  "titulo": "Mendoza fija multas de hasta 30 millones por dañar el piedemonte",
-  "resumen": "El Gobierno de Mendoza corrigió la escala de multas por infracciones ambientales y urbanísticas en la precordillera y el piedemonte. Las sanciones van de 3 a 30 millones de pesos según la gravedad.",
-  "cuerpo": "El Gobierno actualizó las multas que se aplican por infracciones ambientales y urbanísticas en la precordillera y el piedemonte de Mendoza. La medida se publicó en el Boletín Oficial y corrige un error del decreto 2792/2025, donde los rangos arrancaban en 10.000 Unidades Fiscales, cuando la Ley 9414 fija un piso de 5.000 y un máximo de 50.000.\n\nLas faltas leves tendrán multas de entre 3 y 9 millones de pesos. Entran acá, por ejemplo, las actividades no permitidas en la zona, no respetar la zonificación y vender parcelas en infracción, siempre que no sea delito. Las graves van de 9 a 21 millones y abarcan degradación ambiental por obras no autorizadas, actividades extractivas y daños a cauces aluvionales.\n\nLas más altas, de 21 a 30 millones, corresponden a las infracciones muy graves, como la degradación irreversible del piedemonte y también los daños reversibles que requieran mitigación o restauración.\n\nPara calcular cada monto, la autoridad parte del punto medio de la escala. Puede bajarlo hasta un 20% por atenuantes o subirlo un 20% por cada agravante, sin pasarse de los límites de la categoría ni del máximo legal. Entre los agravantes figuran la intencionalidad, el beneficio económico, la reincidencia, obstruir inspecciones y generar riesgos para terceros.\n\nLa reincidencia pesa mucho: si hay otra infracción dentro de cinco años, la multa puede multiplicarse hasta por cinco, según el artículo 21 de la Ley 9414. Además, las resoluciones deberán explicar la fórmula usada y justificar los agravantes o atenuantes.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/mendoza/multas-de-hasta-30-millones-por-danar-el-piedemonte-que-infracciones-se-sancionan/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T08:39:31.192343-03:00"
- },
- {
-  "id": "770573cf3d",
-  "region": "provincias",
-  "provincia": "Tucumán",
-  "titulo": "Nochebuena con tormentas y calor fuerte en Tucumán: qué esperar hasta el fin de semana",
-  "resumen": "El Servicio Meteorológico Nacional anticipó lluvias y tormentas para la noche del 24 y el viernes en Tucumán, con alerta por calor extremo. Después bajaría la temperatura.",
-  "cuerpo": "En Tucumán, el Servicio Meteorológico Nacional prevé que las lluvias y tormentas sigan este jueves y que se pongan más fuertes a la noche de Nochebuena. Así que si la cena era al aire libre, mejor pensar en pasarla adentro.\n\nEl organismo tiene vigente una alerta amarilla por tormentas, con lluvias intensas en poco tiempo, caída de granizo ocasional y ráfagas que podrían superar los 70 km/h. Se calculan entre 20 y 40 milímetros de agua acumulada, con posibilidad de que en algunos lugares sea más.\n\nAdemás, la provincia está bajo alerta naranja por calor extremo. Según el mismo organismo, el aviso busca que la población y los equipos de salud, protección civil y emergencias tomen medidas de prevención. Para la tarde del jueves se espera una máxima de 35 grados.\n\nEl viernes seguiría el mal tiempo, con probabilidad de lluvias durante todo el día. Después bajaría el termómetro, con temperaturas que irían de 19 a 29 grados hacia el fin de semana.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "La Gaceta (Tucumán)",
-    "link": "https://www.lagaceta.com.ar/nota/1168277/sociedad/nochebuena-mesa-adentro-tucuman-bajo-doble-alerta-tormentas-calor-extremo.html"
-   },
-   {
-    "nombre": "Todo Jujuy",
-    "link": "https://www.todojujuy.com/doble-alerta-jujuy-nochebuena-jueves-calor-extremo-y-fuertes-tormentas-n300585"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-24T08:39:31.192343-03:00"
- },
- {
-  "id": "e1b570f63f",
-  "region": "provincias",
-  "provincia": "Río Negro",
-  "titulo": "Río Negro forma a agentes de Minería en inteligencia artificial para trabajar más rápido",
-  "resumen": "Cuarenta y cinco agentes de la Secretaría de Minería de Río Negro recibieron su certificado en una diplomatura de inteligencia artificial. Buscan ordenar datos y tomar decisiones con más rapidez.",
-  "cuerpo": "En Cipolletti se entregaron los certificados de una diplomatura que el organismo de Minería rionegrino armó junto con el Instituto Provincial de la Administración Pública y la Universidad de Flores. La idea fue sumar herramientas nuevas a las tareas del día a día, sobre todo para manejar la información.\n\nLa formación mezcló clases con ejercicios pensados para cada área, como planificar tareas, preparar documentos y organizar datos. Durante el acto, la secretaria Andrea Confini explicó que el crecimiento de la actividad minera en la provincia exige equipos técnicos preparados para hacer controles, relevamientos e informes.\n\nEl secretario Joaquín Aberastain Oro contó que algunos participantes ya empezaron a usar estas herramientas mientras cursaban. Según dijo, procesar la información más rápido ayuda a decidir mejor y a responder con más agilidad a las personas y empresas que hacen trámites ante la autoridad minera.\n\nUno de los agentes, inspector de Policía Minera de la Delegación Andina, comentó que la usa para ordenar ideas y mejorar sus informes, siempre cuidando los datos. Su grupo de trabajo final propuso usar la inteligencia artificial para unificar los registros de los inspectores de distintas delegaciones.\n\nAdemás, Aberastain Oro indicó que el organismo ya aplica esta tecnología en fiscalización, con un sistema de monitoreo satelital desarrollado junto con INVAP para detectar actividad extractiva no declarada. Por último, se anticipó una segunda etapa de la diplomatura durante 2027, con contenidos ajustados a cada departamento.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Diario Río Negro",
-    "link": "https://www.rionegro.com.ar/energia/rio-negro-capacito-a-agentes-de-mineria-en-inteligencia-artificial-para-mejorar-la-gestion-del-organismo/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T08:39:31.192343-03:00"
- },
- {
-  "id": "2c5fd36d8d",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Pesca en Panamá: tres escenarios distintos que se pueden combinar en un solo viaje",
-  "resumen": "Panamá ofrece en un mismo viaje pesca de altura en el Pacífico, atún en la Costa del Atún y pesca en agua dulce en el lago Gatún. La nota no habla de San Juan ni de Cuyo, así que es una propuesta para quien quiera viajar.",
-  "cuerpo": "Según la información que circula, en Panamá se puede pescar en mar abierto, en zonas costeras con islas y también en aguas dulces rodeadas de selva, sin cambiar de país.\n\nEn la llamada Costa del Atún, que incluye Pedasí, Venao y Cambutal, el atún aleta amarilla es el principal objetivo entre marzo y agosto. Ahí la pesca se combina con pueblos costeros, comida de mar, playas y surf.\n\nA pocos minutos de la capital está el lago Gatún, donde se pescan sargento, sábalo y róbalo mientras las embarcaciones avanzan por canales vinculados al Canal de Panamá. También se puede sumar pesca en el golfo de Panamá.\n\nLas propuestas de pesca deportiva promueven la captura y liberación, el respeto por las temporadas y la conservación de los ecosistemas. Además, se informa que existe un itinerario de 12 días de expedición y pesca deportiva que conecta estas zonas.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/turismo/pesca-en-panama-3-opciones-que-se-pueden-combinar-dentro-un-mismo-viaje-ajNZI3D9xip8"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T08:39:31.192343-03:00"
- },
- {
-  "id": "4981923f67",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Derrame de metales en el río Mapocho en Chile: qué riesgos hay para la salud",
-  "resumen": "En Chile, un derrame de una mina dejó en el río Mapocho metales tóxicos por encima de la norma. Las autoridades piden no acercarse al río ni comer hortalizas de sus laderas.",
-  "cuerpo": "En Chile, un derrame en la mina Los Bronces, que pertenece en gran parte a la empresa británica Anglo American, arrastró al río Mapocho soluciones químicas con ácido sulfúrico y metales tóxicos. Según indicaron la compañía y el Gobierno, las pérdidas empezaron el 25 de noviembre.\n\nLa zona afectada concentra gran parte de la población del país y de los cultivos que abastecen a la Región Metropolitana, por lo que hubo manifestaciones callejeras contra la empresa y el Gobierno por cómo se manejó la situación.\n\nLa ministra de Salud, May Chomali, informó que en el agua el manganeso superó 56 veces la norma, el cobre 36 veces y el hierro 2,7 veces. Reconoció que todavía no se sabe qué efectos de largo plazo puede tener y advirtió que la emergencia no está controlada, así que no es seguro acercarse al río.\n\nEl manganeso puede generar alteraciones neurológicas y gastrointestinales cuando la exposición es alta, según explicó una especialista de la Universidad de Chile. Por eso, la ministra recomendó no consumir hortalizas de las laderas del río, aunque algunos especialistas temen que el agua haya llegado a cultivos más lejos.\n\nEl caso sirve de advertencia sobre los riesgos de la minería cuando hay derrames cerca de zonas pobladas y agrícolas, algo que también preocupa en Cuyo por la cercanía de la actividad minera.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/internacional/contaminacion-de-manganeso-en-el-rio-mapocho-en-chile-cuales-son-los-riesgos-para-la-salud-a50-aEUvw3I294rh"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T08:39:31.192343-03:00"
  }
 ]
