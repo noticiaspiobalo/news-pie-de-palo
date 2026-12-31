@@ -1,5 +1,72 @@
 [
  {
+  "id": "06fd0bd374",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Nanotecnología en San Juan: de los caminos mineros a la ropa de los trabajadores",
+  "resumen": "La nanotecnología, que trabaja con materiales a una escala muy chiquita, ya tiene aplicaciones concretas en la minería de San Juan. Un investigador del CONICET explica cómo funciona y por qué importa.",
+  "cuerpo": "Desde los caminos mineros hasta la ropa de los trabajadores, la nanotecnología ya dejó de ser cosa de películas. Un aditivo pensado para frenar el polvo que levantan los camiones en los caminos de minería es uno de los usos que se están desarrollando, y también se imaginan nanosensores incorporados a la vestimenta para registrar datos biométricos de quienes trabajan.\n\nSegún explicó Ariel Maratta, investigador del CONICET que dirige el laboratorio de nanotecnología aplicada a la minería del Instituto de Investigaciones Mineras, la nanociencia estudia cómo se comporta la materia a una escala diminuta, mientras que la nanotecnología usa ese conocimiento para crear materiales nuevos. Para dar una idea de la escala, un nanómetro es la mil millonésima parte de un metro, y un cabello humano mide unos 80 mil nanómetros de diámetro.\n\nEl investigador también señaló que la naturaleza viene fabricando nanomateriales desde hace muchísimo tiempo. La flor de loto, las alas de algunas mariposas y el azul maya son ejemplos citados por el especialista. Según su relato, lo que cambió es que hoy existen herramientas capaces de ver y manipular la materia a esa escala.\n\nEn cuanto a la espada de Damasco, se sabe que hace unos veinte años científicos descubrieron nanotubos de carbono en su acero, algo que explicaría su flexibilidad y dureza. Hay versiones que sostienen que el conocimiento de esos materiales viene de mucho antes de que la nanociencia se formalizara a fines de los años 50.",
+  "categoria": "ciencia",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/san-juan/el-ancho-universo-de-la-nanotecnologia-en-san-juan-mucho-por-descubrir_1798679743"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T22:31:16.439739-03:00"
+ },
+ {
+  "id": "58becbb041",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Citan a indagatoria a Julio Garro por loteos ilegales en La Plata",
+  "resumen": "El ex intendente de La Plata y otros dos ex funcionarios deberán declarar en febrero por presuntas irregularidades en la aprobación de barrios privados. La causa alcanza a 14 emprendimientos.",
+  "cuerpo": "Según la investigación, entre abril de 2021 y diciembre de 2023 los tres habrían favorecido económicamente a desarrolladores privados con autorizaciones y convenios aprobados por ordenanzas que no tenían la convalidación provincial obligatoria. La causa se abrió en octubre de 2024 a partir de una denuncia de la actual administración municipal.\n\nLa fiscalía puso el foco en 14 emprendimientos, entre ellos Ribera I, II y III, Brisas del Sur y Ranch Bell. Entre las irregularidades mencionadas aparecen ventas antes de tener certificados municipales y cambios en los indicadores constructivos.\n\nTambién se investiga si cuatro empresas podrían tener responsabilidad penal, y para eso se pidieron sus legajos societarios. Hay versiones distintas sobre la responsabilidad de cada uno de los imputados, y todavía falta que se defiendan en la causa.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/politica-y-economia/loteos-ilegales-en-la-plata-citan-a-indagatoria-a-julio-garro-y-a-otros-dos-ex-funcionarios-politica-y-economia_1798666217"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T22:31:16.439739-03:00"
+ },
+ {
+  "id": "63bc72d1de",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Cuba niega negociar con EE.UU. después del ataque, pero se abre al diálogo",
+  "resumen": "Tras el ataque militar de EE.UU. del 28 de diciembre, La Habana dice que no hay negociaciones en marcha, aunque sigue abierta al diálogo.",
+  "cuerpo": "Desde La Habana, el viceministro de Relaciones Exteriores, Carlos Fernández de Cossío, aclaró por la red X que no hay una negociación formal con Washington. Según dijo, los contactos entre los dos gobiernos siguen como siempre, pero no alcanzan para llamarlos una instancia de negociación. Igual, Cuba dice estar dispuesta a tratar las diferencias por la vía diplomática.\n\nFernández de Cossío criticó la política de Washington hacia la isla y dijo que, por ahora, lo prioritario es rechazar la agresión militar del 28 de diciembre. Para él, ese ataque se suma al cerco energético, al bloqueo económico y a medidas que describió como un castigo para toda la población cubana.\n\nDesde la Casa Blanca, en una publicación en X, explicaron que el país tiene que \"asegurar el hemisferio occidental\". Argumentaron que el 94% del gas natural licuado que se exporta sale de la Costa del Golfo y que, en ambos caminos, hay que pasar por Cuba. Por otro lado, Stephen Miller, jefe de Gabinete de la Casa Blanca, generó polémica con una frase pronunciada en la reunión del Escudo de las Américas en Mar-a-Lago, a la que asistió Javier Milei.\n\nEn Argentina, Milei también metió ruido en X con un mensaje sobre su presencia en la Casa Blanca junto a Donald Trump y Nayib Bukele, pero lo que más se viralizó fue un error de conjugación del verbo satisfacer. En el Senado, la oposición presentó un proyecto de declaración para rechazar el ataque, y Jorge Capitanich sostuvo que ningún país debería imponer su voluntad por la fuerza sobre otro.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-trump-afirmo-que-rubio-mantiene-muy-buenas-conversaciones-con-el-nid30122026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T22:31:16.439739-03:00"
+ },
+ {
   "id": "a3d9589454",
   "region": "provincias",
   "provincia": "Jujuy",
@@ -18170,238 +18237,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-23T22:55:45.226648-03:00"
- },
- {
-  "id": "3a480b3e8f",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Rosemblat entrevistó a Milei y la charla terminó con cruces y reacciones de todos los colores",
-  "resumen": "El periodista Pedro Rosemblat entrevistó al presidente Javier Milei en la Casa Rosada y el cierre fue tenso. Desde distintos sectores de la política salieron a opinar sobre cómo fue el encuentro.",
-  "cuerpo": "La entrevista se hizo en la Casa Rosada y duró más de dos horas y media. Según se informó, el video se transmitió en vivo y superó los cuatro millones de visualizaciones.\n\nEntre los temas que se tocaron estuvieron las investigaciones judiciales por el caso de la criptomoneda $LIBRA y por Andis, que tocaron a dirigentes del partido de Milei. También se habló del presupuesto para las universidades, de discapacidad, de las jubilaciones y de la relación del país con Estados Unidos e Israel, además de las Islas Malvinas.\n\nEl momento más caliente llegó al final. Rosemblat le reprochó a Milei los insultos que le dirigió a su esposa, la cantante Lali Espósito, y eso terminó en un corte abrupto de la charla.\n\nDespués, el comunicador habló sobre el encuentro. Dijo que no buscó convencer ni ser convencido, y que cree que hace falta discutir sin pensar que una mitad del país es buena y la otra mala. También afirmó que no comparte el rumbo del Gobierno, aunque reconoció el amplio respaldo popular que tiene el Presidente.\n\nEn la política hubo reacciones de todo tipo. Desde el oficialismo celebraron la decisión de Milei de dar la entrevista, mientras que dirigentes de la oposición y de la izquierda opinaron distinto sobre el tono del periodista y sobre algunas definiciones del Presidente.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/politica/asi-vieron-desde-distintos-sectores-politicos-la-entrevista-de-pedro-rosemblat-a-javier-milei_1798067690"
-   },
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/entrevista-de-javier-milei-y-pedro-rosemblat-en-vivo-hora-temas-y-donde-verla-nid23122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-23T22:12:11.195170-03:00"
- },
- {
-  "id": "ffac245145",
-  "region": "provincias",
-  "provincia": "Neuquén",
-  "titulo": "Compras de último momento en Neuquén: calles llenas y jugueterías a full por la Navidad",
-  "resumen": "En Neuquén, sobre todo en el bajo, mucha gente salió a comprar regalos, comida y dulces para la cena de Nochebuena.",
-  "cuerpo": "En Neuquén, las calles de la capital provincial se llenaron de vecinos que buscaban resolver las compras de último momento para la Navidad. Según lo que se pudo ver en la jornada, la gente salió a buscar regalos, comida, bebida y dulces para la cena de Nochebuena.\n\nLas jugueterías fueron las grandes protagonistas. Varios locales sacaron la mesa a la vereda para envolver regalos, y se formaron largas filas con mucha demanda y negocios llenos.\n\nEl movimiento se dio en la previa de la Navidad, un momento que se repite todos los años. Por eso, si todavía te falta algo para la cena, conviene prever que los comercios van a estar cargados.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "LM Neuquén",
-    "link": "https://www.lmneuquen.com/neuquen/en-15-fotos-asi-fue-el-movimiento-las-compras-ultimo-momento-el-neuquino-n1266121"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T22:12:11.195170-03:00"
- },
- {
-  "id": "13dcc874bb",
-  "region": "provincias",
-  "provincia": "Buenos Aires",
-  "titulo": "Navidad solidaria en Plaza Moreno de La Plata reunió a miles de personas",
-  "resumen": "En La Plata se hizo una cena comunitaria de Navidad en Plaza Moreno, con lugar para unas 4.000 personas. Hubo bautismos, un pesebre viviente, música y ayuda sanitaria.",
-  "cuerpo": "Según informaron los organizadores, se armaron mesas y sillas para unas 4.000 personas, además de 23 gazebos con puestos de comida, agua potable de ABSA, asistencia sanitaria de Cruz Roja y del área de Salud, espacios para los chicos, barberos solidarios y un móvil de duchas.\n\nA las 20 empezó el reparto de las bandejas de comida y el arzobispo bendijo los alimentos antes de la cena. El cierre quedó previsto para las 21.30 con una banda de cumbia, y durante toda la noche funcionó una radio abierta.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "El Día (La Plata)",
-    "link": "https://www.eldia.com/la-ciudad/todo-listo-para-la-cena-solidaria-de-navidad-en-plaza-moreno-esperan-a-4-000-personas-la-ciudad_1798026940"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T21:56:58.955780-03:00"
- },
- {
-  "id": "51a0c2d1cb",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Milei recordó el lanzamiento del plan de alfabetización en San Juan",
-  "resumen": "Durante una entrevista en streaming, el Presidente mencionó que el Plan Nacional de Alfabetización se lanzó en la Casa Natal de Sarmiento, en San Juan.",
-  "cuerpo": "En la entrevista que dio a Pedro Rosemblat en la Casa Rosada, el presidente Javier Milei habló de San Juan. Recordó que el Plan Nacional de Alfabetización se lanzó en la Casa Natal de Domingo Faustino Sarmiento, en la provincia, y que ese acto fue el 4 de julio de 2024.\n\nSegún dijo el Presidente, dos años después de ese lanzamiento las evaluaciones mostraron mejoras en Lengua en todas las jurisdicciones, con subas de hasta el 70%. También afirmó que las provincias más postergadas fueron las que más avanzaron. En Matemática, en cambio, sostuvo que los resultados se mantuvieron estables y que el próximo paso es reforzar esa área.\n\nDurante la charla, Milei dijo que el lanzamiento fue el día de Sarmiento y que se hizo en San Juan. Hay que aclarar que no fue el Día del Maestro, que se recuerda cada 11 de septiembre, como mencionó en la entrevista.",
-  "categoria": "educación",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/politica/por-que-milei-nombro-a-san-juan-en-la-entrevista-del-momento-con-pedro-rosemblat_1798056855"
-   },
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/entrevista-de-javier-milei-y-pedro-rosemblat-en-vivo-hora-temas-y-donde-verla-nid23122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T21:54:26.576828-03:00"
- },
- {
-  "id": "754c8056bb",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Otro apagón masivo dejó sin luz a cuatro provincias del norte, San Juan no fue afectada",
-  "resumen": "Un corte de energía dejó sin luz a unos 4 millones de personas en el Noroeste y el Noreste argentino, en plena ola de calor y a un día de Nochebuena. Es el segundo apagón de este tipo en una semana.",
-  "cuerpo": "En Salta, Jujuy, Tucumán, Catamarca, Santiago del Estero y La Rioja, el servicio se cortó a partir de las 14.25, después de que salió de servicio la Estación Transformadora El Bracho, operada por Transener. Según datos de CAMMESA, el organismo que maneja el despacho de energía, se cayeron 1.900 megavatios en el NOA y otros 1.100 MW en el NEA.\n\nDesde la distribuidora EDESA dijeron que el servicio se irá restableciendo a medida que CAMMESA autorice el ingreso de la demanda. Por ahora no hay un horario confirmado para que vuelva la luz en todas las zonas.\n\nEl corte de hoy es el segundo masivo en menos de una semana, en medio de temperaturas muy altas. El anterior fue el jueves pasado, cuando se afectaron 1.685 MW por un colapso de tensión en instalaciones de Transener, con las estaciones El Bracho, Santiago y San Juancito involucradas.\n\nPara San Juan no hay un efecto directo informado en los textos disponibles, pero conviene estar atentos a los próximos reportes oficiales por si cambia la situación.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/politica/otro-apagon-masivo-dejo-sin-energia-a-cuatro-provincias-del-norte_1798068283"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T21:54:26.576828-03:00"
- },
- {
-  "id": "d478412cfb",
-  "region": "provincias",
-  "provincia": "Neuquén",
-  "titulo": "Jesús Escobar respalda a Ramón Rioseco para la intendencia de Cutral Co",
-  "resumen": "El diputado provincial Jesús Escobar anunció su apoyo al intendente Ramón Rioseco rumbo a las elecciones municipales de febrero de 2027. Habrá una lista espejo de Libres del Sur en la localidad.",
-  "cuerpo": "En Neuquén, el candidato a diputado provincial Jesús Escobar decidió acompañar la reelección de Ramón Rioseco como intendente de Cutral Co. La formalización se hizo este miércoles en la estatua de Lionel Messi, en la ciudad, y también estuvo presente Leticia Mazzuca, candidata a vicegobernadora.\n\nLa forma de ese apoyo va a ser una lista espejo de Libres del Sur para las municipales del 14 de febrero de 2027. Es la misma figura con la que el espacio viene acompañando a Rioseco desde hace unos 20 años, según contó el propio intendente.\n\nEscobar destacó la gestión municipal y la comparó con el rumbo que, según él, tiene el presidente Javier Milei. Dijo que en Cutral Co los recursos naturales están al servicio de la gente, y no de los capitales extranjeros. Además, recordó que es de la ciudad y que vio su época de auge y su caída en los 80 y 90, cuando, según su relato, fue Rioseco quien encabezó la reconstrucción.\n\nRioseco, por su parte, habló de una buena relación con Escobar, aunque reconoció que no siempre coinciden en la estrategia. Ambos coinciden en buscar una mejor distribución de la riqueza y en cuidar los recursos naturales, con una nueva generación de dirigentes.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "LM Neuquén",
-    "link": "https://www.lmneuquen.com/neuquen/jesus-escobar-sumo-su-apoyo-ramon-rioseco-su-candidatura-intendente-n1266122"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T21:54:26.576828-03:00"
- },
- {
-  "id": "cda30746ba",
-  "region": "provincias",
-  "provincia": "Santiago del Estero",
-  "titulo": "Zamora pide mejores sueldos y tasas más bajas para reactivar el consumo y las pymes",
-  "resumen": "El senador santiagueño Gerardo Zamora criticó el rumbo económico del Gobierno nacional y reclamó recomponer los ingresos y bajar las tasas de interés.",
-  "cuerpo": "Según Zamora, el consumo cayó, muchas familias están cada vez más endeudadas y las pymes tienen dificultades para conseguir crédito. Lo planteó en un fragmento de una entrevista que compartió en su cuenta de X.\n\nLa propuesta pasa por subir los ingresos para que la gente vuelva a comprar, y por bajar las tasas de interés, que él calificó de usurarias. Así, las pymes podrían acceder a créditos más accesibles y volver a producir.\n\nEl senador también marcó una contradicción: los costos salariales que pagan los empleadores, medidos en dólares, son altos, mientras que muchos trabajadores no llegan a fin de mes. Afirmó que más del 80% de la población, desde la clase media hacia abajo, tiene problemas económicos.\n\nAdemás, advirtió sobre el retroceso de la construcción, la industria, el comercio, el turismo y los servicios. Para él, recuperar el mercado interno es clave para mejorar la situación de las pequeñas y medianas empresas.\n\nPor último, dijo que el país hace tiempo no crece como debería y que este año fue un desastre, en una crítica directa a la gestión nacional.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "Diario Panorama",
-    "link": "https://www.diariopanorama.com/noticia/577265/gerardo-zamora-cuestiono-rumbo-economico-gobierno-pidio-mejorar-salarios-bajar-tasas-interes"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T21:54:26.576828-03:00"
- },
- {
-  "id": "757e32de4c",
-  "region": "provincias",
-  "provincia": "Catamarca",
-  "titulo": "Nuevos cortes de luz en Catamarca: hay zonas sin energía en la Capital y Valle Viejo",
-  "resumen": "Durante la noche de este miércoles se registraron nuevos cortes de luz en distintos sectores de Catamarca, después de los que hubo a la tarde. Todavía no hay precisiones oficiales sobre el origen ni sobre cuándo se normaliza el servicio.",
-  "cuerpo": "En Catamarca se cortó la luz otra vez durante la noche de este miércoles. Las interrupciones afectan a distintas zonas de la Capital, Valle Viejo y Fray Mamerto Esquiú, y se suman a los problemas que ya se habían registrado durante la tarde.\n\nPor ahora no se informaron causas oficiales de los cortes, así que no se sabe qué lo originó.\n\nTampoco hay un horario confirmado para que el servicio vuelva a la normalidad en cada barrio. Si estás en una de las zonas afectadas, conviene tener a mano linternas y cargadores de celular por si la cosa se extiende.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "El Ancasti",
-    "link": "https://www.elancasti.com.ar/informacion-general/nuevos-cortes-luz-afectan-distintos-sectores-catamarca-n628560"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T21:54:26.576828-03:00"
- },
- {
-  "id": "4cd3487345",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Milei y Rosemblat hablaron de Lali Espósito en una entrevista en Casa Rosada",
-  "resumen": "En una entrevista en Casa Rosada, el Presidente habló de la cantante Lali Espósito, esposa del entrevistador, y la charla terminó con un cruce tenso.",
-  "cuerpo": "La entrevista entre Pedro Rosemblat y Javier Milei se transmitió en vivo por YouTube desde la Casa Rosada y duró cerca de dos horas y veinte minutos. Según lo que se pudo ver, el tramo más picante llegó al final, cuando el conductor sacó el tema de los cuestionamientos del Gobierno a su esposa, la cantante Lali Espósito.\n\nEl Presidente dijo que no sabía quién era ella cuando publicó un tuit crítico al inicio de su gestión, y sostuvo que los artistas no deberían depender del Estado. También dijo que, si la cantante vendió entradas en espacios estatales, eso no quita que los artistas tengan derecho a trabajar.\n\nRosemblat respondió que se trataba de una canallada y que la carrera de Espósito se debía a su talento. Según se informó, la discusión subió de tono y el conductor quiso cortar en ese momento, aunque el Presidente le pidió que dejara terminar su respuesta.\n\nEn paralelo, un especialista en lenguaje corporal analizó la entrevista. Según su lectura, el conductor se mostró incómodo durante buena parte del encuentro, mientras que el Presidente mantuvo una postura segura. Hay versiones distintas sobre cómo terminó la charla, por lo que conviene esperar otras confirmaciones.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/la-entrevista-de-pedro-rosemblat-a-javier-milei-un-especialista-en-lenguaje-no-verbal-analizo-desde-nid23122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/entretenimiento/pedro-rosemblat-termino-abruptamente-la-entrevista-con-javier-milei-tras-un-tenso-ida-y-vuelta-por-lali-esposito-aCJCc0c0kYON"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-23T21:54:26.576828-03:00"
- },
- {
-  "id": "99dbda08c7",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Milei con Rosemblat: el Gobierno habla de triunfo y de una audiencia enorme",
-  "resumen": "El Gobierno celebró la entrevista de Javier Milei con Pedro Rosemblat en la Casa Rosada. Dicen que fue un éxito de audiencia y que el Presidente salió airoso.",
-  "cuerpo": "En el oficialismo dijeron que Milei estuvo muy por encima del conductor y hablaron de un desempeño contundente. Ademas, aseguran que la televisión, las radios y los medios gráficos replicaron el encuentro, lo que amplió el alcance.\n\nLos temas más incómodos para el Gobierno fueron la causa $LIBRA, Andis y la situación de los jubilados. Sobre $LIBRA, Milei dijo que se comprometió a hacer un posteo para promocionar el token, pero que no recuerda quién se lo pidió, y que ya está sobreseído en esa causa.\n\nTambién hubo afirmaciones del Presidente sobre la economía, los jubilados, Perón y las Malvinas, entre otros temas. Hay versiones que sostienen que la entrevista buscó llegar a votantes que no siguen al Gobierno, en la mira de la reelección de 2027.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/el-gobierno-hizo-un-balance-triunfalista-de-la-entrevista-de-milei-con-rosemblat-dos-horas-de-baile-nid23122026/"
-   },
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/el-pais/mas-de-dos-horas-la-entrevista-completa-de-javier-milei-con-pedro-rosemblat/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T21:54:26.576828-03:00"
  }
 ]
