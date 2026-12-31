@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-31T02:45-03:00",
+ "hora": "2026-12-31T05:02-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
@@ -8,7 +8,7 @@
   },
   {
    "nombre": "Mendoza",
-   "temp": 17,
+   "temp": 16,
    "estado": "Despejado"
   },
   {
@@ -18,53 +18,53 @@
   },
   {
    "nombre": "Córdoba",
-   "temp": 16,
+   "temp": 15,
    "estado": "Despejado"
   },
   {
    "nombre": "Santa Fe",
-   "temp": 18,
+   "temp": 17,
    "estado": "Despejado"
   },
   {
    "nombre": "Tucumán",
    "temp": 19,
-   "estado": "Chaparrones"
+   "estado": "Llovizna"
   },
   {
    "nombre": "Jujuy",
-   "temp": 17,
+   "temp": 16,
    "estado": "Nublado"
   },
   {
    "nombre": "Santiago del Estero",
    "temp": 20,
-   "estado": "Algo nublado"
+   "estado": "Llovizna"
   },
   {
    "nombre": "Catamarca",
-   "temp": 21,
-   "estado": "Casi despejado"
+   "temp": 20,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Neuquén",
-   "temp": 18,
+   "temp": 17,
    "estado": "Despejado"
   },
   {
    "nombre": "Viedma",
    "temp": 15,
-   "estado": "Algo nublado"
+   "estado": "Casi despejado"
   },
   {
    "nombre": "La Plata",
-   "temp": 13,
+   "temp": 12,
    "estado": "Despejado"
   },
   {
    "nombre": "Posadas",
-   "temp": 20,
-   "estado": "Nublado"
+   "temp": 21,
+   "estado": "Niebla"
   },
   {
    "nombre": "Resistencia",
@@ -78,7 +78,7 @@
   },
   {
    "nombre": "CABA",
-   "temp": 14,
+   "temp": 13,
    "estado": "Despejado"
   }
  ]
