@@ -1,28 +1,4 @@
 {
- "https://www.eldia.com/la-ciudad/los-momos-ya-tienen-su-propio-archivo-digital-la-ciudad_1798415205": {
-  "resumen": {
-   "titulo": "Un archivo web reúne los muñecos de fin de año de La Plata",
-   "resumen": "Un fotógrafo creó una página donde los vecinos pueden subir fotos y datos de los más de 1600 muñecos que se quemaron en La Plata desde los años 50.",
-   "cuerpo": "En La Plata, la tradición de armar muñecos para quemar en fin de año ya tiene su propio archivo digital. Se trata de momoslaplata.com.ar, una página creada por Nicolás Castez, fotógrafo y desarrollador de videojuegos, para juntar fotos, datos, anécdotas y recuerdos de cada edición.\n\nSegún lo que contó Castez, la tradición empezó en la década del 50, cuando un vecino armó un muñeco en homenaje a un jugador de Cambaceres. Desde entonces se estima que la ciudad vio nacer unos 1.600 muñecos, y para este año ya hay 19 inscriptos.\n\nEl sitio arrancó con una primera versión en 2012 y busca funcionar como una especie de Wikipedia, donde los vecinos y los grupos de creadores pueden completar y corregir datos, subir imágenes y sumar información antes, durante y después de la quema. Tiene un buscador por esquina, nombre o año, y una sección llamada Momotrón para explorar todos los muñecos registrados.\n\nDe cara a la próxima quema, Castez invitó a la gente a sumar sus fotos y recuerdos en la web o en el Instagram @momoslaplata.com.ar. La idea es que el archivo crezca con la participación de todos.",
-   "categoria": "sociedad",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-28T02:58:03.883957-03:00",
-  "v": 7
- },
- "https://www.lanacion.com.ar/politica/mariano-recalde-propuso-que-el-subte-de-la-ciudad-de-buenos-aires-sea-gratis-nid27122026/|https://www.perfil.com/politica/recalde-propuso-que-el-subte-sea-gratis-en-la-ciudad-y-jorge-macri-lo-cruzo-ya-no-venden-espejitos-de-colores-a-nadie-aPNMK7p7K4Wp": {
-  "resumen": {
-   "titulo": "Recalde propone subte gratis en la Ciudad y Jorge Macri le responde",
-   "resumen": "El senador Mariano Recalde adelantó que el PJ trabaja en una propuesta para que el subte porteño sea gratuito, financiada por la Ciudad. Jorge Macri respondió que nada es gratis.",
-   "cuerpo": "El senador nacional Mariano Recalde, que aparece como posible candidato a jefe de Gobierno porteño de cara a 2027, dijo que el PJ trabaja en una propuesta para que el subte de Buenos Aires sea gratuito y lo pague la Ciudad. Según sus palabras, hoy el Estado ya pone mucha plata para sostener el subte y le cobra a la gente un pasaje alto comparado con el colectivo.\n\nRecalde sostuvo que la idea es viable con una buena política tributaria y que hay ciudades grandes del mundo que ya lo tienen. También planteó que parte de los recursos de la Ciudad se pierden en corrupción, acusación que no fue probada en los textos.\n\nEl jefe de Gobierno porteño, Jorge Macri, respondió en la red social X que nada es gratis y que todo se paga con impuestos. Recalde contestó que el PRO lleva dos décadas gobernando la Ciudad y que el subte tiene poca expansión en los últimos años.\n\nEl cruce escaló y Macri cerró la discusión con una frase sobre la inseguridad en otros distritos y una referencia al kirchnerismo. Hasta ahora la propuesta no tiene detalles de costos ni de cómo se financiaría.",
-   "categoria": "política",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-28T02:58:07.233716-03:00",
-  "v": 7
- },
  "https://www.diariodecuyo.com.ar/san-juan/carne-seca-la-nueva-propuesta-gastronomica-que-conquista-paladares-y-nacio-la-mano-una-sanjuanina-n6592125": {
   "resumen": {
    "titulo": "Carne seca sanjuanina: un emprendimiento que suma sabores y ya tiene fans",
@@ -6323,6 +6299,21 @@
    "alertas": []
   },
   "cuando": "2026-12-31T02:45:40.264900-03:00",
+  "v": 7
+ },
+ "https://www.eldia.com/la-ciudad/la-plata-enciende-sus-munecos-informacion-general_1798685554": {
+  "resumen": {
+   "titulo": "La Plata se prepara para quemar sus muñecos de fin de año",
+   "resumen": "Esta noche en La Plata se queman los tradicionales muñecos de Año Nuevo, con creaciones armadas durante semanas por vecinos de distintos barrios.",
+   "cuerpo": "Detrás de cada muñeco hay semanas de trabajo, ingenio y una pasión que pasa de generación en generación. Son creaciones que muchas familias arman juntas y que forman parte de la identidad de la ciudad.\n\nSe informó que la quema se hace en los primeros minutos del nuevo año, y que miles de vecinos salen a las calles para compartir el ritual.\n\nTambién se contó que quienes quieran pueden mandar fotos y videos de la celebración para que queden registrados.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: ano, nuevo",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-31T03:54:57.020760-03:00",
   "v": 7
  }
 }
