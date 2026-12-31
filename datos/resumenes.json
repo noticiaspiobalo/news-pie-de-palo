@@ -6339,5 +6339,31 @@
   },
   "cuando": "2026-12-31T05:02:29.394598-03:00",
   "v": 7
+ },
+ "https://www.cba24n.com.ar/cordoba/aumenta-la-itv-en-cordoba-y-cierra-con-un-35--de-incremento-interanual_a6b3619abfae4a6f4d7048824": {
+  "resumen": {
+   "titulo": "En Córdoba sube el costo de la revisión técnica de autos",
+   "resumen": "En Córdoba la revisión técnica vehicular (la ITV) va a costar más desde 2027. La Municipalidad de la capital anunció el ajuste.",
+   "cuerpo": "En Córdoba, la Municipalidad de la capital informó que la revisión técnica de autos, conocida como ITV, sube de precio a partir de 2027.\n\nEl dato que circula es que el ajuste ronda el 35% respecto del último año, aunque el texto no detalla cómo se calcula ni cuánto pasa a pagar cada conductor.\n\nPara los que tienen auto y viven en San Juan, el cambio no los toca directamente, porque la ITV de acá tiene sus propias tarifas. Igual sirve de referencia si se piensa en la revisión de vehículos en otras provincias.",
+   "categoria": "economía",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2026-12-31T06:14:24.259549-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid30122026/|https://www.perfil.com/politica/gildo-insfran-fue-denunciado-por-supuestos-crimenes-de-lesa-humanidad-a6u0z0O3upSd": {
+  "resumen": {
+   "titulo": "Paoltroni denunció a Insfrán ante la Justicia por presuntos crímenes de lesa humanidad en Formosa",
+   "resumen": "El senador nacional Francisco Paoltroni presentó una denuncia penal contra el gobernador de Formosa, Gildo Insfrán, y su Gobierno, por presuntas violaciones a los derechos humanos en la provincia.",
+   "cuerpo": "En Formosa, el senador nacional Francisco Paoltroni, de La Libertad Avanza, llevó al gobernador Gildo Insfrán a la Justicia por presuntos crímenes de lesa humanidad. Lo anunció en un video que subió a sus redes, acompañado por el abogado Iván Szoke Urquiza.\n\nLa denuncia tiene 104 páginas y fue presentada en Buenos Aires, con el argumento de que en Formosa no habría independencia ni imparcialidad judicial. Según el escrito, la provincia viviría en lo que Paoltroni llamó una dictadura de hecho y de derecho desde hace más de tres décadas.\n\nEntre los hechos citados aparecen los centros de aislamiento de la pandemia, entre 2020 y 2021, y casos en un hogar de menores y una residencia para niñas. La denuncia también incluye un operativo policial de 2002 en la comunidad Nam Qom. Son acusaciones presentadas por el senador; todavía no hay una resolución judicial sobre ellas.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2026-12-31T06:14:30.937120-03:00",
+  "v": 7
  }
 }
