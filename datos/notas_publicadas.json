@@ -1,5 +1,49 @@
 [
  {
+  "id": "a708c27d1f",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "En Corrientes, Tarragó Ros dice que el chamamé hace falta más que nunca",
+  "resumen": "En plena crisis, el referente musical Tarragó Ros dijo que el chamamé funciona como un alimento para el espíritu y como una fuente de trabajo para cientos de familias.",
+  "cuerpo": "En Corrientes, Tarragó Ros habló sobre la situación que atraviesa la provincia y remarcó que, en momentos de tristeza y emergencia, la música cumple un papel clave.\n\nSegún sus palabras, el chamamé es un \"alimento espiritual\" para la gente que la pasa mal, y además da trabajo a cientos de familias de recursos limitados.\n\nLa idea que dejó es que, cuando las cosas se ponen difíciles, la cultura del litoral sigue siendo un sostén para la comunidad.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398768-tarrago-ros-tajante-en-crisis-el-chamame-hace-falta-mas-que-nunca"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-31T02:45:20.506859-03:00"
+ },
+ {
+  "id": "28092388bd",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "El turismo emisivo de La Plata cayó casi 30% y pegó fuerte a las agencias de viaje",
+  "resumen": "En La Plata, la gente que sale a viajar gastó mucho menos en agencias en el tercer trimestre. Mientras tanto, los alquileres temporarios y los hoteles tuvieron un buen repunte.",
+  "cuerpo": "En La Plata, el turismo que sale hacia afuera, es decir, los pasajes, paquetes y servicios que compra la gente de la ciudad a través de agencias, se desplomó 29,2% frente al mismo período del año anterior. Según un relevamiento de la Facultad de Ciencias Económicas de la UNLP junto a la Cámara de Turismo Regional La Plata, el nivel quedó 30% por debajo del de 2023.\n\nEn cambio, el turismo que recibe visitantes solo bajó 0,8%. En el conjunto de las actividades turísticas, la caída fue de 0,7%, algo menos que la de la economía platense en general, que retrocedió 1,6%.\n\nEl rubro que más pesó en negativo fue el de los restaurantes, con una baja de 12,1%. Los alquileres temporarios subieron 16,6% y los hoteles, 11,9%, con una ocupación de 36,5%, contra 33,3% un año antes. También creció la venta de combustibles, 7,8%.\n\nEl transporte terrestre tuvo un leve repunte de 0,6%, después de ocho trimestres seguidos en baja, impulsado por el aumento del 25% en los boletos del tren Roca. Por otro lado, la actividad cultural, deportiva y de recreación cayó 0,8%, aunque la cantidad de espectadores de cine subió 15,8%.\n\nEl panorama general muestra que los viajes hacia afuera de la ciudad están en su punto más bajo, mientras que el resto de los sectores se mueve de manera muy despareja.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/la-ciudad/el-turismo-emisivo-de-la-plata-se-desplomo-29-2-y-golpeo-a-agencias-la-ciudad_1798692659"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-31T02:45:20.506859-03:00"
+ },
+ {
   "id": "8543f2ed8d",
   "region": "provincias",
   "provincia": "Buenos Aires",
