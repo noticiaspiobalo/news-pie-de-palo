@@ -1,5 +1,141 @@
 [
  {
+  "id": "70281ed398",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Último día del año en San Juan: calor de 34°C y sin lluvias para despedir el 2026",
+  "resumen": "El Servicio Meteorológico Nacional prevé un 31 de diciembre caluroso, con máxima de 34°C y sin lluvias. El calor sigue en los primeros días de 2027.",
+  "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, este jueves 31 de diciembre la mínima en San Juan será de 15°C y la máxima llegará a 34°C. El momento más caluroso va a ser a la tarde, con cielo algo nublado y viento del norte.\n\nPara la primera semana completa del año, el pronóstico marca máximas de entre 33°C y 35°C, con mínimas que no bajarían de los 22°C. Conviene tomar mucha agua y cuidarse en las horas de más sol.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/sin-lluvias-y-34c-asi-estara-el-tiempo-san-juan-el-ultimo-dia-del-ano-n6592486"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-31T08:11:31.172550-03:00"
+ },
+ {
+  "id": "e644308c51",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Personajes del Año de San Juan: así fue la foto en el Teatro del Bicentenario",
+  "resumen": "Los sanjuaninos destacados se reunieron para la producción fotográfica en su honor, con familias presentes y una bendición inesperada.",
+  "cuerpo": "La cita fue en el Teatro del Bicentenario, con los Personajes del Año como protagonistas. Según lo que se pudo saber, los homenajeados llegaron acompañados por sus familias, y algunos funcionarios llegaron incluso antes de la hora prevista de las 18.\n\nEntre los presentes estuvieron el director de Protección Civil, Diego Morales, con su esposa y dos hijas, y el subjefe de Policía, Pablo Torres, que volvieron a posar juntos. También se vio a la Embajadora Nacional del Sol 2026, María José Leiva, con su esposo y su hija, y al hijo de la ginecóloga Cecilia Olivares, la Emprendedora Nacional del Sol, que recorrió la sala principal aunque recién empieza a caminar.\n\nDurante la espera hubo charlas entre colegas y entre desconocidos, y varios se sacaron fotos con otros personajes. Silvana Moreno, directora del Teatro del Bicentenario, recibió a las autoridades y a los homenajeados.\n\nTerminada la sesión de fotos, monseñor Jorge Lozano dio una bendición que no estaba programada. Pidió que Dios renovara la fe y la esperanza de todos, en línea con lo que pidió el Papa León XIV.\n\nLa jornada cerró con un ágape al finalizar la producción, y los más jóvenes compartieron charlas entre ellos.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/en-familia-y-bendicion-incluida-asi-vivieron-los-sanjuaninos-destacados-el-encuentro-su-honor-n6592251"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-31T08:11:31.172550-03:00"
+ },
+ {
+  "id": "0ea3b7f1dc",
+  "region": "cuyo",
+  "provincia": "",
+  "titulo": "Mendoza cambió la ley de tierras fiscales y frena desalojos a puesteros",
+  "resumen": "Con la Ley 9761, el Gobierno mendocino reformó el régimen de tierras del Estado y suspendió por dos años los desalojos a puesteros del secano.",
+  "cuerpo": "En Mendoza ya rige un cambio grande en la ley de tierras fiscales. La Ley 9761, promulgada por el Gobierno, reemplaza por completo la norma anterior, la 6086. La Legislatura la aprobó el 23 de diciembre y salió publicada en el Boletín Oficial este jueves.\n\nPara entrar al régimen hay que anotarse en el Registro Único de Puesteros y demostrar más de diez años de residencia continua. Los años de permanencia de los familiares también se tienen en cuenta. Quienes estén en situación de vulnerabilidad socioeconómica, según un informe de Trabajo Social, tienen gratis los trámites y los planos de mensura.\n\nEn cuanto a la tierra, los puesteros podrán comprarla por el 75% del valor de la tierra sin mejoras, con financiación de hasta diez años y cuotas que siguen los ciclos de la hacienda. Las familias de ingresos bajos acceden a un precio social del 50% y pagan la mitad de tasa de interés. Los inmuebles quedan con protección de vivienda por al menos diez años, sin poder venderse, alquilarse ni dividirse por debajo de la unidad económica.\n\nTambién se simplifican las escrituras de viviendas sociales: se puede hacer la primera transferencia aunque haya deudas de impuestos o servicios, siempre que el adjudicatario las reconozca en la escritura y acuerde un plan de pagos.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/mendoza-modifico-la-ley-de-tierras-fiscales-y-suspendio-los-desalojos-de-puesteros/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-31T08:11:31.172550-03:00"
+ },
+ {
+  "id": "b8ecbc87ec",
+  "region": "provincias",
+  "provincia": "Jujuy",
+  "titulo": "En Jujuy, los colectivos paran desde el 31 a la noche hasta la tarde del 1 de enero",
+  "resumen": "En San Salvador de Jujuy, los colectivos dejan de circular a las 21 del 31 de diciembre y vuelven recién a las 17 del 1 de enero, con menos unidades.",
+  "cuerpo": "En Jujuy, el transporte público de pasajeros tendrá horario especial en las fiestas. Según informó el servicio en el cronograma oficial de la ciudad, el jueves 31 de diciembre los colectivos de San Salvador de Jujuy circularán hasta las 21 horas.\n\nEl viernes 1 de enero, el servicio vuelve recién a las 17 horas y lo hace con una cantidad reducida de unidades. En total, la ciudad va a estar unas 20 horas sin colectivos, desde la noche del jueves hasta la tarde del viernes.\n\nLa recomendación es organizar con tiempo las últimas compras de Navidad, los traslados para la cena de Nochebuena y los viajes de vuelta a casa, porque después de las 21 del 31 no hay colectivo hasta la tarde.\n\nTambién se informó cuál será la modalidad tarifaria de los taxis durante ambas jornadas festivas.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Todo Jujuy",
+    "link": "https://www.todojujuy.com/jujuy/hasta-que-hora-circularan-los-colectivos-jujuy-este-31-diciembre-y-cuando-retomaran-el-servicio-n300848"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-31T08:11:31.172550-03:00"
+ },
+ {
+  "id": "00c23d5d2a",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "En Las Grutas, Río Negro, el fin de año llega con casi todo reservado y show de drones a la noche",
+  "resumen": "Las Grutas se prepara para despedir 2026 con reservas cerca del 95% y un espectáculo de drones a las 23:59. El mar tiene pocos movimientos hoy y el clima cambia fuerte en los primeros días de enero.",
+  "cuerpo": "En Río Negro, el balneario de Las Grutas cierra el año con la casa casi llena: se supo que las reservas para Año Nuevo rozan el 95%. Esto viene de una Navidad que ya había dejado un 75% de ocupación en el circuito del Golfo San Matías, que incluye Las Grutas, San Antonio Oeste y Puerto del Este, con más de 22.800 visitantes.\n\nLa cita para el brindis es el espectáculo de drones previsto para las 23:59 en el Boulevard Bresciano, entre la 3.ª y la 4.ª bajada. Para la playa, la tabla de mareas informada por las autoridades locales marca solo tres movimientos del mar en el día, porque la segunda bajamar cae después de la medianoche. La bajamar es a las 11:42 y la pleamar a las 17:57.\n\nSegún la Autoridad Interjurisdiccional de las Cuencas (AIC), el 31 será un día despejado, con 28 °C, viento del sudoeste de 41 km/h y ráfagas de 51 km/h. De noche bajaría a 12 °C, con viento del este de 38 km/h y ráfagas de 47 km/h, y la inestabilidad ya se perfila para la madrugada.\n\nEl panorama no mejora de golpe: la AIC anticipó inestabilidad para todo el viernes 1 de enero y tormentas, lluvias y chaparrones para el sábado 2. Quien vaya a la costa conviene que lleve protección solar por el índice UV alto y que mire el pronóstico antes de salir.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/servicios/las-grutas-este-jueves-31-tabla-de-mareas-pronostico-para-el-cierre-del-2026-y-donde-ver-el-show-de-drones/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-31T08:11:31.172550-03:00"
+ },
+ {
+  "id": "172c501a4e",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Misiones pide que Nación intervenga por la fila de camiones en el puente con Paraguay",
+  "resumen": "El gobernador Hugo Passalacqua pidió al Gobierno nacional medidas urgentes por las demoras de más de 72 horas en el paso Posadas–Encarnación. Hay más de 300 camiones parados.",
+  "cuerpo": "Las demoras en el puente internacional que une Posadas con Encarnación, en Paraguay, ya superan las 72 horas para los camiones. Según contó el gobernador misionero, hay más de 300 vehículos varados a lo largo de unos 8 kilómetros de fila.\n\nPassalacqua escribió en sus redes que mandó notas a la ministra de Seguridad, Alejandra Monteoliva, y al vicejefe de Gabinete del Interior, Gustavo Coria, para pedir una intervención urgente. También reclamó un protocolo de contingencia inmediato. Advirtió que hay un riesgo crítico de seguridad, sobre todo después de una fuga de gas en un camión cisterna que pudo terminar en una catástrofe.\n\nDesde la provincia dijeron que asistieron a los choferes con agua, comida, baños químicos y ambulancias. Además, el gobernador señaló que la situación es muy dura para quienes manejan bajo el calor del verano.\n\nDel lado paraguayo, la Administración de Aduana de Encarnación armó un esquema especial desde este miércoles. Los camiones pasan en tandas de 30 por sentido: 10 con productos perecederos, cinco con cargas inflamables o peligrosas y el resto con mercadería general. Los horarios de atención quedaron de 5 a 21 para camiones cargados y de 23 a 5 para los vacíos, con un régimen especial para el 31 de diciembre.\n\nLas autoridades de ambos países van a informar cada jornada cuántos camiones despacharon y cuántos esperan en cada sentido.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/el-gobernador-de-misiones-pidio-ayuda-a-nacion-ante-las-demoras-de-72-horas-en-el-paso-fronterizo-nid30122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/nea/el-nino-en-misiones-passalacqua-pidio-ayuda-a-la-nacion-por-un-paso-fronterizo-colapsado-almUZ2b1ZqGr"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-31T08:11:31.172550-03:00"
+ },
+ {
   "id": "21a3bd1e26",
   "region": "sanjuan",
   "provincia": "",
@@ -18166,212 +18302,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-24T08:39:31.192343-03:00"
- },
- {
-  "id": "a463c58818",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Nochebuena con calor y viento Sudeste: 34 grados y ráfagas de hasta 59 km/h",
-  "resumen": "Para este jueves 24 de diciembre, el Servicio Meteorológico Nacional pronostica una máxima de 34 grados y viento fuerte del Sudeste en San Juan. No se esperan lluvias.",
-  "cuerpo": "Según el Servicio Meteorológico Nacional, la jornada de Nochebuena arranca con unos 24 grados por la mañana y el termómetro llega a una máxima de 34 grados por la tarde. El cielo va a estar parcialmente nublado todo el día y la probabilidad de lluvia es del 0%.\n\nEl viento va a soplar del Sudeste durante buena parte del día, con velocidades de entre 32 y 41 km/h por la mañana y de entre 23 y 31 km/h por la tarde. Las ráfagas pueden llegar hasta los 59 km/h, así que conviene asegurar bien lo que haya suelto en patios y balcones.\n\nHacia la noche la temperatura baja hasta los 30 grados y el viento gira al Este, con velocidades de entre 13 y 22 km/h, un poco más suave.\n\nPara ubicarse, el clima de San Juan es desértico, con lluvias escasas y grandes diferencias de temperatura entre el día y la noche. Los vientos más típicos de la provincia son el Zonda, cálido y seco, y el Sur, que suele llegar fresco y más húmedo, a veces con tormentas en verano.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/calor-y-viento-del-sudeste-asi-estara-el-tiempo-este-jueves-nochebuena-san-juan-n6591969"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T07:45:38.631513-03:00"
- },
- {
-  "id": "9d0350f2e8",
-  "region": "cuyo",
-  "provincia": "",
-  "titulo": "Zonda en Navidad: qué zonas de Mendoza lo van a sentir y a qué hora",
-  "resumen": "Mendoza tendrá una Nochebuena estable, pero el viernes de Navidad llega viento Zonda a varios puntos de la provincia, con calor fuerte en el llano.",
-  "cuerpo": "Para el viernes 25 el Zonda empezaría a sentirse desde las 11 en Malargüe, el sur de ese departamento y San Rafael, con vientos promedio de 50 kilómetros por hora. También podría llegar al Valle de Uco, aunque con menos fuerza. En Uspallata, el norte del Gran Mendoza y Lavalle, el viento se sentiría entre las 13 y las 19, con velocidades de 35 a 40 kilómetros por hora.\n\nDespués del mediodía entraría viento del sur en la Zona Sur, alrededor de las 16, y llegaría a la región Noreste cerca de las 18. Se prevé que sople entre 40 y 45 kilómetros por hora hasta las 23.\n\nLa máxima prevista para Navidad es de 33 grados en el llano, así que va a ser un día bien caluroso. La mínima sería de 11 grados en Malargüe y de 19 en el resto de la provincia.\n\nEn Alta Montaña el tiempo variará con nubosidad, sobre todo en la tarde en el sur, aunque no se esperan precipitaciones. Si vas a estar en la cordillera o en el sur, ojo con el viento.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/mendoza/el-zonda-complicara-la-navidad-en-mendoza-cuando-llegara-y-donde-se-sentira/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T07:45:38.631513-03:00"
- },
- {
-  "id": "de9d881c0c",
-  "region": "cuyo",
-  "provincia": "",
-  "titulo": "En Mendoza, Claudio Tejada pasa a presidir el Colegio de Abogados tras la salida de Lanci",
-  "resumen": "Alejandra Lanci dejó la presidencia del Colegio de Abogados de la Primera Circunscripción de Mendoza porque la designaron jueza civil. Su lugar lo ocupa el vicepresidente Claudio Tejada.",
-  "cuerpo": "En Mendoza, el Colegio de Abogados de la Primera Circunscripción Judicial tiene nuevo presidente. Claudio Tejada, que hasta ahora era el vicepresidente, asumió el cargo después de que Alejandra Lanci presentara su renuncia para ocupar un puesto de jueza en el fuero civil.\n\nLa formalización se hizo el 21 de diciembre, cuando la Junta Electoral de la institución, encabezada por Joaquín Faliti y con Marisa Zumbo como secretaria, se reunió en la sede para tomar nota de la renuncia. Según la resolución, Tejada queda a cargo de la presidencia en los términos del artículo 86 de la Ley 4976 y de su reglamento electoral.\n\nLanci y Tejada habían llegado a la conducción en abril, cuando la lista oficialista Abogacía Independiente y Activa ganó con el 62% de los votos frente al 38% de la oposición, que encabezaba Alejandro Poquet.\n\nLanci suma 26 años de trabajo en Asesoría de Gobierno y es hija del dirigente radical Hugo Lanci, que murió a principios de noviembre.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/mendoza/alejandra-lanci-se-fue-a-la-justicia-y-claudio-tejada-asumira-en-el-colegio-de-abogados/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T07:45:38.631513-03:00"
- },
- {
-  "id": "3cc9ad14aa",
-  "region": "provincias",
-  "provincia": "Santa Fe",
-  "titulo": "Navidad en Santa Fe capital: qué abre, qué cierra y cómo andan los servicios",
-  "resumen": "Por el asueto del jueves 24 y el feriado del viernes 25, la Municipalidad de Santa Fe capital avisó qué servicios funcionan y cuáles cierran.",
-  "cuerpo": "En Santa Fe capital, la Municipalidad avisó cómo va a funcionar todo durante el asueto del jueves 24 y el feriado de Navidad del viernes 25. El Palacio Municipal de Salta 2951 y las oficinas de Distrito van a estar cerrados los dos días y vuelven a atender el lunes 28. El Sistema de Atención Ciudadana tendrá guardias mínimas y se puede llamar al 0800 777 5000.\n\nLos colectivos del jueves 24 andan con sus frecuencias habituales, y el viernes 25 circulan con la frecuencia de domingo. Las bicicletas públicas Las Bicis no están disponibles los dos días y vuelven el sábado 26 a las 6:30. El estacionamiento medido (SEOM) no funciona el jueves ni el viernes, y se reactiva el sábado 26 desde las 8.\n\nLas visitas a los cementerios van a ser de 7:15 a 12 y de 15 a 18:30, y las inhumaciones de 7:15 a 11:30. El Tribunal de Faltas de San Luis 3078 atiende el jueves de 7 a 13 y el viernes está cerrado. El Mercado Norte de Santiago del Estero 3166 abre el jueves de 8 a 15, cierra el viernes y vuelve a su horario el sábado 26. Las oficinas de turismo y el IMUSA están cerrados ambos días, y el Corralón Municipal tiene guardias mínimas.\n\nNo es una noticia de San Juan, pero sirve si tenés gente o planes en la capital santafesina para estas fechas.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "UNO Santa Fe",
-    "link": "https://www.unosantafe.com.ar/santa-fe/como-funcionaran-los-servicios-municipales-el-asueto-y-el-feriado-navidad-n10299116.html"
-   },
-   {
-    "nombre": "LM Neuquén",
-    "link": "https://www.lmneuquen.com/neuquen/navidad-neuquen-como-funcionaran-los-colectivos-la-recoleccion-residuos-y-los-servicios-municipales-n1266028"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T07:45:38.631513-03:00"
- },
- {
-  "id": "79369058a7",
-  "region": "provincias",
-  "provincia": "Córdoba",
-  "titulo": "Córdoba: la Legislatura aprobó el Presupuesto 2027 y la reforma electoral",
-  "resumen": "La Legislatura de Córdoba aprobó el Presupuesto 2027 y la reforma electoral en la última sesión del año. La oposición se retiró del recinto tras un choque por licencias de dos legisladores.",
-  "cuerpo": "En Córdoba, el oficialismo consiguió juntar el quórum en la última sesión del año y sacó adelante el Presupuesto 2027 y la reforma electoral. Lo hizo con una mayoría ajustada, así que cada voto contó.\n\nLa noticia es clave para entender cómo se va a manejar la provincia el año que viene, porque el presupuesto define en qué se gasta la plata. Por ahora, las fuentes no detallan cambios concretos en los montos ni en las reglas de votación que afecten a San Juan.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Cba24n",
-    "link": "https://www.cba24n.com.ar/cordoba/la-legislatura-de-cordoba-aprobo-el-presupuesto-2027-y-la-reforma-electoral--cruces-y-retiro-de-la-oposicion_a6b2c2b5f5cdb473d16eb7e40"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T07:45:38.631513-03:00"
- },
- {
-  "id": "61fa6cc883",
-  "region": "provincias",
-  "provincia": "Río Negro",
-  "titulo": "Cena de Nochebuena en Río Negro: mesa afuera o adentro según el pronóstico",
-  "resumen": "El Servicio Meteorológico Nacional marca dónde conviene cenar en Río Negro y Neuquén esta Nochebuena. El viento y la lluvia cambian mucho según la zona.",
-  "cuerpo": "En Río Negro, según el pronóstico del Servicio Meteorológico Nacional, Viedma, Las Grutas y Choele Choel tienen las mejores condiciones para cenar al aire libre esta noche: alrededor de 23 grados, cielo nublado sin lluvia y ráfagas moderadas.\n\nEl Alto Valle y Cutral Co tienen la misma temperatura de noche, pero con ráfagas más fuertes. En la zona cordillerana, en cambio, se esperan ráfagas fuertes, frío y lluvia.\n\nDurante la tarde, el viento del oeste sopla fuerte en casi toda la región y hacia la cena suele bajar en parte del territorio. En la montaña, la inestabilidad se mantiene y después del brindis se intensifica.\n\nAl día siguiente, el viento vuelve a subir desde la mañana hasta el cierre del día. Antes de salir, conviene mirar el pronóstico de tu ciudad.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Diario Río Negro",
-    "link": "https://www.rionegro.com.ar/servicios/mesa-adentro-o-afuera-pronostico-para-neuquen-y-rio-negro-este-24-nochebuena-los-peores-horarios-de-viento-y-lluvia-4847670/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T07:45:38.631513-03:00"
- },
- {
-  "id": "301ad56042",
-  "region": "provincias",
-  "provincia": "Misiones",
-  "titulo": "Condenaron a cuatro años de prisión a un aduanero que dejó pasar un auto con pollos y huevos",
-  "resumen": "Un tribunal federal de Posadas condenó a cuatro años de prisión efectiva a un agente aduanero por dejar salir sin revisar un auto cargado de mercadería hacia Paraguay.",
-  "cuerpo": "El Tribunal Oral en lo Criminal Federal de Posadas dio el veredicto por unanimidad: el agente Maxi Sebastián González Chilavert fue considerado partícipe necesario de una salida ilegal de mercadería alimenticia hacia Encarnación, Paraguay, ocurrida a fines de 2023.\n\nEl hecho pasó el 19 de diciembre de 2023, en el puesto de egreso del viaducto San Roque González de Santa Cruz. Según la acusación, un auto con patente paraguaya cruzó el control argentino sin ser inspeccionado, aunque iba lleno hasta el techo. Ya del lado paraguayo, las autoridades secuestraron 43 cajas de pollo, 4.800 huevos y cajas de pan dulce, valuados en unos 906 mil pesos de aquel momento.\n\nLa condena es de cuatro años de prisión efectiva, que se hará efectiva cuando la sentencia quede firme. Además, el fallo dispone la inhabilitación especial perpetua para integrar fuerzas de seguridad, ocho años de inhabilitación absoluta para cargos públicos y ocho meses sin poder ejercer el comercio.\n\nDurante el juicio, la defensa señaló que el control de salida es aleatorio y lo hace un solo inspector por turno, y destacó antecedentes positivos del acusado. Igual, la fiscalía y la querella de ARCA pedían cuatro años y seis meses, y el tribunal fijó el mínimo legal.\n\nEl tribunal también ordenó remitir copias del expediente a la Fiscalía Federal para investigar la responsabilidad penal de la conductora paraguaya.",
-  "categoria": "policiales",
-  "fuentes": [
-   {
-    "nombre": "Primera Edición",
-    "link": "https://www.primeraedicion.com.ar/nota/101171853/cuatro-anos-de-prision-para-el-aduanero-que-dejo-pasar-un-auto-cargado-con-pollos-y-huevos/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T07:45:38.631513-03:00"
- },
- {
-  "id": "cedde79037",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Milei aseguró que los jubilados cobran el doble que cuando asumió su gobierno",
-  "resumen": "En una entrevista de dos horas y veinte minutos en Casa Rosada, el Presidente habló de jubilaciones, de las Malvinas y de la situación del Gobierno.",
-  "cuerpo": "Javier Milei recibió en Casa Rosada al streamer opositor Pedro Rosemblat para una conversación en vivo que duró dos horas y veinte minutos. La mayor parte del tiempo habló el Presidente, con largas explicaciones económicas, y hubo momentos de tensión hacia el final, cuando el entrevistador le reprochó cuestiones vinculadas a su esposa.\n\nSobre las jubilaciones, Milei dijo que los jubilados tienen el doble de ingresos que cuando su gobierno asumió. Aclaró que no decía que la situación fuera \"bárbara\", sino que estaba \"mucho mejor\". Igual, la discusión sobre cuánto valen hoy realmente las jubilaciones sigue abierta.\n\nEl encuentro llega después de que el último martes se suspendiera una sesión del Senado por falta de quórum. Hay quienes ven en eso solo roces personales, pero también se habla de tensiones de fondo por intereses internos y por la estrategia para retener el poder en las elecciones del año próximo.\n\nPor ahora, en lo que se dijo no aparece un efecto concreto para San Juan. Lo que vale seguir de cerca es el tema jubilaciones, que toca a muchas familias de acá.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T07:45:38.631513-03:00"
- },
- {
-  "id": "af6acc7fb2",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Tormentas y calor fuerte este jueves: San Juan, en alerta amarilla",
-  "resumen": "El Servicio Meteorológico Nacional emitió alertas por tormentas y calor para este jueves 24 de diciembre, y San Juan figura en el aviso amarillo por altas temperaturas.",
-  "cuerpo": "Según el Servicio Meteorológico Nacional, las alertas van de rojo a amarillo según la zona. En el AMBA llueve desde la madrugada y la inestabilidad seguiría todo el día, incluida la Nochebuena.\n\nPor tormentas, el aviso naranja alcanza a Entre Ríos, Santa Fe y Santiago del Estero: se esperan lluvias fuertes, granizo, ráfagas de más de 90 km/h y acumulados de 60 a 90 milímetros, que podrían superarse en puntos concretos. Con alerta amarilla por tormentas quedan Catamarca, Córdoba, Corrientes, Jujuy, La Rioja y Salta, con hasta 20 milímetros. Chubut, Neuquén y Río Negro tienen solo aviso por lluvias.\n\nPara San Juan, la recomendación es cuidarse del sol: evitar exponerse en las horas centrales, tomar bastante líquido, bajar el ritmo de actividad física y usar ropa liviana y de colores claros. Ojo también con el golpe de calor: dolor de cabeza fuerte, mareos, piel seca o pérdida de conciencia son señales para pedir ayuda enseguida.\n\nPara el AMBA, la capital tendrá una mínima de 24°C y una máxima de 30, con lloviznas hasta el mediodía y lluvias intensas después, con posible actividad eléctrica.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-tormentas-y-calor-extremo-para-este-jueves-24-de-diciembre-las-nid24122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T07:45:38.631513-03:00"
  }
 ]
