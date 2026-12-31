@@ -1,5 +1,49 @@
 [
  {
+  "id": "8543f2ed8d",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Casi se duplicaron los animales con rabia en la provincia de Buenos Aires",
+  "resumen": "En Buenos Aires pasaron de 37 a 74 los animales con rabia en un año, casi todos murciélagos. Por eso insisten en vacunar a perros y gatos, incluso a los que nunca salen.",
+  "cuerpo": "Según el informe epidemiológico del Ministerio de Salud de la Nación, en la provincia se confirmaron 74 animales infectados en el período analizado, frente a 37 del mismo lapso de 2025. De ese total, 73 eran murciélagos insectívoros y el único animal de compañía fue un gato doméstico de Pilar.\n\nA nivel país, los casos subieron de 96 a 128 en 13 jurisdicciones, un 33,3% más. Buenos Aires explica casi todo ese aumento, porque en el resto del país los diagnósticos positivos bajaron de 59 a 54.\n\nEn el gato de Pilar, los análisis de laboratorio detectaron una variante del virus vinculada a los murciélagos. Por eso se recomienda vacunar también a los gatos que viven en departamentos, ya que un murciélago puede colarse por una ventana.\n\nEl Colegio de Veterinarios bonaerense pidió no alarmarse, evitar el contacto directo con cualquier murciélago caído o que vuele de día, y avisar al área de Zoonosis del municipio para que lo retiren y lo envíen a analizar. Si una mascota tuvo contacto con uno, hay que consultar al veterinario de inmediato y tener a mano el certificado de vacunación.\n\nRecordá que la vacuna antirrábica es obligatoria desde los tres meses de edad y se repite cada año.",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/informacion-general/en-suelo-bonaerense-se-duplico-la-cifra-de-animales-con-rabia-informacion-general_1798692145"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-31T01:47:52.377898-03:00"
+ },
+ {
+  "id": "3fde18419e",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Año Nuevo en Santiago del Estero: calor, sin lluvia y buen clima para festejar afuera",
+  "resumen": "Según el Servicio Meteorológico Nacional, la noche del 31 de diciembre será templada y sin lluvia, ideal para la cena al aire libre. El 1 de enero viene con más calor.",
+  "cuerpo": "En Santiago del Estero, el Servicio Meteorológico Nacional prevé para este jueves 31 de diciembre una jornada cálida, con temperatura máxima de 31°C y mínima de 21°C. El cielo estará parcialmente nublado y no se esperan lluvias.\n\nPara la noche, el pronóstico marca unos 27°C, con 0% de probabilidad de precipitaciones y vientos del noreste de 13 a 22 kilómetros por hora. Eso hace que la cena afuera tenga buena pinta.\n\nPara el viernes 1 de enero de 2027, el mismo organismo anticipa un ascenso de la temperatura, con mínima de 20°C y máxima de 35°C. La mañana y la tarde seguirían sin lluvia, y hacia la noche subiría la nubosidad y bajaría la temperatura hasta unos 28°C.\n\nLa madrugada del jueves arrancó con 22°C y 60% de humedad, según los registros de la ciudad Capital. Si vas a salir, llevá agua y protector, que el día viene caluroso.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/577991/tiempo-santiago-estero-para-este-jueves-31-diciembre-2026-maxima-31c-sin-lluvias-ultimo-dia-ano"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-31T01:47:52.377898-03:00"
+ },
+ {
   "id": "74a885e13c",
   "region": "provincias",
   "provincia": "Neuquén",
@@ -18171,49 +18215,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-24T05:53:14.995120-03:00"
- },
- {
-  "id": "932dab3f10",
-  "region": "provincias",
-  "provincia": "Buenos Aires",
-  "titulo": "Radares y drones en la ruta 2: dónde controlan rumbo a la Costa",
-  "resumen": "Para viajar a Mar del Plata y la Costa en Fiestas, habrá radares fijos y drones sobre la Autovía 2. Las multas pueden superar los 2,3 millones de pesos.",
-  "cuerpo": "Quienes salgan desde La Plata, Berisso o Ensenada rumbo a la Costa van a encontrar el primer control fijo de la ruta 2 a la altura de Lezama. Según el mapa de InfraccionesBA, del Ministerio de Transporte bonaerense, entre ese punto y el partido de Mar Chiquita hay ocho lugares con equipos que apuntan al tránsito hacia el mar.\n\nEn total, a lo largo de la autovía se registran 32 equipos fijos repartidos en doce puntos. Algunos están en Berazategui, en el kilómetro 33 y el 41,95, y solo controlan a quienes se incorporan por la avenida 520 o por la prolongación de la 44, así que conviene revisar el mapa según el camino que tomes.\n\nLos que vayan a San Bernardo o Mar de Ajó y los que sigan a Mar del Plata comparten buena parte del trayecto hasta Dolores. Desde allí, los que van a San Bernardo o Mar de Ajó pueden tomar la ruta 63, que también tiene controles. Hay radares en Lezama, Castelli, Dolores, General Guido, Maipú y Mar Chiquita.\n\nAdemás, el Ministerio informó que habrá cinco drones con inteligencia artificial vigilando las maniobras peligrosas sobre la banquina de la Autovía durante la temporada de verano. Además, hay restricciones para camiones por las Fiestas.\n\nSi vas de viaje, chequeá el mapa antes de salir, respetá los límites y manejá con cuidado, que las multas se van al toque.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "El Día (La Plata)",
-    "link": "https://www.eldia.com/informacion-general/desde-la-plata-hacia-la-costa-donde-hay-radares-en-la-ruta-2-informacion-general_1798086920"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T01:46:01.540228-03:00"
- },
- {
-  "id": "7f342c699c",
-  "region": "provincias",
-  "provincia": "Catamarca",
-  "titulo": "Seis deportistas catamarqueños recibieron el reconocimiento Embajadores deportivos 2026",
-  "resumen": "El Gobierno de Catamarca entregó distinciones a seis deportistas de la provincia que se destacan a nivel mundial. Entre ellos hay un pádel, un tirador olímpico y un tenista que jugará en Australia.",
-  "cuerpo": "El gobernador Raúl Jalil encabezó la entrega de los reconocimientos Embajadores deportivos 2026, en un acto realizado en instalaciones de CATA. También participó la ministra de Cultura, Turismo y Deporte, Daiana Roldán, junto a otros funcionarios.\n\nEntre los premiados aparece Agustín Tapia, que figura como número uno del pádel en el mundo. Además, Julián Gutiérrez, tirador que llegó a la final olímpica, y Juan Manuel La Serna, que va a competir en el Abierto de Australia en 2027.\n\nTambién fueron reconocidos Facundo Nieva Biza, patinador con logros internacionales, y los corredores de montaña Joaquín Narváez y Anabel Oviedo Zelarayán, que tienen presencia en la competencia mundial.\n\nA Tapia le entregaron además un poncho tradicional como obsequio, y en CATA se inauguró una sala que lleva su nombre por su trayectoria internacional.",
-  "categoria": "deportes",
-  "fuentes": [
-   {
-    "nombre": "El Ancasti",
-    "link": "https://www.elancasti.com.ar/deportes/reconocieron-deportistas-catamarquenos-n628591"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-24T01:46:01.540228-03:00"
  }
 ]
