@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-31T16:15-03:00",
+ "hora": "2026-12-31T17:06-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
@@ -19,7 +19,7 @@
   {
    "nombre": "Córdoba",
    "temp": 25,
-   "estado": "Despejado"
+   "estado": "Casi despejado"
   },
   {
    "nombre": "Santa Fe",
@@ -43,8 +43,8 @@
   },
   {
    "nombre": "Catamarca",
-   "temp": 29,
-   "estado": "Despejado"
+   "temp": 28,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "Neuquén",
@@ -53,7 +53,7 @@
   },
   {
    "nombre": "Viedma",
-   "temp": 25,
+   "temp": 23,
    "estado": "Despejado"
   },
   {
@@ -73,8 +73,8 @@
   },
   {
    "nombre": "Corrientes",
-   "temp": 27,
-   "estado": "Casi despejado"
+   "temp": 28,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "CABA",
