@@ -1,5 +1,116 @@
 [
  {
+  "id": "e3ab016d67",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "En Merlo, una familia recibió su casa propia tras años de alquiler",
+  "resumen": "En San Luis, el matrimonio de Santiago y Lidia Amaya se mudó a su casa nueva en Villa de Merlo, con un premio que entregó el Gobierno provincial.",
+  "cuerpo": "En San Luis, en la Villa de Merlo, una familia ya tiene casa propia después de muchos años viviendo de alquiler de un lugar a otro.\n\nSantiago, que nació en la villa, volvió a Merlo en 2010 junto a su esposa Lidia. Según contaron ellos, durante todo ese tiempo vivieron siempre alquilando, y se anotaron en otras oportunidades sin cumplir los requisitos. Esta vez sí se cumplió todo.\n\nLidia agradeció el premio que les dio el gobernador y a toda la gente del Gobierno provincial. Según contó, era un deseo de mucho tiempo tener esta casa.\n\nAhora la familia espera que sus hijos salgan sorteados en las próximas viviendas que se van a construir en Merlo. Mientras tanto, planean armar el jardín y recibir a sus nietos.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/30/1248222-en-nuestra-vida-teniamos-muchas-ganas-y-deseos-de-tener-esta-casa-hoy-un-sueno-cumplido/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T23:44:09.267819-03:00"
+ },
+ {
+  "id": "422075f59b",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "En Merlo, una familia recibió las llaves de su primera casa propia",
+  "resumen": "Mariana Dodero y su familia dejaron de alquilar después de más de una década. Recibieron las llaves de una vivienda del plan provincial en el barrio Los Troncos.",
+  "cuerpo": "En San Luis, en el barrio Los Troncos de Merlo, la familia de Mariana Dodero recibió las llaves de su casa de manos del gobernador Claudio Poggi. Según contó la propia Mariana, hace 11 años que alquilaban un departamento arriba del local donde tienen su comercio, y antes habían vivido en otros lugares.\n\nLa familia se anotó en el plan de viviendas y salió sorteada. Está compuesta por la pareja y sus hijos Guillermina y Lorenzo, de 10 y 15 años. Tienen también dos mascotas, así que la mudanza lleva varias cosas, pero dicen que la van a hacer en menos de una semana.\n\nEl marido de Mariana se va a encargar de armar el jardín, un espacio que antes no tenían. Mariana, muy emocionada, contó que recién cayó en la fichita cuando escuchaba los discursos y entendió que tenía una casa para sus hijos y su familia.\n\nMariana también les mandó un mensaje a quienes todavía esperan una vivienda: que no dejen de creer, porque el sorteo también puede tocarles.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2026/12/30/1248192-recien-ahora-caigo-me-emocione-y-me-di-cuenta-de-que-realmente-tenia-una-casa/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T23:44:09.267819-03:00"
+ },
+ {
+  "id": "b5e0a8acf5",
+  "region": "provincias",
+  "provincia": "Tucumán",
+  "titulo": "Año Nuevo en Tucumán: las naftas cierran desde las 22 y cambian horarios",
+  "resumen": "Desde las 22 de hoy cierran las estaciones de servicio de toda la provincia hasta las 6 del 1 de enero. También cambian los horarios de comercios, colectivos y bancos.",
+  "cuerpo": "Durante ese lapso solo quedarán guardias mínimas, pensadas para abastecer vehículos de emergencia como ambulancias, patrulleros y autobombas. El servicio normal se retoma a las 6 del 1 de enero. Los conductores que vayan a la ruta o viajen en las primeras horas del viernes conviene que lo tengan en cuenta.\n\nEn San Miguel de Tucumán, los colectivos funcionarán hasta las 20.30 de hoy con horario de sábado. El viernes arrancan a las 13 con el esquema de domingo. La recolección de residuos se hace hasta las 14 de hoy y queda suspendida el viernes. La Asistencia Pública no atiende consultorios, pero mantiene guardias de clínica, enfermería y odontología las 24 horas. Los cementerios abren de 8 a 12 y de 15 a 18.\n\nEn Yerba Buena, la recolección será reducida y el centro de salud Carrillo atenderá con guardias. El cementerio abre de 8 a 19. Según informó la Cámara de Comercio de San Miguel de Tucumán, los negocios del microcentro atenderán hoy de 9 a 14 para las últimas compras. Mañana permanecen cerrados por el feriado, aunque cada comerciante puede decidir si amplía horarios según la demanda.\n\nLos bancos tampoco atienden el 1 de enero. Las sucursales vuelven a la atención presencial el lunes 4 de enero, después del feriado y del fin de semana.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "La Gaceta (Tucumán)",
+    "link": "https://www.lagaceta.com.ar/nota/1169164/sociedad/todo-lo-debes-saber-para-ano-nuevo-horarios-comercio-estaciones-servicio-donde-ir-bailar.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T23:44:09.267819-03:00"
+ },
+ {
+  "id": "566ad304df",
+  "region": "provincias",
+  "provincia": "Buenos Aires",
+  "titulo": "Música, teatro y cine para el finde en La Plata: la agenda de espectáculos",
+  "resumen": "Hay recitales gratis, cine bajo las estrellas y shows de humor para este fin de semana en La Plata. Varias propuestas son a la gorra, así que conviene llevar algo de plata para colaborar.",
+  "cuerpo": "En La Plata se viene un fin de semana con bastante movimiento. Según la agenda de espectáculos que circula, el viernes hay FestiPura en Pura Vida, en 8 y 61, a las 21, con varias bandas. Ese show es gratis.\n\nTambién el viernes, a las 20, en la Biblioteca Popular Mafalda, en Arturo Seguí, se proyecta Coraline y la puerta secreta dentro del ciclo de cine bajo las estrellas. La recomendación es llevar reposera o lona, abrigo y repelente.\n\nPara los que buscan música en vivo, en la Estación Provincial, en 17 y 71, hay tango, tributo a Los Decadentes, jazz y rock nacional. Todos esos shows son a la gorra, es decir, con colecta voluntaria.\n\nEl humor también tiene lugar: en Buena Vista, 51 entre 18 y 19, se presenta El show del verano, con nuevos personajes y cambios de vestuario. Y si preferís algo al aire libre, en el Parque San Martín, 25 y 53, a las 18 hay música afrocubana.\n\nLa agenda completa tiene más propuestas de cumbia, reguetón y flamenco, así que hay para todos los gustos.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "El Día (La Plata)",
+    "link": "https://www.eldia.com/espectaculos/musica-teatro-cine-y-mas-en-la-agenda-de-espectaculos-para-este-finde-en-la-plata-espectaculos_1798683013"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T23:44:09.267819-03:00"
+ },
+ {
+  "id": "3228d6ec36",
+  "region": "provincias",
+  "provincia": "Catamarca",
+  "titulo": "Defensoría pide explicaciones por apagones y cortes de agua en Catamarca",
+  "resumen": "La Defensoría del Pueblo reclamó a Nación obras para la energía del NOA y pidió informes a Aguas de Catamarca por cortes de agua en barrios de la Capital.",
+  "cuerpo": "En Catamarca, la Defensoría del Pueblo metió presión en dos frentes. Por un lado, se sumó a un reclamo de las defensorías del Noroeste Argentino y de la Asociación de Defensores del Pueblo del país para pedirle al Gobierno nacional que refuerce el sistema eléctrico, después de los apagones del 17 y 23 de diciembre que dejaron sin luz a diez provincias.\n\nEl principal cuestionamiento es que faltan inversiones en infraestructura, aunque las tarifas subieron mucho. Según el Observatorio de Tarifas y Subsidios, el aumento promedio fue del 550%, y los reclamos señalan que esa plata debía servir para hacer las obras, que todavía no se concretaron.\n\nPor otro lado, la Defensoría pidió un informe detallado a Aguas de Catamarca SAPEM para saber por qué se cortó el agua potable en San Ramón, Villa Cubas y otros sectores del oeste de la Capital. Ya le habían advertido en noviembre sobre la necesidad de planificar medidas preventivas, sobre todo por el posible impacto de El Niño.\n\nLa empresa explicó los cortes con la turbiedad del río El Tala y las interrupciones reiteradas. Los vecinos de San Ramón y Villa Cubas habían cortado la avenida Güemes y General Conesa por varios días sin agua, hasta que la prestataria se comprometió a restablecer el servicio.\n\nEl gobernador Raúl Jalil, por su parte, sostuvo que los cortes de luz no dependen de la Provincia y los atribuyó al transporte nacional de energía.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "El Ancasti",
+    "link": "https://www.elancasti.com.ar/politica-y-economia/defensoria-exigio-explicaciones-los-cortes-agua-n628926"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-30T23:44:09.267819-03:00"
+ },
+ {
   "id": "06fd0bd374",
   "region": "sanjuan",
   "provincia": "",
@@ -18123,119 +18234,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-24T00:42:36.667883-03:00"
- },
- {
-  "id": "f48350f3b4",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Repercusiones políticas tras la entrevista de Rosemblat a Milei en Casa Rosada",
-  "resumen": "Dirigentes de distintos partidos opinaron sobre la charla entre el periodista Pedro Rosemblat y el presidente Milei, y las miradas fueron muy opuestas.",
-  "cuerpo": "Después de la entrevista que el periodista Pedro Rosemblat le hizo al presidente Javier Milei en Casa Rosada, varios dirigentes salieron a opinar. Hay versiones distintas sobre la fecha exacta del encuentro, según los textos que circulan.\n\nEl jefe de Gabinete, Diego Santilli, celebró que Milei lo haya mencionado como posible candidato a gobernador bonaerense para 2027. Desde el PRO, Alejandro Finocchiaro criticó el final abrupto del reportaje y lo calificó como una falta de educación, mientras que el ex jefe de Gabinete Juan Manuel Abal Medina destacó que Rosemblat hizo todas las preguntas que tenía que hacer sin dudar.\n\nEl asesor presidencial Santiago Caputo consideró una gran decisión que Milei aceptara la entrevista. Por su parte, el dirigente del Frente de Izquierda Gabriel Solano cuestionó la afirmación de Milei sobre el origen ideológico del fascismo europeo, y el diputado Itai Hagman dijo que el Presidente no aguanta repreguntas sobre el caso Libra. La ex diputada Graciela Camaño, en cambio, calificó la entrevista como excelente.\n\nDel lado del periodista, Rosemblat contó en su propio canal que la entrevista fue difícil y que se propuso hacer preguntas que otros colegas no hacen. Aseguró que no todos los que votan a Milei son como los críticos que suelen aparecer en redes, y que su espacio sigue buscando una alternativa de gobierno.\n\nLa charla dejó una discusión abierta: unos la ven como un ejercicio periodístico firme y otros como un momento de tensión que no sirvió para debatir ideas.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/politica/asi-vieron-desde-distintos-sectores-politicos-la-entrevista-de-pedro-rosemblat-a-javier-milei_1798067690"
-   },
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/pedro-rosemblat-sobre-la-entrevista-con-javier-milei-estar-ahi-es-mas-dificil-de-lo-que-parece-nid23122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-23T23:44:00.130472-03:00"
- },
- {
-  "id": "49dc0655d8",
-  "region": "provincias",
-  "provincia": "Catamarca",
-  "titulo": "Volvió la luz en parte de Catamarca tras el apagón del norte",
-  "resumen": "Después de varias horas sin energía, el servicio empezó a volver en algunos barrios de Catamarca, pero la recuperación todavía es parcial.",
-  "cuerpo": "La luz empezó a regresar de a poco en algunos sectores de la provincia durante la noche de este miércoles, aunque todavía hay zonas sin servicio.\n\nEl corte se dio en el marco de un apagón que pegó en varias provincias del norte del país, que dejó sin energía a millones de usuarios. En el NOA, además de Catamarca, quedaron afectadas La Rioja, Santiago del Estero, Tucumán, Salta y Jujuy.\n\nSegún explicó EC SAPEM, el problema arrancó pasadas las 14, cuando el sistema registró una caída de frecuencia a nivel nacional. Eso disparó los mecanismos de protección de la red y obligó a desconectar de forma temporal líneas de media y alta tensión en toda la región, para evitar un colapso más grande.\n\nPor ahora no hay un horario confirmado para que se normalice todo el servicio, así que conviene estar atentos a los anuncios oficiales de la distribuidora.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "El Ancasti",
-    "link": "https://www.elancasti.com.ar/informacion-general/comenzo-volver-la-luz-algunos-sectores-catamarca-el-apagon-n628563"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T23:44:00.130472-03:00"
- },
- {
-  "id": "e6bc853659",
-  "region": "provincias",
-  "provincia": "Jujuy",
-  "titulo": "Quintar habló de 2027, de Ingresos Brutos y del Tren Solar en Jujuy",
-  "resumen": "El diputado nacional libertario Manuel Quintar analizó el escenario político de cara a 2027, propuso quitar Ingresos Brutos a la mayoría de los contribuyentes jujeños y cuestionó el costo del Tren Solar.",
-  "cuerpo": "El diputado nacional Manuel Quintar habló en el programa Política a las Brasas, de Canal 4, y dejó varias definiciones sobre la política nacional y provincial. Según sus palabras, La Libertad Avanza descartó una alianza con la UCR de cara a 2027.\n\nEn cuanto a los impuestos, planteó que sería posible eliminar Ingresos Brutos para el 80% de los contribuyentes de la provincia, que según él aportan solo el 20% de lo recaudado con ese impuesto, con un ahorro de dos puntos en el gasto.\n\nQuintar también cuestionó el costo del Tren Solar de la Quebrada, al que calificó de capricho, y dijo que La Libertad Avanza presentó más de 100 pedidos de informes, de los cuales solo dos fueron respondidos. Por eso, según él, no tienen los datos para analizar las cuentas provinciales.\n\nRespecto de la Travesía Urbana, explicó que los diputados provinciales libertarios se abstuvieron porque la obra es necesaria, pero tenía un sobreprecio que no estaba justificado. Sobre 2027, consideró que Karina Milei tiene un rol más importante que ser candidata a vicepresidenta.",
-  "categoria": "politica",
-  "fuentes": [
-   {
-    "nombre": "Todo Jujuy",
-    "link": "https://www.todojujuy.com/politica-las-brasas-manuel-quintar-analizo-el-rumbo-la-politica-nacional-y-provincial-cara-al-2027-n300583"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T22:55:45.226648-03:00"
- },
- {
-  "id": "0721cf72b9",
-  "region": "provincias",
-  "provincia": "Catamarca",
-  "titulo": "Alerta por tormenta severa en el Este de Catamarca: piden no salir",
-  "resumen": "El Servicio Meteorológico Nacional prevé una tormenta fuerte en el Este de Catamarca, con lluvia intensa, rayos y posible granizo. Desde la Municipalidad de la Capital pidieron tomar precauciones.",
-  "cuerpo": "En Catamarca, la zona Este va a recibir una tormenta severa que puede traer lluvias fuertes, muchos rayos y granizo. Las localidades que aparecen en el aviso son Casa de Piedra, Esquiú y La Guardia.\n\nEl Servicio Meteorológico Nacional lo detectó con el radar, y el fenómeno todavía sigue en seguimiento. Por ahora, no hay un horario cerrado de cuándo llega ni cuánto dura.\n\nLa recomendación general es estar atentos a los avisos oficiales mientras dure el temporal.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "El Ancasti",
-    "link": "https://www.elancasti.com.ar/informacion-general/advierten-una-tormenta-severa-el-este-catamarca-n628562"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T22:55:45.226648-03:00"
- },
- {
-  "id": "aaea6bda3f",
-  "region": "provincias",
-  "provincia": "Chaco",
-  "titulo": "Apagón en el Norte: diez provincias sin luz por el calor, incluido Chaco",
-  "resumen": "Un corte masivo de luz dejó sin energía a diez provincias del Norte argentino en medio de las altas temperaturas. Chaco fue una de las afectadas.",
-  "cuerpo": "En Chaco, el corte fue parte de un apagón que alcanzó a diez provincias del Norte, en el NOA y el NEA. Según la información disponible, también quedaron sin luz La Rioja, Catamarca, Santiago del Estero, Tucumán, Salta, Jujuy, Misiones, Corrientes y Formosa.\n\nSe informó que el fenómeno se dio en medio de temperaturas muy altas, una situación que suele exigir más energía en los hogares por el uso de aires acondicionados y ventiladores.\n\nPor ahora, los textos disponibles no detallan las causas técnicas del corte ni cuánto tiempo duró en cada zona, así que conviene seguir las comunicaciones oficiales de las empresas y autoridades para saber cuándo se normalizó el servicio.\n\nDesde San Juan no hay un efecto directo informado, pero es un recordatorio de lo importante que es cuidar el consumo en los días de calor.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "Diario Norte",
-    "link": "https://www.diarionorte.com/338838-apagon-masivo-en-el-norte-diez-provincias-se-quedaron-sin-luz-en-medio-de-las-altas-temperaturas"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-23T22:55:45.226648-03:00"
  }
 ]
