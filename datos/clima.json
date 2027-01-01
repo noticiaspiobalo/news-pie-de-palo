@@ -1,9 +1,9 @@
 {
- "hora": "2026-12-31T22:58-03:00",
+ "hora": "2026-12-31T23:50-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 29,
+   "temp": 28,
    "estado": "Algo nublado"
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "nombre": "Córdoba",
-   "temp": 19,
+   "temp": 18,
    "estado": "Despejado"
   },
   {
@@ -28,32 +28,32 @@
   },
   {
    "nombre": "Tucumán",
-   "temp": 21,
-   "estado": "Casi despejado"
+   "temp": 20,
+   "estado": "Despejado"
   },
   {
    "nombre": "Jujuy",
-   "temp": 19,
+   "temp": 18,
    "estado": "Nublado"
   },
   {
    "nombre": "Santiago del Estero",
-   "temp": 24,
+   "temp": 23,
    "estado": "Casi despejado"
   },
   {
    "nombre": "Catamarca",
-   "temp": 24,
+   "temp": 23,
    "estado": "Algo nublado"
   },
   {
    "nombre": "Neuquén",
-   "temp": 27,
+   "temp": 26,
    "estado": "Despejado"
   },
   {
    "nombre": "Viedma",
-   "temp": 17,
+   "temp": 16,
    "estado": "Despejado"
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "nombre": "Posadas",
-   "temp": 23,
+   "temp": 22,
    "estado": "Despejado"
   },
   {
@@ -73,7 +73,7 @@
   },
   {
    "nombre": "Corrientes",
-   "temp": 22,
+   "temp": 21,
    "estado": "Despejado"
   },
   {
