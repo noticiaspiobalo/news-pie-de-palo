@@ -1,5 +1,29 @@
 [
  {
+  "id": "72691f9ba0",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Milei prometió que en 2027 la recuperación llegue a los bolsillos",
+  "resumen": "En su mensaje de fin de año, el Presidente admitió que todavía hay millones que no sienten la mejora y dijo que el año que viene subirán salarios y jubilaciones. Nada de eso quedó aún en números concretos.",
+  "cuerpo": "El presidente Javier Milei publicó en X un mensaje de Año Nuevo en el que reconoció que todavía hay millones de argentinos que no sienten la mejora económica en su casa. Según el Gobierno, la inflación va a seguir bajando en 2027 y el poder de compra de salarios y jubilaciones se va a recuperar.\n\nEl Gobierno hizo un balance de estos tres años: dijo que la economía creció cerca de un 7%, que hubo tres años seguidos con las cuentas del Estado en superávit y que la pobreza bajó a alrededor del 32%. También mencionó una baja de impuestos de 4 puntos del PBI, es decir, de la riqueza total que produce el país.\n\nMilei también habló de las inversiones del RIGI y de las concesiones de obras de infraestructura, que según dijo van a cambiar regiones enteras. Además, planteó que si en octubre se ratifica el rumbo, 2028 podría ser un año histórico.\n\nEl mensaje se publicó la noche del miércoles, mientras el Presidente pasaba el cambio de año en la Quinta de Olivos, donde iba a quedarse hasta el lunes.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/milei-publico-un-mensaje-de-fin-de-ano-se-que-todavia-hay-millones-que-esperan-que-la-recuperacion-nid31122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/milei-admitio-que-millones-aun-esperan-que-la-recuperacion-llegue-de-lleno-a-su-casa-y-prometio-un-salto-en-2027.-akt1O7r0Pusm"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2027-01-01T01:52:15.359522-03:00"
+ },
+ {
   "id": "ce57fc1390",
   "region": "provincias",
   "provincia": "Tucumán",
@@ -17855,28 +17879,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-25T02:45:57.388757-03:00"
- },
- {
-  "id": "5d4ebf6f29",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Milei y el streamer Rosemblat: la charla que más ruido hizo en redes y el pedido de juicio político",
-  "resumen": "La entrevista de Milei con el streamer opositor Pedro Rosemblat fue lo más comentado en redes del año, y el diputado Esteban Paulón va a ampliar su pedido de juicio político por sus dichos sobre $LIBRA.",
-  "cuerpo": "Según la consultora Ad Hoc, la charla que el Presidente le dio al streamer opositor Pedro Rosemblat generó más conversación digital que cualquier otro tema sobre él en lo que va del año, incluso más que su encuentro con el papa León XIV en noviembre.\n\nEl diputado nacional Esteban Paulón anunció que va a ampliar su pedido de juicio político contra Javier Milei después de esa entrevista, por lo que dijo sobre el caso $LIBRA.\n\nEn paralelo, se cayó la sesión que iba a tratar el acuerdo de comercio e inversiones recíprocas con Estados Unidos, conocido como ARTI. Eso dejó al descubierto las diferencias entre Patricia Bullrich y la Casa Rosada, y también generó ruido en la bancada radical, donde todavía buscan entender qué hizo Eduardo Vischi.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-realineamiento-con-eeuu-va-a-provocar-que-recuperemos-las-nid25122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T01:46:48.556393-03:00"
  }
 ]
