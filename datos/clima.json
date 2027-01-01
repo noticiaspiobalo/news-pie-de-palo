@@ -1,44 +1,44 @@
 {
- "hora": "2027-01-01T05:08-03:00",
+ "hora": "2027-01-01T06:17-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
    "temp": 22,
-   "estado": "Despejado"
+   "estado": "Casi despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 20,
+   "temp": 19,
    "estado": "Casi despejado"
   },
   {
    "nombre": "San Luis",
-   "temp": 19,
-   "estado": "Algo nublado"
+   "temp": 18,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "Córdoba",
    "temp": 17,
-   "estado": "Despejado"
+   "estado": "Casi despejado"
   },
   {
    "nombre": "Santa Fe",
-   "temp": 18,
+   "temp": 17,
    "estado": "Despejado"
   },
   {
    "nombre": "Tucumán",
    "temp": 19,
-   "estado": "Casi despejado"
+   "estado": "Despejado"
   },
   {
    "nombre": "Jujuy",
-   "temp": 16,
+   "temp": 17,
    "estado": "Nublado"
   },
   {
    "nombre": "Santiago del Estero",
-   "temp": 21,
+   "temp": 20,
    "estado": "Despejado"
   },
   {
@@ -48,13 +48,13 @@
   },
   {
    "nombre": "Neuquén",
-   "temp": 21,
+   "temp": 20,
    "estado": "Despejado"
   },
   {
    "nombre": "Viedma",
-   "temp": 13,
-   "estado": "Despejado"
+   "temp": 14,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "La Plata",
@@ -73,12 +73,12 @@
   },
   {
    "nombre": "Corrientes",
-   "temp": 20,
+   "temp": 19,
    "estado": "Despejado"
   },
   {
    "nombre": "CABA",
-   "temp": 19,
+   "temp": 18,
    "estado": "Despejado"
   }
  ]
