@@ -1,5 +1,72 @@
 [
  {
+  "id": "ce57fc1390",
+  "region": "provincias",
+  "provincia": "Tucumán",
+  "titulo": "Nicola tiene que volver al club el 2 de enero, dice Atlético Tucumán",
+  "resumen": "En Atlético Tucumán quieren que Franco Nicola se presente a entrenar el 2 de enero, aunque el uruguayo quiere irse. Coronel, en cambio, seguiría en México.",
+  "cuerpo": "En Tucumán, la dirigencia de Atlético quiere que Franco Nicola vuelva a entrenarse el sábado 2 de enero en el complejo de Ojo de Agua. El uruguayo había dicho en la televisión de su país que tenía que regresar a Liverpool el 4, pero en el club sostienen que tiene contrato vigente y que son dueños del 50% de su pase.\n\nEl club todavía intenta comunicarse con él para explicarle su situación. Si quiere irse, primero tendría que sumarse a los entrenamientos y esperar una propuesta, aunque el entrenador Pedro Troglio quisiera retenerlo.\n\nCon Mateo Coronel la idea es distinta. Su préstamo en Querétaro termina el 31 de diciembre y el club mexicano no ejecutó la opción de compra, así que todavía le queda un año de contrato con Atlético. La dirigencia prefiere que siga entrenándose en México mientras define su destino, y no descarta un acuerdo por un monto menor al de la opción. Allá jugó 39 partidos, marcó nueve goles y dio dos asistencias.\n\nNicolás Laméndola también quiere cambiar de aire. El club está dispuesto a dejarlo salir si llega una oferta conveniente, pero por ahora no recibió propuestas formales ni por él ni por otro jugador del plantel.\n\nPor otro lado, en la dirigencia hay conformidad con la llegada de Maximiliano Zalazar, extremo de Boca, que vendría a préstamo sin cargo y con opción de compra. Estaría en la provincia entre el viernes y el sábado, y sería el tercer refuerzo después de Gerónimo Poblete y Gonzalo Carneiro, justo a tiempo para el clásico del 10 de enero contra San Martín.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "La Gaceta (Tucumán)",
+    "link": "https://www.lagaceta.com.ar/nota/1169254/deportes/atletico-tucuman-espera-nicola-tomo-decision-coronel-aguarda-llegada-tercer-refuerzo.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T00:47:52.893767-03:00"
+ },
+ {
+  "id": "be92702fda",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "En Misiones, un balance de fin de año habla de presiones y de seguir creciendo",
+  "resumen": "En un balance de cierre de año, una redacción de Misiones habla de los desafíos del negocio de la información y de presiones del poder político. Apunta a crecer, no solo a sobrevivir.",
+  "cuerpo": "Desde una redacción de Misiones llegó un balance de cierre de año que pone el foco en lo difícil que está el negocio de la información. Según ese texto, los hábitos de consumo cambian, los costos suben y hay que reinventarse todo el tiempo.\n\nEn el mismo balance se menciona la presión de un poder político que, según dice, prefiere el silencio o la pauta condicionada antes que el escrutinio público. No se dan cifras ni casos concretos para respaldar esa afirmación.\n\nLa idea central es que la meta no es solo aguantar, sino crecer, innovar y ampliar voces. El texto señala que el trabajo se apoya en la credibilidad, la investigación y la cobertura de municipios de toda la provincia, desde Posadas hasta Iguazú.\n\nPara quienes viven en Misiones, no trae anuncios ni medidas que cambien nada en lo cotidiano. Es una reflexión interna de la propia redacción sobre cómo quiere seguir trabajando.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101173586/existir-crecer-y-contar-misiones/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T00:47:52.893767-03:00"
+ },
+ {
+  "id": "63f229b1c3",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Kathy Hochul arranca su segundo mandato como gobernadora de Nueva York en enero de 2027",
+  "resumen": "La demócrata Kathy Hochul ganó la elección de gobernador de Nueva York y va a seguir en el cargo hasta el 1° de enero de 2031. Su nuevo período empieza el 1° de enero de 2027.",
+  "cuerpo": "En Nueva York, la demócrata Kathy Hochul le ganó al republicano Bruce Blakeman en las elecciones de medio término del 3 de noviembre de 2026. Según lo que se informó, la votación confirmó lo que mostraban las encuestas previas: los neoyorquinos querían que siguiera la gestión actual.\n\nHochul ya gobierna desde el 24 de agosto de 2021, cuando asumió tras la renuncia de Andrew Cuomo. En 2022 había ganado su primer período completo frente al republicano Lee Zeldin, y así se convirtió en la primera mujer en gobernar ese estado.\n\nEn su mensaje sobre el estado del estado de 2026, Hochul propuso más fondos para la educación infantil temprana, con programas de prekínder universal para chicos de cuatro años, y cambios en la evaluación ambiental de proyectos de vivienda e infraestructura.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/estados-unidos/nueva-york/cuando-comienza-el-nuevo-mandato-de-kathy-hochul-en-nueva-york-tras-su-victoria-en-las-elecciones-nid04112026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T00:47:52.893767-03:00"
+ },
+ {
   "id": "9eb0ec1301",
   "region": "pais",
   "provincia": "",
@@ -17811,95 +17878,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-25T01:46:48.556393-03:00"
- },
- {
-  "id": "7165eed790",
-  "region": "provincias",
-  "provincia": "Santa Fe",
-  "titulo": "Nochebuena con tormentas en Santa Fe: alerta amarilla para La Capital, Garay y San Jerónimo",
-  "resumen": "El Servicio Meteorológico Nacional emitió alerta amarilla por tormentas para la noche del 24 y la madrugada del 25 de diciembre en tres departamentos santafesinos. Conviene tener un plan B bajo techo.",
-  "cuerpo": "En Santa Fe, el Servicio Meteorológico Nacional puso en alerta amarilla por tormentas a los departamentos La Capital, Garay y San Jerónimo, desde la noche de este jueves 24 de diciembre hasta la madrugada del viernes 25.\n\nSegún el organismo, se esperan tormentas de variada intensidad, algunas fuertes, con lluvias abundantes en cortos periodos, caída de granizo ocasional y ráfagas de viento que podrían llegar a los 90 kilómetros por hora. La lluvia acumulada podría ser de entre 40 y 70 milímetros, con posibilidad de que se supere en puntos concretos.\n\nPara el viernes 25 el pronóstico anticipa tormentas fuertes durante todo el día, con mínima de 22 °C y máxima de 32 °C. El calor y la humedad van a estar presentes en la celebración. Para el sábado 26 se prevé que el tiempo empiece a mejorar, con cielo parcialmente nublado en la ciudad de Santa Fe.\n\nLa recomendación oficial es seguir las actualizaciones del tiempo y tener preparado un espacio cubierto por si la cena al aire libre se complica.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "UNO Santa Fe",
-    "link": "https://www.unosantafe.com.ar/santa-fe/mesa-adentro-o-afuera-rige-un-alerta-amarillo-tormentas-nochebuena-y-navidad-santa-fe-n10299479.html"
-   },
-   {
-    "nombre": "LM Neuquén",
-    "link": "https://www.lmneuquen.com/neuquen/navidad-neuquen-mesa-adentro-o-afuera-el-pronostico-la-cena-nochebuena-n1266135"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-25T00:43:15.434989-03:00"
- },
- {
-  "id": "d3e12193d9",
-  "region": "provincias",
-  "provincia": "Jujuy",
-  "titulo": "En Jujuy, los colectivos no andan en Navidad: vuelven recién a las 17 horas",
-  "resumen": "Los colectivos urbanos de San Salvador de Jujuy paran la noche del 24 y vuelven a circular el 25 de diciembre recién desde las 17 horas, con pocas unidades.",
-  "cuerpo": "Según informó la Municipalidad de San Salvador de Jujuy, el servicio de colectivos dejó de funcionar el jueves 24 de diciembre a las 21 horas por las fiestas de Nochebuena y Navidad. Va a estar parado unas 20 horas.\n\nEl viernes 25 de diciembre el transporte vuelve recién desde las 17 horas, y va a haber menos unidades en la calle. Por eso, si tenés que moverte por la mañana o a la tarde temprano, conviene organizarte con tiempo.\n\nLos taxis van a tener una tarifa especial durante los dos días feriados. Para los demás servicios, el viernes no hay recolección de residuos domiciliarios, comerciales ni patógenos, ni barrido ni recolección de malezas o escombros. Desde el municipio pidieron respetar los días y horarios para sacar la basura.\n\nLos ascensores urbanos 1 y 2 van a estar fuera de servicio todo el viernes, y el estacionamiento tarifado tampoco va a funcionar. En los cementerios municipales se mantienen los horarios de atención y de visitas.\n\nPara consultas sobre la basura, la Dirección General de Higiene Urbana atiende al 388-3131807.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Todo Jujuy",
-    "link": "https://www.todojujuy.com/jujuy/los-colectivos-dejaron-circular-jujuy-cuando-vuelve-funcionar-el-transporte-y-como-seran-los-servicios-este-viernes-n300625"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T00:43:15.434989-03:00"
- },
- {
-  "id": "e709b48806",
-  "region": "provincias",
-  "provincia": "Tucumán",
-  "titulo": "Llegaron los pirpintos a Tucumán: por qué migran y qué pasa con las plantaciones",
-  "resumen": "Los pirpintos ya volaron a Tucumán, anunciando el verano, pero cada vez se ven menos. Una bióloga explica de dónde vienen y por qué pueden afectar a algunos cultivos.",
-  "cuerpo": "En Tucumán ya se ven los pirpintos, esas mariposas blancas y amarillas que suelen anunciar el calor. Según explicó la bióloga Adriana Chalup, del Instituto de Entomología de la Fundación Miguel Lillo, la especie que aparece en la provincia es la Ascia monuste, también conocida como mariposa de la col.\n\nLas mariposas migran desde Bolivia hacia el sur, pasando por un corredor del NOA que incluye a Salta, Jujuy y Tucumán, y también llegan hasta Mendoza. Mientras vuelan de flor en flor, se llevan polen sin querer y ayudan a polinizar las plantas.\n\nEl problema aparece en los cultivos. Las orugas se alimentan de plantas de la familia de las crucíferas, como el repollo, la coliflor y el brócoli. Por eso, los productores deben tomar recaudos durante la migración, porque las hembras ponen sus huevos en esas plantaciones y eso puede causar perjuicios.\n\nEl nombre pirpinto viene del quichua y significa mariposa. Se cree que, aunque antes eran más numerosas, hoy se ven mangas más chicas en la zona.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "La Gaceta (Tucumán)",
-    "link": "https://www.lagaceta.com.ar/nota/1168415/sociedad/pirpintos-tucuman-viaje-mariposas-anuncia-verano.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T00:43:15.434989-03:00"
- },
- {
-  "id": "c86be545f7",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "El consumo de cerdo en Argentina llegó a un récord y se metió fuerte en las cenas de Navidad",
-  "resumen": "En Navidad la carne de cerdo gana lugar en la mesa argentina y el consumo por persona se triplicó en veinte años. Te contamos los cortes que se recomiendan.",
-  "cuerpo": "Según un informe que circuló en la agencia Noticias Argentinas, el cerdo tiene especial protagonismo en las fiestas de este 2026, con niveles de consumo récord en el país.\n\nEn 2005 cada argentino comía en promedio 6,22 kilos de carne de cerdo por año. En 2025 la cifra se triplicó, hasta llegar a 18,9 kilos por habitante. Hasta octubre de 2026 el consumo anualizado rondaba los 20,78 kilos por persona.\n\nDiciembre es uno de los meses más fuertes para el sector: en 2025 se registró la faena más alta del año, con 831.491 cabezas.\n\nSegún lo que se informó, algunos cortes tienen menos grasa que antes y aportan proteínas, vitaminas del complejo B y minerales como hierro, zinc y fósforo. Para comer equilibrado, se recomienda elegir cortes magros como carré, solomillo o nalga, cocinados a la parrilla, al horno o a la plancha, con verduras u otros alimentos frescos.\n\nDesde el sector de porcicultura se destacó que el crecimiento responde a años de trabajo en tecnología, procesos productivos y buenas prácticas sanitarias.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/sociedad/la-carne-de-cerdo-desplaza-a-otras-opciones-en-navidad-y-su-consumo-logra-niveles-record-en-argentina-aB74e3d1oQKv"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T00:43:15.434989-03:00"
  }
 ]
