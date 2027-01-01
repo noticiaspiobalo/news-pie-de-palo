@@ -1,5 +1,50 @@
 [
  {
+  "id": "d893b12548",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Delfina, la primera bebé del 2027 en Santiago del Estero, nació justo a la medianoche",
+  "resumen": "Nació en el Hospital Regional Ramón Carrillo justo al brindis de Año Nuevo. Pesó 4.070 gramos y mamá y bebé están bien.",
+  "cuerpo": "Según la información difundida sobre el parto, pesó 4.070 gramos. Tanto ella como su mamá evolucionan bien y están en buen estado de salud.\n\nLa atención estuvo a cargo de un equipo interdisciplinario del hospital, con personal de quirófano, anestesia, neonatología, guardia e identificación, entre otras áreas. Así lo informó el propio hospital en su comunicado.\n\nCon su llegada, Delfina inauguró el calendario de nacimientos de 2027 en la provincia.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/578079/ni-minuto-mas-ni-uno-menos-delfina-nacio-medianoche-primera-bebe-ano-2027-santiago-estero"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T07:17:28.143082-03:00"
+ },
+ {
+  "id": "86ee304cca",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Desacelerar con conciencia, la habilidad que según una especialista va a pesar en los próximos años",
+  "resumen": "Una activista cuántica sostiene que saber frenar y mirar hacia adentro va a ser clave para no perderse con los cambios rápidos que trae la inteligencia artificial.",
+  "cuerpo": "Gaby Piccoli, autora de la colección de libros \"Del autosabotaje al autosalvataje\", habló sobre cómo enfrentar la incertidumbre de los próximos años, con el 2027 como referencia.\n\nSegún explicó, hay dos desafíos: uno externo, que es la velocidad con la que cambian las cosas, y otro interno, que es revisar quiénes somos cuando se mueven las bases en las que nos apoyábamos. Para enfrentarlos propone trabajar en el equilibrio dinámico, es decir, hacer pequeños ajustes todo el tiempo, como cuando uno anda en bicicleta, en lugar de esperar a estar tranquilo para recién ahí sentirse bien.\n\nTambién habló de la llamada herida del valor: muchas personas miden cuánto valen por lo que producen o saben hacer. Con la inteligencia artificial resolviendo tareas en segundos, esa forma de medirse puede generar crisis de autoestima.\n\nLa idea central es separar el valor funcional de nuestras capacidades del valor intrínseco de cada persona, que no depende de lo que hace. La nota incluye ejercicios para arrancar el año con los pies en la tierra, aunque el texto original no llega a detallarlos todos.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/salud/mente/gaby-piccoli-escritora-y-activista-cuantica-la-desaceleracion-consciente-es-una-de-las-grandes-nid01012027/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T07:17:28.143082-03:00"
+ },
+ {
   "id": "dfb0411b5c",
   "region": "pais",
   "provincia": "",
@@ -17790,27 +17835,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-25T07:39:07.945106-03:00"
- },
- {
-  "id": "da2c591d9d",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Montecristo, el primer Spider-Man y otras series argentinas con historias detrás de escena",
-  "resumen": "Una nota de TV Retro repasa anécdotas poco conocidas de series que marcaron a varias generaciones, como la versión argentina de Montecristo de 2006.",
-  "cuerpo": "La sección TV Retro, de LA NACION, siguió durante 2026 contando secretos y anécdotas de series que muchos vimos de chicos o de adolescentes. Entre los relatos más leídos aparecen una novela con Osvaldo Laport, una historia de venganza que reversionó un clásico de la literatura y un superhéroe bastante precario.\n\nUno de los casos es Montecristo, una novela de 2006 de Telefe protagonizada por Pablo Echarri, Paola Krum y Joaquín Furriel. Según contó el propio Echarri, la idea era llevar el libro de Alejandro Dumas a la Argentina actual y hablar también de los nietos apropiados durante la dictadura.\n\nKrum, por su parte, recordó la escena del reencuentro entre los personajes de Santiago y Laura, que según dijo le generó mucha presión porque el público la esperaba con ansias. La novela llegó a medir 30 puntos de rating.\n\nLa nota también recuerda el rol de Alejandro Romay al frente de Canal 9, a quien se le atribuyen varias decisiones que terminaron en grandes éxitos. Para quien tenga ganas de volver a ver estas series, es una buena excusa para revisarlas.",
-  "categoria": "cultura",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/espectaculos/series-de-tv/de-montecristo-al-primer-spider-man-las-perlitas-e-historias-desconocidas-detras-de-las-series-mas-nid25122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T06:41:04.878847-03:00"
  }
 ]

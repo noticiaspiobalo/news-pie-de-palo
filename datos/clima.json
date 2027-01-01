@@ -1,5 +1,5 @@
 {
- "hora": "2027-01-01T06:17-03:00",
+ "hora": "2027-01-01T07:17-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
@@ -8,27 +8,27 @@
   },
   {
    "nombre": "Mendoza",
-   "temp": 19,
+   "temp": 20,
    "estado": "Casi despejado"
   },
   {
    "nombre": "San Luis",
-   "temp": 18,
+   "temp": 20,
    "estado": "Casi despejado"
   },
   {
    "nombre": "Córdoba",
-   "temp": 17,
-   "estado": "Casi despejado"
+   "temp": 18,
+   "estado": "Despejado"
   },
   {
    "nombre": "Santa Fe",
-   "temp": 17,
+   "temp": 18,
    "estado": "Despejado"
   },
   {
    "nombre": "Tucumán",
-   "temp": 19,
+   "temp": 20,
    "estado": "Despejado"
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "nombre": "Santiago del Estero",
-   "temp": 20,
+   "temp": 21,
    "estado": "Despejado"
   },
   {
@@ -53,12 +53,12 @@
   },
   {
    "nombre": "Viedma",
-   "temp": 14,
+   "temp": 16,
    "estado": "Casi despejado"
   },
   {
    "nombre": "La Plata",
-   "temp": 18,
+   "temp": 19,
    "estado": "Despejado"
   },
   {
@@ -68,17 +68,17 @@
   },
   {
    "nombre": "Resistencia",
-   "temp": 19,
+   "temp": 20,
    "estado": "Despejado"
   },
   {
    "nombre": "Corrientes",
-   "temp": 19,
+   "temp": 20,
    "estado": "Despejado"
   },
   {
    "nombre": "CABA",
-   "temp": 18,
+   "temp": 19,
    "estado": "Despejado"
   }
  ]
