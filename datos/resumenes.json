@@ -1,111 +1,4 @@
 {
- "https://www.diariodecuyo.com.ar/san-juan/calor-viento-y-posibles-tormentas-asi-estara-el-tiempo-san-juan-este-martes-29-diciembre-n6592291": {
-  "resumen": {
-   "titulo": "Martes con 36 grados en San Juan y posibles tormentas de noche",
-   "resumen": "El Servicio Meteorológico Nacional prevé un martes 29 de diciembre con calor fuerte y viento del sur. Hacia la noche podrían aparecer algunas tormentas aisladas.",
-   "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, la máxima en San Juan llegaría a los 36 grados este martes 29 de diciembre. A la mañana el cielo estaría algo nublado, con unos 25 grados y viento del sur de entre 13 y 22 kilómetros por hora, con ráfagas que podrían llegar a los 50.\n\nDe tarde el calor se siente más fuerte, con 36 grados y cielo parcialmente nublado. Para ese horario no se esperan lluvias, pero el viento del sur sigue soplando con la misma intensidad.\n\nLa noche es la parte a seguir de cerca: la inestabilidad aumenta y podrían caer tormentas aisladas, con una probabilidad de precipitación de entre el 10% y el 40%. La temperatura bajaría hasta los 30 grados.\n\nComo dato de contexto, San Juan tiene clima desértico, con lluvias escasas y grandes diferencias de temperatura entre el día y la noche. Si vas a estar al aire libre, tomá agua y cuidá los horarios de más sol.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-29T08:17:12.601804-03:00",
-  "v": 7
- },
- "https://www.elsol.com.ar/mendoza/el-gobierno-nacional-dio-aval-a-mendoza-para-endeudarse-por-us225-millones/": {
-  "resumen": {
-   "titulo": "Mendoza consiguió el aval de Nación para pedir US$225 millones en créditos",
-   "resumen": "Mendoza ya tiene el respaldo nacional para tomar dos préstamos internacionales por US$225 millones. El dinero todavía no llegó, pero el trámite avanza.",
-   "cuerpo": "El más grande es un préstamo de hasta US$150 millones del BID, que se va a usar para mejorar la seguridad hídrica: agua potable, tratamiento de cloacas y obras como el colector de Colonia Segovia, en Guaymallén, o el sistema cloacal de Villa Tulumaya, en Lavalle. Según el BID, unas 858.000 personas tendrían mejoras en cloacas y unas 73.500 en agua potable.\n\nEl otro crédito, de hasta US$75 millones, lo da la CAF y es para el programa EDUTEC, que busca mejorar escuelas con infraestructura, tecnología y formación docente en unas 3.000 escuelas de los 18 departamentos. Calculan que lo van a aprovechar unos 527.600 personas entre estudiantes, docentes y equipos técnicos.\n\nAclaración importante: que Nación dé el aval no significa que la plata ya haya entrado. Si Mendoza no pagara, Nación podría descontar el monto de la coparticipación que le corresponde a la Provincia. Ambos préstamos ya habían sido aprobados por la Legislatura provincial.",
-   "categoria": "economía",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-29T08:17:19.109688-03:00",
-  "v": 7
- },
- "https://www.diarioepoca.com/1398626-detuvieron-a-dos-correntinos-vinculados-a-diez-robos-de-motos-en-resistencia|https://www.diarionorte.com/339086-cayeron-motochorros-correntinos-vinculados-con-diez-robos-y-tentativas-en-resistencia": {
-  "resumen": {
-   "titulo": "Detienen a dos hombres de Corrientes por diez robos en Resistencia",
-   "resumen": "En Chaco, la Policía detuvo a dos sospechosos, de 28 y 24 años, vinculados con diez causas por robos y tentativas de robo en Resistencia.",
-   "cuerpo": "",
-   "categoria": "policiales",
-   "exclusiva": false,
-   "alertas": [
-    "Nombre que no está en la fuente: corrientes, chaco",
-    "Saqué 3 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)",
-    "Sin texto completo propio: sale solo el resumen"
-   ]
-  },
-  "cuando": "2026-12-29T08:17:22.181812-03:00",
-  "v": 7
- },
- "https://www.diariopanorama.com/noticia/577770/banda-se-prepara-para-calor-intenso-temperaturas-extremas-vista-hoy-martes-29-diciembre-2026": {
-  "resumen": {
-   "titulo": "La Banda tendrá un día de calor fuerte con máximas de hasta 36 grados",
-   "resumen": "Según el pronóstico, hoy en La Banda la máxima llegaría a 36,2 grados y mañana podrían caer lluvias irregulares. Conviene tomar precauciones con el calor.",
-   "cuerpo": "En Santiago del Estero, el pronóstico para La Banda anticipa un día soleado y caluroso. La temperatura actual ronda los 23,7 grados, pero la sensación térmica sube a 25,8 y la máxima llegaría a 36,2 grados a medida que avance la jornada.\n\nPara mañana cambia el panorama: se esperan lluvias irregulares en los alrededores, con mínima de 23,4 y máxima de 31,9 grados.\n\nEl último día del año se presenta parcialmente nublado y más fresco, con mínima de 19,3 y máxima de 29,1 grados. Ojo con el calor de estos días y tomá agua al toque.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": [
-    "Cifra que no está en la fuente: 36",
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-29T08:17:24.670239-03:00",
-  "v": 7
- },
- "https://www.cba24n.com.ar/cordoba/incendio-fatal-en-cordoba--murio-un-hombre-en-un-garage-de-barrio-general-paz_a6b339164cd83240d506ce28a": {
-  "resumen": {
-   "titulo": "Murió un hombre en un incendio en un garage de Córdoba",
-   "resumen": "En Córdoba, un hombre de unos 45 años murió en un incendio en un garage del barrio General Paz. Era inquilino de una pensión que funcionaba en el lugar.",
-   "cuerpo": "En Córdoba, el incendio ocurrió en la madrugada de este martes en calle Sarmiento al 900, donde funcionaba una pensión.\n\nLa víctima tendría unos 45 años y era inquilino del lugar. La información disponible no detalla todavía qué originó el fuego.\n\nPor ahora, lo que se sabe es lo que informaron las fuentes consultadas, y el caso sigue con las primeras averiguaciones sobre lo sucedido.",
-   "categoria": "policiales",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-29T08:17:26.343668-03:00",
-  "v": 7
- },
- "https://www.rionegro.com.ar/sociedad/bariloche-se-suma-a-la-investigacion-clinica-internacional-ya-hay-12-estudios-en-marcha/": {
-  "resumen": {
-   "titulo": "En Bariloche ya hay 12 estudios clínicos en marcha para acceder gratis a tratamientos nuevos",
-   "resumen": "Un centro de Bariloche de la CNEA se consolidó como el único habilitado para estudios clínicos en la Patagonia Andina. Los pacientes pueden acceder a tratamientos innovadores sin costo.",
-   "cuerpo": "En Río Negro, la Fundación Intecnus, dependiente de la Comisión Nacional de Energía Atómica y ubicada en Bariloche, se consolidó como el único centro habilitado para desarrollar estudios clínicos en la Patagonia Andina. Un estudio clínico es una investigación en la que se prueba si un medicamento nuevo es seguro y funciona antes de que llegue a todo el mundo.\n\nSegún la Cámara Argentina de Especialidades Medicinales, entre enero y septiembre de 2026 la Anmat aprobó 291 estudios de farmacología clínica en el país, un 36% más que el año anterior. Intecnus participa en este tipo de estudios desde 2021, cuando empezó con dos. Hoy tiene doce en marcha y tres más esperando aprobación.\n\nHasta ahora trabajaron con pacientes con cáncer de pulmón y de mama, enfermedades renales y en estudios de diagnóstico por imágenes. Están evaluando sumar neurología, gastroenterología y neumonología.\n\nEl médico Pablo Rucci, responsable del área de Investigación Clínica del centro, explicó que cada paciente firma un consentimiento informado, evaluado por comités de ética nacionales, provinciales y locales, y que tiene un seguimiento más cercano que en un tratamiento habitual. Además, señaló que todos reciben el tratamiento base, aunque el resultado del medicamento en estudio no esté garantizado.\n\nLos estudios en oncología duran entre 3 y 5 años y, por ahora, ninguno terminó en Bariloche, así que todavía no hay resultados publicados de esos casos.",
-   "categoria": "salud",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-29T08:17:29.650339-03:00",
-  "v": 7
- },
- "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-la-habana-rompio-relaciones-con-washington-y-trump-no-descarto-nid29122026/|https://www.perfil.com/internacional/reunion-de-emergencia-del-consejo-de-seguridad-de-la-onu-tras-el-ataque-de-estados-unidos-a-cuba-aZk2v0e0GvXI": {
-  "resumen": {
-   "titulo": "Estados Unidos atacó La Habana y la ONU convocó una reunión de emergencia",
-   "resumen": "Estados Unidos bombardeó instalaciones militares y un astillero en La Habana, y el Consejo de Seguridad de la ONU se reúne de urgencia por el tema.",
-   "cuerpo": "El Consejo de Seguridad de la ONU se reúne este martes a las 15 (hora de Nueva York) después de que Rusia y China pidieran una sesión urgente. El embajador cubano ante la ONU rechazó los argumentos de Washington y negó que Cuba tuviera armas ofensivas para atacar a Estados Unidos. Estados Unidos tiene poder de veto, así que podría frenar cualquier resolución que no le guste.\n\nEl alto comisionado de Derechos Humanos de la ONU, Volker Türk, calificó el ataque como una violación del derecho internacional y pidió el fin del bloqueo y un diálogo para resolver las diferencias. El secretario general de la ONU, António Guterres, también lo condenó y pidió máxima moderación a ambos gobiernos.\n\nEl canciller de Italia, Antonio Tajani, dijo ante el Senado que las preocupaciones de Estados Unidos deben tratarse según el derecho internacional y que el mundo no necesita otro conflicto.\n\nCuba enfrenta desde hace décadas problemas para abastecerse de alimentos: cultiva unos tres millones de hectáreas de más de 6,6 millones disponibles y gasta unos US$2000 millones por año en importarlos, según la FAO. Por ahora, lo que se sabe es que el escenario está abierto y nadie puede anticipar el próximo movimiento.",
-   "categoria": "política",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-29T08:17:34.659417-03:00",
-  "v": 7
- },
- "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid29122026/|https://www.perfil.com/cordoba/el-dolar-en-cordoba-a-cuanto-cotiza-este-martes-29-de-diciembre-aiAxr7C0OHA6": {
-  "resumen": {
-   "titulo": "Dólar oficial cerró el lunes en $1655 para la venta en el Banco Nación",
-   "resumen": "El dólar oficial cerró el lunes a $1605 para comprar y $1655 para vender en el Banco Nación. El blue se vendió a $1720.",
-   "cuerpo": "Según el Banco Nación, el dólar oficial cerró la jornada del lunes con un precio de compra de $1605 y de venta de $1655. Ese mismo día, el dólar blue se vendió a $1720.\n\nLas cotizaciones de este martes 29 de diciembre en el Banco Nación también rondan esos valores. Se informó que la venta se ubica en $1655, mientras que la compra aparece en $1600 o $1605, según la fuente consultada.\n\nPara quienes quieran cambiar pesos por dólares en San Juan, conviene tener en cuenta que los precios pueden variar entre bancos y casas de cambio, así que es buena idea consultar antes de ir.",
-   "categoria": "economía",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-29T08:17:37.199091-03:00",
-  "v": 7
- },
  "https://www.tiempodesanjuan.com/politica/aballay-puso-el-consenso-por-encima-de-una-interna-y-hablo-del-futuro-del-pj-sanjuanino_1798545040": {
   "resumen": {
    "titulo": "Aballay pide consenso antes que interna en el PJ y menciona a Uñac y Gioja",
@@ -5427,6 +5320,95 @@
    "alertas": []
   },
   "cuando": "2027-01-01T08:13:25.632752-03:00",
+  "v": 7
+ },
+ "https://www.diariodecuyo.com.ar/san-juan/como-estara-el-tiempo-san-juan-este-viernes-ano-nuevo-n6592548": {
+  "resumen": {
+   "titulo": "Viernes de Año Nuevo en San Juan: calor de hasta 32 grados y chance de tormentas de noche",
+   "resumen": "Según el Servicio Meteorológico Nacional, el 1 de enero va a ser caluroso en San Juan, con máxima de 32 grados. Hacia la noche podrían aparecer tormentas aisladas.",
+   "cuerpo": "El Servicio Meteorológico Nacional anticipa que el viernes 1 de enero arranca con una mínima de 22 grados. Durante la mañana el cielo estaría algo nublado y el termómetro rondaría los 25 grados, con viento del sur suave.\n\nPor la tarde llega el pico de calor, con 32 grados y cielo mayormente nublado. El viento seguiría del sur, con velocidades parecidas a las de la mañana.\n\nPara la noche el panorama cambia: el organismo prevé tormentas aisladas, con una probabilidad de lluvia de entre 10% y 40%. La temperatura bajaría a unos 30 grados y el viento rotaría hacia el este, con ráfagas de entre 13 y 22 kilómetros por hora.\n\nSi vas a salir a festejar o a pasar la noche al aire libre, conviene estar atento a cómo evoluciona el cielo después de las 22 horas.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2027-01-01T09:05:17.984385-03:00",
+  "v": 7
+ },
+ "https://www.elsol.com.ar/mendoza/desde-enero-el-nueve-televida-se-renueva/": {
+  "resumen": {
+   "titulo": "El Nueve Televida estrena grilla nueva desde enero con figuras conocidas",
+   "resumen": "El canal mendocino arranca 2027 con programación renovada, nuevas figuras y horarios distintos. Los programas locales siguen en la grilla.",
+   "cuerpo": "El Nueve Televida, el canal de Mendoza, cambia su programación desde este viernes y arranca 2027 con una pantalla renovada. Los ciclos locales que ya tienen fieles en la provincia se mantienen, y a ellos se suman propuestas de actualidad, juegos, cocina y espectáculos con conocidos nombres de la televisión argentina.\n\nEntre las caras nuevas figuran Moria Casán, Nico Repetto, Mario Pergolini, Jimena Monteverde, Mario Massaccesi y Guido Kaczka. Según informó el canal, la idea es seguir con una televisión abierta hecha desde Mendoza y para los mendocinos, con información, entretenimiento y producción local.\n\nLa mañana arranca a las 6.45 con el Noticiero 9 Edición Matinal, seguido por Viva la Mañana y Cada Día. A las 11.30 llega La Mañana con Moria, y a las 14.30 Jime Monteverde conduce La Cocina Rebelde. Por la tarde, Cuestión de Peso, con Massaccesi, y Puro Show, sobre espectáculos, ocupan el horario, y a las 19.30 vuelve Los 8 Escalones.\n\nLa noche mantiene los noticieros a las 21 y a medianoche. Durante la primera semana, a las 22.30 se emite Cine Premium, con películas como Oppenheimer y Misión: Imposible, antes del estreno de Clink, el nuevo programa de Nico Repetto. Después de la medianoche sigue Mejor Cine.\n\nEl canal recordó que cumple 62 años de trayectoria, y que su apuesta sigue siendo el vínculo con las familias de la provincia.",
+   "categoria": "otros",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2027-01-01T09:05:24.837716-03:00",
+  "v": 7
+ },
+ "https://www.diarioepoca.com/1398816-el-rio-parana-bajo-dos-centimetros-en-paso-de-la-patria": {
+  "resumen": {
+   "titulo": "El Paraná bajó dos centímetros en Paso de la Patria y habilitaron una vía alternativa",
+   "resumen": "En Corrientes, el río Paraná bajó un poco su nivel en Paso de la Patria y eso dio un respiro a la localidad. Las autoridades volvieron a habilitar el ingreso alternativo.",
+   "cuerpo": "Las autoridades habilitaron de nuevo la vía alternativa para entrar a la localidad, que había estado cerrada por la crecida del río. Se supo que la situación sigue siendo de atención, así que conviene estar pendiente de los avisos oficiales antes de salir de viaje.\n\nPor ahora no hay datos nuevos sobre cuánto puede seguir bajando el nivel. Si se confirma una tendencia, la gente de la zona podría recuperar algo de movimiento en los próximos días.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: corrientes",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2027-01-01T09:05:27.404965-03:00",
+  "v": 7
+ },
+ "https://www.diarionorte.com/339223-isabella-nacio-a-las-0001-y-es-la-primera-bebe-de-2027-en-chaco": {
+  "resumen": {
+   "titulo": "Isabella, la primera bebé del 2027 en Chaco, nació a pocos minutos del año nuevo",
+   "resumen": "Una nena llamada Isabella fue la primera en nacer en Chaco en 2027. Llegó al mundo apenas pasada la medianoche en Resistencia.",
+   "cuerpo": "La beba nació a las 00:01 del nuevo año en el hospital Julio C. Perrando, en la capital chaqueña. Pesó 3.990 gramos.\n\nSu llegada marcó el inicio del año en las maternidades de la provincia, según datos que circularon tras el parto.\n\nNo hubo más detalles sobre su familia ni sobre el estado de salud de la mamá en los datos disponibles.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2027-01-01T09:05:31.034831-03:00",
+  "v": 7
+ },
+ "https://www.eldia.com/la-ciudad/los-momos-ardieron-en-la-plata-las-fotos-de-los-lectores-la-ciudad_1798803750": {
+  "resumen": {
+   "titulo": "Quema de muñecos en La Plata para despedir el 2026",
+   "resumen": "En los barrios de La Plata volvieron a quemarse los tradicionales muñecos de fin de año, en la madrugada del 1 de enero.",
+   "cuerpo": "En La Plata, la tradición de quemar muñecos para despedir el año volvió a repetirse en los barrios. Según se informó, en la madrugada de este viernes 1 de enero el fuego consumió las figuras, que habían llevado días de armado.\n\nChicos y grandes se juntaron alrededor de las estructuras para participar de la quema, que otra vez tuvo mucho color.\n\nTambién se invitó a los lectores a mandar fotos y videos de la quema para registrarlas en la web, a través de un número de WhatsApp.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2027-01-01T09:05:32.930628-03:00",
+  "v": 7
+ },
+ "https://www.todojujuy.com/como-estara-el-tiempo-jujuy-el-primer-fin-semana-largo-2027-n300885": {
+  "resumen": {
+   "titulo": "Fin de semana largo de Año Nuevo en Jujuy: llegan lluvias y alerta amarilla por tormentas",
+   "resumen": "El Servicio Meteorológico Nacional prevé lluvias y chaparrones en Jujuy para el primer fin de semana largo del año. Rige una alerta amarilla por tormentas en algunas zonas de la provincia.",
+   "cuerpo": "Según el Servicio Meteorológico Nacional, el viernes 1 de enero, feriado por Año Nuevo, arranca con lluvias aisladas a la mañana y chaparrones a la tarde y a la noche. La probabilidad de precipitaciones va de 10% a 40%, y en San Salvador de Jujuy la mínima sería de 16°C y la máxima de 24°C.\n\nEl organismo tiene vigente una alerta amarilla por tormentas para sectores de la provincia. Ese nivel de advertencia significa que pueden darse fenómenos que generen inconvenientes, así que conviene estar pendiente de los canales oficiales.\n\nEl pronóstico extendido marca un leve ascenso de la temperatura durante el fin de semana, con máximas de entre 24°C y 26°C. Para el sábado y el domingo también hay áreas bajo advertencia meteorológica, aunque todavía no se conoce el detalle hora por hora de las lluvias.\n\nAnte la posibilidad de tormentas, la recomendación es evitar actividades al aire libre cuando llueva fuerte, no tirar residuos que puedan tapar los desagües y alejarse de árboles, postes y estructuras que el viento pueda dañar.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2027-01-01T09:05:35.634840-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/economia/campo/de-la-abogacia-a-buscar-agua-el-hombre-que-sigue-las-senales-de-una-cinta-de-acero-nid01012027/": {
+  "resumen": {
+   "titulo": "Dejó Abogacía y hoy busca agua en el campo con una cinta de acero",
+   "resumen": "Manuel Ferrari cambió la facultad por el negocio familiar de perforaciones y dice haber hecho unas 2500 marcaciones de agua en 17 años. Los expertos piden estudios científicos antes de cavar.",
+   "cuerpo": "Manuel Ferrari, de 39 años, empezó Abogacía en Mar del Plata, pero al llegar a tercer año la dejó para trabajar en la firma de su familia. Ese negocio hace pozos y vende bombas de riego en Balcarce, provincia de Buenos Aires, desde 1978.\n\nHace 17 años descubrió que podía encontrar agua subterránea con rabdomancia, una práctica que él describe como un don. Según cuenta, ya lleva unas 2500 marcaciones. No usa radares ni aparatos electrónicos: su única herramienta es una cinta de acero de entre 70 y 80 centímetros, que tiene desde 2009 y que no deja que otros la manipulen. Dice que guía sus marcas por una sensibilidad corporal.\n\nLa rabdomancia es una técnica antigua que usa varillas, péndulos u otros objetos para detectar agua. No hay evidencia científica que demuestre que funcione como método para encontrar agua subterránea, aunque hay quienes la ofrecen como servicio pago.\n\nSegún el Instituto Nacional del Agua, la búsqueda seria de agua la hacen geólogos e ingenieros con estudios hidrogeológicos y prospección geofísica: relevamientos del terreno, sondeos eléctricos, imágenes satelitales y mapas del subsuelo. Así identifican las capas que pueden dar agua y evalúan si conviene explotarlas. Los métodos geofísicos miden, por ejemplo, cuánto se resiste el subsuelo a la corriente eléctrica o qué tan rápido viajan las ondas sísmicas por la tierra.\n\nFerrari cuenta que, al ver cómo le iba económicamente a la empresa de su familia, decidió cambiar de rumbo y sumarse al trabajo.",
+   "categoria": "sociedad",
+   "exclusiva": true,
+   "alertas": [
+    "Depende de una exclusiva de un medio: no se publica sin verificarla en la fuente original"
+   ]
+  },
+  "cuando": "2027-01-01T09:05:49.493205-03:00",
   "v": 7
  }
 }
