@@ -1,5 +1,160 @@
 [
  {
+  "id": "e71ce0a5a7",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Los Videla sorprendieron con serenatas a los abuelos de la Residencia Eva Duarte",
+  "resumen": "El grupo sanjuanino llevó música de fin de año a más de 90 personas mayores de la residencia y después siguió su recorrido solidario por la provincia.",
+  "cuerpo": "Pasado el mediodía del 31 de diciembre, el grupo Los Videla llegó por sorpresa a la Residencia del Adulto Mayor Eva Duarte, que depende del Ministerio de Familia y Desarrollo Humano. Más de 90 residentes se acomodaron en el salón principal para escuchar el show, que fue de cuecas y zambas.\n\nClaudio Videla contó que la idea fue llevar compañía a quienes no tienen ganas de festejar en estas fechas, porque muchos extrañan a familiares que ya no están. La directora de la institución, Fernanda Vives, acompañó los aplausos y agradeció el gesto.\n\nAl final, con los jugos de naranja servidos en las mesas, todos brindaron al ritmo de \"Canción para un encuentro\" y desearon salud y paz para el 2027.\n\nDespués, el grupo siguió con su caravana solidaria: visitó a pacientes del servicio de Diálisis de Cimac, pasó por Cáritas de Rivadavia y llegó a otros hogares de adultos mayores y casas particulares que los habían convocado.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/musica-que-abraza-los-videla-sorprendieron-la-residencia-del-adulto-mayor-eva-duarte-despedir-el-2026-n6592526"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T08:12:23.287637-03:00"
+ },
+ {
+  "id": "c2bc62e44a",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Docentes universitarios de San Juan cierran un 2026 de paros y esperan mejoras salariales en 2027",
+  "resumen": "Los gremios ADICUS y SiDUNSJ hicieron un balance de un año muy duro de conflicto con el Gobierno nacional por el ajuste en las universidades. Ahora esperan una recuperación del salario.",
+  "cuerpo": "Según los gremios docentes universitarios de San Juan, el 2026 fue uno de los años más complicados de los últimos tiempos. El salario perdió poder de compra, hubo más de 40 días de paro y muchos docentes dejaron la docencia en la universidad para buscar otros trabajos.\n\nLas medidas de fuerza fueron variadas: marchas de antorchas, abrazos simbólicos, semaforazos y jornadas de universidad abierta. Varias acciones se hicieron junto con el personal no docente, y en algunos días la adhesión llegó al 80%.\n\nLos gremios también marcaron que los docentes se sintieron señalados y maltratados por parte de la sociedad, sobre todo en lo que tiene que ver con los preuniversitarios. Sostienen que la defensa del trabajo docente no pasa solo por el sueldo, sino también por el reconocimiento de la tarea.\n\nDe cara a 2027, hay expectativa de una recuperación salarial que podría bajar la tensión del conflicto, aunque todavía no hay definiciones concretas sobre eso.",
+  "categoria": "educación",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/el-ano-los-docentes-universitarios-san-juan-plan-lucha-cada-vez-mas-agresivo-el-exodo-docente-y-la-esperanza-la-recuperacion-salarial-n6592525"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T08:12:23.287637-03:00"
+ },
+ {
+  "id": "3e918e9aa3",
+  "region": "cuyo",
+  "provincia": "",
+  "titulo": "Mendoza arranca 2027 con calor de 34 grados y alerta amarilla por tormentas en el sur",
+  "resumen": "El primer día del año va a estar caluroso en Mendoza, y a la noche se esperan tormentas en el sur de la provincia. El Servicio Meteorológico Nacional mantiene la alerta amarilla.",
+  "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, el viernes 1 de enero la máxima en Mendoza llega a 34 grados y la mínima a 18. Durante buena parte del día las condiciones se van a mantener bastante estables, con nubosidad variable y vientos leves del este.\n\nLa novedad viene a la noche, cuando podrían aparecer tormentas aisladas en la precordillera y en el sur provincial. El aviso alcanza sobre todo a zonas de San Rafael y General Alvear, mientras que el norte y el centro no estaban incluidos en la alerta inicial.\n\nEl organismo advierte que las tormentas podrían ser localmente fuertes, con lluvias intensas en poco tiempo, algo de granizo, mucha actividad eléctrica y ráfagas que podrían superar los 70 kilómetros por hora. En las zonas alcanzadas se estiman entre 30 y 60 milímetros de lluvia acumulada.\n\nLa recomendación es evitar estar al aire libre durante las tormentas, asegurar objetos que el viento pueda volar y alejarse de puertas y ventanas. Si vas al sur, ojo con la tarde-noche.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/mendoza-comienza-2027-con-34-grados-y-alerta-amarilla-por-tormentas/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T08:12:23.287637-03:00"
+ },
+ {
+  "id": "e4d16aa8fd",
+  "region": "cuyo",
+  "provincia": "",
+  "titulo": "El boleto de colectivo en Mendoza subió casi 1.200% desde diciembre de 2023",
+  "resumen": "En Mendoza, el pasaje de colectivo pasó de $160 a $2.050 en tres años, bastante más que la inflación. Cada aumento pega directo en el bolsillo de quien viaja todos los días.",
+  "cuerpo": "La inflación acumulada en el mismo período fue de alrededor del 361%, hasta noviembre, según el último dato del Indec. Eso significa que el pasaje subió bastante más que los precios en general. El mayor salto fue en 2024, cuando pasó de $160 a $850, y en ese año la inflación nacional fue del 117,8%.\n\nSe supo que el último ajuste fue de 22,02% y que el boleto superó por primera vez los $2.000. Antes regía un valor de $1.680 desde julio.\n\nDesde el Gobierno provincial explicaron que el precio que paga el pasajero no cubre el costo real del servicio, y que por eso mantienen el Fondo Compensador del Transporte, que absorbe una parte de los gastos. Según los datos oficiales de julio, el costo técnico por pasajero se estimaba en $4.495,66 y la Provincia cubría más del 60% de ese costo.\n\nTambién se mantienen los descuentos para usuarios frecuentes y las gratuidades para determinados sectores. Hay que tener en cuenta que los primeros valores de la serie se fijaron antes de la actual gestión, por decisiones de la administración anterior.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/el-boleto-de-colectivo-en-mendoza-aumento-casi-1-200-en-tres-anos/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T08:12:23.287637-03:00"
+ },
+ {
+  "id": "f6fb169aef",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "El Rally Argentino no vuelve a Misiones en 2027 y Pauly Koch se despide como piloto",
+  "resumen": "El Campeonato Argentino de Rally no se correrá en Misiones en 2027, según anticipó el presidente de la AMPyNaR. Las conversaciones quedaron abiertas para 2028.",
+  "cuerpo": "En Misiones, el presidente de la AMPyNaR, Luis Da Luz, adelantó que el Campeonato Argentino de Rally no volverá a la provincia en la temporada 2027. Según explicó, la idea era hacerla junto con Alem, pero no se llegó a un presupuesto porque no están dadas las condiciones, tanto a nivel local como provincial. Aclaró que quedaron abiertas las conversaciones para 2028.\n\nEn el campeonato misionero, Gabriel Vidal Rodríguez-Aitor Zugasti en Híbridos y Pauly Koch junto a Marcelo Horchuk en GA ya son bicampeones, con los títulos definidos antes de terminar la temporada.\n\nKoch ya había anticipado que este año sería su última temporada como piloto, y lo reiteró en la cena de coronación, aunque dijo que va a seguir acompañando pero no como piloto.\n\nEl Rally Misionero fue la única actividad federada que hizo su fiesta de coronación, realizada en Alem, donde también se premió a los mecánicos campeones.\n\nSe anticipó que la primera fecha de 2027 se correrá por los caminos de Alem, a mediados de marzo. Según el calendario, las localidades serían en general similares, y Apóstoles pretendería una fecha en septiembre.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101173497/rally-misionero-2027-el-argentino-no-volvera-a-misiones/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T08:12:23.287637-03:00"
+ },
+ {
+  "id": "d2568677f4",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Milei prometió menos inflación y que el sueldo rinda más en 2027",
+  "resumen": "En su mensaje de fin de año, el Presidente dijo que en 2027 habrá menos inflación y que los salarios recuperarán poder de compra.",
+  "cuerpo": "Javier Milei compartió en redes un mensaje de fin de año en el que aseguró que en 2027 bajará la inflación y que los sueldos volverán a ganar terreno frente a los precios. También agradeció el esfuerzo de las familias argentinas para que las cuentas del Estado estén en equilibrio, es decir, que el Gobierno gaste menos de lo que recauda.\n\nEl Presidente reconoció que todavía hay millones de personas que esperan que la mejora llegue a sus casas. En un video con la consigna \"Vamos 2027\", donde se ven escenas de actos y caravanas, dijo que va a seguir trabajando para que el país sea más libre y que no piensa volver atrás en el rumbo que eligió.\n\nSegún se informó, el mensaje salió desde la quinta de Olivos, donde Milei recibe el Año Nuevo y se queda hasta el lunes, cuando retomaría su agenda pública.\n\nEn la misma jornada, el Ente Regulador del Gas y la Electricidad dio el aval formal para que Edenor compre el 70% de Metrogas por US$780 millones, según la resolución 1177/2026 publicada en el Boletín Oficial.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T08:12:23.287637-03:00"
+ },
+ {
+  "id": "fcab4ba770",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Según una fundación, la inflación cerró el año en 30,2% y la carne preocupa",
+  "resumen": "La Fundación Libertad y Progreso dice que la inflación del año cerró en 30,2% y diciembre en 1,5%. Advierte que la carne podría empujar los precios en 2027.",
+  "cuerpo": "Según el informe de la Fundación Libertad y Progreso, la inflación del año quedó en 30,2% y diciembre cerró con una suba de 1,5%, igual que noviembre. Es la suba mensual más baja desde que se volvió a publicar el índice que mide cuánto aumentan los precios.\n\nLo que más frenó el aumento de diciembre fue que la carne no subió, y ese rubro pesa 8,9% en el índice general. Aun así, la fundación ve \"señales amarillas\" en el mercado mayorista. Según su economista jefe, Diego Piccardo, el kilo de novillo vivo bajó 2,5% en el mes, pero en los últimos cinco días hábiles de diciembre quedó 5,1% por encima del promedio mensual. Si eso se mantiene, podría presionar los precios en el primer trimestre.\n\nComparado con años anteriores, el 30,2% es bastante menor al 211,4% con que arrancó el Gobierno en diciembre de 2023, al 117,8% de 2024 y al 31,5% de 2025. Igual, quedó por encima de lo que esperaban los analistas consultados por el Banco Central, que iban de 20,1% a 31,1%.\n\nEl informe explica que la baja no fue más rápida por tres motivos: la caída de la demanda de pesos y la compra de dólares antes de las elecciones legislativas de fines de 2025, que se extendió hasta marzo; el impacto del conflicto con Irán en el petróleo y las naftas; y la emisión de pesos vinculada a la compra fuerte de dólares por parte del Banco Central.\n\nAldo Abram, director ejecutivo de la fundación, sostuvo que si la desaceleración sigue, la pobreza volvería a bajar. Por eso, consideró clave que el Banco Central no emita de más para comprar reservas, dar crédito o subir el tipo de cambio. Según el informe, sostener la baja sin presionar la política monetaria será determinante para evitar correcciones del dólar o traslados de costos mayoristas al inicio de 2027.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/la-era-milei-cerro-su-tercer-ano-de-gestion-con-una-inflacion-del-302/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T08:12:23.287637-03:00"
+ },
+ {
   "id": "d893b12548",
   "region": "provincias",
   "provincia": "Santiago del Estero",
@@ -17789,51 +17944,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-25T08:33:13.632450-03:00"
- },
- {
-  "id": "bdb3dc6a6c",
-  "region": "provincias",
-  "provincia": "Santiago del Estero",
-  "titulo": "Santiago del Estero: máxima de 36 grados y chaparrones de noche en Navidad",
-  "resumen": "En Santiago del Estero el calor sigue fuerte este viernes, con 36 grados de máxima y sensación térmica de más de 40. Según el Servicio Meteorológico Nacional, de noche puede haber chaparrones.",
-  "cuerpo": "En Santiago del Estero, el día de Navidad arranca con un calor muy fuerte. Según el Servicio Meteorológico Nacional, la máxima llegará a 36 grados, pero la sensación térmica va a superar holgadamente los 40.\n\nEl organismo nacional indicó que durante el día no se esperan lluvias. Sin embargo, aclaró que hay inestabilidad y que podrían caer chaparrones en horas de la noche, así que conviene tenerlo en cuenta si hay planes al aire libre.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Diario Panorama",
-    "link": "https://www.diariopanorama.com/noticia/577373/maxima-36-probables-tormentas-hacia-noche-asi-estara-tiempo-este-viernes-25-diciembre-2026"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T07:39:07.945106-03:00"
- },
- {
-  "id": "5181949d71",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Convierten aviones viejos en hoteles: casos de Suecia, Costa Rica y Alaska",
-  "resumen": "Aviones que dejaron de volar están siendo transformados en alojamientos de lujo en distintos países. Los casos cuentan con habitaciones, terrazas y vistas panorámicas.",
-  "cuerpo": "En Suecia, cerca del aeropuerto de Estocolmo-Arlanda, un Boeing 747-200 funciona como hotel desde 2008, cuando fue trasladado hasta su ubicación actual. Se lo conoce como Jumbo Stay y tiene 33 habitaciones con 76 camas. La cabina de los pilotos quedó convertida en una suite con instrumentos originales.\n\nLos precios van desde unos 450 coronas suecas por una cama en dormitorio compartido, hasta 1895 coronas, cerca de US$179, por una suite con baño privado.\n\nEn Alaska, el instructor de vuelo Jon Kotwicki compró un Douglas DC-6, un DC-9 y un Boeing 727 para convertirlos en alojamientos. Cada avión le costó entre US$600.000 y US$800.000, contando desguace y traslado. Los planes son alquilarlos en plataformas como Airbnb, a precios de entre US$200 y US$700 por noche.\n\nEn Costa Rica, un Boeing 727 de 1965 que estaba abandonado en el aeropuerto de San José quedó en manos de Allan Templeton, que lo consiguió sin costo. Se invirtieron unos US$300.000 en desmontarlo, trasladarlo y remodelarlo. Hoy está a 15 metros del suelo, con vista a las playas del Pacífico.\n\nLa nota no es de San Juan ni tiene un efecto directo en la provincia; es una curiosidad sobre proyectos en otros países.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/propiedades/construccion-y-diseno/compran-aviones-abandonados-y-los-transforman-en-hoteles-uno-por-uno-los-casos-que-sorprenden-por-su-nid25122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T07:39:07.945106-03:00"
  }
 ]
