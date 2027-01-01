@@ -1,5 +1,99 @@
 [
  {
+  "id": "c663ce8a44",
+  "region": "provincias",
+  "provincia": "Corrientes",
+  "titulo": "Un pibe de Santo Tomé llegó a las inferiores de River",
+  "resumen": "Alexis Molina, de 17 años y oriundo de Santo Tomé, Corrientes, quedó en las inferiores de River Plate. Es un nuevo talento correntino para el semillero del club.",
+  "cuerpo": "En Corrientes, un joven de 17 años se sumó a las divisiones inferiores de River Plate. Se trata de Alexis Molina, delantero, enganche o volante, que nació en Santo Tomé.\n\nSegún se informó, fue incorporado a la sexta división en junio pasado, después de haber sido probado entre noviembre de 2025 y febrero de 2026. Ya pasó a la quinta división del club.\n\nAdemás, se supo que terminó el secundario en el instituto del club y que sus compañeros de clase lo eligieron como el mejor compañero.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398820-river-busca-9-y-corrientes-le-suma-un-crack-a-la-cantera"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T16:38:36.393252-03:00"
+ },
+ {
+  "id": "24ccf639d1",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Fiesta de los Jardines 2027: cuatro noches gratis en Villa La Angostura con artistas de la zona",
+  "resumen": "Del 6 al 9 de febrero, la fiesta de Villa La Angostura tendrá entrada libre y gratuita. El 85% de las presentaciones serán de artistas locales y regionales.",
+  "cuerpo": "Si vas a pasar el verano por la cordillera, ojo que la Fiesta de los Jardines 2027 ya tiene la grilla completa. La Municipalidad de Villa La Angostura anunció la 14.ª edición, que va desde el sábado 6 hasta el martes 9 de febrero, sin costo de entrada.\n\nSegún el municipio, 28 de las 33 presentaciones son de artistas de la región, y ocupan cerca del 71% del tiempo en el escenario principal. El sábado 6 es la noche más larga, con 13 shows, entre ellos la Orquesta Municipal, Aclom, El Reencuentro y Tukatuka. El domingo 7 hay cumbia con Candu Domínguez y la banda Ráfaga, y el lunes 8 llega el rock con La Beriso.\n\nEl martes 9 cierra Soledad Pastorutti, y ese mismo día se sortea un Fiat Argo Drive 1.3 0 km. Cada número sale 40.000 pesos, o dos números por 60.000 pesos.\n\nLa fiesta no es solo música: también hay concurso de jardines, desfile de carrozas, espacios para emprendedores y artesanos, y una oferta gastronómica variada. Todavía no se informaron la fecha ni el horario de la premiación de los jardines.\n\nEl año pasado la edición se hizo del 14 al 17 de febrero, y según el municipio mueve bastante la economía local, sobre todo hoteles, restaurantes y comercios. Desde la Municipalidad quieren darle más protagonismo a los artistas de la zona, tanto emergentes como con trayectoria.",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/fiesta-los-jardines-2027-presentaron-la-grilla-completa-85-artistas-locales-y-regionales-n1266912"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T16:38:36.393252-03:00"
+ },
+ {
+  "id": "40d8cd4515",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Mataron a un policía de la Ciudad en un intento de robo en La Matanza",
+  "resumen": "Federico Agustín Salazar, de 27 años y de franco, fue asesinado la noche de Año Nuevo frente a su casa en San Justo. Ya hay dos detenidos.",
+  "cuerpo": "El crimen ocurrió a las 22.27 del 31 de diciembre, en Parral y Montañeses, cuando Salazar salía de su casa en su auto. Según fuentes policiales, delincuentes que circulaban en otro auto intentaron robarle el vehículo y le dispararon. Su novia estaba con él y presenció todo. Una cámara de seguridad registró parte de la secuencia.\n\nSegún fuentes judiciales, el auto de la víctima recibió ocho balazos. El cuerpo fue trasladado al Hospital Paroissien, donde se constató un orificio de bala. El fiscal Adrián Arribas espera la autopsia para saber cuántas heridas tenía.\n\nLa investigación identificó un Volkswagen Golf negro, robado antes en Villa Luzuriaga, que habría estado unos ocho minutos frente a una casa del barrio Almafuerte, en San Justo. Tras un allanamiento en Villa Palito, la Policía detuvo a dos jóvenes de 21 y 25 años y secuestró dos pistolas 9 milímetros y dos celulares. Un peritaje balístico determinará si las armas fueron las usadas en el crimen.\n\nEl jefe de Gobierno porteño, Jorge Macri, lamentó la muerte en redes sociales y pidió que los responsables vayan a la cárcel. Desde la provincia de Buenos Aires también expresaron sus condolencias.",
+  "categoria": "policiales",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/seguridad/en-un-intento-de-robo-mataron-a-un-oficial-de-la-policia-de-la-ciudad-delante-de-su-novia-en-la-nid01012027/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/sociedad/asesinaron-a-un-policia-de-la-ciudad-en-un-intento-de-robo-frente-a-su-casa-en-la-matanza-arpS92A91GW7"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2027-01-01T16:38:36.393252-03:00"
+ },
+ {
+  "id": "fe5cbc3d52",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Cierra la estación Ángel Gallardo de la Línea B por unos tres meses por obras",
+  "resumen": "Desde este lunes 4 de enero, la estación Ángel Gallardo del subte porteño de la Línea B estará cerrada unos tres meses por trabajos de renovación integral.",
+  "cuerpo": "La estación Ángel Gallardo, de la Línea B del subte de Buenos Aires, deja de funcionar este lunes 4 de enero y, según informó el Gobierno de la Ciudad, la interrupción durará aproximadamente tres meses. Los arreglos se hacen dentro del Plan de Renovación Integral de Estaciones, que lleva adelante Subterráneos de Buenos Aires.\n\nLas obras abarcan accesos, escaleras fijas y mecánicas, vestíbulos y andenes. Entre los trabajos previstos figuran impermeabilización, pintura, recambio de pisos, luces LED, nueva señalética fija y digital, señalización braille, renovación de molinetes, puertas de emergencia y mobiliario de andén, y restauración de murales, que se hará con lineamientos de organismos de patrimonio de la Ciudad y de la Nación.\n\nPor el lado de las filtraciones, se harán inyecciones y tratamiento de juntas, y se colocarán revestimientos anticorrosión en las paredes para canalizar el agua. Con este cierre, serán cinco las estaciones del subte cerradas por obras al mismo tiempo: Lavalle e Independencia (Línea C), General Urquiza y Entre Ríos (Línea E), además de Ángel Gallardo.",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/sociedad/cierra-la-estacion-angel-gallardo-de-la-linea-b-desde-cuando-y-por-cuanto-tiempo-nid01012027/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/ciudad-de-buenos-aires/la-estacion-angel-gallardo-de-la-linea-b-cierra-por-tres-meses-por-obras-de-renovacion-a50-jsm-aHRbe7d612cl"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T16:38:36.393252-03:00"
+ },
+ {
   "id": "1b77898088",
   "region": "provincias",
   "provincia": "Río Negro",
@@ -17732,73 +17826,5 @@
   "revisar": [],
   "retenida": false,
   "publicada": "2026-12-25T17:00:30.872726-03:00"
- },
- {
-  "id": "68d12ad5a4",
-  "region": "provincias",
-  "provincia": "Corrientes",
-  "titulo": "El Paraná sube fuerte en Corrientes: Goya ya tiene 18 centímetros más en un día",
-  "resumen": "En Corrientes el río Paraná sigue creciendo en varios puntos. Goya fue de las localidades donde más subió en las últimas 24 horas.",
-  "cuerpo": "En Corrientes el río Paraná sigue en ascenso en distintos puntos de la provincia. Según los registros de las 14 horas, Goya fue una de las localidades con más suba, con 18 centímetros en apenas un día.\n\nEl dato más grande que se conoce hasta ahora es el de la ciudad de Corrientes Capital, donde el nivel llegó a 8,15 metros.\n\nPor ahora no hay información oficial sobre cuánto puede seguir creciendo el río en los próximos días. Quienes viven cerca de la costa deberían estar atentos a los avisos de las autoridades, así no los agarra de sorpresa.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Diario Época",
-    "link": "https://www.diarioepoca.com/1398412-el-parana-subio-18-centimetros-en-24-horas-en-goya-y-capital-llego-a-815-metros"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T16:15:22.541598-03:00"
- },
- {
-  "id": "b79d466273",
-  "region": "provincias",
-  "provincia": "Río Negro",
-  "titulo": "Río Negro suma 279 policías nuevos para reforzar la seguridad en el verano",
-  "resumen": "La provincia de Río Negro incorporó 279 agentes y oficiales recién egresados, que se van a destinar a distintas unidades para reforzar la prevención durante la temporada.",
-  "cuerpo": "En Río Negro, el Gobierno provincial sumó 279 nuevos efectivos a la Policía durante diciembre. Son egresados de cinco institutos de formación, ubicados en Los Menucos, Sierra Grande, Cipolletti, Viedma y Bariloche.\n\nLa idea es que los nuevos agentes y oficiales se destinen a distintas unidades operativas de la provincia, con foco en los operativos de prevención y seguridad durante el verano. En ciudades con mucho movimiento, como Bariloche, el refuerzo busca responder al crecimiento urbano y al flujo constante de turistas.\n\nCon estas incorporaciones, la provincia pretende acompañar el crecimiento demográfico de sus ciudades. La fuerza ya tiene más de 8.500 integrantes en todo el territorio rionegrino.",
-  "categoria": "policiales",
-  "fuentes": [
-   {
-    "nombre": "Diario Río Negro",
-    "link": "https://www.rionegro.com.ar/sociedad/policia-de-rio-negro-sumaron-279-nuevos-efectivos-para-reforzar-la-seguridad-en-verano/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T16:15:22.541598-03:00"
- },
- {
-  "id": "1af0cfe094",
-  "region": "provincias",
-  "provincia": "Córdoba",
-  "titulo": "Frente frío en Córdoba: alerta por viento sur y tormentas",
-  "resumen": "En Córdoba llega un frente frío y rige una alerta por viento sur y tormentas hacia el cierre de la jornada del viernes.",
-  "cuerpo": "En Córdoba se acerca un frente frío que va a cambiar el tiempo hacia el final del viernes. Según la información disponible, rige una alerta por viento del sur y posibles tormentas en la provincia.\n\nPara San Juan no hay un efecto directo confirmado en lo que se informó, pero si el frente avanza hacia el oeste, cuando baje la temperatura va a sentirse el cambio. Ojo con los cambios bruscos de clima.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Cba24n",
-    "link": "https://www.cba24n.com.ar/cordoba/avanza-un-frente-frio-en-cordoba-y-rige-alerta-por-viento-sur-y-tormentas_a6b2eb61ddfedaf15ab20c147"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T16:15:22.541598-03:00"
  }
 ]
