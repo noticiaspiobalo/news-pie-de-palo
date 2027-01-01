@@ -1,5 +1,72 @@
 [
  {
+  "id": "416cdd97c6",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Alarmas para la casa en San Juan: cuánto cuesta protegerla antes de irte de vacaciones",
+  "resumen": "En verano sube la demanda de alarmas en San Juan. Los precios van desde unos $600.000 hasta $1.700.000, según si el sistema avisa al celular o solo suena.",
+  "cuerpo": "Con las vacaciones de verano, cada vez más sanjuaninos piensan en dejar la casa bien cuidada mientras están afuera. Según relevamientos hechos en comercios de la provincia, el precio de una alarma depende sobre todo de una cosa: si avisa al celular o si solo hace ruido.\n\nLos sistemas más baratos arrancan en unos $600.000. Son kits con sensores de movimiento, sirenas y control remoto, pero no mandan ninguna alerta al teléfono. Sirven para que suene en la casa, nada más.\n\nSi querés controlar todo desde la playa o la montaña, hay que sumar un comunicador que conecte el equipo con la nube. Eso agrega unos $300.000 al presupuesto base, según explicaron desde una empresa del rubro. Así, con la app, podés activar o desactivar la alarma y recibir avisos de intrusiones o cortes de luz.\n\nEn la gama intermedia con conexión, los precios rondan entre $800.000 y $1.000.000. Para casas grandes o una cobertura completa, los presupuestos superan el millón, y el tope llega a $1.700.000 con teclado y comunicador de doble vía. El monto final siempre depende del tamaño y la arquitectura de cada propiedad, así que conviene pedir presupuesto en persona antes de decidir.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/economia/vacaciones-seguras-en-san-juan-cuanto-cuesta-colocar-una-alarma-para-dejar-la-casa-protegida_1798822647"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T14:59:11.566865-03:00"
+ },
+ {
+  "id": "cb34065da4",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Aceite, arroz, azúcar, fideos y leche: cuánto subieron en San Juan en el último año",
+  "resumen": "Un relevamiento en supermercados de San Juan muestra que el aceite fue el que más subió, sobre todo en los envases grandes. Conviene comparar marcas para cuidar el bolsillo.",
+  "cuerpo": "El aceite encabezó las subas en los supermercados sanjuaninos. Según los precios relevados, el envase de 900 centímetros cúbicos pasó de unos $3.000 a cerca de $4.500 en el primer semestre, lo que representa una suba aproximada del 50%. El de 1,5 litros subió alrededor del 25% y el de tres litros, cerca del 35%.\n\nEn el caso del arroz, no hay un porcentaje único de aumento, porque los precios varían mucho según la marca y el tamaño. Hoy el paquete de un kilo de primeras marcas ronda los $3.000, mientras que el de 500 gramos anda cerca de los $1.500. Las opciones más económicas son las que más se encarecieron.\n\nEl azúcar también subió: el kilo de primeras marcas, que en enero costaba entre $900 y $1.500, hoy se consigue entre $1.400 y $1.600, aunque pueden encontrarse alternativas desde los $1.000.\n\nTambién hay diferencias entre primeras y segundas marcas, que en el caso del aceite van de $500 a $1.000 según el tamaño. Las promociones en algunas cadenas pueden llegar al 25%, así que vale la pena mirar las ofertas antes de comprar.\n\nEl relevamiento tomó como referencia precios de comienzos de enero y de julio, por lo que los valores pueden cambiar según el supermercado.",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/economia/en-un-ano-cuanto-aumentaron-los-precios-del-top-5-de-alimentos-en-los-supermercados-de-san-juan_1798756580"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T14:59:11.566865-03:00"
+ },
+ {
+  "id": "82530b6efd",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Cuba reconoció que fabricaba drones en la instalación bombardeada por EE.UU",
+  "resumen": "Un militar cubano admitió que en el lugar bombardeado en La Habana se hacían drones aéreos y navales con fines defensivos. Estados Unidos había dicho que ahí se desarrollaban armas capaces de llegar a su territorio.",
+  "cuerpo": "En Cuba, el lunes pasado Estados Unidos bombardeó una instalación militar en el barrio Casablanca de La Habana. Es el primer ataque de Estados Unidos contra la isla desde 1961.\n\nLa AFP, que visitó el predio, vio muros ennegrecidos y perforados, y restos de electrodomésticos y maquinaria entre los escombros.\n\nPor otro lado, Donald Trump firmó un memorándum para priorizar la aplicación de una ley de 1954 contra personas y organizaciones que hayan colaborado con el gobierno cubano o con otros gobiernos comunistas. También se pidió investigar a quienes participen en presuntas operaciones de subversión en Estados Unidos financiadas por Cuba.\n\nEl presidente cubano, Miguel Díaz-Canel, dijo que las diferencias con Washington podrían tratarse con un diálogo respetuoso, serio y responsable. Raúl Castro, por su parte, mandó un saludo de Año Nuevo al pueblo cubano.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-raul-castro-envio-un-mensaje-al-pueblo-cubano-y-aseguro-que-nid01012027/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T14:59:11.566865-03:00"
+ },
+ {
   "id": "6c05d85ff4",
   "region": "sanjuan",
   "provincia": "",
@@ -17711,141 +17778,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-25T15:06:21.176991-03:00"
- },
- {
-  "id": "ef58507bab",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Compras de Navidad en San Juan: el 60% se hizo en dos días y crecieron un 1%",
-  "resumen": "Las ventas de Navidad en San Juan subieron un 1% respecto del año pasado, y casi toda la gente compró en los últimos dos días. El aguinaldo ayudó a que se gastara más.",
-  "cuerpo": "Según el balance de la Cámara de Comerciantes Unidos, el 60% de las compras de Navidad se concentró entre el 23 y el 24 de diciembre. Fue la típica compra de último momento, con mucha gente buscando regalos y cosas para la cena.\n\nEl gasto promedio por compra llegó a $50.000. La entidad dijo que el aguinaldo, tanto del sector público como del privado, le dio a la gente plata extra para gastar en esas fechas.\n\nEn cuanto a lo más vendido, los juguetes ocuparon el primer lugar. Después vinieron los perfumes, y en el tercer puesto quedaron calzado, marroquinería e indumentaria.\n\nRespecto de la Navidad de 2025, el movimiento mostró una leve mejora para el comercio sanjuanino, con la actividad muy concentrada en las dos jornadas previas a la fiesta.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/economia/las-compras-de-navidad-se-concentraron-en-dos-dias-y-el-ticket-promedio-llego-a-50-000-en-san-juan_1798217474"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T14:30:04.642239-03:00"
- },
- {
-  "id": "fa713a2643",
-  "region": "provincias",
-  "provincia": "Misiones",
-  "titulo": "Un motociclista de 19 años cayó al agua en el puente Zaimán, en Posadas",
-  "resumen": "Un joven de 19 años se despistó con su moto en el puente Zaimán y terminó en el agua. Salió con ayuda de vecinos y fue atendido por una ambulancia.",
-  "cuerpo": "En Misiones, un motociclista de 19 años cayó al agua este viernes cerca de las 10 de la mañana, en el puente Zaimán, sobre la avenida Cabo de Hornos, en Posadas.\n\nSegún informó la Policía, el joven manejaba una Honda Tornado de 300 cilindradas en sentido Este-Oeste cuando perdió el control del vehículo. Las causas del despiste todavía se están investigando.\n\nEl joven contó que personas que pasaban por el lugar lo ayudaron a salir del agua. Después se pidió una ambulancia para que recibiera asistencia médica.\n\nEn el lugar intervino Policía Científica de la Unidad Regional X, que hizo las actuaciones para establecer cómo ocurrió el accidente.",
-  "categoria": "policiales",
-  "fuentes": [
-   {
-    "nombre": "Primera Edición",
-    "link": "https://www.primeraedicion.com.ar/nota/101172172/posadas-motociclista-cayo-agua-puente-zaiman/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T14:30:04.642239-03:00"
- },
- {
-  "id": "e15a2e7bd1",
-  "region": "provincias",
-  "provincia": "Río Negro",
-  "titulo": "Navidad en Río Negro: plazas llenas, mesas solidarias y Papá Noel en taxi",
-  "resumen": "La Navidad se vivió en las plazas y en las casas de Río Negro, con más gente que el año pasado en algunos lugares. En Bariloche hubo miles de personas en el Centro Cívico pese al frío.",
-  "cuerpo": "En Bariloche, miles de vecinos y turistas se juntaron en el Centro Cívico para recibir la Navidad, aunque hacía frío y llovió. Desde las 21 hubo food trucks y después música con Mercenarios y DJ Polaco, hasta la medianoche. El intendente Walter Cortés estuvo en la cuenta regresiva junto a la gente.\n\nEn la capital rionegrina, la noche transcurrió sin lluvias y con una temperatura máxima de 30,3 °C, así que muchos festejaron al aire libre. Para ordenar la circulación en Parque Ferreira y la costanera, el Municipio armó un operativo con cortes de tránsito en cinco sectores, controles de vehículos y pasillos para emergencias, con policías, Bomberos y equipos sanitarios.\n\nEn Roca, la noche del jueves 24 fue sin lluvia y con temperaturas agradables al principio, pero el viento del oeste llegó a ráfagas de unos 69 kilómetros por hora durante la cena, algo que complicó a quienes tenían mesas afuera.\n\nLos más chicos también tuvieron su momento: por segundo año seguido, Papá Noel recorrió Viedma en un taxi para sacarse fotos y saludar a los nenes.\n\nDel lado de Neuquén, en la capital, la tercera edición de Navidad Sin Vanidad frente a la Catedral reunió a unas 500 personas, unas 100 más que el año anterior. La organizaron la Diócesis de Neuquén, Argentina Humana y organizaciones sociales, con unos 100 voluntarios, y además de la cena hubo duchas, peluquería y ropero comunitario.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Diario Río Negro",
-    "link": "https://www.rionegro.com.ar/sociedad/asi-se-vivio-la-navidad-en-rio-negro-y-neuquen-festejos-en-las-plazas-y-mesas-solidarias-4848812/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T14:30:04.642239-03:00"
- },
- {
-  "id": "1241459d4c",
-  "region": "provincias",
-  "provincia": "Buenos Aires",
-  "titulo": "Motociclista de 28 años quedó internado grave tras chocar en La Plata en Navidad",
-  "resumen": "Un joven de 28 años sufrió un fuerte golpe en la cabeza al caerse de su moto en La Plata y quedó internado con pronóstico reservado.",
-  "cuerpo": "En La Plata, el accidente pasó el viernes 25 de diciembre en la intersección de avenida 520 y 149, en el barrio San Carlos. Según el parte policial, la policía encontró al joven, de 28 años, tendido sobre el asfalto con un fuerte golpe en la cabeza, y su moto, una Honda Titán negra, a pocos metros.\n\nLa policía no vio otro vehículo involucrado. Como la ambulancia tardó en llegar, según el mismo parte, su familia lo llevó por sus propios medios al Hospital de Melchor Romero. Ahí los médicos constataron un derrame cerebral y lo internaron.\n\nEl estado de salud del joven es delicado y sigue con pronóstico reservado. Se trata de un caso grave, y por eso se preservó el lugar para hacer las pericias que van a determinar cómo perdió el control de la moto.\n\nLa causa quedó caratulada como lesiones por accidente y la lleva la UFI N° 11 del Departamento Judicial La Plata.",
-  "categoria": "policiales",
-  "fuentes": [
-   {
-    "nombre": "El Día (La Plata)",
-    "link": "https://www.eldia.com/policiales/otro-motociclista-choco-en-la-plata-sufrio-un-derrame-cerebral-y-esta-internado-grave-policiales_1798213260"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T14:30:04.642239-03:00"
- },
- {
-  "id": "7fd539134f",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Neuquén: un joven con hantavirus en terapia intensiva y controles a sus contactos",
-  "resumen": "Un joven de San Martín de los Andes está en terapia intensiva en Neuquén capital tras dar positivo por hantavirus en un análisis de sangre. Tres contactos están aislados.",
-  "cuerpo": "Todo arrancó el sábado 19 de diciembre, cuando el chico empezó con fiebre y le costaba respirar. Según contó el Ministerio de Salud de Neuquén, fue a la guardia varias veces, y después se le sumaron vómitos, tos seca, diarrea y dolor en el cuerpo.\n\nEl martes 22 lo internaron en el hospital de San Martín de los Andes, pero como empeoró, lo mandaron a una unidad de terapia intensiva en la capital de la provincia. Ahí le hicieron un análisis de sangre que dio positivo para hantavirus. Todavía falta una prueba más precisa para confirmarlo del todo.\n\nPara frenar posibles contagios, las autoridades están buscando a las personas que estuvieron cerca de él entre el 17 y el 24 de diciembre. Tres contactos cercanos están aislados en sus casas y unos 15 médicos que lo atendieron están siendo evaluados. Según la información oficial, eso no significa que se hayan confirmado nuevos casos.\n\nEl traslado fue un operativo complicado: como de noche no se podía volar, salió un equipo por tierra hasta San Martín de los Andes con ambulancia y un vehículo de apoyo, con acompañamiento de la Policía y Seguridad Vial. Llegaron cerca de las 4 de la mañana, lo conectaron a una máquina que oxigena la sangre y reemplaza por un rato al corazón y los pulmones, y después lo llevaron en avión de la provincia.\n\nDesde el Ministerio recuerdan cómo cuidarse del hantavirus: mantener limpia la casa y el patio, guardar la comida en recipientes cerrados, cortar el pasto, tapar agujeros por donde puedan entrar roedores, ventilar los lugares cerrados antes de entrar y no barrer en seco. En zonas de cordillera, conviene caminar solo por senderos habilitados y no meterse en construcciones abandonadas.",
-  "categoria": "salud",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/sociedad/que-se-sabe-sobre-el-joven-que-fue-diagnosticado-con-hantavirus-en-san-martin-de-los-andes-y-esta-nid25122026/"
-   },
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/argentina/un-joven-hantavirus-esta-internado-terapia-intensiva-neuquen-lo-trasladaron-un-operativo-inedito-n6592056"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-25T14:30:04.642239-03:00"
- },
- {
-  "id": "5b17da4902",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Pity Álvarez fue internado de urgencia por una crisis de presión",
-  "resumen": "El cantante, condenado a 12 años de prisión por el crimen de Cristian Díaz, quedó internado en el Hospital Tornú de Buenos Aires. Según el Ministerio de Salud porteño, está estable y consciente.",
-  "cuerpo": "Cristian \"Pity\" Álvarez fue llevado de urgencia al Hospital Tornú, en la Ciudad de Buenos Aires, después de sufrir una crisis hipertensiva. Le dieron medicación por vía intravenosa para bajarle la presión. Según informó el Ministerio de Salud porteño, ahora está estable y consciente, y tiene que ser derivado a un instituto médico a través de su obra social.\n\nEl exlíder de Viejas Locas e Intoxicados había sido condenado el 20 de noviembre a 12 años de prisión por el homicidio agravado con arma de fuego de Cristian Díaz, ocurrido en julio de 2018 en Villa Lugano. Los jueces dispusieron que, una vez que termine la internación psiquiátrica involuntaria en la que está, cumpla la pena con arresto domiciliario.\n\nLos fundamentos de la sentencia, difundidos el 21 de diciembre, señalan que los magistrados tuvieron en cuenta sus antecedentes médicos y la necesidad de seguir con el tratamiento. Una evaluación forense de febrero de 2026 había detectado un trastorno cognitivo leve, antecedentes de consumo problemático de sustancias y episodios de descompensación psíquica.\n\nTodavía falta que la Justicia verifique la vivienda propuesta por la defensa y evalúe un sistema de vigilancia electrónica antes de que el arresto domiciliario sea efectivo.",
-  "categoria": "policiales",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/espectaculos/personajes/internaron-de-urgencia-al-pity-alvarez-tras-sufrir-una-descompensacion-nid25122026/"
-   },
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/internaron-de-urgencia-a-pity-alvarez-en-el-hospital-tornu-tras-una-nueva-descompensacion_1798214333"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-25T14:30:04.642239-03:00"
  }
 ]
