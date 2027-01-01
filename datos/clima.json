@@ -1,10 +1,10 @@
 {
- "hora": "2027-01-01T17:29-03:00",
+ "hora": "2027-01-01T18:11-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
    "temp": 34,
-   "estado": "Nublado"
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Mendoza",
@@ -13,13 +13,13 @@
   },
   {
    "nombre": "San Luis",
-   "temp": 30,
+   "temp": 29,
    "estado": "Llovizna"
   },
   {
    "nombre": "Córdoba",
-   "temp": 28,
-   "estado": "Algo nublado"
+   "temp": 27,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "Santa Fe",
@@ -28,7 +28,7 @@
   },
   {
    "nombre": "Tucumán",
-   "temp": 28,
+   "temp": 27,
    "estado": "Nublado"
   },
   {
@@ -53,7 +53,7 @@
   },
   {
    "nombre": "Viedma",
-   "temp": 25,
+   "temp": 24,
    "estado": "Despejado"
   },
   {
@@ -63,17 +63,17 @@
   },
   {
    "nombre": "Posadas",
-   "temp": 29,
+   "temp": 28,
    "estado": "Despejado"
   },
   {
    "nombre": "Resistencia",
-   "temp": 30,
+   "temp": 29,
    "estado": "Despejado"
   },
   {
    "nombre": "Corrientes",
-   "temp": 29,
+   "temp": 28,
    "estado": "Nublado"
   },
   {
