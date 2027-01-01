@@ -1,5 +1,29 @@
 [
  {
+  "id": "9eb0ec1301",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Leandro Paredes fue elegido el Rey de América 2026 en una encuesta de El País de Uruguay",
+  "resumen": "El volante de Boca ganó la votación con 70 de 250 votos de periodistas de 16 países. El arquero de Palmeiras se quejó con ironía por el resultado.",
+  "cuerpo": "Leandro Paredes fue elegido \"Rey de América\" en la encuesta que hace cada año el diario uruguayo El País, en su edición número 41. Votaron 250 periodistas de 16 países de la región y el volante de Boca Juniors sumó 70 votos, el 28% del total.\n\nDetrás de él quedaron el defensor de Palmeiras Gustavo Gómez, con 49 votos, y su compañero José Manuel López, con 46. Lionel Messi terminó cuarto con 41 votos, aunque nunca había ganado este premio a lo largo de su carrera.\n\nEl arquero de Palmeiras Carlos Miguel apareció con solo 3 votos y publicó en Instagram una queja con ironía sobre el resultado. Eso abrió un debate en redes: hinchas de Boca respaldaron a Paredes, mientras que aficionados brasileños pidieron que también se considerara a Gómez y López.\n\nPara los hinchas de acá, el dato que viene es el cruce entre Boca y Palmeiras por la Recopa Sudamericana, que se juega en febrero: el 18 en Buenos Aires y el 25 en Brasil.",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/futbol/tras-la-distincion-a-leandro-paredes-como-rey-de-america-se-quejo-carlos-miguel-de-palmeiras-nid31122026/"
+   },
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/deportes/leandro-paredes-elegido-nuevo-rey-america_1_13768076.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-31T22:58:51.343070-03:00"
+ },
+ {
   "id": "6ffaf2227b",
   "region": "sanjuan",
   "provincia": "",
