@@ -1,5 +1,133 @@
 [
  {
+  "id": "ddd79592c4",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "Sacá los telescopios: el PALP arma una noche de estrellas en Juana Koslay",
+  "resumen": "El 5 de enero, de 20:30 a 22:30, el Parque Astronómico de La Punta instala telescopios en la rotonda de Cruz de Piedra. La actividad es libre y gratuita para todo el público.",
+  "cuerpo": "En San Luis, el Parque Astronómico de La Punta (PALP) va a llevar sus telescopios a Juana Koslay. La cita es el 5 de enero, de 20:30 a 22:30, en la rotonda de Cruz de Piedra.\n\nLa jornada la organizan la Universidad de La Punta y la Municipalidad de Juana Koslay, y está abierta a vecinos y turistas sin costo. Se podrá mirar la Luna, los planetas y las constelaciones que se vean esa noche.\n\nProfesionales del PALP van a acompañar con explicaciones para identificar cada objeto del cielo y entender qué se ve a través de los instrumentos.\n\nLa propuesta busca llevar la astronomía fuera de los lugares habituales de divulgación y acercarla a la comunidad con una experiencia directa bajo el cielo nocturno.",
+  "que_cambia": "Si querés mirar el cielo con telescopio, el 5 de enero a la noche podés ir a la rotonda de Cruz de Piedra, en Juana Koslay. Es libre, no hace falta anotarse.",
+  "contexto": "",
+  "versiones": "",
+  "categoria": "otros",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2027/01/02/1248424-el-palp-invita-a-una-cita-con-las-estrellas-en-juana-koslay/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T12:03:37.569058-03:00"
+ },
+ {
+  "id": "9d9a804c95",
+  "region": "cuyo",
+  "provincia": "San Luis",
+  "titulo": "La Casa del Poeta cerró 2026 con muestras de fotos, pintura y textiles",
+  "resumen": "La Sala de Exposiciones de la Casa del Poeta, en San Luis, tuvo durante todo 2026 una agenda de muestras con artistas de distintos lugares.",
+  "cuerpo": "La sala de la Casa del Poeta, en San Luis, mantuvo a lo largo de 2026 una programación que pasó por fotografía, pintura y arte textil, además de proyectos que unen arte con el patrimonio cultural y natural de la provincia.\n\nEl año arrancó en enero con una muestra fotográfica de Verónica Bazzo y en febrero hubo una exposición colectiva, surgida de una convocatoria abierta, inspirada en la poesía de Antonio Esteban Agüero. En marzo llegó otra muestra colectiva sobre la obra del mismo poeta, con ocho artistas.\n\nEn octubre, la fotógrafa merlina Eugenia Altamirano presentó una muestra individual, y en noviembre Nora Román mostró una exposición que llevó recursos de la pintura al lenguaje textil.",
+  "que_cambia": "Si te gusta el arte, las muestras de la Casa del Poeta están abiertas a la gente de toda la provincia y suelen hacer convocatorias para sumar artistas.",
+  "contexto": "La agenda de 2026 combinó artistas de San Luis, Mendoza, Buenos Aires y Santa Fe, y varias muestras se hicieron en conjunto con la Municipalidad de Merlo.",
+  "versiones": "",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Agencia de Noticias San Luis",
+    "link": "https://agenciasanluis.com/2027/01/02/1247962-la-casa-del-poeta-reunio-a-artistas-de-toda-la-provincia-durante-2026/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T12:03:37.569058-03:00"
+ },
+ {
+  "id": "5a114e615c",
+  "region": "provincias",
+  "provincia": "Chaco",
+  "titulo": "En Chaco, la SUBE sube el saldo negativo a $2.000",
+  "resumen": "La SUBE va a permitir un saldo negativo de hasta $2.000 en la tarjeta. Alcanza a los colectivos de las localidades adheridas y a los trenes regionales, entre ellos el de Chaco.",
+  "cuerpo": "En Chaco, la tarjeta SUBE va a poder quedar con saldo negativo de hasta $2.000 para seguir viajando cuando no te alcanza la plata.\n\nLa medida se aplica al saldo de emergencia, que va a valer en los colectivos de las localidades que están adheridas al sistema. También incluye a los servicios ferroviarios regionales, entre ellos el de Chaco.\n\nLa fuente no detalla la fecha de inicio ni los pasos para activarlo, así que conviene estar atento a los anuncios oficiales.",
+  "que_cambia": "Si viajás en colectivo o tren en una localidad adherida de Chaco, podrías seguir viajando con la SUBE aunque tengas saldo negativo de hasta $2.000.",
+  "contexto": "",
+  "versiones": "",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Diario Norte",
+    "link": "https://www.diarionorte.com/339282-la-sube-ampliara-su-saldo-negativo-a-2000"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T12:03:37.569058-03:00"
+ },
+ {
+  "id": "e402493594",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "Bajan los ríos Paraná y Paraguay en Misiones, pero la creciente sigue en Paraguay",
+  "resumen": "En Misiones los niveles del río Paraná bajan en varios puntos, según Prefectura Naval Argentina. Aguas abajo, en Paraguay, el río Paraguay todavía sube en el centro y el sur.",
+  "cuerpo": "En Misiones, las mediciones de Prefectura Naval Argentina del 2 de enero muestran bajas en varios puertos del río Paraná. Puerto Libertad marcó 22,20 metros, 60 centímetros menos que en la medición anterior. En Libertador el nivel está en 13,10 metros y en Puerto Maní en 6,56 metros, tras bajar 18 centímetros. En Posadas el río está en 10,16 metros, apenas un centímetro menos que el día anterior.\n\nNo todos los puertos bajan. En Eldorado el río subió 15 centímetros y llegó a 16,85 metros, mientras que en Santa Ana se mantiene estable en 9,33 metros. En el tramo correntino también predominan las bajas, y Prefectura informa que la situación de evacuación está en baja en Itatí, Paso de la Patria y Corrientes capital.\n\nEn Paraguay el panorama es distinto: el río Paraguay empieza a bajar en el norte, pero la onda de crecida avanza hacia el sur. En Asunción alcanzó los 9,44 metros, igualando el máximo histórico, y en Alberdi llegó a 11,10 metros, un nuevo máximo según la tabla de registros.\n\nEn el tramo brasileño del río Paraguay también predominan los descensos, con una baja de 76 centímetros en Puerto Murtinho.",
+  "que_cambia": "Por ahora el río Paraná baja en la mayoría de los puertos de Misiones, pero conviene seguir los partes de Prefectura porque en algunos puntos todavía sube.",
+  "contexto": "En Paraguay, el río Paraguay ya está en máximos históricos en Asunción y Villeta, y en Pilar se acerca al récord de 10,05 metros de mayo de 1983.",
+  "versiones": "",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101173822/senales-de-alivio-en-la-region-baja-el-rio-parana-en-el-litoral-y-el-rio-paraguay-en-el-norte/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T12:03:37.569058-03:00"
+ },
+ {
+  "id": "9737246b92",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Israel bombardeó Natanz, la planta iraní de uranio más importante",
+  "resumen": "El Ejército israelí confirmó un ataque a Natanz, el principal centro de enriquecimiento de uranio de Irán, en plena guerra que empezó el 28 de febrero de 2026.",
+  "cuerpo": "Las Fuerzas de Defensa de Israel dijeron este sábado que estaban atacando a gran escala la instalación de Natanz, en el centro del país. Según el Ejército, el régimen iraní había estado reconstruyendo en secreto esa planta, que ya había sido muy dañada en la operación de junio de 2025.\n\nLa televisión estatal iraní también informó que el blanco fueron los bombardeos de Estados Unidos e Israel sobre ese sitio. Además, el Organismo Internacional de Energía Atómica, que preside el argentino Rafael Grossi, confirmó ataques aéreos y con misiles contra el complejo nuclear de Isfahán a primera hora. Fordo también fue alcanzada, según le informó Irán al organismo.\n\nEl viernes, Estados Unidos había atacado Pickaxe Mountain, una instalación subterránea cerca de Natanz que nunca antes había sido tocada. Según Reuters, sus túneles profundos podrían estar fuera del alcance de las bombas antibúnker más potentes de Estados Unidos.\n\nSu función exacta sigue sin conocerse, porque los inspectores internacionales nunca pudieron entrar. Algunos especialistas creen que podría servir para operar una planta de enriquecimiento no declarada o para guardar material nuclear.",
+  "que_cambia": "",
+  "contexto": "Natanz ya había sido bombardeada por Estados Unidos e Israel en junio de 2025, cuando también fueron atacadas Fordo e Isfahán. Según el Ejército israelí, Irán había empezado a recuperarla en secreto.",
+  "versiones": "Hay versiones distintas sobre quién ejecutó el ataque a Isfahán: el organismo nuclear no pudo determinar si fue Israel o Estados Unidos.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/el-mundo/israel-ataco-la-planta-de-enriquecimiento-de-uranio-de-iran-en-natanz-nid02012027/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/israel-lanzo-un-ataque-contra-la-planta-nuclear-irani-de-natanz-aLTe10V6X5Ny"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2027-01-02T12:03:37.569058-03:00"
+ },
+ {
   "id": "d61da9fa4e",
   "region": "sanjuan",
   "provincia": "",
@@ -17710,140 +17838,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-26T12:32:35.642552-03:00"
- },
- {
-  "id": "f9a26ae7ba",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "El Belén Viviente de San Martín volvió a llenar la Quebrada pese al clima",
-  "resumen": "La tradicional recreación del nacimiento de Jesús se hizo otra vez en la Quebrada Nacif Weiss, con familias del departamento y visitantes de otros puntos de San Juan.",
-  "cuerpo": "Pese a las complicaciones del clima, el Belén Viviente de San Martín 2026 se realizó en la Quebrada Nacif Weiss, con un montaje que combinó actuaciones, música en vivo, danza, vestuario, escenografía e iluminación. La propuesta, que va más allá de lo religioso, reunió a vecinos del departamento y a gente que viajó desde otras localidades sanjuaninas.\n\nDesde la Municipalidad de San Martín destacaron el trabajo del director Javier Olivera y de su equipo, además de actores, bailarines, academias de danza, agrupaciones gauchas y artistas que pusieron su voz y su música. También reconocieron a quienes se ocuparon de vestuario, maquillaje, sonido y luces, que fueron clave para que la función saliera.\n\nLa organización tuvo que redoblar esfuerzos por el tiempo adverso. Según informó la comuna, el personal municipal trabajó en la logística, la preparación del predio, la producción audiovisual y la transmisión en vivo para que todo se desarrollara con normalidad.",
-  "categoria": "cultura",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/san-juan/ni-las-adversidades-climaticas-lo-frenaron-el-belen-viviente-volvio-a-emocionar-a-los-vecinos-de-san-martin_1798295887"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T11:59:25.712669-03:00"
- },
- {
-  "id": "9b59eabf4f",
-  "region": "cuyo",
-  "provincia": "San Luis",
-  "titulo": "En La Calera, una joven de 21 años recibió la casa propia con su hija",
-  "resumen": "Lina Albelo, de 21 años, recibió las llaves de su casa en La Calera, San Luis, junto a su hija Mía. Es una vivienda del programa Tenemos Futuro y la familia va a estrenarla para Año Nuevo.",
-  "cuerpo": "En La Calera, San Luis, el gobernador Claudio Poggi entregó este sábado 26 de diciembre las llaves de una casa a Lina Albelo y a su hija Mía. Lina tiene 21 años y hasta ahora vivía con su mamá, en una pieza compartida con la bebé. Ahora tienen su propio techo y piensan brindar por Año Nuevo ahí.\n\nLa vivienda es de la modalidad Autoconstrucción Asistida del programa Tenemos Futuro. Se levantó en el mismo terreno donde Lina creció, porque su mamá cedió parte del patio para construirla. Según informó el Gobierno provincial, Lina se anotó en el programa a mediados de 2025 y no esperaba que todo saliera tan rápido.\n\nPara cerrar el acto, se cortó la cinta de la puerta de ingreso y la familia recibió una plaqueta conmemorativa con los datos de la entrega.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Agencia de Noticias San Luis",
-    "link": "https://agenciasanluis.com/2026/12/26/1246883-el-gobernador-le-entrego-la-casa-a-una-familia-de-la-calera/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T11:59:25.712669-03:00"
- },
- {
-  "id": "cd104678d0",
-  "region": "provincias",
-  "provincia": "Río Negro",
-  "titulo": "Cipolletti jugará en la Primera Nacional 2027 y ya hay precios de entradas",
-  "resumen": "La AFA fijó los valores de las entradas generales para el campeonato en el que Cipolletti vuelve a la segunda división. La popular sale 45.000 pesos.",
-  "cuerpo": "Cipolletti, de Río Negro, va a jugar la Primera Nacional en 2027 después de ascender, y la AFA ya definió cuánto cuestan las entradas generales de esa categoría. La popular costará 45.000 pesos, los jubilados y pensionados pagarán 25.000 y los menores 12.000. Los valores salieron en el último boletín del Comité Ejecutivo de la AFA.\n\nTodavía no se conoce el precio de las plateas, que van a ser más caras. En la Liga Profesional la popular cuesta 60.000 pesos. En la final contra Olimpo, el club cobró 50.000 la popular y 90.000 la platea, pero fue un monto excepcional por lo importante del partido.\n\nComo cada temporada, los socios van a tener beneficios y podría salir a la venta un abono para todos los partidos de local, que serán al menos 18. Para ver los partidos de visitante hay que pagar la suscripción a la plataforma LFP Play, que cuesta 15.000 pesos por mes.\n\nEl debut será el 13 de febrero contra Atlético Rafaela, en La Visera de Cemento. Es el regreso del club a la segunda división después de 26 años.",
-  "categoria": "deportes",
-  "fuentes": [
-   {
-    "nombre": "Diario Río Negro",
-    "link": "https://www.rionegro.com.ar/deportes/futbol/la-afa-fijo-el-precio-de-las-entradas-para-el-2027-cuanto-costara-ir-a-ver-a-cipolletti-4849214/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T11:59:25.712669-03:00"
- },
- {
-  "id": "0489651702",
-  "region": "provincias",
-  "provincia": "Jujuy",
-  "titulo": "Temporal en Jujuy deja cortes de luz, árboles caídos y alertas en varias zonas",
-  "resumen": "Una tormenta con lluvia fuerte y viento golpeó Jujuy el sábado 26 de diciembre y dejó sin luz a varios barrios de la capital y de Perico. Hay alerta en distintas regiones de la provincia.",
-  "cuerpo": "El temporal empezó a sentirse alrededor de las 10 de la mañana. Según el Servicio Meteorológico Nacional, rigen tres alertas por tormentas, en niveles rojo, naranja y amarillo, para distintas zonas de la provincia, con posibles granizo y ráfagas fuertes.\n\nLa empresa de energía informó que el servicio ya volvió en San Antonio, en algunos barrios de la capital como 18 de Noviembre y San Cayetano, y en parte de Coronel Arias, Alto Gorriti y Luján. Todavía había trabajos en otros sectores de San Salvador de Jujuy, como Alto Comedero, Los Molinos y Bajo Gorriti, y en Perico y alrededores.\n\nLa lluvia y el viento también complicaron el tránsito, porque se cayeron árboles sobre rutas provinciales y nacionales. Por eso se pide manejar con mucho cuidado.\n\nEn la alerta roja entran zonas como El Carmen, Ledesma, Palpalá y San Antonio, donde se esperan ráfagas de más de 100 kilómetros por hora y hasta 150 milímetros de lluvia. En la naranja, con ráfagas de más de 90 kilómetros por hora, están la Puna de Cochinoca, Humahuaca y Yavi, entre otras. La amarilla alcanza a Susques y otras zonas de la cordillera y la puna.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Todo Jujuy",
-    "link": "https://www.todojujuy.com/temporal-jujuy-cortes-luz-arboles-caidos-y-fuertes-lluvias-viento-pocos-minutos-n300649"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T11:59:25.712669-03:00"
- },
- {
-  "id": "18e42e1921",
-  "region": "provincias",
-  "provincia": "Misiones",
-  "titulo": "La cosecha de té en Misiones cayó 15% y cada vez más productores arrancan sus plantaciones",
-  "resumen": "La cosecha tealera de Misiones bajó 15,3% en la última campaña y muchos productores dejan el té por otras actividades. Pasa porque los costos subieron y los precios afuera bajaron.",
-  "cuerpo": "La superficie con té en el país también viene bajando desde 2018, de 39.611 a 30.101 hectáreas hasta 2024. Misiones concentra el 97,8% de la producción nacional, con unos 2.500 productores y 60 secaderos e industrias que dependen de la actividad.\n\nEl precio de garantía para la zafra 2026-2027 quedó fijado en 110 pesos por kilo de brote, mientras que los productores calculan que el costo real ronda los 200 pesos. Descontando la inflación, el valor actual es un 47% más bajo que el de 2021.\n\nUn productor de la zona explicó que el combustible encareció la logística, desde la chacra hasta el secadero y el puerto, y que eso empuja a muchos colonos a dejar el rubro. Según datos del INDEC que citó el referente del sector, el precio internacional del té negro bajó 26% en diez años, y Estados Unidos compra el 72% del té negro argentino.\n\nEl sector espera que bajen los costos impositivos y energéticos, ya que hoy no puede contar con un cambio en el tipo de cambio para mejorar las exportaciones.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "Primera Edición",
-    "link": "https://www.primeraedicion.com.ar/nota/101172319/crisis-tealera-misiones-caida-produccion-precios-productores/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T11:59:25.712669-03:00"
- },
- {
-  "id": "c8f7ca3526",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "¿Europa podría entrar en guerra con Rusia? Qué pasó en Finlandia y Serbia",
-  "resumen": "Un misil ruso sobrevoló Finlandia y una explosión golpeó una fábrica de explosivos en Serbia, y eso reavivó el temor a una escalada más allá de Ucrania.",
-  "cuerpo": "Un misil de crucero ruso Kh-101, con carga explosiva, sobrevoló Finlandia unos 400 kilómetros antes de ser derribado. Según la nota, el episodio volvió a poner a prueba a los vecinos de Rusia sobre qué línea roja tiene que cruzar Moscú para merecer una respuesta firme.\n\nLos países europeos vienen denunciando desde la invasión a Ucrania una llamada guerra híbrida: acciones para generar divisiones, miedo y menos apoyo a Kiev. Ahora, con las tropas rusas trabadas en el frente ucraniano, crece la pregunta de si el Kremlin podría atacar de forma convencional a un país de la OTAN en 2027.\n\nAntes del caso de Finlandia, una explosión sacudió la fábrica de explosivos Prva Iskra, en Serbia. Hay indicios de que fue un sabotaje del GRU, el servicio de inteligencia militar ruso, aunque hay versiones distintas sobre el origen y el propio Donald Trump puso en duda esa responsabilidad.\n\nLas dudas sobre si Estados Unidos ayudaría a Europa en un conflicto abierto son el centro del debate. Un análisis publicado en The Atlantic advierte que Moscú podría atacar a un miembro de la OTAN antes de lo que muchos gobiernos admiten, mientras Washington pide a Europa asumir una parte mucho mayor de su propia defensa.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/el-mundo/esta-europa-al-borde-de-una-guerra-abierta-con-rusia-putin-vuelve-a-poner-a-prueba-los-limites-de-nid26122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T11:59:25.712669-03:00"
  }
 ]
