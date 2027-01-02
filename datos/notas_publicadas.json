@@ -1,5 +1,60 @@
 [
  {
+  "id": "0d9715c6b2",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Arrancó en Añatuya la 56ª edición del Festival de la Tradición",
+  "resumen": "En Santiago del Estero, el festival de Añatuya abrió su edición 56 con la presencia del vicegobernador Carlos Silva Neder, que habló de la unidad que genera el encuentro.",
+  "cuerpo": "En su discurso, Silva Neder dijo que el festival ya supera los límites de Añatuya porque reúne a artistas, familias y comunidades de toda la región. Lo definió como \"un faro de unidad para todos los santiagueños\". También transmitió saludos del gobernador y de los senadores nacionales Gerardo Zamora y José Emilio Neder.\n\nEl vicegobernador aprovechó para cuestionar la política cultural del Gobierno nacional, al que acusó de mirar hacia otro lado y de priorizar expresiones alejadas de la historia y las tradiciones locales. Frente a eso, remarcó que la provincia sigue acompañando este tipo de celebraciones.",
+  "que_cambia": "",
+  "contexto": "",
+  "versiones": "",
+  "categoria": "cultura",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/578186/anatuya-dio-inicio-56-edicion-festival-tradicion-presencia-vicegobernador-silva-neder"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T23:39:21.948139-03:00"
+ },
+ {
+  "id": "d6ca72b0a3",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Los senadores nacionales cobran este mes más de 13 millones brutos por mes",
+  "resumen": "Las dietas de los senadores nacionales suben con el último tramo de un acuerdo y superan los 13 millones de pesos brutos al mes para quienes cobran todo.",
+  "cuerpo": "La dieta se arma con 2.500 módulos, más 1.000 por gastos de representación y 500 por desarraigo. Se cobran 13 dietas al año, y la última equivale al aguinaldo. El sistema se aprobó en el Senado en abril de 2024 y los aumentos se trasladan solos con las paritarias del personal legislativo. La vicepresidenta Victoria Villarruel, que preside el Senado, explicó que el pleno es quien decide y ella se limita a firmar.\n\nNo todos cobran lo mismo. Varios senadores de distintos bloques y provincias anunciaron que no quieren quedarse con las subas, pero el dinero entra igual en la liquidación y tienen que donarlo una vez cobrado.\n\nEn Diputados la cosa es distinta: un diputado nacional cobra alrededor de 6,9 millones brutos al mes, y unos 7,9 millones con adicionales. Sus aumentos dependen de la presidencia de la Cámara, a cargo de Martín Menem, y no de un acuerdo automático. Miguel Ángel Pichetto criticó la diferencia entre ambas Cámaras, y Menem respondió que hay que pensar en la austeridad que pide la gente.",
+  "que_cambia": "",
+  "contexto": "La diferencia entre senadores y diputados viene creciendo desde abril de 2024, cuando el Senado aprobó la actualización automática de sus dietas.",
+  "versiones": "Hay versiones distintas sobre el porcentaje acumulado de los aumentos, que se ubica en 6,96% o en 6,98%, y también sobre la fecha del acuerdo salarial.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/nuevo-aumento-en-las-dietas-este-mes-los-senadores-nacionales-empiezan-a-cobrar-mas-de-13-millones-de-pesos-en-bruto-arkCX1i9maoE"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T23:39:21.948139-03:00"
+ },
+ {
   "id": "dfdaac0039",
   "region": "provincias",
   "provincia": "Santiago del Estero",
