@@ -1,5 +1,132 @@
 [
  {
+  "id": "1bdaa0ea62",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Sábado con 34°C en San Juan y tormentas para la tarde y la noche",
+  "resumen": "El Servicio Meteorológico Nacional anticipa un sábado caluroso en la provincia, con tormentas que pueden llegar desde la tarde.",
+  "cuerpo": "Según el Servicio Meteorológico Nacional, el sábado 2 de enero empieza con nubes y pocas chances de lluvia en la madrugada y la mañana. La mínima sería de 22°C y la máxima de 34°C.\n\nDesde la tarde el panorama se complica: el organismo habla de tormentas con probabilidad de lluvia de entre 40% y 70%. La inestabilidad podría seguir de noche, con tormentas aisladas.\n\nEl viento rondaría entre 13 y 22 kilómetros por hora, con cambios de dirección a lo largo del día.",
+  "que_cambia": "Si tenés planes al aire libre para el sábado, conviene mirar el cielo a la tarde y tener un plan B por si se largan las tormentas.",
+  "contexto": "",
+  "versiones": "",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/san-juan-tendra-un-sabado-marcado-el-calor-y-la-posibilidad-tormentas-n6592602"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T08:31:20.546462-03:00"
+ },
+ {
+  "id": "d6bc3b40c1",
+  "region": "sanjuan",
+  "provincia": "",
+  "titulo": "Más de 8.000 sanjuaninos donaron sangre en 2026 y hubo 80 colectas afuera de la sede",
+  "resumen": "El Instituto Provincial de Hemoterapia cerró el año con más de 8.000 donantes. La demanda crece porque llegan más pacientes complejos a los hospitales de la provincia.",
+  "cuerpo": "El Instituto Provincial de Hemoterapia (IPHEM), que depende del Ministerio de Salud de San Juan, cerró 2026 con más de 8.000 donantes. La cuenta incluye a quienes fueron a la sede y a quienes donaron en las jornadas que se hicieron en los departamentos.\n\nPara acercar la donación a más gente, el organismo realizó 80 colectas externas en distintos puntos de la provincia. Según explicó el Ministerio, esa modalidad permitió descentralizar la actividad y facilitar que más voluntarios participaran.\n\nDesde el Ministerio dijeron que la demanda de sangre viene creciendo porque en San Juan se hacen más intervenciones y tratamientos complejos. Para tener reservas suficientes hacen falta donantes para cirugías, tratamientos, accidentes y otras situaciones que requieren transfusiones.\n\nDe cara a 2027, el IPHEM va a seguir insistiendo en donar de forma voluntaria, solidaria y periódica. Uno de los objetivos es sumar donantes habituales y depender menos de las donaciones de reposición, que hoy suelen hacer familiares de pacientes.",
+  "que_cambia": "Si querés donar, el IPHEM pide que sea de forma voluntaria y periódica. Las colectas se hacen en distintos departamentos, así que conviene estar atento a las jornadas cerca de tu casa.",
+  "contexto": "Las donaciones de reposición, las que hacen familiares o allegados de pacientes, son las que el instituto quiere reducir en favor de los donantes habituales.",
+  "versiones": "",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/san-juan/mas-8000-sanjuaninos-donaron-sangre-2026-el-balance-del-instituto-hemoterapia-n6592591"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T08:31:20.546462-03:00"
+ },
+ {
+  "id": "10295dd44c",
+  "region": "cuyo",
+  "provincia": "",
+  "titulo": "Alerta amarilla por tormentas en casi toda Mendoza este fin de semana",
+  "resumen": "El Servicio Meteorológico Nacional avisó alerta amarilla por tormentas para casi toda Mendoza este sábado. El domingo tampoco da tregua, con calor y lluvias.",
+  "cuerpo": "Mendoza arranca el primer fin de semana del año con alerta amarilla por tormentas. Según el Servicio Meteorológico Nacional, la advertencia abarca prácticamente toda la provincia para este sábado.\n\nEl sábado se presenta caluroso, con nubosidad variable y tormentas aisladas. La máxima llega a los 34 grados y la mínima queda en 20.\n\nEn la zona de cordillera se esperan precipitaciones los dos días. La zona de montaña tendrá lluvias, aunque no está bajo alerta.",
+  "que_cambia": "Si pensás cruzar a Chile o subir a la alta montaña este fin de semana, ojo: se esperan precipitaciones en la cordillera sábado y domingo.",
+  "contexto": "",
+  "versiones": "",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/mendoza/alerta-amarilla-en-casi-toda-mendoza-como-estara-el-fin-de-semana/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T08:31:20.546462-03:00"
+ },
+ {
+  "id": "307dd49053",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "La UNCo rechaza el fallo que da por superado el reclamo por financiamiento universitario",
+  "resumen": "La Cámara Contencioso Administrativo Federal consideró superada la discusión por la ley de financiamiento universitario tras aprobarse el Presupuesto 2027. La UNCo dice que el reclamo sigue.",
+  "cuerpo": "Desde la Universidad Nacional del Comahue (UNCo) repudiaron una decisión de la Justicia que dio por superado el reclamo por el financiamiento universitario, después de que el Congreso aprobara el Presupuesto 2027. La Cámara en lo Contencioso Administrativo Federal tomó la decisión este martes.\n\nSegún lo que se informó, la ley 27.846 del presupuesto incluyó un capítulo específico para las universidades nacionales: un crédito de $7,34 billones para gastos de funcionamiento, inversión y programas especiales, y otros casi $1,95 billones para gastos de personal y funcionamiento.\n\nEl rector Christian Lopes dijo que ese presupuesto todavía no se hizo efectivo y que ni siquiera se llamó a paritarias, el paso necesario para definir los aumentos salariales de los docentes. También señaló que la ley contempla más becas y que eso no aparece en el presupuesto.\n\nLopes remarcó que la decisión se tomó el 29 de diciembre, algo que considera inoportuno, y que el reclamo tuvo respaldo popular en Neuquén y en el resto del país.",
+  "que_cambia": "Por ahora no hay cambios concretos para los salarios ni las becas: el presupuesto aún no se aplicó y no se convocaron las paritarias.",
+  "contexto": "La discusión por la ley de financiamiento universitario venía con marchas sucesivas y multitudinarias, según dijo la propia universidad.",
+  "versiones": "Hay posturas distintas sobre si el Presupuesto 2027 da por cumplido el reclamo o si la ley de financiamiento sigue pendiente.",
+  "categoria": "educación",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/sabado-la-unco-expreso-su-bronca-un-fallo-judicial-contra-su-reclamo-financiamiento-universitario-n1266825"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T08:31:20.546462-03:00"
+ },
+ {
+  "id": "bbf299383b",
+  "region": "provincias",
+  "provincia": "Misiones",
+  "titulo": "En Misiones, las ventas por internet pagan menos Ingresos Brutos que en la mayoría del país",
+  "resumen": "Un informe de IARAF para la CAC muestra que Misiones cobra un 4,5% de Ingresos Brutos a los grandes comercios que venden por internet, por debajo de diez jurisdicciones.",
+  "cuerpo": "El 4,5% es el mismo que aplican Mendoza y Jujuy, y está por debajo del 5% que cobran Buenos Aires, Córdoba, Santa Fe, Salta, Tucumán y otras jurisdicciones. El promedio nacional para este segmento es del 4,18%, apenas 0,32 puntos menos que en Misiones.\n\nEl informe también marca que la alícuota misionera no cambia desde 2018, cuando entró en vigencia el Consenso Fiscal entre Nación y las provincias. En 2010 era del 3,23%, subió al 4,28% en 2014 y llegó al 4,5% en 2018.\n\nA nivel país, la alícuota promedio pasó del 2,91% en 2010 al 4,18% en 2026, un aumento del 43,6%. Según el estudio, el crecimiento no fue exclusivo de Misiones sino una tendencia en buena parte del país.",
+  "que_cambia": "",
+  "contexto": "Según el informe, la alícuota misionera para grandes comercios de internet subió del 3,23% en 2010 al 4,5% en 2018 y desde entonces se mantiene igual.",
+  "versiones": "",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Primera Edición",
+    "link": "https://www.primeraedicion.com.ar/nota/101173790/misiones-ingresos-brutos-alicuota-comercio-electronico-45/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T08:31:20.546462-03:00"
+ },
+ {
   "id": "d54d89367e",
   "region": "provincias",
   "provincia": "Misiones",
@@ -17700,72 +17827,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-26T09:35:52.051126-03:00"
- },
- {
-  "id": "200e287828",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Mía y Mateo, los nombres más elegidos para bebés en San Juan en 2026",
-  "resumen": "En San Juan se anotaron 8.330 bebés este año y los nombres preferidos son cortos e inspirados en series y películas. Mía y Mateo lideran por segundo año seguido.",
-  "cuerpo": "Según informó el Registro Civil de San Juan, Mía fue el nombre más elegido para las nenas: 225 bebés se llamaron así este año. Es la misma posición que tuvo en 2025, así que ya se sostiene como favorita por segundo año consecutivo.\n\nEn el caso de los varones, el primer lugar fue para Mateo, que también se mantiene arriba desde el año pasado. Entre los diez nombres más pedidos para mujeres, casi todos son cortos: solo Isabella supera las seis letras.\n\nLa tendencia general muestra que a los padres sanjuaninos les gustan los nombres breves, aunque también aparecen algunos más largos. Muchos de los nombres tienen inspiración internacional, vinculada a películas y a ficción que se ve en plataformas.\n\nEl año también tuvo un leve descenso en la cantidad de nacimientos respecto de 2025, en línea con la baja de natalidad que se registra en la provincia y en el país.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/los-nombres-mas-elegidos-bebes-sanjuaninos-denominaciones-cortas-e-inspiracion-internacional-marcan-la-tendencia-n6591985"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T08:30:31.401808-03:00"
- },
- {
-  "id": "01a4ba7989",
-  "region": "cuyo",
-  "provincia": "",
-  "titulo": "Fin de semana de calor en Mendoza: hasta 36 grados el lunes",
-  "resumen": "Después de Navidad sube el calor en Mendoza y el lunes podría llegar a 36 grados. Recién hacia la noche del lunes se esperan tormentas en el sur de la provincia.",
-  "cuerpo": "El domingo el panorama cambia: se pronostica un día caluroso, con cielo despejado y vientos del sur que después giran hacia el noreste. La máxima llegaría a 35 grados y la mínima bajaría a 20.\n\nEl lunes la temperatura sigue subiendo, con 36 grados de máxima y 22 de mínima, y vientos leves del noreste. Para ese día, lo único distinto son las tormentas que podrían aparecer de noche en el sur mendocino.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/mendoza/fin-de-semana-de-calor-en-mendoza-con-maximas-de-hasta-35-grados/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T08:30:31.401808-03:00"
- },
- {
-  "id": "fe61045da2",
-  "region": "provincias",
-  "provincia": "Neuquén",
-  "titulo": "Figueroa llega con el camino despejado a la reelección en Neuquén",
-  "resumen": "Con La Libertad Avanza sin pelear la gobernación, el voto opositor en Neuquén se dispersaría entre varias listas. Eso podría ayudar al gobernador Rolando Figueroa en las elecciones de febrero.",
-  "cuerpo": "En Neuquén, las elecciones para gobernador son el 14 de febrero, y según el análisis que leímos, el gobernador Rolando Figueroa tendría un camino bastante despejado para ser reelecto.\n\nLa clave es que La Libertad Avanza, el partido del presidente Javier Milei, decidió no competir por la gobernación. Eso hace que no se arme una pelea de dos bandos como la que Figueroa enfrentó en 2023, cuando le ganó al MPN después de 60 años. Ahora el voto opositor se reparte entre varias opciones.\n\nTambién el Movimiento Popular Neuquino y el Partido Justicialista no van a presentarse con sus propios sellos. Por eso no está claro adónde irán sus votantes históricos, y eso también puede jugar a favor del oficialismo.\n\nDe los cinco partidos de la oposición que se presentan, ninguno aparece como un rival capaz de polarizar con Figueroa. Parte del voto libertario podría ir a Jorge Sobisch o a Francisco Sánchez, y el peronismo también se divide entre distintas listas.\n\nDe todas formas, en política nada está escrito y los escenarios pueden cambiar hasta el día de la votación.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "LM Neuquén",
-    "link": "https://www.lmneuquen.com/neuquen/el-camino-electoral-rolando-figueroa-n1266258"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T08:30:31.401808-03:00"
  }
 ]
