@@ -1,16 +1,74 @@
 [
  {
-  "id": "3c020e45cf",
+  "id": "14acaf0080",
   "region": "provincias",
-  "provincia": "Córdoba",
-  "titulo": "Julián Álvarez le dedicó su primer gol del año a su hijo Amadeo",
-  "resumen": "El delantero cordobés marcó en el triunfo del Atlético de Madrid y le dedicó el tanto a Amadeo, que ese día cumplía su primer año. También hubo reacción de Emilia Ferrero en las redes sociales.",
-  "cuerpo": "Julián Álvarez, el delantero cordobés, anotó en la victoria del Atlético de Madrid y eligió dedicarle el gol a su hijo Amadeo.\n\nLa dedicatoria coincidió con el primer cumpleaños del chiquito, así que el festejo tuvo un destino muy familiar.\n\nEn las redes sociales también se vio la reacción de Emilia Ferrero frente al gol.",
+  "provincia": "Corrientes",
+  "titulo": "Corrientes: arroyos desbordados obligan a cortar tramos de varias rutas",
+  "resumen": "En Corrientes, el agua de los arroyos se metió en rutas y Vialidad restringió el tránsito en varios tramos. Hay cortes parciales y se habilitaron caminos alternativos.",
+  "cuerpo": "En Corrientes, el avance del agua de varios arroyos llevó a restringir el tránsito en distintas rutas de la provincia.\n\nPara no quedar varados, el organismo indicó rutas alternativas para quienes tengan que moverse por la zona.",
   "que_cambia": "",
   "contexto": "",
   "versiones": "",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398873-el-desborde-de-arroyos-obliga-a-restringir-el-transito-en-varias-rutas-de-corrientes"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)",
+   "Saqué el recuadro «Qué cambia para vos» (cifra o nombre sin fuente, copia o nombre de un medio)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T15:35:20.901034-03:00"
+ },
+ {
+  "id": "4c470c22a4",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Mac Allister marcó de cabeza en el final y Liverpool ganó 2 a 1 a Coventry",
+  "resumen": "Con un gol de cabeza en tiempo de descuento, Liverpool dio vuelta el partido ante Coventry y se acomodó tercero en la Premier League. El argentino suma tres goles seguidos.",
+  "cuerpo": "Liverpool sufrió en Anfield, pero ganó 2 a 1 al Coventry por la fecha 19 de la Premier League. El visitante se puso en ventaja cerca del descanso, cuando un remate de Torp se le escurrió a Alisson Becker.\n\nAl entrar Trey Nyoni, de 19 años, el equipo de Andoni Iraola empezó a mandar. Nyoni empató a los 69 minutos tras una jugada colectiva con Mac Allister y Wirtz.\n\nEl gol del triunfo llegó a los 91 minutos: Mac Allister anticipó de cabeza un córner de Szoboszlai desde la derecha. Es su tercer tanto consecutivo en la liga y el octavo de la temporada.\n\nCon el triunfo, Liverpool llegó a 36 puntos y quedó tercero, detrás de Arsenal (44) y Brighton (37).",
+  "que_cambia": "",
+  "contexto": "Mac Allister lleva ocho goles en la temporada, su mejor campaña goleadora desde que llegó al club. Su contrato vence en junio de 2028 y todavía no hay extensión confirmada.",
+  "versiones": "",
   "categoria": "deportes",
   "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/futbol/alexis-mac-allister-le-dio-a-liverpool-el-triunfo-sobre-la-hora-ante-coventry-por-la-premier-league-nid02012027/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/deportes/gol-agonico-de-mac-allister-para-dar-vuelta-el-partido-liverpool-vencio-2-1-a-coventry-y-da-pelea-en-la-premier-league-aQR2S8R7RES6"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2027-01-02T15:35:20.901034-03:00"
+ },
+ {
+  "id": "3c020e45cf",
+  "region": "provincias",
+  "provincia": "Córdoba",
+  "titulo": "Julián Álvarez hizo un gol en el arranque de 2027 y se lo dedicó a su hijo Amadeo",
+  "resumen": "El cordobés anotó en el triunfo del Atlético de Madrid 2 a 1 sobre Rayo Vallecano y le dedicó el gol a su hijo, que cumplía un año.",
+  "cuerpo": "Antes de festejar, se levantó la camiseta para mostrar una remera roja con el mensaje \"Feliz cumple, hijo. Te amo\", dedicado a Amadeo, que ese día cumplía su primer año.\n\nEl gol fue el quinto de Álvarez en la temporada, tres en la liga y dos en la Champions League, y era el primero desde el 28 de noviembre. El Atlético empató antes del descanso por un autogol de Álvaro García, y en el segundo tiempo Giuliano Simeone marcó el gol del triunfo.\n\nEl equipo quedó tercero en la tabla con 41 puntos, a dos de Real Madrid.",
+  "que_cambia": "",
+  "contexto": "Después de un 2026 difícil, marcado por su frustrado intento de pasar a Barcelona y la tensión con el Atlético, el gol es una buena señal para el delantero cordobés.",
+  "versiones": "",
+  "categoria": "deportes",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/futbol/julian-alvarez-empezo-2027-a-puro-grito-en-atletico-de-madrid-gol-y-dedicatoria-para-amadeo-en-su-nid02012027/"
+   },
    {
     "nombre": "Cba24n",
     "link": "https://www.cba24n.com.ar/deportes/el-primer-gol-de-julian-alvarez-en-2027-tuvo-un-destinatario-muy-especial_a6b392b048bba62db2be317c7"
@@ -19,7 +77,7 @@
   "resumen_con_ia": true,
   "copia_extracto_del_medio": false,
   "revisar": [
-   "Una sola fuente: verificar antes de publicar"
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
   ],
   "retenida": false,
   "publicada": "2027-01-02T14:25:31.526897-03:00"
@@ -209,35 +267,6 @@
    "Una sola fuente: verificar antes de publicar",
    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)",
    "Saqué el recuadro «Qué cambia para vos» (cifra o nombre sin fuente, copia o nombre de un medio)"
-  ],
-  "retenida": false,
-  "publicada": "2027-01-02T12:58:15.654117-03:00"
- },
- {
-  "id": "26a4e204bc",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Tras el ataque a Irán, el Gobierno pone más controles en todo el país",
-  "resumen": "Después de los ataques de Estados Unidos e Israel a Irán, el Gobierno reforzó la vigilancia en lugares sensibles de la Argentina. Prioriza la infraestructura, la comunidad judía y las embajadas extranjeras.",
-  "cuerpo": "El comunicado oficial, difundido por la Oficina del Presidente, pone el foco en tres grupos: los servicios esenciales, la comunidad judía y las sedes diplomáticas de otros países.\n\nDel lado de Irán, los medios estatales hablaron de explosiones en varias ciudades, entre ellas Teherán, Isfahán y Mashhad. Estados Unidos e Israel atacaron de madrugada, después de una tregua de varios meses, y el presidente estadounidense Donald Trump advirtió que una respuesta contra la infraestructura energética de la región tendría consecuencias fuertes.\n\nTrump también acusó a Teherán de preparar una campaña de asesinatos contra funcionarios de su gobierno y sus familias, algo que Irán no figura como confirmado en los textos. Hay versiones distintas sobre quién fue alcanzado en los bombardeos, y el líder supremo Mojtaba Jamenei no apareció en público desde que fue herido en el ataque que mató a su padre.",
-  "que_cambia": "Las fuerzas federales refuerzan la presencia en sitios de riesgo de todo el país, así que es posible ver más controles en esos lugares mientras dure la situación.",
-  "contexto": "El operativo llega después de una tregua de varios meses. Estados Unidos ya había atacado la planta nuclear de Fordo en junio de 2025, cuando el OIEA detectó uranio enriquecido al 83,7%.",
-  "versiones": "Hay versiones distintas sobre quiénes fueron los blancos de los ataques y sobre el estado de Mojtaba Jamenei.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/el-gobierno-refuerza-los-controles-en-todo-el-pais-tras-los-ataques-de-eeuu-e-israel-a-iran-nid02012027/"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/mundo/claves-ataques-eeuu-e-israel-iran-ahora_1_13770328.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
   ],
   "retenida": false,
   "publicada": "2027-01-02T12:58:15.654117-03:00"
@@ -615,15 +644,13 @@
    {
     "nombre": "Todo Jujuy",
     "link": "https://www.todojujuy.com/jujuy/jujuy-alerta-amarilla-tormentas-cuando-y-donde-se-esperan-las-lluvias-n300910"
-   },
-   {
-    "nombre": "LM Neuquén",
-    "link": "https://www.lmneuquen.com/neuquen/alerta-amarilla-tormentas-neuquen-cuando-llegaran-las-lluvias-y-que-temperatura-se-espera-n1267054"
    }
   ],
   "resumen_con_ia": true,
   "copia_extracto_del_medio": false,
-  "revisar": [],
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
   "retenida": false,
   "publicada": "2027-01-02T10:39:06.042290-03:00"
  },
@@ -1528,36 +1555,6 @@
   "publicada": "2027-01-01T21:52:55.428969-03:00"
  },
  {
-  "id": "15205ae066",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "EE.UU. e Israel atacan Irán y Teherán responde con misiles contra Israel",
-  "resumen": "Estados Unidos e Israel bombardearon varias ciudades iraníes y Teherán respondió disparando misiles contra territorio israelí. Es la primera ofensiva en más de tres meses.",
-  "cuerpo": "Los ataques se sintieron en Teherán, Mashhad, Qom, Isfahán y Karaj, donde se escucharon explosiones. En Israel sonaron las alarmas antiaéreas en todo el país y se cerró el espacio aéreo, según informaron las fuentes.\n\nLa decisión de Trump se tomó el jueves a la noche, según un funcionario de Estados Unidos, un día después de haber dicho que no había nada inminente. El primer ministro británico había pedido buscar alternativas a la acción militar. El nuevo Congreso estadounidense, con mayoría demócrata, asume el domingo y sus líderes prometieron impulsar el fin de la guerra.",
-  "que_cambia": "",
-  "contexto": "",
-  "versiones": "Hay versiones distintas sobre si el líder supremo iraní fue el blanco del ataque y sobre su situación actual.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/reportan-explosiones-en-tres-ciudades-de-iran-entre-ellas-teheran-en-medio-de-la-tension-con-estados-unidos-agPZQ6F1GHOy"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/mundo/estados-unidos-e-israel-bombardearon-teheran-ciudades-iran-respondio-misiles_1_13769746.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)",
-   "Saqué el recuadro «Para entender» (cifra o nombre sin fuente, copia o nombre de un medio)"
-  ],
-  "retenida": false,
-  "publicada": "2027-01-01T21:52:55.428969-03:00"
- },
- {
   "id": "4d70fb03c1",
   "region": "pais",
   "provincia": "",
@@ -1925,31 +1922,6 @@
   "publicada": "2027-01-01T17:29:43.613605-03:00"
  },
  {
-  "id": "37c33c892e",
-  "region": "provincias",
-  "provincia": "Neuquén",
-  "titulo": "Buscan a un joven de 20 años desaparecido en el lago Mari Menuco, en Neuquén",
-  "resumen": "Un bañista de 20 años, de apellido Condori, desapareció el viernes 1 de enero en el lago Mari Menuco, cerca de Centenario. Bomberos y Prefectura hacen el rastrillaje.",
-  "cuerpo": "En Neuquén, un operativo de búsqueda se activó tras una alerta recibida cerca de las 15:30 en el cuartel de Bomberos Voluntarios de Centenario. Según la información oficial, el joven se sumergió en el sector conocido como El Piedral y no volvió a salir a flote.\n\nEl equipo quedó a cargo del comandante Patricio Álvarez, que coordina las tareas a unos 45 kilómetros de la ciudad, junto a personal de Prefectura Naval y la Policía del Neuquén. Hasta el atardecer, los rastrillajes no habían dado resultados.\n\nEl comandante informó que en la zona había mucha gente en tablas y sin chalecos salvavidas, y que tuvieron que retirar a una familia que estaba debajo de un acantilado. Además, se señaló que El Piedral no tiene servicio de guardavidas.\n\nLa búsqueda continuaría el sábado 2 a primera hora, si el clima lo permite, ya que se anunciaron tormentas eléctricas, lluvias y granizo.",
-  "que_cambia": "Si vas al lago Mari Menuco, conviene usar chaleco salvavidas, sobre todo en el sector El Piedral, que no tiene guardavidas.",
-  "contexto": "",
-  "versiones": "",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "LM Neuquén",
-    "link": "https://www.lmneuquen.com/neuquen/desesperada-busqueda-el-lago-mari-menuco-un-banista-desaparecio-la-zona-el-piedral-n1267019"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2027-01-01T17:29:43.613605-03:00"
- },
- {
   "id": "8663e01bc3",
   "region": "provincias",
   "provincia": "Misiones",
@@ -2012,60 +1984,6 @@
   "revisar": [
    "Una sola fuente: verificar antes de publicar"
   ],
-  "retenida": false,
-  "publicada": "2027-01-01T16:38:36.393252-03:00"
- },
- {
-  "id": "40d8cd4515",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Mataron a un policía de la Ciudad en un intento de robo en La Matanza",
-  "resumen": "Federico Agustín Salazar, de 27 años, fue asesinado la noche de Año Nuevo frente a su casa. Ya hay dos detenidos con pistolas 9 milímetros.",
-  "cuerpo": "El crimen ocurrió a las 22.27 en Parral y Montañeses, en San Justo, partido de La Matanza, provincia de Buenos Aires. Salazar estaba de franco y salía de su casa en su auto junto a su novia cuando un grupo de delincuentes intentó robarle el vehículo. Según fuentes judiciales, le dispararon ocho balazos al auto; la Policía informó que el policía alcanzó a usar su pistola reglamentaria.\n\nLa novia presenció todo y una cámara de seguridad registró parte de la secuencia. Según el informe preliminar, la víctima recibió un solo disparo, en el tórax, que le causó la muerte. El fiscal Adrián Arribas espera la autopsia para saber cuántas heridas tuvo.\n\nPara identificar a los autores, la Policía encontró un Volkswagen Golf negro robado en Villa Luzuriaga, abandonado en La Tablada. Según el rastreo satelital, el auto estuvo ocho minutos frente a una casa del barrio Almafuerte de San Justo. Fuentes judiciales indicaron que en un allanamiento en Villa Palito se detuvo a dos sospechosos con dos pistolas 9 milímetros.\n\nEl jefe de Gobierno porteño, Jorge Macri, expresó sus condolencias a la familia y a los compañeros de Salazar y dijo que no van a parar hasta que los asesinos estén presos.",
-  "que_cambia": "",
-  "contexto": "",
-  "versiones": "Hay versiones distintas sobre el nombre de la víctima, que algunos mensajes escriben con una letra diferente en el apellido.",
-  "categoria": "policiales",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/seguridad/en-un-intento-de-robo-mataron-a-un-oficial-de-la-policia-de-la-ciudad-delante-de-su-novia-en-la-nid01012027/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/sociedad/asesinaron-a-un-policia-de-la-ciudad-en-un-intento-de-robo-frente-a-su-casa-en-la-matanza-arpS92A91GW7"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2027-01-01T16:38:36.393252-03:00"
- },
- {
-  "id": "fe5cbc3d52",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Cierra la estación Ángel Gallardo de la Línea B por unos tres meses",
-  "resumen": "Desde el lunes 4 de enero la parada no va a funcionar por obras de renovación que durarán alrededor de tres meses. Es una de cinco estaciones cerradas por obras al mismo tiempo.",
-  "cuerpo": "La Ciudad de Buenos Aires informó que la estación Ángel Gallardo, de la Línea B del subte, va a estar cerrada desde el lunes 4 de enero durante aproximadamente tres meses. Los trabajos, que hasta ahora se hacían fuera del horario de servicio, buscan que la parada sea más cómoda, ordenada y luminosa, y que sea más fácil moverse por ella.\n\nLas obras incluyen impermeabilización e inyección de juntas para frenar las filtraciones, pintura, cambio de pisos, luces LED, nueva señalética fija y digital, y señalización braille en pasamanos y pórticos. También se renovarán revestimientos, molinetes, puertas de emergencia y el mobiliario del andén, como bancos y cestos, y se sumarán puntos de atención al pasajero en las bocas de acceso y en las boleterías.\n\nUn equipo de restauradores va a recuperar los murales de la estación, con criterios que bajan de organismos porteños de patrimonio y de un organismo nacional que protege monumentos y bienes históricos.\n\nCon Ángel Gallardo ya son cinco las estaciones de subte cerradas por obras al mismo tiempo: también están cerradas Lavalle e Independencia en la Línea C, y General Urquiza y Entre Ríos en la Línea E. En el plan, hasta ahora se terminaron 22 estaciones de las líneas A, B, C, D y E, entre ellas Malabia, Medrano, Carlos Gardel, Pasteur-AMIA, Pueyrredón y Uruguay.",
-  "que_cambia": "Si usás la Línea B, la parada Ángel Gallardo no va a funcionar desde el lunes 4 de enero por unos tres meses, así que conviene planificar el recorrido con anticipación.",
-  "contexto": "Las obras ya venían avanzando desde meses antes, fuera del horario de servicio, y el plan suma 22 estaciones terminadas.",
-  "versiones": "",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/sociedad/cierra-la-estacion-angel-gallardo-de-la-linea-b-desde-cuando-y-por-cuanto-tiempo-nid01012027/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/ciudad-de-buenos-aires/la-estacion-angel-gallardo-de-la-linea-b-cierra-por-tres-meses-por-obras-de-renovacion-a50-jsm-aHRbe7d612cl"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
   "retenida": false,
   "publicada": "2027-01-01T16:38:36.393252-03:00"
  },
@@ -2706,28 +2624,6 @@
   "publicada": "2027-01-01T12:16:45.587350-03:00"
  },
  {
-  "id": "7252d42401",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Nació Xamira, la primera bebé del 2027 en San Juan",
-  "resumen": "Xamira llegó al mundo a las 4:48 del 1 de enero en el Hospital Rawson y es la primera sanjuanina del año. Mamá y bebé están bien.",
-  "cuerpo": "La beba pesó 2,740 kilos al nacer, después de cumplir 39 semanas de embarazo. Es hija de Gabriela Peralta.\n\nSegún informó el propio centro de salud, tanto la pequeña como su mamá están en buen estado, algo que se confirmó con los datos del hospital.\n\nCon su llegada, Xamira se quedó con el título de primera bebé del año en la provincia, una noticia que arrancó 2027 con una nota linda para la familia y para toda la comunidad.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/xamira-la-primera-bebe-del-2027-san-juan-n6592556"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2027-01-01T11:23:36.918705-03:00"
- },
- {
   "id": "9c20ca75ff",
   "region": "provincias",
   "provincia": "Neuquén",
@@ -2814,33 +2710,6 @@
   ],
   "retenida": false,
   "publicada": "2027-01-01T11:23:36.918705-03:00"
- },
- {
-  "id": "78180c88f4",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Ciberataque a Prisma: bloquean tarjetas por compras online y qué hacer",
-  "resumen": "Un ataque informático a Prisma, la procesadora de pagos más grande del país, obligó a varios bancos a bloquear tarjetas para compras por internet. Se estima que podrían ser cerca de un millón.",
-  "cuerpo": "Un acceso no autorizado a los sistemas de Prisma Medios de Pago comprometió datos de tarjetas Visa, Mastercard y American Express. Según estimaciones del sector financiero, la filtración podría alcanzar a cerca de un millón de tarjetas, pero la empresa todavía no informó oficialmente cuántos clientes fueron afectados.\n\nLos bancos que ya empezaron a avisar a sus clientes son el Banco Nación, Santander, Banco Provincia e ICBC, entre otros. Algunas publicaciones también mencionaron entidades del Grupo Petersen, que incluye al Banco San Juan, pero no hubo una confirmación oficial de esa entidad sobre cuántos clientes quedaron alcanzados. Que un banco aparezca mencionado no quiere decir que todas sus tarjetas estén comprometidas.\n\nLas restricciones se concentran en las compras por internet. Según se informó, en muchos casos se puede seguir pagando en comercios con la tarjeta física, con pagos sin contacto y con billeteras digitales como MODO. Las limitaciones varían según el banco y cada tarjeta.\n\nLos bancos ya empezaron a reponer los plásticos comprometidos, que cambian de número, vencimiento y código de seguridad. Mientras tanto, se recomienda revisar los últimos consumos en el home banking o la app oficial y desconfiar de mensajes, llamados o correos que pidan claves o códigos.",
-  "que_cambia": "Si tenés tarjeta de un banco alcanzado, revisá tus consumos y consultá con tu banco si tu tarjeta está incluida. No compartas claves ni códigos, ni abras enlaces de mensajes sospechosos.",
-  "contexto": "",
-  "versiones": "Hay versiones distintas sobre la cantidad de tarjetas afectadas, ya que Prisma todavía no dio un número oficial.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/ciberataque-a-prisma-bloquearon-miles-de-tarjetas-de-credito-en-argentina-que-deben-hacer-los-usuarios_1798807393"
-   },
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/argentina/hackearon-prisma-y-bloquearon-miles-tarjetas-credito-argentina-una-filtracion-datos-n6592554"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2027-01-01T10:28:49.330837-03:00"
  },
  {
   "id": "bf02e1ac3f",
@@ -2973,28 +2842,6 @@
   ],
   "retenida": false,
   "publicada": "2027-01-01T10:28:49.330837-03:00"
- },
- {
-  "id": "3cad6a06fd",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Viernes de Año Nuevo en San Juan: calor de hasta 32 grados y chance de tormentas de noche",
-  "resumen": "Según el Servicio Meteorológico Nacional, el 1 de enero va a ser caluroso en San Juan, con máxima de 32 grados. Hacia la noche podrían aparecer tormentas aisladas.",
-  "cuerpo": "El Servicio Meteorológico Nacional anticipa que el viernes 1 de enero arranca con una mínima de 22 grados. Durante la mañana el cielo estaría algo nublado y el termómetro rondaría los 25 grados, con viento del sur suave.\n\nPor la tarde llega el pico de calor, con 32 grados y cielo mayormente nublado. El viento seguiría del sur, con velocidades parecidas a las de la mañana.\n\nPara la noche el panorama cambia: el organismo prevé tormentas aisladas, con una probabilidad de lluvia de entre 10% y 40%. La temperatura bajaría a unos 30 grados y el viento rotaría hacia el este, con ráfagas de entre 13 y 22 kilómetros por hora.\n\nSi vas a salir a festejar o a pasar la noche al aire libre, conviene estar atento a cómo evoluciona el cielo después de las 22 horas.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/como-estara-el-tiempo-san-juan-este-viernes-ano-nuevo-n6592548"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2027-01-01T09:05:03.484938-03:00"
  },
  {
   "id": "f4ee3db7c8",
@@ -3163,28 +3010,6 @@
    {
     "nombre": "Primera Edición",
     "link": "https://www.primeraedicion.com.ar/nota/101173497/rally-misionero-2027-el-argentino-no-volvera-a-misiones/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2027-01-01T08:12:23.287637-03:00"
- },
- {
-  "id": "d2568677f4",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Milei prometió menos inflación y que el sueldo rinda más en 2027",
-  "resumen": "En su mensaje de fin de año, el Presidente dijo que en 2027 habrá menos inflación y que los salarios recuperarán poder de compra.",
-  "cuerpo": "Javier Milei compartió en redes un mensaje de fin de año en el que aseguró que en 2027 bajará la inflación y que los sueldos volverán a ganar terreno frente a los precios. También agradeció el esfuerzo de las familias argentinas para que las cuentas del Estado estén en equilibrio, es decir, que el Gobierno gaste menos de lo que recauda.\n\nEl Presidente reconoció que todavía hay millones de personas que esperan que la mejora llegue a sus casas. En un video con la consigna \"Vamos 2027\", donde se ven escenas de actos y caravanas, dijo que va a seguir trabajando para que el país sea más libre y que no piensa volver atrás en el rumbo que eligió.\n\nSegún se informó, el mensaje salió desde la quinta de Olivos, donde Milei recibe el Año Nuevo y se queda hasta el lunes, cuando retomaría su agenda pública.\n\nEn la misma jornada, el Ente Regulador del Gas y la Electricidad dio el aval formal para que Edenor compre el 70% de Metrogas por US$780 millones, según la resolución 1177/2026 publicada en el Boletín Oficial.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/"
    }
   ],
   "resumen_con_ia": true,
@@ -3535,28 +3360,6 @@
   ],
   "retenida": false,
   "publicada": "2026-12-31T20:59:01.432446-03:00"
- },
- {
-  "id": "6b177c433f",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "El trencito del Parque de Mayo será gratis en Año Nuevo",
-  "resumen": "Del 1 al 3 de enero de 2027, el trencito del Parque de Mayo va a funcionar sin costo para familias y chicos. Es una buena excusa para pasear al aire libre después de las fiestas.",
-  "cuerpo": "El trencito del Parque de Mayo, uno de los paseos más tradicionales de San Juan, volverá a andar durante los primeros tres días de 2027 y los viajes van a ser gratuitos.\n\nEl horario será de 19 a 23 horas los días 1, 2 y 3 de enero. Cada viaje dura unos 20 minutos y entran hasta 16 pasajeros por vuelta. Los chicos tienen que subir acompañados por sus padres.\n\nLa formación sale desde la estación, que quedó renovada, y recorre distintos sectores del parque antes de volver para arrancar otro recorrido.\n\nEl trencito volvió a funcionar gracias a las obras de remodelación del Parque de Mayo. Se recuperaron las vías, se renovaron la estación y los andenes, y se sumaron iluminación, señalización y barreras de seguridad.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/un-paseo-disfrutar-familia-el-trencito-del-parque-mayo-circulara-gratis-ano-nuevo-n6592543"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-31T20:03:14.519197-03:00"
  },
  {
   "id": "c83312465b",
@@ -4302,30 +4105,6 @@
   "publicada": "2026-12-31T12:15:52.770040-03:00"
  },
  {
-  "id": "1faac3cd73",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Leandro Paredes fue elegido Rey de América 2026 y es el primer xeneize en 22 años",
-  "resumen": "El volante de Boca ganó la encuesta del diario uruguayo El País con 70 votos de periodistas de 16 países. Es el primer jugador del club en llevarse el premio desde Carlos Tevez en 2004.",
-  "cuerpo": "Leandro Paredes cerró el 2026 con un premio que lo pone en lo más alto del fútbol sudamericano. La encuesta 'América le responde a El País', que ya va por su edición 41, la respondieron 250 periodistas de 16 países de la región, y el volante de Boca se quedó con 70 votos, es decir, el 28% del total.\n\nDetrás quedaron el paraguayo Gustavo Gómez, de Palmeiras, con 49 votos; el argentino José Manuel López, con 46; y Lionel Messi, con 41. Sobre el tema de Messi, se informó que sigue sin levantar un premio de este tipo en toda su carrera.\n\nEl año de Paredes fue muy intenso. Con Boca ganó la Copa Sudamericana, la Copa Argentina y la Tabla Anual en el segundo semestre, y con la Selección llegó a la final del Mundial 2026, que perdió ante España 1-0. En lo individual, jugó 46 partidos, marcó 5 goles y dio 8 asistencias.\n\nPor Boca, la última vez que un jugador del club se llevó el galardón fue Carlos Tevez en 2004. Antes lo habían ganado Martín Palermo en 1998 y Juan Román Riquelme en 2001.\n\nEl equipo ideal del continente también tuvo fuerte presencia xeneize, con Facundo Herrera, Miguel Merentiel, Lautaro Blanco y el propio Paredes.",
-  "categoria": "deportes",
-  "fuentes": [
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/deportes/leandro-paredes-fue-elegido-rey-de-america-2026-y-corto-con-una-sequia-de-22-anos-para-boca-aE4NR0G7dt07"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/deportes/leandro-paredes-elegido-nuevo-rey-america_1_13768076.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-31T12:15:52.770040-03:00"
- },
- {
   "id": "7b848b17f5",
   "region": "sanjuan",
   "provincia": "",
@@ -4864,28 +4643,6 @@
    {
     "nombre": "Diario de Cuyo",
     "link": "https://www.diariodecuyo.com.ar/san-juan/ni-el-calor-casi-40c-lo-freno-el-papa-noel-ruedas-se-robo-todas-las-miradas-los-personajes-del-ano-n6592116"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-31T07:14:59.812723-03:00"
- },
- {
-  "id": "e56449c68e",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Personajes del Año 2026: así fue el encuentro en el Teatro",
-  "resumen": "Se hizo el encuentro de los Personajes del Año 2026 en San Juan, con charlas y buenos momentos entre los convocados.",
-  "cuerpo": "El encuentro de los Personajes del Año 2026 se hizo en el Teatro y reunió a los convocados por la organización, que compartieron charlas durante toda la jornada.\n\nEntre los presentes aparecen el gobernador Marcelo Orrego, junto a integrantes de la organización del evento. Según el material de fotos publicado, también estuvieron Carlos Ludueña, padre de Papá Noel solidario, y Bruno, hijo de Cecilia Olivares.\n\nLa producción fotográfica del evento estuvo a cargo de Daniel Arias, que registró los momentos de la jornada en imágenes.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/personajes-del-ano-2026-las-mejores-postales-del-encuentro-el-teatro-n6592430"
    }
   ],
   "resumen_con_ia": true,
@@ -5441,30 +5198,6 @@
   "publicada": "2026-12-30T21:02:29.914073-03:00"
  },
  {
-  "id": "080c913420",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "La Justicia frenó por ahora la eliminación del Estatuto del Periodista",
-  "resumen": "Un juez laboral suspendió la derogación del Estatuto del Periodista, que iba a regir desde el 1 de enero de 2027. La medida vale solo para las partes del juicio.",
-  "cuerpo": "El miércoles 30 de diciembre, el Juzgado Nacional de Primera Instancia del Trabajo N° 27, a cargo del juez subrogante Sergio Raúl Micheloud, aceptó un pedido de medida cautelar presentado por el Sindicato de Prensa de Buenos Aires (SiPreBA). Con eso quedan frenados los artículos 197 y 212 de la Ley 27.802, la reforma laboral, que iban a dejar sin efecto el Estatuto del Periodista Profesional (Ley 12.908) y el estatuto de empleados administrativos de empresas periodísticas (Decreto Ley 13.839/46).\n\nLa suspensión es provisoria y alcanza solo a quienes son parte del expediente, hasta que haya una sentencia de fondo. Por eso no cambia nada de manera general para todos los periodistas del país. El Ministerio Público Fiscal emitió el mismo día un dictamen que avala que el caso lo resuelva la Justicia del Trabajo.\n\nSegún el juez, la derogación afectaría en principio la jornada limitada, las licencias, las vacaciones y la protección contra despidos arbitrarios, garantías que el sector tiene desde hace décadas por los convenios colectivos 301/75 y 124/75. También advirtió que, si no se suspendía, una eventual sentencia final podría volverse inútil y dejar daños difíciles de reparar.\n\nEl antecedente es que el 22 de diciembre Diputados no logró los dos tercios necesarios para tratar un proyecto que prorrogaba por seis meses ambos estatutos y que ya tenía media sanción del Senado. Tras ese resultado, el gremio fue a la Justicia. El sindicato sostiene que los artículos cuestionados afectan la estabilidad laboral, la libertad de expresión y la negociación colectiva.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/la-justicia-suspendio-la-derogacion-del-estatuto-del-periodista-a-horas-de-su-entrada-en-vigencia-axtOn9P7bESW"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/politica/justicia-laboral-suspendio-derogacion-estatuto-periodista_1_13767190.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-30T21:02:29.914073-03:00"
- },
- {
   "id": "c9c3ca2799",
   "region": "pais",
   "provincia": "",
@@ -5575,6 +5308,38 @@
   "publicada": "2026-12-30T20:28:13.260283-03:00"
  },
  {
+  "id": "cf0b78a5cf",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Frenan la derogación del Estatuto del Periodista, pero solo para algunas partes",
+  "resumen": "La Justicia laboral suspendió por ahora el fin del Estatuto del Periodista, que iba a caer el 1 de enero. El freno rige solo para los que están en el expediente, hasta que haya sentencia de fondo.",
+  "cuerpo": "A dos días de que el Estatuto del Periodista dejara de regir, un juzgado laboral de Buenos Aires frenó su derogación. La decisión la tomó un juez subrogante a pedido del sindicato de prensa bonaerense SiPreBA, que pidió una medida cautelar para que no se aplicaran dos artículos de la ley de Modernización Laboral.\n\nEl freno no es general. Según el propio fallo, la suspensión vale solo para las partes que están en el juicio, y se mantendrá hasta que haya una sentencia definitiva. Eso quiere decir que el resto de los periodistas del país todavía no tiene esa protección por este fallo, y que hay otros planteos parecidos en La Plata, Córdoba, Santa Fe, Rosario y Tucumán.\n\nEl juez no decidió si la derogación es constitucional, que es el fondo de la discusión. Sí consideró que la jornada limitada, las licencias, las vacaciones y la protección contra despidos podían verse afectadas, y que si la norma se aplicaba y luego se anulaba, el daño sería difícil de reparar.\n\nEl Estatuto, sancionado en 1946, limita la jornada a 36 horas semanales y suma seis sueldos a la indemnización por despido sin causa. Además, la medida es provisoria y puede cambiar si aparecen nuevos elementos en la causa.\n\nEl Senado había dado media sanción a una prórroga hasta junio de 2027, pero en Diputados no alcanzó la mayoría especial que pedía el trámite para tratarla sobre tablas, por lo que el fallo judicial fue la única vía que quedó para frenar la caída.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/la-justicia-suspendio-la-derogacion-del-estatuto-del-periodista-nid30122026/"
+   },
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/suspenden-la-derogacion-del-estatuto-del-periodista-que-regia-desde-enero_1798664276"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/la-justicia-suspendio-la-derogacion-del-estatuto-del-periodista-a-horas-de-su-entrada-en-vigencia-axtOn9P7bESW"
+   },
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/politica/justicia-laboral-suspendio-derogacion-estatuto-periodista_1_13767190.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-30T19:32:11.576949-03:00"
+ },
+ {
   "id": "4a022d78b4",
   "region": "sanjuan",
   "provincia": "",
@@ -5663,38 +5428,6 @@
   "publicada": "2026-12-30T19:32:11.576949-03:00"
  },
  {
-  "id": "cf0b78a5cf",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Frenan la derogación del Estatuto del Periodista, pero solo para algunas partes",
-  "resumen": "La Justicia laboral suspendió por ahora el fin del Estatuto del Periodista, que iba a caer el 1 de enero. El freno rige solo para los que están en el expediente, hasta que haya sentencia de fondo.",
-  "cuerpo": "A dos días de que el Estatuto del Periodista dejara de regir, un juzgado laboral de Buenos Aires frenó su derogación. La decisión la tomó un juez subrogante a pedido del sindicato de prensa bonaerense SiPreBA, que pidió una medida cautelar para que no se aplicaran dos artículos de la ley de Modernización Laboral.\n\nEl freno no es general. Según el propio fallo, la suspensión vale solo para las partes que están en el juicio, y se mantendrá hasta que haya una sentencia definitiva. Eso quiere decir que el resto de los periodistas del país todavía no tiene esa protección por este fallo, y que hay otros planteos parecidos en La Plata, Córdoba, Santa Fe, Rosario y Tucumán.\n\nEl juez no decidió si la derogación es constitucional, que es el fondo de la discusión. Sí consideró que la jornada limitada, las licencias, las vacaciones y la protección contra despidos podían verse afectadas, y que si la norma se aplicaba y luego se anulaba, el daño sería difícil de reparar.\n\nEl Estatuto, sancionado en 1946, limita la jornada a 36 horas semanales y suma seis sueldos a la indemnización por despido sin causa. Además, la medida es provisoria y puede cambiar si aparecen nuevos elementos en la causa.\n\nEl Senado había dado media sanción a una prórroga hasta junio de 2027, pero en Diputados no alcanzó la mayoría especial que pedía el trámite para tratarla sobre tablas, por lo que el fallo judicial fue la única vía que quedó para frenar la caída.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/la-justicia-suspendio-la-derogacion-del-estatuto-del-periodista-nid30122026/"
-   },
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/suspenden-la-derogacion-del-estatuto-del-periodista-que-regia-desde-enero_1798664276"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/la-justicia-suspendio-la-derogacion-del-estatuto-del-periodista-a-horas-de-su-entrada-en-vigencia-axtOn9P7bESW"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/politica/justicia-laboral-suspendio-derogacion-estatuto-periodista_1_13767190.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-30T19:32:11.576949-03:00"
- },
- {
   "id": "e514faf511",
   "region": "cuyo",
   "provincia": "San Luis",
@@ -5761,34 +5494,6 @@
   "publicada": "2026-12-30T18:32:08.868352-03:00"
  },
  {
-  "id": "e9a4132e37",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "La Justicia frenó la derogación del Estatuto del Periodista para los casos en juego",
-  "resumen": "Un juez laboral suspendió el fin del Estatuto del Periodista que iba a regir desde el 1 de enero. La medida vale solo para las partes del juicio hasta que haya sentencia definitiva.",
-  "cuerpo": "La Justicia Nacional del Trabajo suspendió la derogación del Estatuto del Periodista Profesional y del régimen de empleados administrativos de empresas periodísticas, que iba a empezar a regir el 1 de enero de 2027 por la reforma laboral del Gobierno nacional. La decisión la tomó el juez subrogante Sergio Raúl Micheloud, del Juzgado del Trabajo N° 27, a pedido del Sindicato de Prensa de Buenos Aires (SiPreBA).\n\nLa suspensión rige solo para las partes que están en el juicio, no para todos los periodistas del país, y se mantiene hasta que haya una sentencia de fondo. El juez no decidió todavía si las derogaciones son constitucionales, que es la discusión central.\n\nEl Estatuto, de 1946, fija una jornada de 36 horas semanales y suma seis sueldos a la indemnización por despido sin causa. Según el juez, esos derechos, junto con las licencias y las vacaciones, podían perderse si la norma caía antes de una sentencia.\n\nEl frente legislativo había quedado trabado: en Diputados, una prórroga no alcanzó los dos tercios necesarios para tratarse sobre tablas el 22 de diciembre. Por eso el caso pasó a la Justicia, que tiene un trámite rápido, aunque la medida es provisoria y puede cambiar si aparecen nuevos elementos.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/la-justicia-suspendio-la-derogacion-del-estatuto-del-periodista-nid30122026/"
-   },
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/suspenden-la-derogacion-del-estatuto-del-periodista-que-regia-desde-enero_1798664276"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/politica/justicia-laboral-suspendio-derogacion-estatuto-periodista_1_13767190.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-30T18:32:08.868352-03:00"
- },
- {
   "id": "e8fc9cd3ec",
   "region": "pais",
   "provincia": "",
@@ -5837,28 +5542,6 @@
   "revisar": [],
   "retenida": false,
   "publicada": "2026-12-30T18:32:08.868352-03:00"
- },
- {
-  "id": "82f8f4d09c",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "SUBE: en enero sube el saldo negativo permitido y cuesta más la tarjeta",
-  "resumen": "Desde el 5 de enero de 2027 se puede viajar con hasta $2.000 en negativo, y desde el 1 de enero la tarjeta física sale $2.800. Aplica en todo el país, también en San Juan.",
-  "cuerpo": "Los cambios en la tarjeta SUBE llegan a partir de 2027 y valen para todo el país, así que quienes viajan en colectivo por San Juan también los van a sentir. Según informó el Ministerio de Gobierno, con una disposición de Nación Servicios, el saldo de emergencia sube a un tope de $2.000 en negativo. La idea es que, cuando se te acaba la plata, igual puedas subir al colectivo y recién pagues ese monto en tu próxima recarga.\n\nPor otro lado, el plástico también se encarece. Desde el 1 de enero, Nación Servicios actualizó el precio de la tarjeta física en los puntos de venta habilitados, que pasa a costar $2.800.\n\nPara no quedarte sin viaje, la recarga se puede hacer en forma presencial en los lugares habilitados o de manera electrónica, con la app SUBE, cajeros automáticos, homebanking o billeteras virtuales. Si cargás de forma electrónica, tenés que acreditar el saldo antes de viajar o al momento de hacerlo, ya sea apoyando la tarjeta en el celular con NFC o usando Carga a Bordo, avisando antes al chofer.\n\nTambién podés pagar el pasaje sin tarjeta física: con tarjetas de crédito, débito o prepagas sin contacto adheridas, o con celulares y relojes inteligentes que tengan NFC asociados a esas tarjetas.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/cambios-la-tarjeta-sube-enero-sube-el-saldo-negativo-y-el-precio-del-plastico-n6592456"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-30T17:36:09.470348-03:00"
  },
  {
   "id": "0bdf0e01ba",
@@ -5990,58 +5673,6 @@
   "copia_extracto_del_medio": false,
   "revisar": [
    "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-30T16:43:18.093097-03:00"
- },
- {
-  "id": "231f7c08f6",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "La Justicia frenó la derogación del Estatuto del Periodista para los que litigan",
-  "resumen": "Un juez laboral suspendió por ahora la eliminación del Estatuto del Periodista, que iba a caer el 1 de enero. La medida vale solo para las partes del caso y no define si la derogación es constitucional.",
-  "cuerpo": "El juez aclaró que la suspensión rige solo para las partes del expediente y hasta que haya una sentencia definitiva. Es decir, por ahora no cambia nada para el resto de los periodistas del país.\n\nPara frenarla, el magistrado alcanzó con que el reclamo fuera verosímil. Destacó que están en juego la jornada de 36 horas semanales, las licencias, las vacaciones y la protección frente al despido, y que una sentencia posterior perdería utilidad si la derogación se hacía efectiva.\n\nEl Estatuto tenía un plazo de vida que se venía negociando. El Senado aprobó una prórroga, pero en Diputados no alcanzó la mayoría especial que se necesitaba el 22 de diciembre, así que el reclamo pasó a la Justicia.\n\nLa medida es provisoria y puede cambiar si cambian las circunstancias. El expediente seguirá por la vía sumarísima, más rápida.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/la-justicia-suspendio-la-derogacion-del-estatuto-del-periodista-nid30122026/"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/politica/justicia-laboral-suspendio-derogacion-estatuto-periodista_1_13767190.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-30T16:43:18.093097-03:00"
- },
- {
-  "id": "ce8cfa59f1",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Con DNI y credencial física seguís retirando medicamentos del PAMI en las farmacias",
-  "resumen": "El PAMI aseguró que el sistema de entrega no cambia y que la credencial digital llegará de a poco como una opción más. La cobertura tampoco se modifica.",
-  "cuerpo": "Si sos afiliado al PAMI, podés seguir yendo a la farmacia con tu DNI y la credencial de papel, sin tener que usar el celular ni la app Mi PAMI. Así lo aclaró el organismo en un comunicado, donde remarcó que la forma de retirar los medicamentos no se toca.\n\nLo que viene es una modalidad nueva con credencial digital, que se va a sumar de a poco en las farmacias de todo el país. Quien quiera usarla podrá mostrar su DNI y el token de la credencial desde la app, pero solo en los locales que ya tengan habilitado ese mecanismo. Mientras dure la implementación, las dos formas van a convivir.\n\nEl PAMI también precisó que, con la receta electrónica vigente, ninguna farmacia puede negarte un medicamento por no tener la credencial digital. Los descuentos y los requisitos médicos siguen igual.\n\nSi tenés dudas, podés llamar sin costo al 138 o acercarte a la oficina del PAMI más cercana.",
-  "categoria": "salud",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/pami-aclaro-que-los-afiliados-podran-seguir-retirando-los-medicamentos-como-hasta-ahora_1798642371"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/nea/pami-aclaro-que-los-afiliados-podran-seguir-retirando-los-medicamentos-como-hasta-ahora-akZWn2q2rIBt"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
   ],
   "retenida": false,
   "publicada": "2026-12-30T16:43:18.093097-03:00"
@@ -6322,28 +5953,6 @@
   "publicada": "2026-12-30T13:38:44.306504-03:00"
  },
  {
-  "id": "3a11f6940c",
-  "region": "cuyo",
-  "provincia": "San Luis",
-  "titulo": "La Terminal de La Toma estrena mejoras y dos cajeros automáticos nuevos",
-  "resumen": "En San Luis, el gobernador Claudio Poggi inauguró las mejoras de la Terminal de Ómnibus de La Toma, que suma dos cajeros del Banco Nación pedidos desde hace tiempo.",
-  "cuerpo": "Justo antes de que arranque el año nuevo, el gobernador Claudio Poggi visitó La Toma, en San Luis, para habilitar el edificio de la Terminal de Ómnibus con obras que, desde este miércoles, ya se pueden usar.\n\nEl secretario de Transporte, Víctor Cianchino, contó que el trabajo viene desde hace tres años y que incluyó pintura, reparación del aire acondicionado, nuevas boleterías y locales comerciales. Según detalló, la intervención también alcanzó al sistema eléctrico, la iluminación, los espacios comunes, las plataformas y las cámaras de seguridad.\n\nEn el edificio hay 10 locales comerciales, seis dependencias del Estado y cuatro oficinas de Transporte. Cianchino explicó que llegan 30 colectivos por día, 24 interurbanos y seis nacionales, y que pasan por la terminal casi 300 personas.\n\nLa novedad más esperada por los vecinos son los dos cajeros del Banco Nación, instalados adentro del edificio. Cianchino recordó que antes había cajeros en un tráiler, con problemas de acceso. La Provincia se va a encargar del mantenimiento, la higiene y la limpieza de los equipos, y también se hicieron cambios para que personas con movilidad reducida puedan usarlos, con una rampa.\n\nEl gobierno dijo que la idea es seguir mejorando las instalaciones para quienes las usan todos los días y para los turistas que lleguen a la zona.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "Agencia de Noticias San Luis",
-    "link": "https://agenciasanluis.com/2026/12/30/1247907-el-gobernador-corto-las-cintas-y-habilito-las-mejoras-edilicias-de-la-terminal-de-omnibus-de-la-toma/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-30T13:38:44.306504-03:00"
- },
- {
   "id": "7b4eb846d1",
   "region": "cuyo",
   "provincia": "San Luis",
@@ -6573,30 +6182,6 @@
   "publicada": "2026-12-30T12:41:06.791773-03:00"
  },
  {
-  "id": "8d1e552ac4",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Temporal de granizo y lluvia en Córdoba: inundaciones, cortes de luz y un auto llevado por el río",
-  "resumen": "En Córdoba, una tormenta con granizo dejó calles anegadas, barrios sin luz y una camioneta arrastrada por la crecida del río Suquía. Se pidieron cortes en la Costanera por el riesgo.",
-  "cuerpo": "La tormenta llegó la noche del martes, después de un día de mucho calor, cuando entró un frente frío. En pocas horas cayó una lluvia muy fuerte acompañada de granizo, viento y actividad eléctrica. Según las estaciones meteorológicas, en el campo experimental de la UCC se juntaron 43,6 milímetros de agua entre las 20:35 y las 21:10. En Ciudad Universitaria se midieron 34,4 milímetros y cerca de Villa Argentina, 27,6. También llovió fuerte en Cañada del Sauce, La Lagunilla y Alta Gracia.\n\nLa crecida del Suquía obligó a la Municipalidad de Córdoba a cortar el tránsito en varios tramos de la Costanera, como medida preventiva para quienes circulaban cerca del río. Lo que más llamó la atención fue una Volkswagen Amarok blanca que se movía dentro del cauce, cerca del puente Maldonado. Todavía no se sabe cómo terminó ahí el vehículo ni si había personas adentro.\n\nLa luz también se cortó en varios barrios. La Empresa Provincial de Energía de Córdoba informó que ya volvió el servicio en Residencial San Roque, Ameghino Norte, Los Granados y sectores de Manantiales, mientras seguían los trabajos en Villa Adela, Las Playas, Villa Aspacia y Estación Flores. Hubo reclamos de otras zonas de la ciudad.\n\nEl Servicio Meteorológico Nacional mantuvo las alertas para el miércoles: naranja por tormentas en la ciudad de Córdoba y el norte provincial, y amarilla por vientos en el resto de la provincia. Se esperaba una baja de temperatura.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/argentina/un-fuerte-temporal-granizo-azoto-cordoba-inundaciones-cortes-luz-y-una-camioneta-arrastrada-el-rio-n6592398"
-   },
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/un-fuerte-temporal-de-granizo-y-lluvia-azoto-a-cordoba-inundaciones-cortes-de-luz-y-una-camioneta-arrastrada-por-el-rio_1798626300"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-30T12:41:06.791773-03:00"
- },
- {
   "id": "db0bc970aa",
   "region": "provincias",
   "provincia": "Jujuy",
@@ -6802,21 +6387,25 @@
   "publicada": "2026-12-30T10:51:55.186596-03:00"
  },
  {
-  "id": "3265600461",
-  "region": "sanjuan",
+  "id": "2b5e69dab7",
+  "region": "pais",
   "provincia": "",
-  "titulo": "Jubilaciones suben 1,52% en enero: la mínima queda en $460.694,41",
-  "resumen": "La ANSES oficializó un aumento del 1,52% para jubilaciones, pensiones y asignaciones familiares en enero. Con el bono de $70.000, la jubilación mínima pasa de $530.000.",
-  "cuerpo": "El aumento sale de la inflación del último mes y se aplica a todas las jubilaciones y pensiones del sistema previsional. Según la Resolución 347/2026 de la ANSES, publicada en el Boletín Oficial, la jubilación mínima queda en $460.694,41 y la máxima en $3.100.037,10.\n\nA la mínima se le suma el bono extraordinario de $70.000 que confirmó el Gobierno para quienes cobran los haberes más bajos, así que quienes cobran la mínima llegan a $530.694,41. La Pensión Universal para el Adulto Mayor queda en $368.555,53 y la Prestación Básica Universal en $210.746,66.\n\nEl mismo porcentaje se aplica a las asignaciones familiares, según la Resolución 349/2026. La Asignación Universal por Hijo y la Asignación Universal por Embarazo pasan a $165.554, y la asignación por hijo del primer rango de ingresos queda en $82.789.\n\nOjo que las familias con ingresos mayores a $3.393.624 quedan afuera del cobro de asignaciones familiares. Los nuevos montos rigen para los pagos de enero de 2027.",
-  "categoria": "economía",
+  "titulo": "Un temporal de granizo y lluvia dejó inundaciones y cortes de luz en Córdoba capital",
+  "resumen": "Una fuerte tormenta con granizo golpeó la ciudad de Córdoba el martes a la noche. El río Suquía se desbordó, hubo cortes de luz y se cortó la Costanera.",
+  "cuerpo": "En Córdoba, un temporal con granizo, lluvia intensa y ráfagas de viento cayó el martes a la noche sobre la capital. Según la Municipalidad, en la zona del sudoeste se acumularon 43,6 milímetros de agua en menos de una hora, entre las 20:35 y las 21:10.\n\nLa Costanera fue el punto más complicado. Por el aumento repentino del caudal del río Suquía, la Municipalidad cortó la circulación en varios tramos, como medida preventiva. En un video que circuló en redes se ve una camioneta arrastrada por la corriente cerca del puente Maldonado. Todavía no se sabe cómo llegó ahí ni si había gente adentro.\n\nTambién hubo problemas con la luz en varios barrios. La Empresa Provincial de Energía de Córdoba (Epec) informó que ya normalizó el servicio en algunos sectores, pero en otros seguían los trabajos. Además, la gente reportó caída de árboles, calles anegadas y destrozos en autos estacionados por el granizo.\n\nEl Servicio Meteorológico Nacional mantuvo alertas por tormentas para el miércoles en la ciudad de Córdoba y el norte de la provincia, y se esperaba un descenso de temperatura. Ojo si andás por esa zona, conviene estar atento a los avisos.",
+  "categoria": "clima",
   "fuentes": [
    {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/economia/oficializaron-el-aumento-de-las-jubilaciones-y-asignaciones-para-el-mes-de-enero-de-cuanto-sera-el-haber-minimo_1798625524"
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/sociedad/un-fuerte-temporal-azoto-cordoba-caida-de-granizo-arboles-derribados-inundaciones-y-cortes-en-la-nid29122026/"
    },
    {
     "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/argentina/jubilaciones-y-asignaciones-oficializaron-un-aumento-del-152-enero-y-asi-quedan-los-montos-n6592406"
+    "link": "https://www.diariodecuyo.com.ar/argentina/un-fuerte-temporal-granizo-azoto-cordoba-inundaciones-cortes-luz-y-una-camioneta-arrastrada-el-rio-n6592398"
+   },
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/un-fuerte-temporal-de-granizo-y-lluvia-azoto-a-cordoba-inundaciones-cortes-de-luz-y-una-camioneta-arrastrada-por-el-rio_1798626300"
    }
   ],
   "resumen_con_ia": true,
@@ -6959,34 +6548,6 @@
   "publicada": "2026-12-30T09:42:24.544433-03:00"
  },
  {
-  "id": "2b5e69dab7",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Un temporal de granizo y lluvia dejó inundaciones y cortes de luz en Córdoba capital",
-  "resumen": "Una fuerte tormenta con granizo golpeó la ciudad de Córdoba el martes a la noche. El río Suquía se desbordó, hubo cortes de luz y se cortó la Costanera.",
-  "cuerpo": "En Córdoba, un temporal con granizo, lluvia intensa y ráfagas de viento cayó el martes a la noche sobre la capital. Según la Municipalidad, en la zona del sudoeste se acumularon 43,6 milímetros de agua en menos de una hora, entre las 20:35 y las 21:10.\n\nLa Costanera fue el punto más complicado. Por el aumento repentino del caudal del río Suquía, la Municipalidad cortó la circulación en varios tramos, como medida preventiva. En un video que circuló en redes se ve una camioneta arrastrada por la corriente cerca del puente Maldonado. Todavía no se sabe cómo llegó ahí ni si había gente adentro.\n\nTambién hubo problemas con la luz en varios barrios. La Empresa Provincial de Energía de Córdoba (Epec) informó que ya normalizó el servicio en algunos sectores, pero en otros seguían los trabajos. Además, la gente reportó caída de árboles, calles anegadas y destrozos en autos estacionados por el granizo.\n\nEl Servicio Meteorológico Nacional mantuvo alertas por tormentas para el miércoles en la ciudad de Córdoba y el norte de la provincia, y se esperaba un descenso de temperatura. Ojo si andás por esa zona, conviene estar atento a los avisos.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/sociedad/un-fuerte-temporal-azoto-cordoba-caida-de-granizo-arboles-derribados-inundaciones-y-cortes-en-la-nid29122026/"
-   },
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/argentina/un-fuerte-temporal-granizo-azoto-cordoba-inundaciones-cortes-luz-y-una-camioneta-arrastrada-el-rio-n6592398"
-   },
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/un-fuerte-temporal-de-granizo-y-lluvia-azoto-a-cordoba-inundaciones-cortes-de-luz-y-una-camioneta-arrastrada-por-el-rio_1798626300"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-30T09:42:24.544433-03:00"
- },
- {
   "id": "e30f19360c",
   "region": "pais",
   "provincia": "",
@@ -7038,29 +6599,6 @@
   ],
   "retenida": false,
   "publicada": "2026-12-30T09:42:24.544433-03:00"
- },
- {
-  "id": "89a77a1642",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "El río Jáchal está crecido: piden no meterse al cauce bajo ningún punto",
-  "resumen": "El caudal del río Jáchal subió mucho y llamó la atención de los vecinos, pero desde el COEM municipal piden no acercarse ni entrar al cauce por el peligro de la corriente.",
-  "cuerpo": "El río Jáchal llevó un caudal fuerte y poco habitual en las últimas jornadas. Muchas familias de Jáchal se acercaron a la orilla para ver el agua, en una escena que, según los vecinos, no se veía desde hace décadas.\n\nEl Centro de Operaciones de Emergencias Municipal (COEM) pidió evitar cualquier ingreso al cauce. Según explicaron, el volumen de agua hizo subir el nivel del embalse del dique Cuesta del Viento, y por eso se liberó más agua por los elementos de descarga. La fuerza de la corriente es un serio peligro para personas y animales.\n\nLa crecida también muestra el resultado de trabajos de limpieza y encauzamiento que hizo la Dirección de Hidráulica en el río. Según Danilo Vera, inspector técnico de Hidráulica en Jáchal, ya se intervinieron unos siete kilómetros, con la idea de llegar a entre 10 y 12 kilómetros. Se sacaron ripio, arbustos y vegetación acumulada durante años.\n\nLa recomendación es clara: mantenerse lejos del río, extremar cuidados en las zonas cercanas y no hacer actividades dentro del cauce.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/san-juan/impresionante-el-rio-jachal-crecio-y-mostro-un-espectaculo-pero-piden-prudencia_1798628118"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-30T08:35:55.624733-03:00"
  },
  {
   "id": "f079d3129c",
@@ -7125,56 +6663,6 @@
   "revisar": [
    "Una sola fuente: verificar antes de publicar"
   ],
-  "retenida": false,
-  "publicada": "2026-12-30T08:35:55.624733-03:00"
- },
- {
-  "id": "3ae3161fc3",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Encontraron el cuerpo de Facundo Herrera, el joven que cayó de un yate en el río Luján",
-  "resumen": "Después de casi una semana de búsqueda, Prefectura halló el cuerpo de Facundo Herrera, de 22 años, que había desaparecido tras caer de un yate en el río Luján.",
-  "cuerpo": "El cuerpo fue encontrado en la zona del río Sarmiento, cerca de la boca del río Luján, según confirmaron fuentes judiciales. Prefectura Naval se comunicó después con el fiscal a cargo de la investigación.\n\nSu padre había dicho que Facundo no sabía nadar y que no tenía chaleco salvavidas puesto. También se supo que hay versiones distintas sobre cuántas personas viajaban en el yate: algunas hablan de 18 y otras de más de 20, y un participante mencionó 28 pasajeros. Además, se dijo que no había chalecos para todos.\n\nUno de los participantes negó que hubiera habido una pelea antes de la caída. La causa la lleva la UFIJ de Rincón de Milberg-Tigre Centro, que va a definir las medidas que correspondan.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/seguridad/hallaron-el-cuerpo-de-facundo-herrera-el-joven-desaparecido-tras-caer-de-un-barco-en-el-rio-lujan-nid30122026/"
-   },
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/encontraron-el-cuerpo-de-facundo-herrera-el-joven-que-era-buscado-de-manera-intensa-tras-caer-al-rio-lujan_1798629383"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-30T08:35:55.624733-03:00"
- },
- {
-  "id": "5192bd5195",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Jubilaciones y PUAM suben 1,52% en enero de 2027 y cobran bono de $70.000",
-  "resumen": "Los jubilados, pensionados y titulares de la PUAM tienen un aumento de 1,52% en enero, según informó la Anses. La jubilación mínima llega a $460.694,40 más el bono.",
-  "cuerpo": "Según la información oficial difundida, las prestaciones de la Anses se ajustan 1,52% en enero. El reajuste se hace por la inflación de noviembre, que fue de 1,5%, y se aplica de forma automática a los haberes previsionales.\n\nLa jubilación mínima queda en $460.694,40. A ese monto se suma el bono de $70.000, que no cambia desde marzo de 2024. Quienes cobran la mínima reciben el bono completo.\n\nLa PUAM (Pensión Universal para el Adulto Mayor) también sube con la actualización y, por ser menor que la mínima, sus titulares cobran el bono completo. Las pensiones no contributivas se ajustan de la misma forma.\n\nPara quienes cobran más que el mínimo, el bono se paga en forma proporcional, hasta un tope de $530.694,40. Los pagos de jubilaciones y PUAM suelen acreditarse en la primera tanda del calendario, alrededor de la segunda semana del mes.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/economia/pagos-de-anses-a-cuanto-llega-la-puam-en-enero-de-2027-con-el-aumento-nid28122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/economia/anses-oficializo-el-aumento-de-las-jubilaciones-de-enero-2027-cuanto-se-cobrara-con-el-bono-de-70.000-a7X8u3Q2L0RX"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
   "retenida": false,
   "publicada": "2026-12-30T08:35:55.624733-03:00"
  },
@@ -7354,30 +6842,6 @@
   "revisar": [
    "Una sola fuente: verificar antes de publicar"
   ],
-  "retenida": false,
-  "publicada": "2026-12-30T07:39:53.244108-03:00"
- },
- {
-  "id": "2a0cb91172",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Tormenta con granizo y lluvia fuerte dejó inundaciones y cortes de luz en Córdoba",
-  "resumen": "Un temporal con granizo y lluvia intensa golpeó la ciudad de Córdoba el martes a la noche. El río Suquía se desbordó y hubo cortes de luz y de tránsito en la Costanera.",
-  "cuerpo": "En Córdoba, un fuerte temporal con granizo, ráfagas de viento y lluvia intensa se largó el martes a la noche, justo después de un día con temperaturas que llegaron a los 33 grados. Según informó la Municipalidad, en menos de una hora cayeron cerca de 43 milímetros de agua en algunos puntos de la ciudad, y la zona sur fue la más golpeada.\n\nEl río Suquía subió de golpe y se desbordó. Por eso se cortó el tránsito en varios tramos de la Costanera, tanto en el margen norte como en el sur. Además, se vio una camioneta arrastrada por la corriente, aunque no se sabe cómo llegó al río ni si había gente adentro.\n\nEl granizo también hizo daños. Hay autos estacionados en el centro con el chasis abollado y lunetas rotas, y se cayeron árboles en distintos barrios. Desde la Municipalidad dijeron que el relevamiento de los destrozos todavía era preliminar.\n\nEn varios sectores se cortó la luz por unos minutos, y después se fue normalizando el servicio en algunos barrios. En otros, los vecinos seguían sin luz hasta último momento. Defensa Civil recibió más de 40 llamados en una hora y media, muchos por cables de luminaria pública sueltos.\n\nSi vivís en Córdoba o pensás ir, ojo con las zonas inundadas y los cables caídos, y no te metas en la Costanera mientras haya crecida.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/sociedad/un-fuerte-temporal-azoto-cordoba-caida-de-granizo-arboles-derribados-inundaciones-y-cortes-en-la-nid29122026/"
-   },
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/un-fuerte-temporal-de-granizo-y-lluvia-azoto-a-cordoba-inundaciones-cortes-de-luz-y-una-camioneta-arrastrada-por-el-rio_1798626300"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
   "retenida": false,
   "publicada": "2026-12-30T07:39:53.244108-03:00"
  },
@@ -7564,50 +7028,6 @@
   "publicada": "2026-12-30T04:58:45.116914-03:00"
  },
  {
-  "id": "9d44c0c191",
-  "region": "provincias",
-  "provincia": "Buenos Aires",
-  "titulo": "Kicillof reunió a intendentes: defenderán las PASO y volverán a pedir reelecciones indefinidas",
-  "resumen": "El gobernador bonaerense cerró el año con sus intendentes del MDF. Acordaron sostener las primarias provinciales y retomar en febrero la discusión sobre las reelecciones de los jefes comunales.",
-  "cuerpo": "En Buenos Aires, el gobernador Axel Kicillof juntó a unos 40 intendentes y funcionarios de su espacio, el Movimiento Derecho al Futuro, en un almuerzo en La Plata para hacer el balance del año político. El encuentro se hizo el lunes en el local de La Patria es el Otro, la agrupación que conduce Andrés Larroque.\n\nEl grupo acordó defender que las PASO sigan existiendo en la provincia. Las PASO son las primarias que se hacen antes de las elecciones para elegir candidatos. Kicillof ya había dicho que está a favor de mantenerlas.\n\nOtro tema que quedó pendiente es la reelección indefinida de los intendentes. La idea no se pudo aprobar este año, sobre todo por diferencias dentro del propio peronismo. Según se supo, el oficialismo quiere volver a discutirla en febrero, aunque todavía necesita acuerdos en la Legislatura y mejorar la relación con La Cámpora.\n\nEl espacio también busca disputar la sucesión del gobernador con candidatura propia, ya que Kicillof no puede volver a ser reelegido. Tampoco hay todavía una candidatura de consenso para el año que viene. Por otro lado, el gobernador seguirá recorriendo provincias durante 2027, aunque no formalizó una candidatura presidencial.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "El Día (La Plata)",
-    "link": "https://www.eldia.com/politica-y-economia/kicillof-cierra-filas-con-intendentes-por-las-paso-politica-y-economia_1798610089"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-30T03:52:42.941370-03:00"
- },
- {
-  "id": "9e55311d71",
-  "region": "provincias",
-  "provincia": "Buenos Aires",
-  "titulo": "En Buenos Aires, la secundaria pone tope de cuatro materias para recursar",
-  "resumen": "En Buenos Aires, el alumno que quede con más de cuatro materias sin aprobar tendrá que volver a cursarlas. El Consejo de Cultura y Educación aprobó el cambio tras las críticas al sistema sin repitencia.",
-  "cuerpo": "Desde la provincia de Buenos Aires llega un cambio grande en las secundarias. El Consejo General de Cultura y Educación aprobó una modificación al régimen académico que, hasta ahora, no pedía recursar el año: a partir de ahora, el estudiante que acumule más de cuatro materias pendientes deberá hacerlo.\n\nEl motivo fue un informe que mostró el tamaño del problema. Algunos chicos llegaban a deber hasta 17 materias, y solo uno de cada diez terminaba la secundaria sin nada pendiente. La votación salió con siete votos a favor, dos en contra y una ausencia.\n\nEl sistema sin repitencia sigue vigente en lo esencial: una materia aprobada no se vuelve a cursar. Lo que cambia es cómo se recuperan los contenidos. Las materias pendientes de años anteriores dejan de dictarse junto con las clases nuevas, algo que pedían muchos docentes, y se rinden ante comisiones evaluadoras dentro de cada escuela.\n\nDesde la Dirección General de Cultura y Educación explicaron que el año que viene será de transición y que las reglas se aplicarán de lleno recién en 2028. Los períodos de recuperación quedan en julio, antes y después del cierre del segundo cuatrimestre, y en la segunda quincena de febrero.\n\nLa medida no rige en San Juan, pero sirve como referencia para quienes siguen de cerca cómo se resuelve la repitencia en el resto del país.",
-  "categoria": "educación",
-  "fuentes": [
-   {
-    "nombre": "El Día (La Plata)",
-    "link": "https://www.eldia.com/la-ciudad/la-secundaria-sin-repitencia-sigue-pero-ponen-limites-a-las-materias-pendientes-la-ciudad_1798608144"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-30T02:45:30.189334-03:00"
- },
- {
   "id": "3003a66e51",
   "region": "provincias",
   "provincia": "Santiago del Estero",
@@ -7673,30 +7093,6 @@
    "Una sola fuente: verificar antes de publicar",
    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
   ],
-  "retenida": false,
-  "publicada": "2026-12-30T01:47:57.759522-03:00"
- },
- {
-  "id": "863ac451c7",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Milei respaldó a Trump contra Cuba en una cena en Mar-a-Lago",
-  "resumen": "En la cena del Escudo de las Américas, Milei apoyó las acciones de Estados Unidos contra Cuba y la llamó una dictadura asesina. Su postura contrasta con la de varios países de la región.",
-  "cuerpo": "Milei había dicho que no viajaba a la cena con Donald Trump, pero cambió de opinión después de que le avisaran que la Casa Blanca lo quería al lado del anfitrión en la foto oficial. Según reportes, el viaje se confirmó poco antes de una ofensiva de Estados Unidos sobre instalaciones militares en La Habana.\n\nEn su discurso, el presidente argentino dijo que Cuba es un factor de desestabilización y de terror en la región, y expresó su total apoyo a las acciones que tomó y que prepara Trump. También calificó al gobierno de la isla como una dictadura asesina y habló de una herida profunda desde los años 70, cuando, según sostuvo, en Cuba se entrenó a terroristas que secuestraron, torturaron y mataron personas en Argentina.\n\nDel lado de Estados Unidos, Trump dijo que mantienen contactos constantes con representantes cubanos a través de Marco Rubio, jefe de la diplomacia, y que quieren ver una Cuba libre. Explicó que el ataque apuntó a depósitos donde, según su versión, se armaban drones, misiles y sumergibles explosivos, y que investigan el origen de ese equipamiento. Afirmó que no murió nadie en el operativo y advirtió que su paciencia no es ilimitada.\n\nHay posturas distintas en la región: mientras Argentina se alinea con Washington, otros países como Brasil, México y la mayoría de los del Caribe critican las acciones de Estados Unidos contra Cuba.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/milei-se-sienta-a-la-mesa-de-mar-a-lago-tras-el-ataque-a-cuba-a88X48A2HkQ8"
-   },
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/politica/milei-respaldo-trump-la-cena-del-escudo-las-americas-cuba-ha-sido-un-factor-terror-la-region-n6592394"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
   "retenida": false,
   "publicada": "2026-12-30T01:47:57.759522-03:00"
  },
@@ -8216,28 +7612,6 @@
   "publicada": "2026-12-29T20:59:49.795081-03:00"
  },
  {
-  "id": "8629ba252f",
-  "region": "provincias",
-  "provincia": "Corrientes",
-  "titulo": "Una familia de Loma Linda junta ayuda para los inundados de Paso de la Patria",
-  "resumen": "En Corrientes, una familia organizó una campaña solidaria para llevar ropa, calzado y otros elementos a las familias afectadas por las inundaciones en Paso de la Patria.",
-  "cuerpo": "En Corrientes, Marisa y César, con sus hijos, arrancaron una campaña para ayudar a los vecinos que sufren las inundaciones en Paso de la Patria. Empezaron juntando ropa y calzado en distintos barrios de la provincia.\n\nYa hicieron las primeras entregas en la villa turística. Ahora están pidiendo agua mineral, alimentos y pañales para las familias que siguen con el agua encima.\n\nSi querés colaborar, la familia está recibiendo donaciones de esos elementos. Es una buena forma de dar una mano a quienes más lo necesitan en este momento difícil.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Diario Época",
-    "link": "https://www.diarioepoca.com/1398685-desde-loma-linda-una-familia-lleva-ayuda-a-los-inundados-de-paso-de-la-patria"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-29T20:59:49.795081-03:00"
- },
- {
   "id": "226a10d3eb",
   "region": "provincias",
   "provincia": "Santiago del Estero",
@@ -8371,34 +7745,6 @@
   "publicada": "2026-12-29T20:02:42.372526-03:00"
  },
  {
-  "id": "ad524e071e",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Pettovello recibió a la CGT después de tres años y arrancan una mesa de diálogo",
-  "resumen": "La ministra de Capital Humano se reunió con la cúpula de la CGT por primera vez en tres años. Piden paritarias libres y más plata para las obras sociales.",
-  "cuerpo": "Sandra Pettovello, ministra de Capital Humano, recibió el martes 29 de diciembre a los principales dirigentes de la CGT, la central obrera. Fue el primer encuentro formal entre la funcionaria y la conducción sindical desde que empezó la gestión de Javier Milei.\n\nDesde el Ministerio informaron que la reunión fue el primer paso para armar una mesa de trabajo sobre los problemas laborales. Del lado sindical, los reclamos fueron el poder de compra de los salarios, la situación del empleo y el financiamiento de las obras sociales. También cuestionan las restricciones para homologar aumentos acordados entre gremios y cámaras empresarias cuando pasan las pautas del Gobierno.\n\nSobre las obras sociales, el Ministerio de Salud dispuso por la Resolución 1918/2026 usar unos $426.018 millones del Fondo Solidario de Redistribución para cubrir los déficits de 2026 y 2027. Según lo informado, no se van a desembolsar todos de golpe, sino de a poco, según las necesidades del sistema.\n\nDel encuentro participaron los tres secretarios generales de la CGT: Cristian Jerónimo, Jorge Sola y Octavio Argüello, junto a dirigentes de Comercio, Luz y Fuerza, UPCN, la Unión Ferroviaria y Aeronavegantes, entre otros. La reunión se dio después del paro de cuatro horas que la central hizo el 21 de diciembre.\n\nSegún se supo, habría un segundo encuentro en febrero para seguir con la mesa de trabajo.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/despues-de-tres-anos-pettovello-recibio-a-la-cupula-de-la-cgt-que-se-discutio-y-como-seguira-el-dialogo_1798571386"
-   },
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/sandra-pettovello-recibe-por-primera-vez-en-tres-anos-a-la-cupula-de-la-cgt-nid29122026/"
-   },
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/politica/pettovello-recibio-primera-vez-la-cupula-la-cgt-y-acordaron-abrir-una-etapa-dialogo-n6592358"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-29T19:27:51.886898-03:00"
- },
- {
   "id": "03d312b654",
   "region": "sanjuan",
   "provincia": "",
@@ -8506,30 +7852,6 @@
   "revisar": [
    "Una sola fuente: verificar antes de publicar"
   ],
-  "retenida": false,
-  "publicada": "2026-12-29T19:27:51.886898-03:00"
- },
- {
-  "id": "9e78cfa7f3",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "La Justicia inhibió los bienes de Manuel Adorni y su esposa y les prohibió salir del país",
-  "resumen": "El juez Javier López Biscayart ordenó inhibir los bienes de Manuel Adorni y Bettina Angeletti y les prohibió salir del país por una presunta evasión de impuestos.",
-  "cuerpo": "Según informó la Justicia, el juez en lo Penal Económico Javier López Biscayart dispuso que la pareja no pueda vender, transferir ni dar en garantía inmuebles ni vehículos mientras dure la investigación. Tampoco podrán viajar fuera del país.\n\nLa causa sigue por una presunta evasión de impuestos por más de 523.000 dólares que no habrían sido declarados. Se investiga la compra de un departamento en Caballito, las refacciones de una casa en el country Indio Cuá y algunos gastos familiares.\n\nEl juez pidió a la DGI que determine qué impuestos habrían dejado de pagar y en qué montos. Ese informe va a ser clave para saber si hubo delito. La fiscal Gabriela Ruiz Morales pidió que ambos sean citados a indagatoria, y todavía no hay definición sobre ese pedido.\n\nLa causa empezó en Comodoro Py por un posible enriquecimiento ilícito. Después pasó al fuero Penal Económico, donde quedó a cargo de López Biscayart. Adorni explicó que el dinero venía de ahorros y de ganancias con Bitcoin, pero según los peritajes no se pudo determinar quién controlaba las billeteras digitales que aportó su defensa.\n\nEl juez también habilitó la feria judicial de enero para que la investigación no se frene.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/politica/inhibieron-los-bienes-manuel-adorni-y-su-esposa-y-les-prohibieron-salir-del-pais-una-causa-evasion-n6592366"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/politica/justicia-inhibio-bienes-manuel-adorni-esposa-les-prohibio-salir-pais_1_13765351.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
   "retenida": false,
   "publicada": "2026-12-29T19:27:51.886898-03:00"
  },
@@ -8744,6 +8066,38 @@
   "publicada": "2026-12-29T17:36:19.142778-03:00"
  },
  {
+  "id": "a5f9cbc5b9",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Justicia prohibió salir del país e inhibió bienes de Adorni y su esposa",
+  "resumen": "El juez López Biscayart trabó la venta de bienes de Manuel Adorni y Bettina Angeletti y les prohibió salir del país, en una causa por presunta evasión de más de US$523.000.",
+  "cuerpo": "El juez federal Javier López Biscayart, del fuero penal económico, dispuso que el ex jefe de Gabinete y su esposa no puedan vender ni transferir propiedades ni autos mientras dure la investigación. Esa medida se llama inhibición general de bienes. Además, a los dos les quedó prohibido viajar al exterior. Es la primera decisión que toma el juez desde que recibió el expediente.\n\nLa fiscal Gabriela Ruiz Morales los imputó la semana pasada. La sospecha es que dejaron sin declarar más de US$523.000, dinero que, según la investigación, se habría usado para comprar inmuebles, hacer reformas en una casa del barrio privado Indio Cuá y financiar viajes. La fiscal pidió que el organismo recaudador calcule qué impuestos podrían haberse omitido y de cuánto sería la deuda.\n\nLa defensa de Adorni sostiene que ese dinero viene de la venta de bitcoins hecha entre 2014 y 2018, antes de que entrara al Gobierno, y que lo guardó en efectivo fuera del sistema bancario. Para la fiscalía, esa explicación no alcanza para despejar las dudas. Los investigadores también detectaron gastos en moneda extranjera por unos US$402.578, de los cuales unos US$374.081 habrían sido en efectivo.\n\nLa causa empezó en Comodoro Py como un posible enriquecimiento ilícito. En noviembre, el fiscal Gerardo Pollicita consideró que no había pruebas suficientes para esa acusación y propuso investigar una posible evasión de impuestos. En diciembre, el juez federal Ariel Lijo acompañó ese criterio y envió el caso al fuero penal económico. Ahora, López Biscayart habilitó la feria judicial de enero para que la investigación no quede frenada.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/la-justicia-ordeno-la-inhibicion-general-de-los-bienes-de-adorni-y-su-esposa_1798575009"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/la-justicia-ordeno-la-inhibicion-de-bienes-de-manuel-adorni-y-su-esposa-y-les-prohibio-salir-del-pais-aR8dx1K2eTni"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/politica/inhibieron-los-bienes-manuel-adorni-y-su-esposa-y-les-prohibieron-salir-del-pais-una-causa-evasion-n6592366"
+   },
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/politica/justicia-inhibio-bienes-manuel-adorni-esposa-les-prohibio-salir-pais_1_13765351.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2026-12-29T17:36:19.142778-03:00"
+ },
+ {
   "id": "3154925963",
   "region": "sanjuan",
   "provincia": "",
@@ -8856,68 +8210,6 @@
   "publicada": "2026-12-29T17:36:19.142778-03:00"
  },
  {
-  "id": "a5f9cbc5b9",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Justicia prohibió salir del país e inhibió bienes de Adorni y su esposa",
-  "resumen": "El juez López Biscayart trabó la venta de bienes de Manuel Adorni y Bettina Angeletti y les prohibió salir del país, en una causa por presunta evasión de más de US$523.000.",
-  "cuerpo": "El juez federal Javier López Biscayart, del fuero penal económico, dispuso que el ex jefe de Gabinete y su esposa no puedan vender ni transferir propiedades ni autos mientras dure la investigación. Esa medida se llama inhibición general de bienes. Además, a los dos les quedó prohibido viajar al exterior. Es la primera decisión que toma el juez desde que recibió el expediente.\n\nLa fiscal Gabriela Ruiz Morales los imputó la semana pasada. La sospecha es que dejaron sin declarar más de US$523.000, dinero que, según la investigación, se habría usado para comprar inmuebles, hacer reformas en una casa del barrio privado Indio Cuá y financiar viajes. La fiscal pidió que el organismo recaudador calcule qué impuestos podrían haberse omitido y de cuánto sería la deuda.\n\nLa defensa de Adorni sostiene que ese dinero viene de la venta de bitcoins hecha entre 2014 y 2018, antes de que entrara al Gobierno, y que lo guardó en efectivo fuera del sistema bancario. Para la fiscalía, esa explicación no alcanza para despejar las dudas. Los investigadores también detectaron gastos en moneda extranjera por unos US$402.578, de los cuales unos US$374.081 habrían sido en efectivo.\n\nLa causa empezó en Comodoro Py como un posible enriquecimiento ilícito. En noviembre, el fiscal Gerardo Pollicita consideró que no había pruebas suficientes para esa acusación y propuso investigar una posible evasión de impuestos. En diciembre, el juez federal Ariel Lijo acompañó ese criterio y envió el caso al fuero penal económico. Ahora, López Biscayart habilitó la feria judicial de enero para que la investigación no quede frenada.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/la-justicia-ordeno-la-inhibicion-general-de-los-bienes-de-adorni-y-su-esposa_1798575009"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/la-justicia-ordeno-la-inhibicion-de-bienes-de-manuel-adorni-y-su-esposa-y-les-prohibio-salir-del-pais-aR8dx1K2eTni"
-   },
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/politica/inhibieron-los-bienes-manuel-adorni-y-su-esposa-y-les-prohibieron-salir-del-pais-una-causa-evasion-n6592366"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/politica/justicia-inhibio-bienes-manuel-adorni-esposa-les-prohibio-salir-pais_1_13765351.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-29T17:36:19.142778-03:00"
- },
- {
-  "id": "99227ebe9f",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Pettovello se reunió con la CGT por primera vez en tres años",
-  "resumen": "La ministra de Capital Humano recibió a la cúpula de la central obrera para abrir una mesa de diálogo. Los gremios piden que los aumentos acordados puedan homologarse sin topes.",
-  "cuerpo": "El encuentro fue el 29 de diciembre en la sede de Capital Humano, con Sandra Pettovello al frente. Es la primera reunión formal de la ministra con los principales dirigentes de la CGT desde que empezó la gestión de Javier Milei. Según informó el propio Ministerio, fue el primer paso para armar una mesa de trabajo sobre temas laborales.\n\nLos sindicalistas llevaron varios reclamos: la pérdida de poder adquisitivo, la situación del empleo registrado y el financiamiento de las obras sociales. También cuestionaron las restricciones que, según ellos, traban la homologación de aumentos acordados entre gremios y cámaras empresarias cuando superan las pautas del Gobierno.\n\nEn cuanto a la salud de los trabajadores, el Gobierno dispuso mediante la Resolución 1918/2026 del Ministerio de Salud usar unos $426.018 millones del Fondo Solidario de Redistribución para cubrir los déficits del sistema en 2026 y 2027. No es una plata que se gaste toda de golpe: se va usando de a poco, según lo que necesite el sistema.\n\nDel lado sindical estuvieron los tres secretarios generales de la CGT: Cristian Jerónimo, Jorge Sola y Octavio Argüello. También asistieron dirigentes de Comercio, Luz y Fuerza, UPCN y la Unión Ferroviaria, entre otros. Hay versiones distintas sobre cuándo sería la próxima reunión, pero se habla de febrero.\n\nLa reunión llegó después del paro de cuatro horas que la CGT hizo el 21 de diciembre.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/despues-de-tres-anos-pettovello-recibio-a-la-cupula-de-la-cgt-que-se-discutio-y-como-seguira-el-dialogo_1798571386"
-   },
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/sandra-pettovello-recibe-por-primera-vez-en-tres-anos-a-la-cupula-de-la-cgt-nid29122026/"
-   },
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/el-pais/por-primera-vez-en-tres-anos-pettovello-se-reunio-con-la-mesa-chica-de-la-cgt/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-29T16:43:13.414895-03:00"
- },
- {
   "id": "68183b5ad0",
   "region": "sanjuan",
   "provincia": "",
@@ -8979,36 +8271,6 @@
   "copia_extracto_del_medio": false,
   "revisar": [
    "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-29T16:43:13.414895-03:00"
- },
- {
-  "id": "3a89ceea30",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Adorni y su mujer no pueden vender bienes ni salir del país por la causa de evasión",
-  "resumen": "El juez López Biscayart les inhibió los bienes al exjefe de Gabinete y a Bettina Angeletti, y les prohibió viajar al exterior mientras se investiga si hubo evasión de impuestos.",
-  "cuerpo": "El juez en lo penal económico Javier López Biscayart tomó sus primeras medidas en la causa contra Manuel Adorni y su esposa, Bettina Angeletti, por presunta evasión tributaria. Ordenó la inhibición general de bienes, que les impide vender o transferir inmuebles y vehículos, y les prohibió salir del país.\n\nTambién pidió a la DGI un informe llamado determinación de oficio, para saber qué impuestos pudieron dejar de pagar y cuánto suman. Según ese resultado, el juez decidirá si lo que pasó encuadra o no en el delito de evasión.\n\nLa causa pasó a la justicia penal económica después de que el fiscal Gerardo Pollicita dijera que no tenía elementos para probar enriquecimiento ilícito. Igual quedaron sospechas sobre ingresos y bienes que no habrían sido declarados ante el organismo recaudador.\n\nEl juez también habilitó la feria judicial de enero, así la causa no se frena durante el receso. Por ahora no hay una fecha confirmada para las próximas etapas.",
-  "categoria": "policiales",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/el-juez-lopez-biscayart-dicto-la-inhibicion-general-de-bienes-de-adorni-y-su-mujer-y-les-prohibio-nid29122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/la-justicia-ordeno-la-inhibicion-de-bienes-de-manuel-adorni-y-su-esposa-y-les-prohibio-salir-del-pais-aR8dx1K2eTni"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/politica/justicia-inhibio-bienes-manuel-adorni-esposa-les-prohibio-salir-pais_1_13765351.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
   ],
   "retenida": false,
   "publicada": "2026-12-29T16:43:13.414895-03:00"
@@ -9420,28 +8682,6 @@
   "publicada": "2026-12-29T14:37:54.631404-03:00"
  },
  {
-  "id": "4f33dcd334",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Cinco tecnicaturas universitarias llegan a los departamentos mineros en 2027",
-  "resumen": "El Ministerio de Minería financiará cinco carreras de dos años para vecinos de Calingasta, Iglesia, Jáchal y Sarmiento. Las inscripciones para las tres nuevas ya están abiertas.",
-  "cuerpo": "Las tres carreras nuevas son Operaciones de Mina, Topografía e Inteligencia Artificial Aplicada a la Industria. Las dicta la Facultad de Ingeniería de la UNSJ, con el aporte de Educación en aulas y equipamiento.\n\nTambién siguen en marcha Mantenimiento de Maquinaria Pesada e Industria Alimentaria, y los que ya están cursando hacen el segundo año en 2027.\n\nLa modalidad es a distancia, con aulas híbridas en cada departamento, clases virtuales y tutorías. Hay un cupo máximo de 25 estudiantes por departamento, así que conviene anotarse rápido.\n\nLa inscripción para las nuevas ya arrancó el lunes 28 de diciembre de 2026 y va hasta el 2 de febrero de 2027 inclusive. El curso de ingreso empieza el 1 de febrero y las clases regulares el 22 de marzo. Los interesados pueden ver los requisitos y hacer el trámite en la página de la Facultad de Ingeniería de la UNSJ.\n\nSegún lo informado, el Ministerio de Minería cubrirá las actividades académicas y los honorarios con fondos de las leyes 970-M y 1469-J.",
-  "categoria": "educación",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/san-juan/las-cinco-tecnicaturas-universitarias-que-llegaran-a-los-departamentos-mineros-de-san-juan-en-2027_1798561833"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-29T13:40:57.739395-03:00"
- },
- {
   "id": "9aa664fded",
   "region": "cuyo",
   "provincia": "San Luis",
@@ -9786,79 +9026,6 @@
   "publicada": "2026-12-29T12:40:43.173672-03:00"
  },
  {
-  "id": "16773cb3c2",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Milei viaja otra vez a Estados Unidos para acompañar a Trump en Florida",
-  "resumen": "El Presidente vuela a Palm Beach por una cena con líderes aliados de Trump, en medio de la tensión por el ataque de Estados Unidos en Cuba. Vuelve el miércoles.",
-  "cuerpo": "Milei viajó con una comitiva chica, acompañado solo por el canciller Pablo Quirno. Es su viaje número 21 a Estados Unidos desde que asumió, y el octavo en lo que va del año. La agenda oficial tiene una recepción de líderes, una foto de familia y una cena del Escudo de las Américas en Mar-a-Lago, la propiedad de Trump. Por fuera de eso, no hay otros compromisos confirmados, ni tampoco una reunión a solas con Trump.\n\nEl viaje se decidió el fin de semana, justo después del ataque de Estados Unidos a instalaciones militares en La Habana. Desde el Gobierno dijeron que Milei quiere acompañar a Trump en esa coalición de 14 países alineados con Washington.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/politica/con-comitiva-reducida-milei-inicia-hoy-otro-viaje-expres-a-estados-unidos-para-apoyar-a-trump-los-nid28122026/"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/politica/milei-llego-estados-unidos-respaldar-trump-cumbre-marcada-ataque-cuba_1_13764189.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use",
-   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-29T12:40:43.173672-03:00"
- },
- {
-  "id": "925b37c84b",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Hallaron muerto a un abogado en el baúl de un Audi en Córdoba y hay un policía investigado",
-  "resumen": "En Córdoba encontraron el cuerpo de Diego Britos, de 40 años, dentro de un auto abandonado. La Fiscalía investiga el caso y a un policía, aunque no hay detenidos.",
-  "cuerpo": "El cuerpo del abogado apareció la noche del lunes 28 de diciembre en el compartimento trasero de un Audi TT blanco, en la calle Unquillo al 700, en el barrio Hipólito Yrigoyen de la ciudad de Córdoba. Vecinos habían notado el auto con una ventanilla lateral rota y avisaron a la policía. Según informaron las autoridades, Britos tenía al menos un disparo en la cabeza, hecho a corta distancia, y también presentaba golpes.\n\nLa familia había denunciado su desaparición horas antes. Se supo que el abogado había estado en los tribunales de Deán Funes, en el norte provincial, durante la mañana del lunes, haciendo trámites vinculados a un desalojo. Su teléfono tuvo una última señal cerca de la ruta nacional 60, por lo que se hizo un operativo con rastrillajes en esa ciudad.\n\nSe supo que un policía está siendo investigado y que tendría una deuda de 50.000 dólares con la víctima. Él se presentó ante la Justicia con su abogada después de un allanamiento en su casa, y por ahora no tiene imputación formal. Hay versiones distintas sobre si el crimen ocurrió en el norte o en la capital cordobesa.\n\nLa causa está a cargo de la Fiscalía de Distrito 3, Turno 4, a cargo de Matías Busquetz, que pidió analizar las cámaras de la zona y tomar testimonios a vecinos. El Colegio de Abogados de Córdoba repudió el crimen. Britos era padre de dos hijos y trabajaba junto a su padre en un estudio jurídico en San José de la Dormida.",
-  "categoria": "policiales",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/seguridad/cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi-nid29122026/"
-   },
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/conmocion-en-cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi_1798539226"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-29T12:40:43.173672-03:00"
- },
- {
-  "id": "7786a6daa6",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Arrancan las inscripciones para créditos del IPV para construir tu casa",
-  "resumen": "Desde este martes 29 de diciembre y hasta el 24 de enero se puede anotar para los primeros 300 préstamos de Construí tu Hogar, pensados para levantar la casa en un terreno propio.",
-  "cuerpo": "El Instituto Provincial de la Vivienda (IPV) habilitó la inscripción para la primera tanda de 300 créditos del programa Construí tu Hogar. En total son 1.000 préstamos con fondos de la provincia, que se van a adjudicar por sorteo. Los que se anoten tienen plazo hasta las 23:59 del domingo 24 de enero de 2027, y el sorteo se hace durante febrero.\n\nLo que más cambia es el monto: cada crédito llega a 70.000 Unidades de Vivienda (UVI), que hoy equivalen a unos 110 millones de pesos. Con eso se puede pagar toda la obra de una casa de hasta 70 metros cuadrados, siempre que el terreno sea propio.\n\nLa inscripción es personal y 100% online. Hace falta tener usuario en Ciudadano Digital (CiDi). Se puede entrar desde la app de Ciudadano Digital eligiendo el banner del programa, o desde la web del IPV, yendo a Inscripción y después a Inscripción al Sorteo. Las dos vías llevan al mismo formulario de tres pasos: datos del titular y del terreno, grupo familiar con DNI y parentesco, y domicilio actual. Al final se aceptan las bases y se envía. Se genera un número de orden único, que también llega por mail y por Ciudadano Digital.\n\nEl IPV recomienda tener a mano la nomenclatura catastral del terreno, de 15 dígitos, y los DNI de todos los integrantes de la familia. Para anotarse hay que tener un terreno escriturado con agua potable y luz, ingresos familiares netos de entre 5 y 15 salarios mínimos, y una antigüedad laboral de al menos 12 meses seguidos. Los monotributistas y autónomos necesitan un año de inscripción en ARCA. Además, la obra tiene que ser nueva y sin avances al momento de pedir el crédito.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/creditos-del-ipv-110-millones-como-inscribirse-cuales-son-los-requisitos-y-cuando-sera-el-sorteo-n6592316"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-29T11:42:11.796052-03:00"
- },
- {
   "id": "55e233c05a",
   "region": "sanjuan",
   "provincia": "",
@@ -10017,21 +9184,25 @@
   "publicada": "2026-12-29T11:42:11.796052-03:00"
  },
  {
-  "id": "8dc54e4d9b",
-  "region": "sanjuan",
+  "id": "d8728a8726",
+  "region": "pais",
   "provincia": "",
-  "titulo": "Milei viajó a Florida para cenar con Trump y vuelve el miércoles",
-  "resumen": "El Presidente llegó a Estados Unidos para una visita corta con una cena de líderes en Palm Beach. Mientras tanto, en el país se frena la agenda local.",
-  "cuerpo": "Javier Milei aterrizó en Florida este martes, en una escala breve de su agenda oficial en Estados Unidos. Según informó el Gobierno, la noche es la parte central: a las 20 está previsto que participe de la recepción a los líderes invitados, y media hora después de la foto de familia.\n\nLa cena principal empieza a las 20:45 y la encabeza Donald Trump en Mar-a-Lago, su club privado y residencia en Palm Beach. Es una nueva edición del Escudo de las Américas, un espacio que agrupa a países latinoamericanos alineados con Washington. Se espera que Milei se saque una foto con el mandatario estadounidense.\n\nEl viaje se da en un contexto marcado por la intervención de Estados Unidos en Cuba, algo que la Casa Rosada celebró. El avión llegó al aeropuerto de Palm Beach a las 6:27 de la mañana, hora local.\n\nLa vuelta está prevista para el miércoles 30 de diciembre, a las 11, con llegada a Buenos Aires a las 19:45. Mientras tanto, en el país la agenda queda en pausa: el oficialismo confirmó que no habrá reunión de mesa política y tampoco la conferencia de prensa de los martes a cargo del vocero Adrián Ravier.",
-  "categoria": "política",
+  "titulo": "Hallan muerto a un abogado de Deán Funes en el baúl de un Audi en Córdoba",
+  "resumen": "Diego Britos, de 40 años, apareció asesinado de un disparo en la cabeza dentro de un auto abandonado en la capital cordobesa. La Policía busca a los responsables y no hay detenidos.",
+  "cuerpo": "El cuerpo de Diego Britos fue encontrado la noche del lunes 28 de diciembre dentro del baúl de un Audi TT blanco, en la calle Unquillo al 700, en barrio Hipólito Yrigoyen, en la ciudad de Córdoba. Según los primeros informes, tenía un disparo en la cabeza hecho a corta distancia y signos de golpes. Vecinos habían avisado a la Policía por el auto, que tenía una ventanilla rota.\n\nBritos tenía 40 años, era padre de dos hijos y trabajaba junto a su padre, Ricardo, en un estudio jurídico de San José de la Dormida. Su familia denunció la desaparición horas antes del hallazgo. Según lo que se reconstruyó, la mañana del lunes había hecho trámites en los tribunales de Deán Funes, vinculados a un desalojo.\n\nLa investigación está a cargo de la Fiscalía de Distrito 3, Turno 4. Los investigadores analizan si lo mataron en otro lugar y después trasladaron el cuerpo, y también revisan cámaras de seguridad y testimonios de vecinos. Por ahora no se confirmó si el crimen tiene relación con su trabajo.\n\nEn Deán Funes se hicieron rastrillajes en la zona de Bombero Medina y Ramón Vivas, cerca de la ruta nacional 60, buscando el celular del abogado y posibles pistas. Hasta ahora no hubo detenciones ni personas imputadas. El cuerpo fue llevado a la morgue para la autopsia.",
+  "categoria": "policiales",
   "fuentes": [
    {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/seguridad/cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi-nid29122026/"
+   },
+   {
     "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/politica/milei-llego-a-ee-uu-para-un-nuevo-encuentro-con-trump-tras-la-intervencion-en-cuba_1798546048"
+    "link": "https://www.tiempodesanjuan.com/el-pais/conmocion-en-cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi_1798539226"
    },
    {
     "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/javier-milei-llego-a-estados-unidos-para-un-nuevo-encuentro-con-trump-en-medio-de-la-crisis-con-cuba-aniel5C7iJlS"
+    "link": "https://www.perfil.com/cordoba/cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi-adSqy0u7AHiR"
    }
   ],
   "resumen_con_ia": true,
@@ -10107,28 +9278,6 @@
   "publicada": "2026-12-29T10:31:53.864601-03:00"
  },
  {
-  "id": "419c16febc",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Alerta por tormentas el martes y viento fuerte el miércoles en San Juan",
-  "resumen": "Hay alerta amarilla por tormentas en cinco departamentos el martes 29 y después ráfagas de viento sur el miércoles 30. Conviene estar atentos porque se vienen dos días de cuidado.",
-  "cuerpo": "Según el Servicio Meteorológico Nacional, el martes 29 de diciembre hay alerta amarilla por tormentas en 25 de Mayo, Angaco, Caucete, San Martín y Valle Fértil. Se esperan lluvias fuertes en poco tiempo, con acumulados de entre 20 y 40 milímetros, además de rayos, posible granizo y ráfagas que podrían pasar los 70 km/h.\n\nPara el miércoles 30 de diciembre, los mismos cinco departamentos quedan con alerta amarilla por viento. El viento va a llegar del sur con velocidades de entre 40 y 60 km/h, pero las ráfagas podrían superar los 90 km/h, que es el dato que más llama la atención.\n\nEn criollo: primero tormenta, después viento fuerte. Si vas a estar en la calle o en el campo, mejor asegurá objetos sueltos y fijate el pronóstico en los canales oficiales antes de salir.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/san-juan-alerta-amarilla-anuncian-tormentas-fuertes-y-rafagas-mas-70-kmh-n6592298"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-29T10:31:53.864601-03:00"
- },
- {
   "id": "6b34bc80fe",
   "region": "cuyo",
   "provincia": "San Luis",
@@ -10191,34 +9340,6 @@
   "revisar": [
    "Una sola fuente: verificar antes de publicar"
   ],
-  "retenida": false,
-  "publicada": "2026-12-29T10:31:53.864601-03:00"
- },
- {
-  "id": "d8728a8726",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Hallan muerto a un abogado de Deán Funes en el baúl de un Audi en Córdoba",
-  "resumen": "Diego Britos, de 40 años, apareció asesinado de un disparo en la cabeza dentro de un auto abandonado en la capital cordobesa. La Policía busca a los responsables y no hay detenidos.",
-  "cuerpo": "El cuerpo de Diego Britos fue encontrado la noche del lunes 28 de diciembre dentro del baúl de un Audi TT blanco, en la calle Unquillo al 700, en barrio Hipólito Yrigoyen, en la ciudad de Córdoba. Según los primeros informes, tenía un disparo en la cabeza hecho a corta distancia y signos de golpes. Vecinos habían avisado a la Policía por el auto, que tenía una ventanilla rota.\n\nBritos tenía 40 años, era padre de dos hijos y trabajaba junto a su padre, Ricardo, en un estudio jurídico de San José de la Dormida. Su familia denunció la desaparición horas antes del hallazgo. Según lo que se reconstruyó, la mañana del lunes había hecho trámites en los tribunales de Deán Funes, vinculados a un desalojo.\n\nLa investigación está a cargo de la Fiscalía de Distrito 3, Turno 4. Los investigadores analizan si lo mataron en otro lugar y después trasladaron el cuerpo, y también revisan cámaras de seguridad y testimonios de vecinos. Por ahora no se confirmó si el crimen tiene relación con su trabajo.\n\nEn Deán Funes se hicieron rastrillajes en la zona de Bombero Medina y Ramón Vivas, cerca de la ruta nacional 60, buscando el celular del abogado y posibles pistas. Hasta ahora no hubo detenciones ni personas imputadas. El cuerpo fue llevado a la morgue para la autopsia.",
-  "categoria": "policiales",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/seguridad/cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi-nid29122026/"
-   },
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/conmocion-en-cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi_1798539226"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/cordoba/cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi-adSqy0u7AHiR"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
   "retenida": false,
   "publicada": "2026-12-29T10:31:53.864601-03:00"
  },
@@ -10353,28 +9474,6 @@
   ],
   "retenida": false,
   "publicada": "2026-12-29T09:09:25.647313-03:00"
- },
- {
-  "id": "91c3fe1678",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Martes con 36 grados en San Juan y posibles tormentas de noche",
-  "resumen": "El Servicio Meteorológico Nacional prevé un martes 29 de diciembre con calor fuerte y viento del sur. Hacia la noche podrían aparecer algunas tormentas aisladas.",
-  "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, la máxima en San Juan llegaría a los 36 grados este martes 29 de diciembre. A la mañana el cielo estaría algo nublado, con unos 25 grados y viento del sur de entre 13 y 22 kilómetros por hora, con ráfagas que podrían llegar a los 50.\n\nDe tarde el calor se siente más fuerte, con 36 grados y cielo parcialmente nublado. Para ese horario no se esperan lluvias, pero el viento del sur sigue soplando con la misma intensidad.\n\nLa noche es la parte a seguir de cerca: la inestabilidad aumenta y podrían caer tormentas aisladas, con una probabilidad de precipitación de entre el 10% y el 40%. La temperatura bajaría hasta los 30 grados.\n\nComo dato de contexto, San Juan tiene clima desértico, con lluvias escasas y grandes diferencias de temperatura entre el día y la noche. Si vas a estar al aire libre, tomá agua y cuidá los horarios de más sol.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/calor-viento-y-posibles-tormentas-asi-estara-el-tiempo-san-juan-este-martes-29-diciembre-n6592291"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-29T08:16:55.461181-03:00"
  },
  {
   "id": "d8c24bd19d",
@@ -10674,30 +9773,6 @@
   "publicada": "2026-12-29T07:18:47.491192-03:00"
  },
  {
-  "id": "e1c9b73a4e",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Hallaron a un abogado asesinado en el baúl de un Audi en Córdoba",
-  "resumen": "En Córdoba encontraron el cuerpo de un abogado con un balazo en la cabeza dentro del baúl de un auto abandonado. Todavía no hay detenidos y la causa está abierta.",
-  "cuerpo": "El hallazgo se produjo en la calle Unquillo al 700, casi Urquiza, en la ciudad de Córdoba. Vecinos de la zona alertaron a la policía porque un auto de alta gama tenía un vidrio lateral roto y parecía abandonado.\n\nAl revisar el vehículo, los agentes encontraron el cadáver del abogado en el compartimento trasero. Tenía al menos una herida de arma de fuego en la cabeza, que según la primera lectura habría sido disparada de cerca, y también lesiones compatibles con golpes.\n\nPersonal de Investigaciones Criminales y especialistas de la Policía Judicial acordonaron la zona para juntar rastros, huellas y elementos balísticos, siguiendo las indicaciones de la fiscalía. Los investigadores están tomando declaraciones a vecinos y revisando las cámaras de videovigilancia de la zona.\n\nSe comentó que, horas antes, el abogado podría haber participado en gestiones vinculadas al desalojo de una propiedad. Las autoridades judiciales todavía no confirmaron esa conexión, pero es una de las líneas que siguen para entender el móvil.\n\nLa policía busca a los responsables y reconstruye los últimos movimientos de la víctima. Por ahora, no hay personas detenidas ni imputadas.",
-  "categoria": "policiales",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/conmocion-en-cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi_1798539226"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/cordoba/cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi-adSqy0u7AHiR"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-29T07:18:47.491192-03:00"
- },
- {
   "id": "723f9f2290",
   "region": "pais",
   "provincia": "",
@@ -10720,28 +9795,6 @@
   "revisar": [],
   "retenida": false,
   "publicada": "2026-12-29T07:18:47.491192-03:00"
- },
- {
-  "id": "425f3178bb",
-  "region": "provincias",
-  "provincia": "Córdoba",
-  "titulo": "Habrá cortes de luz programados en Córdoba este martes",
-  "resumen": "La EPEC anunció cortes de luz programados este martes en varias localidades de Córdoba, para hacer trabajos de mantenimiento.",
-  "cuerpo": "En Córdoba, la EPEC, la empresa de energía de la provincia, va a hacer cortes de luz programados este martes. Los cortes son para hacer tareas de mantenimiento en la red eléctrica.\n\nLa interrupción va a afectar a varias localidades de la provincia. Según la información oficial, el servicio se va a cortar por un rato mientras se hacen los trabajos.\n\nSi vivís en Córdoba o tenés familia allá, conviene revisar el cronograma completo que publica la empresa para saber si te toca. Así te organizás con tiempo y no te agarra de sorpresa.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "Cba24n",
-    "link": "https://www.cba24n.com.ar/cordoba/realizan-cortes-de-luz-programados-por-epec-este-martes-en-cordoba_a6b337582cd83240d506ba6ec"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-29T06:21:32.095887-03:00"
  },
  {
   "id": "00b4aa80a3",
@@ -10900,29 +9953,6 @@
   ],
   "retenida": false,
   "publicada": "2026-12-29T05:04:13.340481-03:00"
- },
- {
-  "id": "4b5d6cd126",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Buscan en el río Luján a un joven de 22 años que cayó de un barco en Tigre",
-  "resumen": "Desde la madrugada del lunes, Prefectura busca a Facundo Herrera, de 22 años, que se cayó al agua en el río Luján durante una fiesta de fin de año. Su paradero sigue sin confirmarse.",
-  "cuerpo": "Facundo tiene 22 años y, de acuerdo con lo que se informó, estaba en un festejo de fin de año con compañeros de trabajo. Al caer no tenía chaleco salvavidas. Vestía una remera beige con el número 8 en bordó y un pantalón corto beige.\n\nLa búsqueda arrancó poco después del aviso, con embarcaciones y personal especializado. Durante la mañana del lunes se sumaron buzos y medios aéreos para revisar más sectores del río.\n\nSegún se contó, uno de los participantes de la salida describió que el agua estaba muy oscura y que no se veía nada en el momento de la caída. Además, el padre del joven dijo que su hijo no sabe nadar.\n\nHasta el cierre de esta nota, no hay novedades confirmadas sobre el paradero de Facundo. El operativo sigue en marcha.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/seguridad/estaba-todo-oscuro-no-se-veian-burbujas-ni-una-mano-dijo-un-amigo-de-facundo-herrera-el-joven-que-nid28122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-29T03:48:20.178366-03:00"
  },
  {
   "id": "b09f254920",
@@ -11100,6 +10130,33 @@
   ],
   "retenida": false,
   "publicada": "2026-12-29T00:22:12.109112-03:00"
+ },
+ {
+  "id": "4e69e9cb2e",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Buscan a un joven que cayó al río Luján desde un yate en Tigre",
+  "resumen": "Un joven de 22 años cayó al río Luján desde un yate en plena fiesta de fin de año, entre San Fernando y Tigre. Sigue desaparecido y la Prefectura mantiene la búsqueda.",
+  "cuerpo": "La Prefectura arrancó un operativo de emergencia con lanchas y personal especializado poco después de la una de la madrugada. Durante la mañana se sumaron buzos y helicópteros para revisar distintos sectores del río. Hasta el momento no lograron ubicarlo. Las autoridades informaron que Facundo no llevaba chaleco salvavidas y que tenía puesta una remera beige con el número 8 en bordó y un pantalón corto beige.\n\nEl papá del joven dijo que su hijo no sabía nadar y que se enteró de la caída por una amiga de él. También contó que Facundo trabaja en un boliche de Palermo y que al principio creía que el barco pertenecía a ese lugar, pero después recibió versiones distintas sobre la organización de la fiesta. Una amiga del joven cuestionó que no hubiera una lista clara de quiénes estaban a bordo y contó que el capitán pidió a los presentes que pasaran a otra embarcación para ayudar en la búsqueda.",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/seguridad/que-se-sabe-del-joven-que-cayo-al-rio-lujan-durante-una-fiesta-nid28122026/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/sociedad/bucan-a-un-joven-que-desaparecio-al-caer-en-el-rio-lujan-durante-una-fiesta-en-tigre-aX8wL9O7PbOf"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use",
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T22:06:43.395904-03:00"
  },
  {
   "id": "8e4056bd9e",
@@ -11280,33 +10337,6 @@
   "publicada": "2026-12-28T22:06:43.395904-03:00"
  },
  {
-  "id": "4e69e9cb2e",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Buscan a un joven que cayó al río Luján desde un yate en Tigre",
-  "resumen": "Un joven de 22 años cayó al río Luján desde un yate en plena fiesta de fin de año, entre San Fernando y Tigre. Sigue desaparecido y la Prefectura mantiene la búsqueda.",
-  "cuerpo": "La Prefectura arrancó un operativo de emergencia con lanchas y personal especializado poco después de la una de la madrugada. Durante la mañana se sumaron buzos y helicópteros para revisar distintos sectores del río. Hasta el momento no lograron ubicarlo. Las autoridades informaron que Facundo no llevaba chaleco salvavidas y que tenía puesta una remera beige con el número 8 en bordó y un pantalón corto beige.\n\nEl papá del joven dijo que su hijo no sabía nadar y que se enteró de la caída por una amiga de él. También contó que Facundo trabaja en un boliche de Palermo y que al principio creía que el barco pertenecía a ese lugar, pero después recibió versiones distintas sobre la organización de la fiesta. Una amiga del joven cuestionó que no hubiera una lista clara de quiénes estaban a bordo y contó que el capitán pidió a los presentes que pasaran a otra embarcación para ayudar en la búsqueda.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/seguridad/que-se-sabe-del-joven-que-cayo-al-rio-lujan-durante-una-fiesta-nid28122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/sociedad/bucan-a-un-joven-que-desaparecio-al-caer-en-el-rio-lujan-durante-una-fiesta-en-tigre-aX8wL9O7PbOf"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use",
-   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-28T22:06:43.395904-03:00"
- },
- {
   "id": "c17781e2d1",
   "region": "pais",
   "provincia": "",
@@ -11475,28 +10505,6 @@
    {
     "nombre": "El Día (La Plata)",
     "link": "https://www.eldia.com/la-ciudad/crece-el-sueno-de-ser-tu-propio-jefe-y-cambian-las-preferencias-en-la-unlp-la-ciudad_1798499708"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-28T20:31:59.500682-03:00"
- },
- {
-  "id": "8d0864f336",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "En Jujuy murieron 34 adultos mayores en cuatro días de calor extremo",
-  "resumen": "Entre el 24 y el 27 de diciembre, el SAME registró 34 muertes de adultos mayores en Jujuy, muy por encima del promedio de seis para esas fechas.",
-  "cuerpo": "En Jujuy, las altas temperaturas de las fiestas de Navidad dejaron un saldo muy grave entre las personas mayores. Según el SAME, entre el 24 y el 27 de diciembre se registraron 34 muertes de adultos mayores, mientras que en años anteriores el promedio para esos mismos días era de seis.\n\nEl director provincial del SAME en Jujuy, Pablo Jure, reconoció el impacto del calor y dijo que los últimos cuatro días fueron muy difíciles para el servicio. En muchos casos, los equipos tuvieron que ir directamente a los domicilios para constatar los fallecimientos.\n\nJure explicó que la mayoría de las víctimas tenía enfermedades crónicas como diabetes, desnutrición o hipertensión, que se agravaron con el clima extremo.\n\nAdemás, durante esos cuatro días el SAME atendió muchas emergencias por el calor, entre ellas cuadros severos de gastroenteritis y deshidratación, que obligaron a trasladar pacientes a las guardias de los hospitales.",
-  "categoria": "salud",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/argentina/el-calor-extremo-golpeo-jujuy-reportaron-34-fallecimientos-adultos-mayores-cuatro-dias-n6592285"
    }
   ],
   "resumen_con_ia": true,
@@ -12021,29 +11029,6 @@
   "publicada": "2026-12-28T17:30:46.658506-03:00"
  },
  {
-  "id": "7381814d20",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Dólar hoy: a cuánto cotiza el oficial y el blue este lunes 28 de diciembre",
-  "resumen": "El dólar oficial del Banco Nación cerró a $1655 para la venta y el blue a $1720. Las consultoras esperan que la inflación de diciembre sea la más baja para ese mes desde 2016.",
-  "cuerpo": "En el Banco Nación, el dólar oficial quedó en $1605 para comprar y $1655 para vender. El blue, que es el mercado paralelo, se vende a $1720 y se necesitan $172.000 para comprar 100 dólares en ese mercado.\n\nLas consultoras privadas calculan que la suba de precios de diciembre se ubicaría entre 1,5% y 1,8%. Si se confirma, sería la menor para ese mes desde 2016, aunque en fin de año suelen aparecer presiones de precios.\n\nEn noviembre, la inflación medida por el Indec bajó a 1,5%, desde 2,2% en octubre, y acumuló 28,3% en los primeros 11 meses del año. Según las proyecciones de los economistas, 2026 cerraría entre 30,2% y 30,6%, un poco por debajo del 31,5% de 2025.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid28122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-28T17:30:46.658506-03:00"
- },
- {
   "id": "50fa71e498",
   "region": "sanjuan",
   "provincia": "",
@@ -12200,29 +11185,6 @@
   "publicada": "2026-12-28T16:41:20.091835-03:00"
  },
  {
-  "id": "f5bc5145af",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Estados Unidos atacó Cuba y La Habana rompió relaciones con Washington",
-  "resumen": "Estados Unidos atacó instalaciones en La Habana y Cuba cortó sus relaciones diplomáticas con el país del norte. La tensión entre ambos gobiernos subió de golpe.",
-  "cuerpo": "En Cuba, el canciller Bruno Rodríguez Parrilla anunció en conferencia de prensa que el gobierno cortó las relaciones diplomáticas con Estados Unidos por el ataque sufrido en la madrugada del lunes. Dijo que en las próximas horas se va a fijar el plazo para que los funcionarios estadounidenses que viven en la isla se vayan del país.\n\nEl canciller también rechazó que hubiera material militar ofensivo en el lugar atacado, una zona de La Habana con mucha gente, incluidos chicos y pescadores. Según él, las versiones del Departamento de Estado sobre supuestas conversaciones previas son mentiras.\n\nEl presidente cubano Miguel Díaz-Canel, en un discurso transmitido por la televisión estatal, acusó a Estados Unidos de querer exterminar al pueblo cubano y dijo que las fuerzas armadas están en plena preparación para el combate.\n\nSegún se supo, la información que motivó la acción llegó desde fuentes de inteligencia venezolanas, tras la captura de Nicolás Maduro el 3 de enero. Hay versiones distintas sobre si Cuba fabricaba drones de ataque, como sostiene el gobierno estadounidense.",
-  "categoria": "politica",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-28T16:41:20.091835-03:00"
- },
- {
   "id": "0cc204b8e9",
   "region": "sanjuan",
   "provincia": "",
@@ -12354,28 +11316,6 @@
   ],
   "retenida": false,
   "publicada": "2026-12-28T15:39:32.944487-03:00"
- },
- {
-  "id": "2556699d46",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Cerraron el Parque Presidente Sarmiento de Zonda por el agua subterránea",
-  "resumen": "El parque de Zonda no recibe visitas desde este lunes 28 de diciembre por el aumento de las napas, y todavía no hay fecha de reapertura.",
-  "cuerpo": "Por el aumento del agua en el suelo durante el último fin de semana, el Parque Presidente Sarmiento, en Zonda, quedó cerrado al público sin fecha de vuelta. La decisión empezó a regir este lunes 28 de diciembre.\n\nSegún explicó el Gobierno provincial a través de su área de Ambiente, la subida de las napas freáticas generó riesgos dentro del predio y no se puede asegurar que sea seguro para la gente. Por eso se suspendieron el ingreso de visitantes y las visitas guiadas.\n\nEl cierre se va a mantener hasta que el lugar vuelva a tener las condiciones necesarias para recibir público. Mientras tanto, no hay una fecha confirmada para reabrir.\n\nAunque el parque esté cerrado para los visitantes, los agentes de conservación siguen trabajando con normalidad, tanto adentro del predio como en las zonas cercanas. Desde Ambiente prometieron avisar cuándo se habilita de nuevo el ingreso.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/san-juan/un-parque-sanjuanino-permanecera-cerrado-por-tiempo-indeterminado-debido-al-aumento-del-agua_1798478648"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-28T14:39:22.988970-03:00"
  },
  {
   "id": "454fbd1882",
@@ -12581,52 +11521,6 @@
   "publicada": "2026-12-28T14:39:22.988970-03:00"
  },
  {
-  "id": "e40cee2445",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Aprobaron un oleoducto de 382 millones de dólares en Vaca Muerta que suma 1.300 puestos de trabajo",
-  "resumen": "El Gobierno dio luz verde al proyecto Duplicar Norte, de Oldelval, dentro del RIGI. La obra va a sumar capacidad para sacar petróleo del norte de Vaca Muerta.",
-  "cuerpo": "El ministro de Economía, Luis Caputo, anunció por X que el Comité Evaluador aprobó el ingreso de Duplicar Norte al Régimen de Incentivo para Grandes Inversiones. La inversión es de 382 millones de dólares y la ejecuta Oldelval.\n\nLa obra es un oleoducto nuevo de 207 kilómetros que va desde Auca Mahuida, en Neuquén, hasta Allen, en Río Negro. Según los cálculos oficiales, va a poder transportar unos 220.000 barriles de petróleo por día desde la Cuenca Neuquina, con conexión al oleoducto VMOS y salida hacia los puertos de exportación.\n\nEl Gobierno estima que la construcción va a generar más de 1.300 puestos de trabajo, entre directos e indirectos. Además, indicó que el 87% de la inversión va a ir a proveedores locales.\n\nLa etapa constructiva arrancó en marzo de 2026, y la empresa calcula que el ducto estará operativo en marzo de 2027. Con esta aprobación, el RIGI ya suma 35 proyectos, 15 de ellos del sector petrolero y gasífero.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/economia/el-rigi-suma-otro-proyecto-en-vaca-muerta-un-oleoducto-de-oldelval-por-usd-382-millones-adwLc7r9gGtj"
-   },
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/el-pais/rigi-aprobaron-un-proyecto-de-382-millones-de-dolares-para-vaca-muerta/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-28T14:39:22.988970-03:00"
- },
- {
-  "id": "2b85f46987",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "En Albardón entregaron 43 viviendas en el barrio La Laja",
-  "resumen": "El gobernador Marcelo Orrego entregó 43 casas en La Laja, Albardón, la última tanda de entregas de 2026. Las familias ya pueden mudarse antes de las fiestas.",
-  "cuerpo": "Este lunes, el gobernador Marcelo Orrego llegó a Albardón para darles las llaves a 43 familias que ahora tienen casa propia. Es la última entrega del año, y les permite a esas familias pasar las fiestas en su nuevo hogar.\n\nEl barrio lo construyó la municipalidad de Albardón con fondos de la Nación. El Instituto Provincial de la Vivienda (IPV) fue el encargado de evaluar socialmente a los adjudicatarios. Al acto también fueron el ministro Fernando Perea, el intendente Juan Carlos Abarca y los diputados nacionales Nancy Picón y Carlos Jaime.\n\nCada casa tiene una sola planta, con tres dormitorios, baño, living comedor, cocina y lavadero. La estructura es de hormigón armado y está pensada para resistir sismos, con paredes de ladrillón y techo de madera. Adentro tienen piso cerámico y carpintería completa. El agua, la luz y el gas funcionan con garrafa, y los desagües cloacales van a pozos absorbentes.\n\nEl barrio también tiene agua potable, red eléctrica, alumbrado público, calles marcadas, veredas, árboles y espacios verdes para que las familias los usen.\n\nEn su discurso, Orrego dijo que las familias van a poder pasar el fin de año con sus seres queridos y que San Juan tuvo un 2026 de mucha obra pública. Abarca destacó que la espera de tantos años valió la pena.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/albardon-orrego-entrego-viviendas-43-familias-n6592242"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-28T13:42:55.651119-03:00"
- },
- {
   "id": "3802c1e42e",
   "region": "sanjuan",
   "provincia": "",
@@ -12783,6 +11677,32 @@
   "revisar": [],
   "retenida": false,
   "publicada": "2026-12-28T13:42:55.651119-03:00"
+ },
+ {
+  "id": "1b1713aa1c",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Cuba corta relaciones diplomáticas con EE.UU. tras un ataque a La Habana",
+  "resumen": "Cuba rompió relaciones diplomáticas con Estados Unidos tras un ataque a una zona portuaria de La Habana. Dará un plazo para que los diplomáticos estadounidenses se vayan del país.",
+  "cuerpo": "El canciller Bruno Rodríguez anunció la decisión en una conferencia pública desde La Habana. Según dijo, el Gobierno fijará un plazo para que el personal diplomático de Estados Unidos deje el territorio. Además, quedan sin efecto los acuerdos migratorios vigentes, incluidos los vuelos que traían de vuelta a migrantes cubanos desde Estados Unidos.\n\nEl ataque fue de madrugada contra una instalación del puerto de La Habana, en el barrio de Casablanca, donde viven muchas familias de pescadores. El presidente Miguel Díaz-Canel confirmó un herido y daños en la instalación. Hay versiones distintas sobre lo que pasó después: Donald Trump afirmó que Cuba quería dialogar con Washington, pero el canciller lo desmintió.\n\nTrump había justificado el bombardeo diciendo que Cuba tenía armamento ofensivo. El Gobierno cubano responde que no tiene ni desarrolló ese tipo de armas y que no lo hará. Díaz-Canel dijo que las fuerzas armadas están listas para responder a cualquier agresión en legítima defensa.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-contra-la-habana-a53DX7H9miWv"
+   },
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/mundo/ataque-habana-cuba-nego-buscar-dialogo-ee-uu-rompio-relaciones-diplomaticas_1_13762479.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-28T12:41:27.562658-03:00"
  },
  {
   "id": "65670ad40f",
@@ -12986,32 +11906,6 @@
   "publicada": "2026-12-28T12:41:27.562658-03:00"
  },
  {
-  "id": "1b1713aa1c",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Cuba corta relaciones diplomáticas con EE.UU. tras un ataque a La Habana",
-  "resumen": "Cuba rompió relaciones diplomáticas con Estados Unidos tras un ataque a una zona portuaria de La Habana. Dará un plazo para que los diplomáticos estadounidenses se vayan del país.",
-  "cuerpo": "El canciller Bruno Rodríguez anunció la decisión en una conferencia pública desde La Habana. Según dijo, el Gobierno fijará un plazo para que el personal diplomático de Estados Unidos deje el territorio. Además, quedan sin efecto los acuerdos migratorios vigentes, incluidos los vuelos que traían de vuelta a migrantes cubanos desde Estados Unidos.\n\nEl ataque fue de madrugada contra una instalación del puerto de La Habana, en el barrio de Casablanca, donde viven muchas familias de pescadores. El presidente Miguel Díaz-Canel confirmó un herido y daños en la instalación. Hay versiones distintas sobre lo que pasó después: Donald Trump afirmó que Cuba quería dialogar con Washington, pero el canciller lo desmintió.\n\nTrump había justificado el bombardeo diciendo que Cuba tenía armamento ofensivo. El Gobierno cubano responde que no tiene ni desarrolló ese tipo de armas y que no lo hará. Díaz-Canel dijo que las fuerzas armadas están listas para responder a cualquier agresión en legítima defensa.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-contra-la-habana-a53DX7H9miWv"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/mundo/ataque-habana-cuba-nego-buscar-dialogo-ee-uu-rompio-relaciones-diplomaticas_1_13762479.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-28T12:41:27.562658-03:00"
- },
- {
   "id": "b33d235e61",
   "region": "sanjuan",
   "provincia": "",
@@ -13119,30 +12013,6 @@
   "revisar": [
    "Una sola fuente: verificar antes de publicar"
   ],
-  "retenida": false,
-  "publicada": "2026-12-28T11:49:26.935997-03:00"
- },
- {
-  "id": "e4c7b00afb",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Estados Unidos atacó La Habana y Cuba rompió relaciones diplomáticas con Washington",
-  "resumen": "Cuba cortó relaciones diplomáticas con Estados Unidos tras un ataque militar de madrugada en La Habana. El gobierno cubano dará un plazo para que los diplomáticos estadounidenses se vayan del país.",
-  "cuerpo": "En Cuba, el ataque militar de Estados Unidos se hizo en la madrugada del lunes, en una zona densamente poblada del puerto de La Habana. Según el gobierno de Trump, la operación buscaba eliminar el programa de drones y misiles ofensivos de la isla. El canciller cubano, Bruno Rodríguez Parrilla, dijo en conferencia de prensa que su gobierno rompió relaciones diplomáticas con Washington y que en las próximas horas se va a fijar el plazo para que los funcionarios estadounidenses que viven en el país se vayan.\n\nRodríguez Parrilla rechazó que hubiera conversaciones previas con Estados Unidos, algo que Trump había afirmado. También negó que hubiera material militar ofensivo en el lugar del ataque. Desde el gobierno cubano se habló de unas 6000 personas expuestas al peligro y de una sola persona herida. Además, anunció que Cuba cancelará los vuelos de retorno de migrantes desde Estados Unidos.\n\nEl gobierno de Díaz-Canel dijo que sus fuerzas armadas están listas para responder a cualquier agresión y pidió a la población que se mantenga movilizada y alerta. Al mismo tiempo, aseguró que la isla no busca una escalada militar.\n\nA nivel internacional hubo repudio de varios países, como Brasil, China, México y Rusia, mientras que el gobierno argentino y el de Colombia apoyaron a Washington. Hay versiones distintas sobre el alcance real de la operación, y por ahora no está claro cuáles son los objetivos de largo plazo de Estados Unidos.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026/"
-   },
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/mundo/ataque-habana-cuba-nego-buscar-dialogo-ee-uu-rompio-relaciones-diplomaticas_1_13762479.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
   "retenida": false,
   "publicada": "2026-12-28T11:49:26.935997-03:00"
  },
@@ -13273,28 +12143,6 @@
    {
     "nombre": "UNO Santa Fe",
     "link": "https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-el-rio-llego-580-metros-santa-fe-y-ya-hay-394-personas-evacuadas-n10299847.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-28T10:57:00.522333-03:00"
- },
- {
-  "id": "47e0795540",
-  "region": "provincias",
-  "provincia": "Neuquén",
-  "titulo": "La Quiniela La Neuquina: cómo funciona y cuándo se juega en la provincia",
-  "resumen": "La Quiniela La Neuquina tiene cinco sorteos por día, de lunes a sábado, y se puede apostar a números de una a cuatro cifras.",
-  "cuerpo": "En Neuquén, la Quiniela La Neuquina se juega de lunes a sábado en cinco sorteos diarios: La Previa, El Primero, la Matutina, la Vespertina y la Nocturna. Según el Instituto de Juegos de Azar del Neuquén (IJAN), que administra el juego, los sorteos se reparten desde la mañana hasta la noche.\n\nA diferencia de los juegos con pozo acumulado, esta quiniela funciona en modalidad bancada: los premios ya están definidos según el monto apostado y lo difícil que sea acertar. Se puede apostar a números de una, dos, tres o cuatro cifras, y cuantas más cifras se aciertan, mayor es el premio, siempre dentro de lo que fija la normativa del IJAN.\n\nLas notas que circularon sobre el tema son de servicio y no traen los números ganadores del día, así que para ver los resultados hay que consultar la publicación oficial de cada sorteo.\n\nEl IJAN tiene un programa de juego responsable para quien sienta que el juego dejó de ser un entretenimiento. Jugar a la quiniela es una costumbre popular, pero conviene jugar con cabeza y no más de lo que uno puede perder.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "LM Neuquén",
-    "link": "https://www.lmneuquen.com/neuquen/resultado-sorteo-quiniela-neuquina-hoy"
    }
   ],
   "resumen_con_ia": true,
@@ -13529,80 +12377,6 @@
   "publicada": "2026-12-28T09:47:02.139499-03:00"
  },
  {
-  "id": "4c9fcd6b87",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Estados Unidos atacó instalaciones militares en La Habana con 32 bombas",
-  "resumen": "Estados Unidos bombardeó un astillero y una instalación militar en el puerto de La Habana, según dijo Donald Trump. El gobierno cubano dijo que la operación violó el derecho internacional.",
-  "cuerpo": "En Cuba, la madrugada del lunes 28 empezó con explosiones en el puerto de La Habana. Según informó el presidente Donald Trump, aviones de combate estadounidenses lanzaron 32 bombas guiadas contra una instalación militar y un astillero naval.\n\nTrump dijo que el gobierno cubano estaba armando, guardando y probando drones y misiles ofensivos que representaban una amenaza para Estados Unidos. Afirmó que la operación fue completamente exitosa y que no hubo respuesta antiaérea ni tropas en tierra.\n\nEl propio Trump aclaró que no preveía nuevas incursiones inminentes y que su gobierno había contactado a autoridades cubanas antes del ataque. También advirtió que cualquier acción ofensiva de Cuba tendría una respuesta mucho más fuerte.\n\nTestigos que viven cerca del puerto contaron que escucharon estruendos y vieron humo negro, y que mucha gente salió corriendo de sus casas. Hay versiones distintas sobre los detalles de la operación, por lo que conviene seguir la situación de cerca.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/el-mundo/que-paso-en-cuba-hoy-las-ultimas-noticias-tras-el-ataque-de-estados-unidos-y-el-mensaje-de-donald-nid28122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/donald-trump-anuncio-que-estados-unidos-lanzo-32-bombas-contra-cuba-anIBI0i0k9aq"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-28T09:47:02.139499-03:00"
- },
- {
-  "id": "2990644f81",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Dólar hoy: el oficial cotiza a $1655 para la venta y el blue a $1705",
-  "resumen": "Este lunes 28 de diciembre el dólar oficial se vende a $1655 en el Banco Nación y el blue aparece a $1705. Las cifras son de referencia y pueden cambiar durante el día.",
-  "cuerpo": "En el Banco Nación, el dólar oficial se compra a $1605 y se vende a $1655, según la cotización publicada por el Banco Central. Esa referencia se conoce temprano, desde las 10 de la mañana, tanto para la versión minorista como para la mayorista.\n\nEl dólar blue, en cambio, se vende a $1705 en el mercado paralelo. Su valor suele conocerse un poco más tarde, cerca de las 11 o las 11.30, cuando las financieras y las casas de cambio del centro porteño empiezan a marcar precio. Por eso, si vas a comprar o vender, conviene chequear antes de salir.\n\nEl jueves pasado, el oficial había cerrado en $1605 para la compra y $1655 para la venta, así que la referencia de hoy se mantiene en la misma franja.\n\nSi estás pensando en empezar a invertir, la idea básica es juntar un margen de ahorro y después elegir dónde colocarlo según cuándo vas a necesitar la plata. Para arrancar, las opciones más simples son el plazo fijo y los fondos comunes de inversión, que se abren a través de un banco o de un agente de liquidación y compensación.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid28122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-a-cuanto-cotiza-este-lunes-28-de-diciembre-a8TbD7C3irx6"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-28T09:47:02.139499-03:00"
- },
- {
-  "id": "8101d54b23",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Lunes 28 de diciembre: calor fuerte en San Juan, máxima de 37 grados",
-  "resumen": "El Servicio Meteorológico Nacional prevé para este lunes una máxima de 37 grados en San Juan, con cielo algo nublado y sin lluvia. Conviene cuidarse del calor en las horas de la tarde.",
-  "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, la última semana de diciembre arranca con temperaturas altas en la provincia. La máxima llegaría a los 37 grados por la tarde, mientras que por la mañana rondaría los 26 grados y por la noche bajaría a unos 26 grados de nuevo.\n\nEl cielo estaría algo nublado durante todo el día y no se esperan precipitaciones. La probabilidad de lluvia figura en 0%, así que no hay que contar con agua del cielo.\n\nEl viento va a cambiar de dirección a lo largo del día: primero viene del noreste por la mañana, después del sudeste por la tarde y del este a la noche. La velocidad rondaría entre 13 y 22 km/h.\n\nHay versiones distintas sobre la temperatura mínima del día: algunos pronósticos hablan de 20 grados, mientras que otros marcan 26 grados como piso de la jornada. Lo que sí coincide es que va a ser un día para tomar agua, usar sombrero y buscar la sombra al toque.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/mucho-calor-asi-estara-el-tiempo-san-juan-este-lunes-28-diciembre-n6592186"
-   },
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/san-juan/calor-intenso-en-la-ultima-semana-del-2026-como-estara-el-tiempo-este-lunes-en-san-juan_1798420598"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-28T08:40:45.279890-03:00"
- },
- {
   "id": "3215c3e903",
   "region": "sanjuan",
   "provincia": "",
@@ -13724,28 +12498,6 @@
    {
     "nombre": "Tiempo de San Juan",
     "link": "https://www.tiempodesanjuan.com/mineria/san-juan-protagonista-de-una-nueva-etapa-de-la-mineria-argentina_1798453653"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-28T07:46:32.110815-03:00"
- },
- {
-  "id": "aa8722a92a",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Calor fuerte en San Juan: el lunes 28 llega a 37 grados",
-  "resumen": "El Servicio Meteorológico Nacional prevé para este lunes 28 de diciembre una máxima de 37°C en San Juan, con cielo algo nublado y sin lluvia.",
-  "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, la mañana arranca con unos 26°C y el momento más caluroso llega por la tarde, cuando el termómetro sube hasta los 37°C. El viento va de noreste a sudeste, con velocidades de entre 13 y 22 km/h.\n\nLa probabilidad de lluvia es de 0%, así que no se esperan precipitaciones en toda la jornada. De noche la temperatura baja hasta los 26°C, con viento del este.\n\nEl domingo 27 también viene con calor. Según los mismos datos oficiales, la máxima será de 35°C, con cielo parcialmente nublado y sin lluvias previstas, y de noche bajará hasta los 28°C.\n\nSi vas a estar al aire libre, tomá agua, buscá la sombra y ojo con las horas de más sol. Y al toque, si tenés que hacer algo, mejor a la mañana temprano.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/mucho-calor-asi-estara-el-tiempo-san-juan-este-lunes-28-diciembre-n6592186"
    }
   ],
   "resumen_con_ia": true,
@@ -14206,28 +12958,6 @@
   "publicada": "2026-12-27T22:58:31.700983-03:00"
  },
  {
-  "id": "cc4df15faf",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Arranca la última semana del 2026 con calor fuerte en San Juan",
-  "resumen": "Según el Servicio Meteorológico Nacional, este lunes la máxima en San Juan llegaría a los 37 grados. El cielo estará algo nublado y el viento irá cambiando de dirección durante el día.",
-  "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, este lunes la temperatura mínima sería de 20 grados y la máxima llegaría a los 37. Hay días así en que conviene quedarse a la sombra y tomar agua a cada rato.\n\nEl cielo se mantendría algo nublado durante todo el día, sin cambios grandes en la nubosidad. Para el viento, el pronóstico marca varios cambios: de madrugada viene del norte, por la mañana gira hacia el noroeste, por la tarde llega del sudeste y de noche se instala desde el este.\n\nDe todo esto sale una jornada calurosa, con temperaturas cercanas a los 40 grados en algunos momentos y un cielo parcialmente cubierto. Ojo que la información oficial sobre el resto de la semana no quedó completa en el texto que llegó, así que conviene seguir los próximos pronósticos.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/san-juan/calor-intenso-en-la-ultima-semana-del-2026-como-estara-el-tiempo-este-lunes-en-san-juan_1798420598"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-27T22:58:31.700983-03:00"
- },
- {
   "id": "ac48618707",
   "region": "provincias",
   "provincia": "Misiones",
@@ -14664,29 +13394,6 @@
   "publicada": "2026-12-27T18:59:10.717227-03:00"
  },
  {
-  "id": "0748ef1fc3",
-  "region": "provincias",
-  "provincia": "Chaco",
-  "titulo": "Chaco despide esta noche a Luis Landriscina con una parada en Resistencia",
-  "resumen": "Las cenizas del reconocido narrador chaqueño Luis Landriscina viajan en colectivo y tendrán una parada en Resistencia esta noche. La llegada a Villa Ángela está prevista para la madrugada del lunes.",
-  "cuerpo": "Según informaron, el viaje seguirá hacia Villa Ángela, donde está previsto que el vehículo llegue a las 2 de la madrugada del lunes.\n\nLa parada es abierta a quienes quieran acompañar el paso del colectivo y despedir a Landriscina en el camino.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Diario Norte",
-    "link": "https://www.diarionorte.com/338998-resistencia-despedira-esta-noche-a-luis-landriscina"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-27T18:59:10.717227-03:00"
- },
- {
   "id": "724dd4f137",
   "region": "pais",
   "provincia": "",
@@ -15003,29 +13710,6 @@
   "publicada": "2026-12-27T15:35:33.779345-03:00"
  },
  {
-  "id": "05efb1803a",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Karina Milei viaja a Corrientes por las inundaciones que dejaron unos 2.000 evacuados",
-  "resumen": "La secretaria general de la Presidencia llega hoy a Corrientes con ministros nacionales por la emergencia hídrica en el Litoral. Hay más de 10.000 personas fuera de sus casas en la región.",
-  "cuerpo": "La emergencia también se siente en otras provincias del Litoral. En Clorinda, Formosa, el río Paraguay llegó a los 9,48 metros, y hubo evacuaciones en Chaco y cortes preventivos de caminos en Entre Ríos.\n\nEl Gobierno nacional anunció un nuevo envío de 19.500 millones de pesos en Aportes del Tesoro Nacional para Córdoba, Formosa, Misiones, Chaco y Corrientes. Según el propio gobernador de Corrientes, lo más difícil va a llegar cuando el agua empiece a bajar.\n\nLa situación es de Corrientes y el Litoral, no de San Juan, pero sirve para ver cómo se organiza la ayuda ante este tipo de emergencias.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-llego-a-corrientes-en-medio-de-las-inundaciones-que-dejaron-unos-2-000-evacuados_1798379126"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-27T15:35:33.779345-03:00"
- },
- {
   "id": "6d8fbb9abf",
   "region": "provincias",
   "provincia": "Chaco",
@@ -15116,30 +13800,6 @@
   "publicada": "2026-12-27T15:35:33.779345-03:00"
  },
  {
-  "id": "6ca29f123b",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Karina Milei va a Corrientes por las inundaciones que ya dejaron unos 2.000 evacuados",
-  "resumen": "La secretaria general de la Presidencia llega este domingo a Corrientes con ministros nacionales por la emergencia hídrica en el Litoral. Hay más de 10.000 personas fuera de sus casas en la región.",
-  "cuerpo": "Karina Milei llega este domingo a Corrientes junto a una comitiva del Gobierno nacional. Según la agenda oficial, la idea es participar de una reunión del Comité de Emergencias con el gobernador de Corrientes, Juan Pablo Valdés, y el de Chaco, Leandro Zdero, y después hacer un sobrevuelo por las zonas afectadas.\n\nLa delegación suma al jefe de Gabinete, Diego Santilli, y a las ministras y ministros de Seguridad y Defensa, Alejandra Monteoliva y Carlos Presti. Valdés, por su parte, informó que unas 2.000 personas tuvieron que dejar sus casas en su provincia y advirtió que lo más complicado va a venir cuando el agua empiece a bajar.\n\nLas localidades más golpeadas de Corrientes son Itatí, Paso de la Patria y San Luis del Palmar. En Paso de la Patria, alrededor del 80% del pueblo está bajo el agua.\n\nEn Clorinda, Formosa, el río Paraguay llegó a los 9,48 metros y se reforzaron las defensas. También hubo evacuaciones en Chaco y cortes preventivos de caminos en Entre Ríos.\n\nEl Gobierno nacional anunció un nuevo envío de 19.500 millones de pesos en Aportes del Tesoro Nacional para Córdoba, Formosa, Misiones, Chaco y Corrientes. Según se informó, el fenómeno de El Niño está detrás de las lluvias y crecidas en el norte del país.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-llego-a-corrientes-en-medio-de-las-inundaciones-que-dejaron-unos-2-000-evacuados_1798379126"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/karina-milei-recorrio-corrientes-en-medio-de-las-inundaciones-junto-a-una-comitiva-de-ministros-apGdl2h22ssi"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-27T14:57:23.223383-03:00"
- },
- {
   "id": "a44d111db3",
   "region": "sanjuan",
   "provincia": "",
@@ -15228,32 +13888,6 @@
   ],
   "retenida": false,
   "publicada": "2026-12-27T14:57:23.223383-03:00"
- },
- {
-  "id": "d1353bb277",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Karina Milei llega a Corrientes con ministros por las inundaciones del Litoral",
-  "resumen": "La secretaria general de la Presidencia viaja este domingo a Corrientes con varios ministros por la emergencia hídrica. Ya hay unas 10.000 personas fuera de sus casas en el Litoral.",
-  "cuerpo": "La agenda arranca con una reunión del Comité de Emergencias junto al gobernador correntino, Juan Pablo Valdés, y el gobernador chaqueño, Leandro Zdero. Después está previsto un sobrevuelo por las zonas más golpeadas, como Itatí, Paso de la Patria y San Luis del Palmar. Según Valdés, en Paso de la Patria cerca del 80% de la localidad está bajo el agua.\n\nValdés habló de unas 2.000 personas que tuvieron que dejar sus casas, y advirtió que lo más complicado va a llegar cuando el río empiece a bajar. Igual, el problema no es solo de Corrientes: en Clorinda, Formosa, el río Paraguay ya marca 9,48 metros y hubo que reforzar las defensas. También se restringió el paso fronterizo entre Clorinda y Puerto Falcón, en Paraguay, y hay evacuados en Chaco y cortes preventivos de caminos en Entre Ríos.\n\nDesde el Gobierno nacional informaron que se enviarán 19.500 millones de pesos en Aportes del Tesoro Nacional a Córdoba, Formosa, Misiones, Chaco y Corrientes. La visita apunta a coordinar la respuesta y ver qué hace falta cuando el agua retroceda.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-llego-a-corrientes-en-medio-de-las-inundaciones-que-dejaron-unos-2-000-evacuados_1798379126"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/karina-milei-recorre-corrientes-en-medio-de-las-inundaciones-junto-a-una-comitiva-de-ministros-apGdl2h22ssi"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-27T14:25:16.492887-03:00"
  },
  {
   "id": "e4d152694b",
@@ -15480,30 +14114,6 @@
   "publicada": "2026-12-27T13:35:46.982740-03:00"
  },
  {
-  "id": "3bfd5bead0",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Karina Milei llega a Corrientes por las inundaciones que obligaron a salir de sus casas a miles",
-  "resumen": "La secretaria general de la Presidencia viaja con ministros a Corrientes para seguir la emergencia por las crecidas del Litoral. Ya hay más de 10.000 personas evacuadas en varias provincias.",
-  "cuerpo": "En Corrientes, Karina Milei llega este domingo con una comitiva del Gobierno nacional para ver de cerca lo que dejó el agua. Según el gobernador Juan Pablo Valdés, unas 2.000 personas tuvieron que dejar sus casas en esa provincia, y advirtió que lo más complicado llegará cuando el río empiece a bajar.\n\nEl grupo que viaja incluye al jefe de Gabinete, Diego Santilli; al vicejefe de Gabinete del Interior, Gustavo Coria; al secretario de Hacienda, Carlos Guberman; y a los ministros de Seguridad, Alejandra Monteoliva, y de Defensa, Carlos Presti. La idea es reunirse en el Comité de Emergencias con Valdés y con el gobernador de Chaco, Leandro Zdero, y después sobrevolar las zonas afectadas.\n\nEntre los lugares más golpeados aparecen Itatí, con la mayor cantidad de evacuados, y Paso de la Patria, donde el agua cubre alrededor del 80% de la localidad. También se mencionan San Luis del Palmar como otro punto complicado.\n\nEn el resto del Litoral la situación también es dura. En Clorinda, Formosa, el río Paraguay subió hasta 9,48 metros y reforzaron las defensas. Hubo restricciones en la frontera entre Clorinda y Puerto Falcón, en Paraguay, evacuaciones en Chaco y cortes preventivos de caminos en Entre Ríos.\n\nPor último, el Gobierno nacional informó un nuevo envío de 19.500 millones de pesos en Aportes del Tesoro Nacional (ATN) para Córdoba, Formosa, Misiones, Chaco y Corrientes.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-llego-a-corrientes-en-medio-de-las-inundaciones-que-dejaron-unos-2-000-evacuados_1798379126"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/karina-milei-ya-llego-a-corrientes-en-medio-de-las-inundaciones-junto-a-una-comitiva-de-ministros-apGdl2h22ssi"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-27T12:59:29.935717-03:00"
- },
- {
   "id": "753076dc0a",
   "region": "sanjuan",
   "provincia": "",
@@ -15665,58 +14275,6 @@
   "publicada": "2026-12-27T12:01:32.675809-03:00"
  },
  {
-  "id": "fe6a5109d3",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Le rompieron una botella en la cara en Villa Gesell y pide testigos para que la agresora siga detenida",
-  "resumen": "Martina Cantale, de 30 años, recibió 44 puntos en el rostro tras un ataque en un bar de Villa Gesell la madrugada de Navidad. Pidió que aparezcan testigos para sostener la causa.",
-  "cuerpo": "Según su relato, todo empezó cuando una mujer desconocida se le cayó encima por detrás. Cuando ella se dio vuelta para preguntarle si estaba bien, la otra reaccionó mal, le gritó y después la atacó con una botella de vidrio de un litro, que le partió en la cara. Las heridas fueron desde la frente hasta el mentón, y por un centímetro no perdió la vista de un ojo.\n\nEl principal pedido de la víctima es que aparezcan testigos presenciales, para que la acusada, Catherina Melanie Cajal, de 32 años, siga detenida. Además, cuestionó que se permitieran botellas de vidrio grandes dentro del local.",
-  "categoria": "policiales",
-  "fuentes": [
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/sociedad/salio-en-navidad-y-le-rompieron-una-botella-en-la-cara-agradezco-no-estar-ciega-a14AQ1r2afGt"
-   },
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/el-pais/le-partieron-una-botella-en-la-cara-y-le-dieron-40-puntos-agradezco-no-estar-ciega/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-27T12:01:32.675809-03:00"
- },
- {
-  "id": "1ea53969bb",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Karina Milei llega a Corrientes con ministros por las inundaciones del Litoral",
-  "resumen": "La secretaria general de la Presidencia viaja este domingo a Corrientes con varios ministros para ver de cerca la emergencia por el agua. Hay unas 10.000 personas fuera de sus casas en el norte del país.",
-  "cuerpo": "Según la agenda oficial, la funcionaria llega este domingo junto a una comitiva que incluye al jefe de Gabinete, Diego Santilli, y a los ministros de Seguridad y de Defensa, Alejandra Monteoliva y Carlos Presti. También viajan otros funcionarios del área económica y del Interior.\n\nEn Paso de la Patria, según Valdés, cerca del 80% de la localidad está bajo el agua. Él también advirtió que lo más complicado va a llegar cuando el río empiece a bajar, porque hay que organizar la recuperación.\n\nEn Clorinda, Formosa, el río Paraguay llegó a los 9,48 metros y se reforzaron las defensas. Hubo evacuaciones en Chaco y cortes preventivos de caminos en Entre Ríos.\n\nEl Gobierno nacional anunció un nuevo envío de 19.500 millones de pesos en Aportes del Tesoro Nacional para Córdoba, Formosa, Misiones, Chaco y Corrientes.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-llego-a-corrientes-en-medio-de-las-inundaciones-que-dejaron-unos-2-000-evacuados_1798379126"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/por-las-inundaciones-karina-milei-viaja-a-corrientes-junto-a-una-comitiva-de-ministros-apGdl2h22ssi"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-27T11:27:15.214996-03:00"
- },
- {
   "id": "c738ff36cf",
   "region": "provincias",
   "provincia": "Buenos Aires",
@@ -15735,28 +14293,6 @@
   "revisar": [
    "Una sola fuente: verificar antes de publicar",
    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-27T11:27:15.214996-03:00"
- },
- {
-  "id": "b5a6e10502",
-  "region": "provincias",
-  "provincia": "Córdoba",
-  "titulo": "Inundaciones en el Litoral: el Gobierno manda 19.500 millones a cinco provincias",
-  "resumen": "El Gobierno nacional confirmó el envío de $19.500 millones en ATN a cinco provincias afectadas por las inundaciones, entre ellas Córdoba. Karina Milei viaja a Corrientes para reunirse con gobernadores.",
-  "cuerpo": "En Córdoba, el Gobierno nacional confirmó que va a llegar parte de los $19.500 millones en ATN, los fondos que la Nación gira a las provincias para emergencias. El dinero está destinado a cinco provincias que sufrieron las inundaciones en el Litoral.\n\nSegún informó el Gobierno, la secretaria Karina Milei viaja a Corrientes para reunirse con los gobernadores de Corrientes y Chaco. También va a sobrevolar las zonas afectadas por el agua.\n\nLa comitiva que acompaña a Karina Milei incluye a Santilli, Presti y Monteoliva, según se informó en la previa del viaje.\n\nEl caso se da en Córdoba y en otras provincias del Litoral, pero no hay datos en los textos sobre efectos directos en San Juan.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Cba24n",
-    "link": "https://www.cba24n.com.ar/argentina/inundaciones-en-el-litoral--karina-milei-viaja-a-corrientes-con-santilli--presti-y-monteoliva_a6b3117684193f0525cb00856"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
   ],
   "retenida": false,
   "publicada": "2026-12-27T11:27:15.214996-03:00"
@@ -15804,6 +14340,36 @@
   ],
   "retenida": false,
   "publicada": "2026-12-27T11:27:15.214996-03:00"
+ },
+ {
+  "id": "9c10d93897",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Karina Milei viaja a Corrientes con ministros por las inundaciones del Litoral",
+  "resumen": "La secretaria general de la Presidencia va este domingo al norte del país para ver el efecto de las crecidas. Hay al menos 10.000 evacuados.",
+  "cuerpo": "Las provincias más afectadas son Corrientes, Chaco y Formosa, y los ríos Paraguay, Paraná y Uruguay siguen subiendo. Las crecidas y tormentas dejaron al menos 10.000 evacuados, y hubo que sostener operativos de emergencia y rescates en la zona.\n\nPor otro lado, el Gobierno nacional mandó nuevos Aportes del Tesoro Nacional por 19.500 millones de pesos para cinco distritos: Córdoba, Formosa, Misiones, Chaco y Corrientes. Además, la Agencia Federal de Emergencias trabaja en un plan de coordinación federal, llamado ENOS 2026/2027, para seguir de cerca el fenómeno climático.\n\nEl lunes 28, en tanto, el presidente Javier Milei encabeza en Casa Rosada la ceremonia de ascenso de oficiales de las fuerzas federales de seguridad, junto a la ministra Alejandra Monteoliva.",
+  "categoria": "clima",
+  "fuentes": [
+   {
+    "nombre": "Tiempo de San Juan",
+    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-viaja-a-corrientes-con-ministros-por-las-inundaciones_1798331325"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/por-las-inundaciones-karina-milei-viaja-a-corrientes-junto-a-una-comitiva-de-ministros-apGdl2h22ssi"
+   },
+   {
+    "nombre": "El Sol (Mendoza)",
+    "link": "https://www.elsol.com.ar/el-pais/karina-milei-y-tres-ministros-llegan-a-corrientes-por-las-inundaciones/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2026-12-27T10:40:18.194817-03:00"
  },
  {
   "id": "e271a9c41e",
@@ -15939,36 +14505,6 @@
   "publicada": "2026-12-27T10:40:18.194817-03:00"
  },
  {
-  "id": "9c10d93897",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Karina Milei viaja a Corrientes con ministros por las inundaciones del Litoral",
-  "resumen": "La secretaria general de la Presidencia va este domingo al norte del país para ver el efecto de las crecidas. Hay al menos 10.000 evacuados.",
-  "cuerpo": "Las provincias más afectadas son Corrientes, Chaco y Formosa, y los ríos Paraguay, Paraná y Uruguay siguen subiendo. Las crecidas y tormentas dejaron al menos 10.000 evacuados, y hubo que sostener operativos de emergencia y rescates en la zona.\n\nPor otro lado, el Gobierno nacional mandó nuevos Aportes del Tesoro Nacional por 19.500 millones de pesos para cinco distritos: Córdoba, Formosa, Misiones, Chaco y Corrientes. Además, la Agencia Federal de Emergencias trabaja en un plan de coordinación federal, llamado ENOS 2026/2027, para seguir de cerca el fenómeno climático.\n\nEl lunes 28, en tanto, el presidente Javier Milei encabeza en Casa Rosada la ceremonia de ascenso de oficiales de las fuerzas federales de seguridad, junto a la ministra Alejandra Monteoliva.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-viaja-a-corrientes-con-ministros-por-las-inundaciones_1798331325"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/politica/por-las-inundaciones-karina-milei-viaja-a-corrientes-junto-a-una-comitiva-de-ministros-apGdl2h22ssi"
-   },
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/el-pais/karina-milei-y-tres-ministros-llegan-a-corrientes-por-las-inundaciones/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-27T10:40:18.194817-03:00"
- },
- {
   "id": "e8485a6b3b",
   "region": "pais",
   "provincia": "",
@@ -16076,30 +14612,6 @@
   "revisar": [
    "Una sola fuente: verificar antes de publicar"
   ],
-  "retenida": false,
-  "publicada": "2026-12-27T09:36:49.082535-03:00"
- },
- {
-  "id": "9e984f1efb",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Saquearon 24 toneladas de salmón de un camión volcado en la Ruta 40 de Neuquén",
-  "resumen": "Tras un vuelco en la Ruta 40, cientos de personas se llevaron la carga de salmón que iba de Chile a Brasil. Ahora se venden en redes sin frío ni control, y hay alerta sanitaria.",
-  "cuerpo": "En Neuquén, el camión volcó la noche de Navidad cerca de Mariano Moreno, sobre la Ruta Nacional 40. El conductor, de nacionalidad brasileña, tuvo heridas leves, y su esposa y un niño de 3 años que viajaban en la cabina fueron llevados al hospital local para observación.\n\nSegún el parte oficial de la Policía de la región del Pehuén, la Policía montó un operativo de seguridad durante la noche. Pero de madrugada, el 26 de diciembre, había más de 500 personas en el lugar y los efectivos, tras disparar al aire, tuvieron que retirarse. En una hora y media, la gente se llevó las 24 toneladas de salmón, muchas veces sin ningún tipo de protección térmica.\n\nSe supo que el pescado empezó a venderse en grupos de compraventa de Zapala en redes sociales, sin cadena de frío ni control sanitario. Los expertos advirtieron que, al romperse la cadena de frío, el producto no tiene trazabilidad y es un riesgo serio para la salud, así que no conviene comprarlo.\n\nLa aseguradora cubre el camión y la mercadería, pero la Aduana abrirá un sumario por impuestos. Por ley, la carga tiene que nacionalizarse pagando lo que corresponde o destruirse. Hay que tener en cuenta que el camión todavía tiene que ser retirado del lugar.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/sociedad/volco-un-camion-con-24-toneladas-de-salmon-en-neuquen-saquearon-el-cargamento-y-lo-venden-por-redes-nid27122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/sociedad/neuquen-venden-en-redes-sociales-el-salmon-robado-de-un-camion-que-volco-en-la-ruta-40-a03V80v5NIRd"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
   "retenida": false,
   "publicada": "2026-12-27T09:36:49.082535-03:00"
  },
@@ -16281,32 +14793,6 @@
   "publicada": "2026-12-27T08:38:19.937862-03:00"
  },
  {
-  "id": "e66997cdf3",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Karina Milei viaja a Corrientes con ministros por las inundaciones del Litoral",
-  "resumen": "Karina Milei y varios ministros nacionales van el domingo a Corrientes para seguir de cerca la emergencia por las crecidas. Hay más de 10.000 evacuados en el norte del país.",
-  "cuerpo": "Hay versiones distintas sobre el horario de la reunión: en una aparece a las 8:30 y en otra a las 10. Lo que sí queda claro es que el objetivo es evaluar el daño que dejaron las inundaciones causadas por El Niño en el norte del país.\n\nLas provincias más golpeadas son Corrientes, Chaco y Formosa, y los ríos Paraguay, Paraná y Uruguay siguen subiendo. Las crecidas y las tormentas ya dejaron al menos 10.000 evacuados, y se mantienen operativos de emergencia y rescates.\n\nEl Gobierno nacional anunció un nuevo envío de Aportes del Tesoro Nacional (ATN) por $19.500 millones para cinco distritos: Córdoba, Formosa, Misiones, Chaco y Corrientes. San Juan no figura en ese listado. Además, la Agencia Federal de Emergencias trabaja en el Plan de Coordinación Federal ENOS 2026/2027 para hacer seguimiento del fenómeno climático.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-viaja-a-corrientes-con-ministros-por-las-inundaciones_1798331325"
-   },
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/el-pais/karina-milei-y-tres-ministros-llegan-a-corrientes-por-las-inundaciones/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-27T08:38:19.937862-03:00"
- },
- {
   "id": "b5b7c61b1b",
   "region": "pais",
   "provincia": "",
@@ -16347,32 +14833,6 @@
   "copia_extracto_del_medio": false,
   "revisar": [
    "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-27T07:59:32.414354-03:00"
- },
- {
-  "id": "00b9a8b0fc",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Karina Milei viaja a Corrientes con ministros por las inundaciones del Litoral",
-  "resumen": "La secretaria general de la Presidencia va este domingo a Corrientes con varios ministros para ver de cerca el daño que dejaron las crecidas. Hay al menos 10.000 evacuados en la región.",
-  "cuerpo": "Según informaron fuentes oficiales, las provincias más golpeadas son Corrientes, Chaco y Formosa, y los ríos Paraguay, Paraná y Uruguay siguen subiendo. Las crecidas y las tormentas ya dejaron al menos 10.000 evacuados, con operativos de emergencia y rescates en marcha.\n\nEl Gobierno nacional anunció un nuevo envío de Aportes del Tesoro Nacional por $19.500 millones para cinco distritos: Córdoba, Formosa, Misiones, Chaco y Corrientes. Además, la Agencia Federal de Emergencias trabaja en el Plan de Coordinación Federal ENOS 2026/2027 para seguir de cerca el fenómeno climático.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/el-pais/karina-milei-viaja-a-corrientes-con-ministros-por-las-inundaciones_1798331325"
-   },
-   {
-    "nombre": "El Sol (Mendoza)",
-    "link": "https://www.elsol.com.ar/el-pais/karina-milei-y-tres-ministros-llegan-a-corrients-por-las-inundaciones/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
   ],
   "retenida": false,
   "publicada": "2026-12-27T07:59:32.414354-03:00"
@@ -17246,28 +15706,6 @@
   "publicada": "2026-12-26T19:25:05.932842-03:00"
  },
  {
-  "id": "38173cc49c",
-  "region": "provincias",
-  "provincia": "Santa Fe",
-  "titulo": "El Paraná volvió a llegar al nivel de evacuación en la ciudad de Santa Fe",
-  "resumen": "El río Paraná alcanzó los 5,70 metros en el puerto santafesino, la altura de evacuación, y sigue subiendo. Hay 329 personas alojadas en centros de asistencia de la ciudad.",
-  "cuerpo": "En Santa Fe, el río Paraná llegó este sábado a los 5,70 metros en el puerto local, justo la marca que la Prefectura Naval Argentina toma como referencia para el nivel de evacuación. Según el registro de las 18, el agua subió tres centímetros desde el mediodía, cuando estaba en 5,67 metros.\n\nEl nivel de alerta en ese puerto está en 5,30 metros. Desde que el río superó la alerta, el 20 de diciembre, la altura no dejó de aumentar. La última vez que la ciudad había estado por encima de la marca de evacuación fue en noviembre, y el río se mantuvo ahí casi dos semanas.\n\nEn el río Salado también hay una suba fuerte. Según datos del Gobierno de la provincia, en Recreo creció 51 centímetros durante el sábado y llegó a los 4,52 metros, aunque hay otras mediciones de la misma jornada que dan valores distintos.\n\nLa Municipalidad de Santa Fe sigue con operativos de prevención, monitoreo y asistencia. Hay 329 personas alojadas en los centros de asistencia, 197 adultos y 132 menores, y se terminaron de construir 31 módulos habitacionales en el Centro Nº 3 de Colastiné Norte. Según el municipio, todas las estaciones de bombeo están operativas.\n\nPara quienes viven en zonas costeras, la recomendación es estar atentos a los próximos reportes de Prefectura y de la Municipalidad, sobre todo si el río sigue subiendo en las próximas horas.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "UNO Santa Fe",
-    "link": "https://www.unosantafe.com.ar/santa-fe/despues-casi-un-mes-el-parana-volvio-alcanzar-el-nivel-evacuacion-santa-fe-llego-los-570-metros-n10299689.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T19:25:05.932842-03:00"
- },
- {
   "id": "d148c39ab6",
   "region": "provincias",
   "provincia": "Misiones",
@@ -17535,164 +15973,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-26T16:29:21.280938-03:00"
- },
- {
-  "id": "ed44cdea13",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Quién es Mari, la mujer que le donó un riñón a Jimena Barón",
-  "resumen": "Jimena Barón recibió un trasplante de riñón en la Fundación Favaloro y su donante fue María Trinidad López, conocida como Mari, que la cuida desde hace más de 30 años.",
-  "cuerpo": "La cantante contó en sus redes sociales que la cirugía se hizo el 21 de diciembre y que la donante fue Mari, la mujer que la cuidó de chica y después también crió a sus hijos. Según la propia Jimena, la conoce desde hace unos 34 años, aunque en otro momento se habló de 33.\n\nJimena había contado que llevaba tres años con problemas de salud y que la enfermedad renal la acompañó en silencio durante ese tiempo. Ahora dice que está internada en la Fundación Favaloro y que se recupera bien.\n\nMari no es artista ni trabajó en el mundo del espectáculo. Fue niñera de Jimena cuando era chica, después cuidó a su hijo Momo y, cuando nació Arturo, también empezó a cuidarlo. En agosto de ese año, Jimena la eligió como madrina del bebé en una escena que se hizo viral en pocas horas.\n\nEn su mensaje, Jimena dijo que Mari le dio la posibilidad de seguir viva y que su corazón siempre va a ser de ella. Son palabras de la propia cantante, dichas en redes sociales.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/espectaculos/quien-es-mari-la-mujer-que-le-dono-un-rinon-a-jimena-baron-nid26122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/entretenimiento/quien-es-mari-la-mujer-que-le-dono-el-rinon-a-jimena-baron-y-la-acompana-hace-mas-de-30-anos-me-salvo-la-vida-anPzT4w4E2SC"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-26T16:29:21.280938-03:00"
- },
- {
-  "id": "7848e6db3d",
-  "region": "provincias",
-  "provincia": "Jujuy",
-  "titulo": "Temporal en Perico: se cayeron árboles y una pared sobre calles y una ruta",
-  "resumen": "Una tormenta en Perico, Jujuy, tiró árboles y ramas sobre calles y una ruta, y una pared se vino abajo en otro sector. Bomberos y policía despejaron la zona.",
-  "cuerpo": "En Jujuy, el temporal que pasó por Perico dejó árboles y ramas caídos sobre calles y sobre una ruta de doble mano. Hubo que cortar la circulación para sacar los troncos que tapaban el paso.\n\nEn la intersección de calle Bullrich y avenida José Hernández se derrumbó parte de una pared de ladrillos. Los escombros quedaron en la vereda y en la calzada, y los bomberos los retiraron a mano.\n\nPersonal policial de la Unidad Regional 6 se encargó de hacer cortes y ordenar el tránsito mientras duraron los trabajos. Todo se hizo en conjunto para liberar la circulación y bajar el riesgo de accidentes.\n\nDesde las fuerzas de seguridad pidieron a los conductores manejar con cuidado, bajar la velocidad y no acercarse a árboles, postes o cables caídos.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "Todo Jujuy",
-    "link": "https://www.todojujuy.com/el-temporal-provoco-la-caida-arboles-y-el-derrumbe-una-pared-perico-n300655"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T15:31:18.695987-03:00"
- },
- {
-  "id": "8b4ed70d2f",
-  "region": "provincias",
-  "provincia": "Neuquén",
-  "titulo": "Neuquén: en diciembre subieron a 21.820 las vacunas contra el sarampión",
-  "resumen": "El ministro de Salud de Neuquén, Martín Regueiro, hizo un balance de fin de año con foco en el sarampión, el hantavirus y el dengue. Las vacunas se dispararon en diciembre.",
-  "cuerpo": "En Neuquén, el ministro de Salud, Martín Regueiro, contó cómo cerró el año en materia sanitaria. Según dijo, durante diciembre la campaña de vacunación pasó de unas 500 aplicaciones a 21.820 dosis de triple viral.\n\nPara llegar a más gente, los equipos sanitarios armaron puestos en espacios públicos y hicieron recorridas casa por casa en las zonas con casos confirmados o sospechosos. La campaña también sirvió para revisar carnets de vacunación y completar esquemas pendientes en una misma consulta, algo clave para quienes no pueden ir seguido al centro de salud por el trabajo o la familia.\n\nLa provincia registró tres casos de sarampión: uno importado y dos contagios posteriores. Regueiro estimó que la primera cadena de transmisión podría darse por cerrada el 31 de diciembre, aunque se seguirá con el monitoreo de los contactos.\n\nEn otros frentes, en San Martín de los Andes un paciente con hantavirus sigue internado, y el personal sanitario hace seguimiento de su familia y de más de 20 personas que estuvieron cerca de él. En Zapala se investiga un caso sospechoso de botulismo en una persona de 39 años que comió una conserva artesanal comprada en una feria de Ingeniero Jacobacci, en Río Negro. También se detectó el mosquito transmisor del dengue en la región Confluencia. En total, unas 300 personas están bajo seguimiento.\n\nEl ministro también pidió cuidado con la pirotecnia durante las fiestas, tras la muerte de un joven, y mencionó el impacto de los estruendos en personas con hipersensibilidad y en los animales.",
-  "categoria": "salud",
-  "fuentes": [
-   {
-    "nombre": "LM Neuquén",
-    "link": "https://www.lmneuquen.com/neuquen/en-diciembre-aumentamos-un-500-la-aplicacion-dosis-sarampion-n1266313"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T15:31:18.695987-03:00"
- },
- {
-  "id": "3550355e9d",
-  "region": "provincias",
-  "provincia": "Santiago del Estero",
-  "titulo": "Tormenta en pleno vuelo: un avión de Santiago rumbo a Buenos Aires terminó aterrizando en Chaco",
-  "resumen": "Un vuelo que salió de Santiago del Estero hacia Buenos Aires tuvo que desviarse a Resistencia por una fuerte tormenta. La pasajera que contó el susto dice que el avión bajó de golpe unos 20 metros.",
-  "cuerpo": "En Santiago del Estero, un vuelo que tenía que llegar a Buenos Aires en menos de dos horas se transformó en una experiencia larguísima para quienes iban a bordo. El avión despegó a las 22 y, por las tormentas que se estaban dando esa noche, tuvo que aterrizar en Resistencia, Chaco, en lugar de seguir viaje.\n\nLa santiagueña Zoqui Paz contó en sus redes sociales lo que vivió con su familia. Publicó un video tomado desde la ventanilla, donde se ve la actividad eléctrica del cielo, y confesó que en un momento sintió que se quería bajar del avión como fuera. Según su relato, en medio de las turbulencias la aeronave bajó de golpe unos 20 metros, y se escucharon gritos y mucha desesperación.\n\nDe acuerdo con lo que ella cuenta, la llegada a Buenos Aires, que estaba prevista para las 23.45 en Aeroparque, se demoró muchísimo. Los pasajeros recién llegaron a Ezeiza alrededor de las 5 de la mañana. Ella dijo que, para tratar de calmarse, se acordó de que el avión es de los medios de transporte más seguros, y que abrazó a su hijo chiquito durante todo el momento.\n\nAl final, la pasajera destacó el trabajo del piloto y dijo que el susto le pareció eterno, aunque duró apenas unos cinco minutos.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Diario Panorama",
-    "link": "https://www.diariopanorama.com/noticia/577490/queria-eyectarme-avion-dramatico-relato-santiaguena-viajaba-buenos-aires-medio-fuerte-tormenta"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T15:31:18.695987-03:00"
- },
- {
-  "id": "a7728c1f62",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Incendio en un geriátrico de Brasil deja al menos 14 muertos y 8 heridos",
-  "resumen": "En Brasil, un incendio destruyó casi por completo una residencia de ancianos en Porto Belo y dejó al menos 14 personas muertas. Las causas todavía se están investigando.",
-  "cuerpo": "En Porto Belo, una ciudad costera del estado de Santa Catarina, en el sur de Brasil, un incendio arrasó una residencia de ancianos llamada Casa de Repouso Lírio do Campo. Según informaron las autoridades, hay al menos 14 muertos y 8 heridos. Hay versiones distintas sobre el número exacto de fallecidos en los primeros reportes.\n\nEl fuego se reportó a los bomberos cerca de las 19.30 del viernes 25 de diciembre. Para apagarlo fueron necesarios nueve vehículos de emergencia. Las llamas se controlaron cerca de las 21.30, pero los equipos siguieron trabajando toda la noche en la búsqueda y en asegurar una estructura que todavía corría riesgo de derrumbarse.\n\nLos heridos fueron trasladados a hospitales de la región. Los familiares de las víctimas recibieron contención en una iglesia cercana, con apoyo de psicólogos. La Policía de Santa Catarina empezó la identificación oficial de los fallecidos y los exámenes forenses.\n\nEl teniente coronel Silva Martins explicó en una conferencia de prensa que una revisión inicial de los registros de los bomberos mostró que el lugar tenía certificados de seguridad y funcionamiento válidos. También informó que el edificio era de mampostería, pero con acabados de madera y techo de policloruro de vinilo, materiales que pudieron favorecer la propagación del fuego. Por ahora, las causas siguen bajo investigación.\n\nEl gobernador del estado, Jorginho Mello, expresó sus condolencias y anunció luto oficial en Santa Catarina.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/el-mundo/un-incendio-en-un-geriatrico-de-brasil-dejo-al-menos-14-muertos-y-8-heridos-en-plena-navidad-nid26122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/internacional/al-menos-13-muertos-y-8-heridos-en-el-incendio-de-una-residencia-de-ancianos-en-brasil-aqHVl2k8J3Sc"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [],
-  "retenida": false,
-  "publicada": "2026-12-26T15:31:18.695987-03:00"
- },
- {
-  "id": "ffb28bc6ab",
-  "region": "provincias",
-  "provincia": "Jujuy",
-  "titulo": "Temporal en Jujuy: sin luz en varios barrios y localidades por las lluvias",
-  "resumen": "Un fuerte temporal dejó sin electricidad a barrios de San Salvador de Jujuy y localidades del interior. En Perico ya volvió la luz en varios sectores, pero siguen los trabajos en otros lugares.",
-  "cuerpo": "En Jujuy, el temporal de lluvia y viento provocó cortes de luz en barrios de San Salvador de Jujuy y en localidades del interior. Según informó EJESA, la empresa encargada del servicio, en San Salvador de Jujuy la luz ya está normalizada.\n\nEn Perico, varios sectores ya tienen electricidad de nuevo. Todavía siguen con problemas Yuto, San Antonio, Los Lapachos y Perico y sus zonas aledañas, donde las cuadrillas técnicas continúan trabajando para restablecer el servicio.\n\nLa empresa también atiende reclamos puntuales de usuarios que tuvieron inconvenientes en sus casas por el temporal.\n\nDesde EJESA recomendaron no acercarse a cables caídos, postes dañados ni instalaciones eléctricas afectadas, y no intentar retirar ramas que estén en contacto con las líneas. También pidieron no refugiarse debajo de árboles ni cerca de instalaciones eléctricas, y avisar cualquier riesgo eléctrico en la vía pública por los canales oficiales de la empresa.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "Todo Jujuy",
-    "link": "https://www.todojujuy.com/jujuy/temporal-jujuy-varios-barrios-y-localidades-estan-luz-las-intensas-lluvias-n300648"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T15:12:52.038419-03:00"
- },
- {
-  "id": "515e2ad983",
-  "region": "provincias",
-  "provincia": "Buenos Aires",
-  "titulo": "Hay ofertas de trabajo en La Plata y alrededores: rubros para todos los gustos",
-  "resumen": "En La Plata y la Región hay nuevos avisos de empleo en gastronomía, comercio, administración, salud y transporte. Cada aviso pide requisitos distintos.",
-  "cuerpo": "Algunos puestos aceptan gente sin experiencia, pero en varios avisos se piden conocimientos comprobables y disponibilidad horaria. También hay lugares para quienes quieran entrar al sector comercial, gastronómico, inmobiliario o de atención al público.\n\nSegún la información que circula, cada aviso indica los requisitos, las direcciones y los datos de contacto. Quien quiera postularse puede llamar o escribir a los empleadores, o acercarse a los domicilios que figuran en cada publicación.\n\nComo la información no detalla cantidad de vacantes ni sueldos, conviene leer bien cada aviso antes de mandar el currículum.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "El Día (La Plata)",
-    "link": "https://www.eldia.com/la-ciudad/ofertas-de-trabajo-en-la-plata-y-alrededores-todos-los-avisos-de-el-dia-la-ciudad_1798308293"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T15:12:52.038419-03:00"
  }
 ]

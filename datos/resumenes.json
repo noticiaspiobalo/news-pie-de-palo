@@ -4768,5 +4768,116 @@
   },
   "cuando": "2027-01-02T14:57:10.194400-03:00",
   "v": 8
+ },
+ "https://www.cba24n.com.ar/deportes/el-primer-gol-de-julian-alvarez-en-2027-tuvo-un-destinatario-muy-especial_a6b392b048bba62db2be317c7|https://www.lanacion.com.ar/deportes/futbol/julian-alvarez-empezo-2027-a-puro-grito-en-atletico-de-madrid-gol-y-dedicatoria-para-amadeo-en-su-nid02012027/": {
+  "resumen": {
+   "titulo": "Julián Álvarez hizo un gol en el arranque de 2027 y se lo dedicó a su hijo Amadeo",
+   "resumen": "El cordobés anotó en el triunfo del Atlético de Madrid 2 a 1 sobre Rayo Vallecano y le dedicó el gol a su hijo, que cumplía un año.",
+   "cuerpo": "Antes de festejar, se levantó la camiseta para mostrar una remera roja con el mensaje \"Feliz cumple, hijo. Te amo\", dedicado a Amadeo, que ese día cumplía su primer año.\n\nEl gol fue el quinto de Álvarez en la temporada, tres en la liga y dos en la Champions League, y era el primero desde el 28 de noviembre. El Atlético empató antes del descanso por un autogol de Álvaro García, y en el segundo tiempo Giuliano Simeone marcó el gol del triunfo.\n\nEl equipo quedó tercero en la tabla con 41 puntos, a dos de Real Madrid.",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "que_cambia": "",
+   "contexto": "Después de un 2026 difícil, marcado por su frustrado intento de pasar a Barcelona y la tensión con el Atlético, el gol es una buena señal para el delantero cordobés.",
+   "versiones": "",
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2027-01-02T15:35:35.507615-03:00",
+  "v": 8,
+  "id": "3c020e45cf",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/futbol/julian-alvarez-empezo-2027-a-puro-grito-en-atletico-de-madrid-gol-y-dedicatoria-para-amadeo-en-su-nid02012027/"
+   },
+   {
+    "nombre": "Cba24n",
+    "link": "https://www.cba24n.com.ar/deportes/el-primer-gol-de-julian-alvarez-en-2027-tuvo-un-destinatario-muy-especial_a6b392b048bba62db2be317c7"
+   }
+  ]
+ },
+ "https://www.diarioepoca.com/1398873-el-desborde-de-arroyos-obliga-a-restringir-el-transito-en-varias-rutas-de-corrientes": {
+  "resumen": {
+   "titulo": "Corrientes: arroyos desbordados obligan a cortar tramos de varias rutas",
+   "resumen": "En Corrientes, el agua de los arroyos se metió en rutas y Vialidad restringió el tránsito en varios tramos. Hay cortes parciales y se habilitaron caminos alternativos.",
+   "cuerpo": "En Corrientes, el avance del agua de varios arroyos llevó a restringir el tránsito en distintas rutas de la provincia.\n\nPara no quedar varados, el organismo indicó rutas alternativas para quienes tengan que moverse por la zona.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "que_cambia": "",
+   "contexto": "",
+   "versiones": "",
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)",
+    "Saqué el recuadro «Qué cambia para vos» (cifra o nombre sin fuente, copia o nombre de un medio)"
+   ]
+  },
+  "cuando": "2027-01-02T15:35:38.343295-03:00",
+  "v": 8,
+  "id": "14acaf0080",
+  "fuentes": [
+   {
+    "nombre": "Diario Época",
+    "link": "https://www.diarioepoca.com/1398873-el-desborde-de-arroyos-obliga-a-restringir-el-transito-en-varias-rutas-de-corrientes"
+   }
+  ]
+ },
+ "https://www.eldiarioar.com/mundo/ataque-estados-unidos-e-israel-asesinar-lider-supremo-iran-desato-escalada-region_1_13770310.html|https://www.lanacion.com.ar/el-mundo/ataque-de-estados-unidos-e-israel-a-iran-en-vivo-reporte-de-explosiones-en-plena-tension-y-las-nid01012027/|https://www.lanacion.com.ar/el-mundo/donald-trump-asegura-que-el-lider-supremo-de-iran-murio-en-el-ataque-contra-iran-nid02012027/|https://www.lanacion.com.ar/el-mundo/quienes-eran-los-altos-funcionarios-de-iran-que-murieron-en-los-ataques-de-estados-unidos-nid02012027/|https://www.perfil.com/internacional/trump-anuncio-la-muerte-del-lider-supremo-de-iran-mojtaba-khamenei-adSqf6M3xiWi|https://www.perfil.com/politica/trump-anuncio-la-muerte-del-lider-supremo-de-iran-mojtaba-jamenei-tras-justificar-el-ataque-masivo-y-devastador-aLAi42Q1UBFt": {
+  "resumen": {
+   "titulo": "Trump dice que murió el líder de Irán, pero Teherán lo niega",
+   "resumen": "Estados Unidos e Israel atacaron Irán y el presidente Trump asegura que Mojtaba Khamenei murió. No hay confirmación independiente y el Gobierno iraní lo desmiente.",
+   "cuerpo": "El anuncio llegó por Truth Social, donde Trump habló de una \"colosal victoria militar\" y dijo que con el líder murieron varios generales de alto rango. Desde la Casa Blanca, el secretario de prensa Mike Waltz dijo que todavía no hay confirmación oficial y que estas verificaciones a veces llevan tiempo.\n\nEl ejército israelí reconoció que atacó a Khamenei en Mashhad, la segunda ciudad de Irán, por considerarlo una amenaza existencial, pero no informó el resultado. El canciller iraní, Abbas Araghchi, aseguró a funcionarios de la región que el líder sigue vivo.\n\nSegún el Ministerio de Salud iraní, al menos 97 personas murieron y 389 resultaron heridas en el primer balance nacional, con 25 menores de 18 años entre los heridos. En Arabia Saudita, Kuwait y Emiratos Árabes Unidos hubo al menos 16 muertos por la caída de restos tras las intercepciones de misiles.",
+   "categoria": "política",
+   "exclusiva": false,
+   "que_cambia": "Para los sanjuaninos el efecto directo no está informado en los textos. Conviene seguir las novedades, porque el conflicto puede afectar el precio del combustible y los mercados, aunque las fuentes no lo confirman.",
+   "contexto": "Los ataques se dieron en la madrugada de un sábado y alcanzaron al menos 27 de las 31 provincias de Irán. Israel anunció además un ataque a gran escala contra la planta de enriquecimiento de uranio de Natanz.",
+   "versiones": "Hay versiones distintas sobre si Mojtaba Khamenei murió: Estados Unidos e Israel lo dan por muerto o lo dan por probable, mientras Teherán lo niega y no hay confirmación independiente.",
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2027-01-02T15:35:46.754004-03:00",
+  "v": 8,
+  "id": "cde331c72f",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/el-mundo/ataque-de-estados-unidos-e-israel-a-iran-en-vivo-reporte-de-explosiones-en-plena-tension-y-las-nid01012027/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/internacional/trump-anuncio-la-muerte-del-lider-supremo-de-iran-mojtaba-khamenei-adSqf6M3xiWi"
+   },
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/mundo/ataque-estados-unidos-e-israel-asesinar-lider-supremo-iran-desato-escalada-region_1_13770310.html"
+   }
+  ]
+ },
+ "https://www.lanacion.com.ar/deportes/futbol/alexis-mac-allister-le-dio-a-liverpool-el-triunfo-sobre-la-hora-ante-coventry-por-la-premier-league-nid02012027/|https://www.perfil.com/deportes/gol-agonico-de-mac-allister-para-dar-vuelta-el-partido-liverpool-vencio-2-1-a-coventry-y-da-pelea-en-la-premier-league-aQR2S8R7RES6": {
+  "resumen": {
+   "titulo": "Mac Allister marcó de cabeza en el final y Liverpool ganó 2 a 1 a Coventry",
+   "resumen": "Con un gol de cabeza en tiempo de descuento, Liverpool dio vuelta el partido ante Coventry y se acomodó tercero en la Premier League. El argentino suma tres goles seguidos.",
+   "cuerpo": "Liverpool sufrió en Anfield, pero ganó 2 a 1 al Coventry por la fecha 19 de la Premier League. El visitante se puso en ventaja cerca del descanso, cuando un remate de Torp se le escurrió a Alisson Becker.\n\nAl entrar Trey Nyoni, de 19 años, el equipo de Andoni Iraola empezó a mandar. Nyoni empató a los 69 minutos tras una jugada colectiva con Mac Allister y Wirtz.\n\nEl gol del triunfo llegó a los 91 minutos: Mac Allister anticipó de cabeza un córner de Szoboszlai desde la derecha. Es su tercer tanto consecutivo en la liga y el octavo de la temporada.\n\nCon el triunfo, Liverpool llegó a 36 puntos y quedó tercero, detrás de Arsenal (44) y Brighton (37).",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "que_cambia": "",
+   "contexto": "Mac Allister lleva ocho goles en la temporada, su mejor campaña goleadora desde que llegó al club. Su contrato vence en junio de 2028 y todavía no hay extensión confirmada.",
+   "versiones": "",
+   "alertas": []
+  },
+  "cuando": "2027-01-02T15:35:50.163413-03:00",
+  "v": 8,
+  "id": "4c470c22a4",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/deportes/futbol/alexis-mac-allister-le-dio-a-liverpool-el-triunfo-sobre-la-hora-ante-coventry-por-la-premier-league-nid02012027/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/deportes/gol-agonico-de-mac-allister-para-dar-vuelta-el-partido-liverpool-vencio-2-1-a-coventry-y-da-pelea-en-la-premier-league-aQR2S8R7RES6"
+   }
+  ]
  }
 }
