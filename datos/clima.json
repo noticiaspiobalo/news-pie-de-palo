@@ -1,5 +1,5 @@
 {
- "hora": "2027-01-02T12:03-03:00",
+ "hora": "2027-01-02T12:58-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
@@ -8,28 +8,28 @@
   },
   {
    "nombre": "Mendoza",
-   "temp": 29,
-   "estado": "Casi despejado"
+   "temp": 30,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "San Luis",
    "temp": 28,
-   "estado": "Algo nublado"
+   "estado": "Nublado"
   },
   {
    "nombre": "Córdoba",
-   "temp": 26,
-   "estado": "Casi despejado"
+   "temp": 27,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Santa Fe",
-   "temp": 26,
-   "estado": "Casi despejado"
+   "temp": 27,
+   "estado": "Despejado"
   },
   {
    "nombre": "Tucumán",
-   "temp": 26,
-   "estado": "Llovizna"
+   "temp": 27,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Jujuy",
@@ -38,22 +38,22 @@
   },
   {
    "nombre": "Santiago del Estero",
-   "temp": 30,
-   "estado": "Casi despejado"
-  },
-  {
-   "nombre": "Catamarca",
-   "temp": 29,
-   "estado": "Algo nublado"
-  },
-  {
-   "nombre": "Neuquén",
    "temp": 31,
    "estado": "Algo nublado"
   },
   {
+   "nombre": "Catamarca",
+   "temp": 30,
+   "estado": "Algo nublado"
+  },
+  {
+   "nombre": "Neuquén",
+   "temp": 33,
+   "estado": "Casi despejado"
+  },
+  {
    "nombre": "Viedma",
-   "temp": 32,
+   "temp": 33,
    "estado": "Despejado"
   },
   {
@@ -64,21 +64,21 @@
   {
    "nombre": "Posadas",
    "temp": 30,
-   "estado": "Nublado"
+   "estado": "Llovizna"
   },
   {
    "nombre": "Resistencia",
-   "temp": 29,
-   "estado": "Casi despejado"
+   "temp": 30,
+   "estado": "Despejado"
   },
   {
    "nombre": "Corrientes",
-   "temp": 28,
-   "estado": "Tormenta"
+   "temp": 30,
+   "estado": "Casi despejado"
   },
   {
    "nombre": "CABA",
-   "temp": 26,
+   "temp": 27,
    "estado": "Casi despejado"
   }
  ]

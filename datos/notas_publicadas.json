@@ -1,5 +1,86 @@
 [
  {
+  "id": "15afd61c06",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Vuelve el colectivo de la Línea E en Viedma los domingos",
+  "resumen": "Desde el 3 de enero vuelve a funcionar la Línea E de colectivos en Viedma los días domingo. Es una alternativa más para moverse por la ciudad el fin de semana.",
+  "cuerpo": "El servicio va a funcionar de 14 a 22, con un colectivo cada 30 minutos por parada. Según informó el municipio, la línea recupera un recorrido que la gente venía pidiendo.\n\nEl recorrido pasa por Álvaro Barros, avenida Castelli, calle 30 (Homero Manzi), calle 25 (Edmundo Rivero), calle 20 (Carlos Gardel), avenida Pedro Giachino, avenida Caseros, 25 de Mayo, Perito Moreno, Ceferino Namuncurá, José María Guido y Alem, y vuelve por Álvaro Barros.\n\nDesde el municipio explicaron que la vuelta de la línea es uno de los resultados del nuevo contrato con la empresa que presta el transporte público, que incluye mejoras en la cobertura y en las condiciones del servicio.\n\nLa jefa de Gabinete de Viedma, María Eugenia Serra, dijo que el objetivo es seguir mejorando el transporte para que sea más accesible y eficiente.",
+  "que_cambia": "Desde el sábado 3 de enero, los domingos de 14 a 22 vuelve a haber colectivos de la Línea E en Viedma, con una unidad cada 30 minutos por parada.",
+  "contexto": "",
+  "versiones": "",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/municipales/desde-el-domingo-se-extiende-en-viedma-el-servicio-de-colectivos-de-la-linea-e-4856745/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T12:58:15.654117-03:00"
+ },
+ {
+  "id": "e1a00a0b63",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Neuquén les mostró a sus siete regiones las obras previstas para 2027",
+  "resumen": "Antes de enviar el Presupuesto 2027 a la Legislatura, la provincia presentó en cada región las obras del año que viene. Los gobiernos locales también pueden revisar las prioridades de su localidad.",
+  "cuerpo": "En Neuquén, el Gobierno provincial llevó a las siete regiones el detalle de las obras previstas para 2027 antes de mandar el proyecto de presupuesto a la Legislatura. En esos encuentros, los gobiernos locales conocieron cómo se repartirán las inversiones y qué mecanismo tienen para revisar las prioridades de cada pueblo.\n\nEl trabajo sale del Plan Provincial de Regionalización. La secretaría del Interior y las oficinas regionales relevaron las necesidades de cada comunidad y las llevaron a los organismos responsables. Durante el año también se acompañó a municipios y comisiones de fomento con servicios y seguimiento de obras.\n\nEntre lo que ya se concretó: en abril, Hidenesa habilitó el gas natural en Los Carrizos y Bella Vista, en el Alto Neuquén, con 11,7 kilómetros de red y 104 gabinetes domiciliarios para unas 250 familias. En el Pehuén, vecinos de Ramón Castro y Quili Malal recibieron asesoramiento para sacar créditos y conectar el gas en sus casas. También se amplió el hospital de Buta Ranquil, que atiende a pobladores de otras localidades del norte.",
+  "que_cambia": "",
+  "contexto": "Durante el verano, las oficinas regionales relevaron a crianceros cuyas vertientes se habían secado, y los municipios llevaron agua en camiones con financiamiento provincial.",
+  "versiones": "",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/gobiernos-locales-las-siete-regiones-neuquen-participaron-la-planificacion-obras-2027-n1267049"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)",
+   "Saqué el recuadro «Qué cambia para vos» (cifra o nombre sin fuente, copia o nombre de un medio)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T12:58:15.654117-03:00"
+ },
+ {
+  "id": "26a4e204bc",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Tras el ataque a Irán, el Gobierno pone más controles en todo el país",
+  "resumen": "Después de los ataques de Estados Unidos e Israel a Irán, el Gobierno reforzó la vigilancia en lugares sensibles de la Argentina. Prioriza la infraestructura, la comunidad judía y las embajadas extranjeras.",
+  "cuerpo": "El comunicado oficial, difundido por la Oficina del Presidente, pone el foco en tres grupos: los servicios esenciales, la comunidad judía y las sedes diplomáticas de otros países.\n\nDel lado de Irán, los medios estatales hablaron de explosiones en varias ciudades, entre ellas Teherán, Isfahán y Mashhad. Estados Unidos e Israel atacaron de madrugada, después de una tregua de varios meses, y el presidente estadounidense Donald Trump advirtió que una respuesta contra la infraestructura energética de la región tendría consecuencias fuertes.\n\nTrump también acusó a Teherán de preparar una campaña de asesinatos contra funcionarios de su gobierno y sus familias, algo que Irán no figura como confirmado en los textos. Hay versiones distintas sobre quién fue alcanzado en los bombardeos, y el líder supremo Mojtaba Jamenei no apareció en público desde que fue herido en el ataque que mató a su padre.",
+  "que_cambia": "Las fuerzas federales refuerzan la presencia en sitios de riesgo de todo el país, así que es posible ver más controles en esos lugares mientras dure la situación.",
+  "contexto": "El operativo llega después de una tregua de varios meses. Estados Unidos ya había atacado la planta nuclear de Fordo en junio de 2025, cuando el OIEA detectó uranio enriquecido al 83,7%.",
+  "versiones": "Hay versiones distintas sobre quiénes fueron los blancos de los ataques y sobre el estado de Mojtaba Jamenei.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/politica/el-gobierno-refuerza-los-controles-en-todo-el-pais-tras-los-ataques-de-eeuu-e-israel-a-iran-nid02012027/"
+   },
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/mundo/claves-ataques-eeuu-e-israel-iran-ahora_1_13770328.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T12:58:15.654117-03:00"
+ },
+ {
   "id": "ddd79592c4",
   "region": "cuyo",
   "provincia": "San Luis",
@@ -17722,121 +17803,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-26T13:27:44.798241-03:00"
- },
- {
-  "id": "ce23cb8922",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Más de 200 personas cenaron en la Plaza La Joroba gracias a la solidaridad de voluntarios",
-  "resumen": "La tercera edición de Ninguna Familia sin Navidad se hizo en San Juan con voluntarios y donaciones. Hubo cena para unas 200 personas en situación de calle y familias vulnerables.",
-  "cuerpo": "La organización Argentina Humana sacó adelante la tercera edición de Ninguna Familia sin Navidad, un evento que se hace a nivel nacional y que en San Juan se armó en la Plaza La Joroba el 24 de diciembre.\n\nLa jornada arrancó temprano con el asado de pollos, que fue el plato principal, y con ensaladas, empanadas y otras propuestas para compartir a la tarde noche. Desde las 16 horas empezaron a llegar los voluntarios, que armaron los mesones, la parte de cocina, un sector de salud y un espacio para los más chicos.\n\nAdemás, hubo peluqueros solidarios y profesionales en podología que atendieron de forma gratuita a personas en situación de calle. Según explicó Melina Pelayes, integrante de Argentina Humana, este tipo de servicios pesan mucho para quienes no pueden pagarlos.\n\nSegún el cálculo de la organización, cenaron unas 200 personas, entre chicos, jóvenes, adultos y adultos mayores. Participaron alrededor de 120 voluntarios, y también unos 20 artistas de distintos géneros que tocaron en el escenario sin cobrar.\n\nPelayes contó que la asistencia superó las expectativas y que las donaciones de alimentos alcanzaron para cubrir la demanda.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/la-solidaridad-cientos-sanjuaninos-hizo-posible-la-tercera-edicion-ninguna-familia-navidad-n6592106"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T12:32:35.642552-03:00"
- },
- {
-  "id": "af456e0af7",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Las Casuarinas (25 de Mayo) ya tiene luz en su cancha de césped sintético",
-  "resumen": "El municipio de 25 de Mayo inauguró la iluminación de la cancha de césped sintético del complejo de Las Casuarinas, así que ahora se puede jugar de noche.",
-  "cuerpo": "La obra empezó a fines de noviembre y la inauguraron con un partido de los chicos de las Escuelas Municipales de Fútbol del departamento, con sus familias mirando desde la tribuna.\n\nSegún informó el municipio, el proyecto estaba parado hace más de un año. En marzo de 2025, la gestión actual decidió reactivarlo con fondos propios y retomó los trabajos en el predio.\n\nLa cancha mide 96 metros de largo por 48 de ancho, con las medidas reglamentarias para fútbol profesional. Las autoridades señalaron que esto permite recibir torneos regionales y provinciales en el complejo.\n\nEl argumento principal es que, en un departamento donde el calor pega fuerte durante buena parte del día, la luz permite entrenar y jugar en horario nocturno con más comodidad.",
-  "categoria": "deportes",
-  "fuentes": [
-   {
-    "nombre": "Diario de Cuyo",
-    "link": "https://www.diariodecuyo.com.ar/san-juan/en-25-mayo-avanza-el-deporte-la-cancha-cesped-sintetico-las-casuarinas-ya-cuenta-iluminacion-n6592108"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T12:32:35.642552-03:00"
- },
- {
-  "id": "a8a398807e",
-  "region": "provincias",
-  "provincia": "Santa Fe",
-  "titulo": "Multas de tránsito en Santa Fe: descuento del 50% si pagás al contado hasta el 31 de julio",
-  "resumen": "La Municipalidad de Santa Fe mantiene vigente un plan para regularizar multas de tránsito cometidas hasta el 31 de julio, con descuentos y pagos en cuotas.",
-  "cuerpo": "En Santa Fe capital, la Municipalidad recordó que sigue activo el plan excepcional para pagar multas de tránsito y de control cometidas hasta el 31 de julio. Quien pague al contado tiene un 50% de descuento sobre el mínimo de la multa.\n\nTambién hay convenios de hasta seis cuotas mensuales, iguales y consecutivas. Esa modalidad tiene un descuento del 20% sobre el mínimo, con un interés de financiación del 2% mensual, y para acceder hay que ir personalmente a las oficinas de la Justicia Administrativa de Faltas, en San Luis 3078.\n\nPara pagar se puede usar tarjeta de débito, de crédito o Mercado Pago. Según informó la Municipalidad, también se puede pagar en cuotas sin interés con tarjetas del Nuevo Banco de Santa Fe y del Banco Bica, y con Credicoop en las Cajas Municipales.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "UNO Santa Fe",
-    "link": "https://www.unosantafe.com.ar/santa-fe/multas-transito-santa-fe-como-acceder-al-descuento-del-50-y-pagar-las-deudas-cuotas-n10299626.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T12:32:35.642552-03:00"
- },
- {
-  "id": "cf9d5c37c5",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Internaron a Jimena Barón en la Clínica Favaloro por una intervención",
-  "resumen": "La actriz y cantante fue internada de urgencia en Buenos Aires, según informaron periodistas. No hay parte médico oficial ni detalles del procedimiento.",
-  "cuerpo": "Jimena Barón fue internada en la Clínica Favaloro, en el barrio de Monserrat, en Ciudad Autónoma de Buenos Aires. La noticia se conoció en la víspera de Navidad, cuando el periodista Nahuel Saa escribió en X que la artista estaba internada desde hacía unas horas.\n\nDespués, la panelista Fernanda Iglesias confirmó en Instagram que se trataba de una intervención delicada, aunque no dio más detalles y dijo que sería la propia Barón quien lo contaría.\n\nHasta el momento no hay un parte médico oficial ni comunicados de la clínica, de su familia o de la propia actriz. Tampoco se conocen los motivos exactos de la internación, que se habría dado de urgencia.\n\nLlamó la atención que Barón, que tiene muchos seguidores en redes, no hubiera publicado nada de Navidad. Su última publicación en Instagram era de la boda de Tini Stoessel y Rodrigo De Paul, el 19 de diciembre.\n\nPor ahora, lo que se sabe es poco, así que conviene esperar la información oficial antes de dar por cierto cualquier detalle que circule.",
-  "categoria": "sociedad",
-  "fuentes": [
-   {
-    "nombre": "La Nación",
-    "link": "https://www.lanacion.com.ar/espectaculos/internaron-a-jimena-baron-en-la-clinica-favaloro-nid26122026/"
-   },
-   {
-    "nombre": "Perfil",
-    "link": "https://www.perfil.com/entretenimiento/jimena-baron-fue-internada-en-la-clinica-favaloro-para-ser-intervenida-quirurgicamente-que-se-sabe-de-su-estado-acGU76d87EGQ"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T12:32:35.642552-03:00"
- },
- {
-  "id": "c2fa6ea1c5",
-  "region": "pais",
-  "provincia": "",
-  "titulo": "Chile protesta a la Argentina por un patrullaje de Gendarmería en los Hielos Continentales",
-  "resumen": "El gobierno chileno mandó una nota diplomática por una recorrida de Gendarmería en una zona con la frontera sin definir. Es el segundo reclamo de Chile por esa región en diciembre.",
-  "cuerpo": "Según fuentes de la Cancillería chilena, Chile considera que debía recibir un aviso previo, y reclamó invocando el espíritu del acuerdo limítrofe de 1998 y la práctica entre los dos países. Del lado argentino no hubo respuesta pública hasta ahora. La propia Gendarmería había difundido el operativo en sus redes.\n\nEs el segundo reclamo por la zona en diciembre. Antes, Chile había protestado por maniobras del Ejército argentino con militares italianos realizadas en 2025. El Senado chileno fijó una sesión secreta sobre el tema para el 4 de enero, y hay presión para que el gobierno endurezca su postura.\n\nLa disputa viene de un acuerdo de límites firmado en los años noventa, que todavía tiene una parte grande sin definir. Por eso, hasta que se fije la frontera en esa zona, el tema seguirá dando de qué hablar entre los dos países.",
-  "categoria": "política",
-  "fuentes": [
-   {
-    "nombre": "elDiarioAR",
-    "link": "https://www.eldiarioar.com/politica/chile-volvio-protestar-argentina-patrullaje-gendarmeria-hielos-continentales_1_13760094.html"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T12:32:35.642552-03:00"
  }
 ]
