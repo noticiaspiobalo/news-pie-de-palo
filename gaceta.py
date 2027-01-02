@@ -552,6 +552,15 @@ def revisar_redaccion(r, g):
         buenos = []
         alertas.append("Sin texto completo propio: sale solo el resumen")
     r["cuerpo"] = "\n\n".join(buenos)
+    # Los recuadros propios pasan por los mismos controles. Si algo no cierra, el recuadro no sale (la nota sí).
+    for campo, maximo, nombre in (("que_cambia", 240, "Qué cambia para vos"), ("contexto", 300, "Para entender"),
+                                  ("versiones", 240, "Versiones distintas")):
+        texto = bajada_entera(r.get(campo, ""), maximo)
+        if texto and ((_numeros(texto) - fuente_nums) or frases_copiadas(texto, g) or direcciones_nuevas(texto, g)
+                      or nombres_sin_fuente(texto, g) or medios_nombrados(texto) or citas_largas(texto)):
+            alertas.append(f"Saqué el recuadro «{nombre}» (cifra o nombre sin fuente, copia o nombre de un medio)")
+            texto = ""
+        r[campo] = texto
     return alertas
 
 
@@ -610,6 +619,16 @@ Campos:
   No repitas el resumen palabra por palabra y no cierres con opinión.
 - categoria: una de política, economía, sociedad, policiales, deportes, cultura, minería, salud, educación, clima, otros.
 - exclusiva: true o false, como se explicó arriba.
+Lo que sumás vos (es lo que hace que la nota valga la pena y no sea una copia con otras palabras). Usá SOLO lo que
+está en las fuentes, nunca un dato, cifra, fecha o nombre que no esté ahí. Si no hay material, dejá el campo vacío ("").
+- que_cambia: "Qué cambia para vos". 1 o 2 oraciones cortas (hasta 220 caracteres) que digan qué tiene que saber
+  o hacer el lector: a quién le toca, desde cuándo, qué trámite, dónde. Si la noticia no cambia nada concreto, "".
+- contexto: "Para entender". 1 o 2 oraciones (hasta 280 caracteres) con un antecedente o una comparación que esté en
+  las fuentes (cómo era antes, el año pasado, otra provincia). Si las fuentes no traen nada de eso, "".
+- versiones: si las fuentes dicen cosas distintas sobre un mismo dato, contalo en una oración sin nombrarlas
+  ("hay versiones distintas sobre..."). Si coinciden o hay una sola fuente, "".
+- En las noticias del país, si las fuentes dicen qué pasa en San Juan, ponelo en que_cambia. Si no lo dicen, no
+  inventes un efecto para San Juan.
 Tono: cercano y juvenil, bien sanjuanino, como se lo contarías a un amigo de acá. Voseo rioplatense y algún
 giro local cuando salga natural (por ejemplo "al toque", "re", "la siesta", "ojo que"). Nada de malas palabras,
 groserías ni burlas. No imites el estilo de ningún medio: la voz es la de Noticias Pie de Palo. El tono nunca
@@ -629,8 +648,11 @@ ESQUEMA = {
         "cuerpo": {"type": "string"},
         "categoria": {"type": "string"},
         "exclusiva": {"type": "boolean"},
+        "que_cambia": {"type": "string"},
+        "contexto": {"type": "string"},
+        "versiones": {"type": "string"},
     },
-    "required": ["titulo", "resumen", "cuerpo", "categoria", "exclusiva"],
+    "required": ["titulo", "resumen", "cuerpo", "categoria", "exclusiva", "que_cambia", "contexto", "versiones"],
     "additionalProperties": False,
 }
 
@@ -658,7 +680,7 @@ def resumen_simple(g):
     n = next(x for x in g["notas"] if not x.get("radar"))
     base = primeras_oraciones(n["extracto"]) or n["titulo"]
     return {"titulo": titulo_entero(n["titulo"]), "resumen": bajada_entera(base), "cuerpo": "", "categoria": "otros",
-            "exclusiva": False}
+            "exclusiva": False, "que_cambia": "", "contexto": "", "versiones": ""}
 
 
 def resumen_ollama(g, modelo, extra=""):
@@ -744,7 +766,7 @@ def limpiar_cuerpo(texto, maximo=1800):
     return "\n\n".join(salida)
 
 
-VERSION_MEMORIA = 7  # 7: bajadas cortas y enteras (6: títulos enteros y sin jerga). Sube cuando cambia cómo se revisa; lo guardado con otra versión se rehace una vez
+VERSION_MEMORIA = 8  # 8: recuadros propios (qué cambia, contexto, versiones). 7: bajadas. 6: títulos. Sube cuando cambia cómo se revisa; lo guardado con otra versión se rehace una vez
 
 
 def _normalizar(r):
@@ -818,6 +840,9 @@ def armar_notas(elegidos, modo, modelo, avisos):
             "n": i, "id": hashlib.sha1(clave_grupo(g).encode()).hexdigest()[:10],
             "region": g["region"], "provincia": g.get("provincia", ""), "titulo": r["titulo"], "resumen": r["resumen"],
             "cuerpo": r.get("cuerpo", "") if con_ia else "",
+            "que_cambia": r.get("que_cambia", "") if con_ia else "",
+            "contexto": r.get("contexto", "") if con_ia else "",
+            "versiones": r.get("versiones", "") if con_ia else "",
             "categoria": r.get("categoria", "otros"), "fuentes": fuentes,
             "resumen_con_ia": con_ia,
             "copia_extracto_del_medio": not con_ia,
