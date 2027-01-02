@@ -1,5 +1,30 @@
 [
  {
+  "id": "9770da458d",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Viajar a Brasil: cómo pagar para no gastar de más",
+  "resumen": "Brasil está más barato para los argentinos, pero el método de pago puede cambiar bastante el gasto final. Importa sobre todo qué tipo de cambio se aplica a cada compra.",
+  "cuerpo": "Este verano el real está más barato para los argentinos que la temporada pasada. Hoy cada dólar compra cerca de 5,60 reales, cuando en enero de 2026 estaba entre 5 y 5,30. Es una mejora de alrededor del 7%.\n\nLo que más pesa no es solo si se paga con PIX, tarjeta o billetera virtual, sino qué cotización del dólar usa cada uno para hacer la conversión. Según explicó Pedro Piñeiroa, de Galicia, pagar con dólares al tipo de cambio oficial suele ser una de las opciones más convenientes, porque evita las cotizaciones financieras (MEP y CCL) que usan muchas billeteras.\n\nDesde la App Galicia, según detalló el banco, se puede pagar con PIX aunque no se tengan dólares: se elige la caja de ahorro en pesos y la app compra los dólares al tipo de cambio oficial al momento del pago. Para eso hace falta tener caja de ahorro en dólares y cumplir los requisitos para operar en el mercado oficial.\n\nDesde PagBrasil, su CEO Ralf Germer señaló que, en los pagos con PIX hechos desde apps de bancos que usan su solución, la conversión toma el tipo de cambio oficial bancario. En muchas billeteras virtuales, en cambio, se usa una cotización cercana al CCL.\n\nEn las billeteras globales, en la práctica, puede convenir pagar con saldo en dólares y no en pesos, mientras siga la brecha entre el dólar oficial y los financieros. El CCL ronda los $1760 y el oficial los $1650.",
+  "que_cambia": "Si viajás a Brasil, conviene revisar qué cotización usa tu medio de pago antes de pagar, porque puede cambiar mucho el costo final.",
+  "contexto": "Hoy el real está más barato para los argentinos que en enero de 2026, cuando cada dólar compraba entre 5 y 5,30 reales. Además, la diferencia entre el dólar oficial y el CCL hace que pagar en pesos con algunas billeteras salga más caro.",
+  "versiones": "",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/economia/negocios/como-conviene-pagar-en-brasil-y-que-opciones-evitar-nid02012027/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T06:29:24.772708-03:00"
+ },
+ {
   "id": "ebf54a8fc6",
   "region": "provincias",
   "provincia": "Chaco",

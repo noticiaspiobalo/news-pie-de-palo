@@ -1,20 +1,20 @@
 {
- "hora": "2027-01-02T05:36-03:00",
+ "hora": "2027-01-02T06:29-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
    "temp": 24,
-   "estado": "Casi despejado"
+   "estado": "Despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 23,
+   "temp": 22,
    "estado": "Casi despejado"
   },
   {
    "nombre": "San Luis",
    "temp": 20,
-   "estado": "Algo nublado"
+   "estado": "Nublado"
   },
   {
    "nombre": "Córdoba",
@@ -24,16 +24,16 @@
   {
    "nombre": "Santa Fe",
    "temp": 19,
-   "estado": "Algo nublado"
+   "estado": "Nublado"
   },
   {
    "nombre": "Tucumán",
-   "temp": 22,
-   "estado": "Algo nublado"
+   "temp": 21,
+   "estado": "Nublado"
   },
   {
    "nombre": "Jujuy",
-   "temp": 18,
+   "temp": 19,
    "estado": "Nublado"
   },
   {
@@ -43,12 +43,12 @@
   },
   {
    "nombre": "Catamarca",
-   "temp": 23,
+   "temp": 22,
    "estado": "Algo nublado"
   },
   {
    "nombre": "Neuquén",
-   "temp": 24,
+   "temp": 23,
    "estado": "Despejado"
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "nombre": "Posadas",
-   "temp": 22,
+   "temp": 23,
    "estado": "Despejado"
   },
   {
@@ -79,7 +79,7 @@
   {
    "nombre": "CABA",
    "temp": 21,
-   "estado": "Casi despejado"
+   "estado": "Despejado"
   }
  ]
 }
