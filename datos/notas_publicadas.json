@@ -1,5 +1,90 @@
 [
  {
+  "id": "84308d809f",
+  "region": "provincias",
+  "provincia": "Neuquén",
+  "titulo": "Buscan a un joven de 20 años desaparecido en el Mari Menuco y piden sumar lanchas y drones",
+  "resumen": "Andrés Condori, de 20 años y oriundo de Centenario, lleva desaparecido desde el viernes en el lago Mari Menuco, en Neuquén. Su familia pide más recursos para la búsqueda.",
+  "cuerpo": "En Neuquén, la búsqueda de Andrés Condori sigue en el lago Mari Menuco, cerca de El Piedral. El joven tiene 20 años y desapareció la tarde del viernes 1° de enero, cuando, según lo informado, el viento lo llevó sobre un colchón inflable hacia una zona muy profunda, y cayó al agua sin chaleco ni otros elementos de protección.\n\nLa familia hizo un llamado público para sumar lanchas, drones y buzos. La tía del joven, Laura, pidió que quienes tengan embarcaciones o equipos tecnológicos los presten o los alquilen para la búsqueda, y dejó un número de contacto para aportes de recursos o información.\n\nEl sábado por la mañana aparecieron pertenencias de Andrés a orillas del lago, pero el cuerpo todavía no fue encontrado. Los rastrillajes se retomaron desde las 9:30 en el sector donde lo vieron por última vez.\n\nLa búsqueda la hacen bomberos voluntarios, bomberos de la policía provincial y Prefectura. Según el comisario inspector Rubén Pinchulef, el lago tiene unos 60 metros de profundidad y los buzos solo llegan a 12, por eso el trabajo se concentra en rastrillajes sobre la superficie del fondo.",
+  "que_cambia": "Si tenés lanchas, drones o equipos de búsqueda, la familia pide que te comuniques al número que dejaron para ofrecer ayuda o pasar datos.",
+  "contexto": "Las autoridades dicen que la profundidad del lago limita el trabajo de los buzos, que solo alcanzan unos 12 metros de los 60 que tiene el espejo de agua.",
+  "versiones": "",
+  "categoria": "sociedad",
+  "fuentes": [
+   {
+    "nombre": "LM Neuquén",
+    "link": "https://www.lmneuquen.com/neuquen/la-familia-del-joven-desaparecido-el-mari-menuco-pide-reforzar-la-busqueda-buscan-sumar-lanchas-y-drones-n1267079"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar",
+   "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T13:33:27.242688-03:00"
+ },
+ {
+  "id": "113b74577c",
+  "region": "provincias",
+  "provincia": "Río Negro",
+  "titulo": "Bariloche cambia las reglas para Uber, Didi y Cabify",
+  "resumen": "La Municipalidad de Bariloche dejó sin efecto las normas previas para las apps de transporte y fijó nuevas exigencias para conductores y autos.",
+  "cuerpo": "La Municipalidad de Bariloche cerró el 2026 con una nueva resolución que ordena cómo tienen que funcionar las plataformas de viaje como Uber, Didi y Cabify, que ya operan en la ciudad. La norma, la 4500/2026, firmada por el intendente Walter Cortés, deja sin efecto las dos resoluciones anteriores sobre el tema.\n\nLa nueva lista pide licencia de conducir categoría D1, antecedentes penales RNR con vencimiento a 30 días, libre deuda unificado del vehículo y RTO vigente para transporte de pasajeros. El auto tiene que llevar una oblea municipal con la leyenda \"Vehículo habilitado para Aplicaciones de Transporte\" en el parabrisas delantero, y el conductor debe presentar una foto 4x4 con fondo claro. También se exigen autos de 4 o 5 puertas y inspecciones semestrales.\n\nDesaparecen varias exigencias de las normas anteriores, como el domicilio real en Bariloche con dos años de antigüedad, la antigüedad máxima de 10 años para los vehículos, el seguro de responsabilidad civil y el cartel en la luneta trasera.",
+  "que_cambia": "Si manejás para una app en Bariloche, ya no te piden domicilio en la ciudad ni seguro de responsabilidad civil, pero sí licencia D1, oblea en el parabrisas y RTO vigente.",
+  "contexto": "La nueva resolución reemplaza las normas 2610/2025 y 4178/2026 y se apoya en la ordenanza 3547/2025, que fue sancionada en 2025 y ratificada con algunos artículos vetados.",
+  "versiones": "",
+  "categoria": "economía",
+  "fuentes": [
+   {
+    "nombre": "Diario Río Negro",
+    "link": "https://www.rionegro.com.ar/politica/bariloche-cambia-las-exigencias-para-uber-didi-y-cabify-4856879/"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T13:33:27.242688-03:00"
+ },
+ {
+  "id": "8b253568fa",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Suben los controles en todo el país por la escalada con Irán",
+  "resumen": "El Gobierno subió la vigilancia en todo el país tras los nuevos bombardeos contra Irán. Hay más controles en fronteras y custodia en lugares sensibles.",
+  "cuerpo": "La Oficina del Presidente informó este sábado 2 de enero una vigilancia preventiva en todo el territorio, con más fuerzas federales en la calle. La medida se apoya en el nivel de seguridad alto vigente desde el 28 de febrero de 2026 y llega un día después de que Estados Unidos e Israel retomaran los ataques contra Irán, que respondió con misiles.\n\nLa Cancillería recomendó el viernes evitar cualquier viaje a Medio Oriente y pidió a los argentinos que ya están en la región extremar los cuidados. A la población le pidieron colaborar con los controles y reportar cualquier situación rara al 134.",
+  "que_cambia": "Si viajás, sobre todo a Medio Oriente, tené en cuenta la recomendación de Cancillería de evitar todo viaje a la región. En los aeropuertos y pasos fronterizos vas a notar más controles, y cualquier cosa sospechosa se reporta al 134.",
+  "contexto": "",
+  "versiones": "Hay versiones distintas sobre si un jefe militar iraní imputado por el atentado a la AMIA murió en los ataques: un asesor presidencial lo dio por eliminado y Teherán lo desmiente.",
+  "categoria": "politica",
+  "fuentes": [
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/politica/el-gobierno-reforzo-los-controles-de-seguridad-en-todo-el-pais-por-la-escalada-en-medio-oriente-aW1Om6u6xfVP"
+   },
+   {
+    "nombre": "Diario de Cuyo",
+    "link": "https://www.diariodecuyo.com.ar/politica/el-gobierno-reforzo-los-controles-seguridad-todo-el-pais-la-escalada-violencia-medio-oriente-n6592632"
+   },
+   {
+    "nombre": "elDiarioAR",
+    "link": "https://www.eldiarioar.com/politica/gobierno-reforzo-seguridad-pais-controles-fronteras-embajadas-objetivos-sensibles_1_13770484.html"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)",
+   "Saqué el recuadro «Para entender» (cifra o nombre sin fuente, copia o nombre de un medio)"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-02T13:33:27.242688-03:00"
+ },
+ {
   "id": "15afd61c06",
   "region": "provincias",
   "provincia": "Río Negro",
@@ -17736,72 +17821,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-26T14:03:18.031909-03:00"
- },
- {
-  "id": "d9486b8ae1",
-  "region": "provincias",
-  "provincia": "Jujuy",
-  "titulo": "Jujuy en alerta roja: piden a EJESA reforzar guardias y cuadrillas por las tormentas",
-  "resumen": "Ante la alerta roja por tormentas, el Gobierno de Jujuy pidió a la distribuidora EJESA que active sus protocolos de emergencia. Buscan evitar cortes de luz y arreglar rápido los daños si los hay.",
-  "cuerpo": "En Jujuy, la provincia dio una orden fuerte a la distribuidora de luz: tienen que reforzar los equipos de trabajo y tener listos todos sus recursos. La medida viene por la alerta roja por tormentas que está vigente en la provincia.\n\nLa exigencia salió de la Secretaría de Energía y de la Superintendencia de Servicios Públicos y Otras Concesiones (SUSEPU). Les pidieron a la empresa que aumente las guardias técnicas y que mande más cuadrillas a distintos puntos del territorio, para atender fallas rápido.\n\nEl temor es que las tormentas, que según el informe vienen fuertes y se suman a los efectos del fenómeno climático El Niño, dañen la red eléctrica. Por eso los organismos siguen monitoreando la situación de manera permanente.\n\nSi se te corta la luz o tenés algún problema con el servicio, primero hacé el reclamo directo ante EJESA por sus canales oficiales y guardá el número de reclamo. Si no te dan una respuesta o solución conforme, podés hacer la denuncia ante el organismo de control.\n\nTambién piden no acercarse a cables caídos ni a instalaciones dañadas, y avisar por los canales oficiales si ves alguna.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Todo Jujuy",
-    "link": "https://www.todojujuy.com/jujuy/alerta-roja-jujuy-el-gobierno-intimo-ejesa-reforzar-las-guardias-n300652"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T13:27:44.798241-03:00"
- },
- {
-  "id": "3cd7c1c465",
-  "region": "provincias",
-  "provincia": "Neuquén",
-  "titulo": "Neuquén avanza con 1000 cuadras de asfalto en el oeste de la capital",
-  "resumen": "El plan municipal de asfalto suma obras en Hi.Be.Pa. y Cuenca XVI, con calles troncales para conectar el oeste con el resto de la ciudad.",
-  "cuerpo": "En Neuquén, el Plan Orgullo Neuquino sigue sumando frentes de trabajo en el oeste de la capital. Según explicó el secretario de Infraestructura y Planeamiento Urbano de la Municipalidad, Alejandro Nicola, en Hi.Be.Pa. ya empezó la primera etapa, con unas 40 cuadras donde se hacen pluviales y cordón cuneta, y el asfalto viene en breve.\n\nEn Cuenca XVI y Cuenca Intermedia se hizo el movimiento de suelo, que es la preparación previa a la pavimentación. Además, se proyectan calles troncales que van desde Lago Viedma y Lago Musters hacia el norte, para ordenar el tránsito y acercar a los vecinos al centro.\n\nLa municipalidad informó que otras 100 cuadras, entre lo que falta de Hi.Be.Pa. y San Lorenzo Norte, se licitarían en enero. También están en proceso de licitación 370 viviendas, y se desarrolla el proyecto de la avenida Primero de Enero.\n\nEl plan de 1000 cuadras tendría una inversión de 85.000 millones de pesos, con fondos del superávit municipal y sin endeudamiento externo. Las obras incluyen también los servicios que van por debajo de la calle, como pluviales, agua y conectividad.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "LM Neuquén",
-    "link": "https://www.lmneuquen.com/neuquen/plan-1000-cuadras-asfalto-el-oeste-avanzan-las-obras-hibepa-y-cuenca-xvi-n1266300"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T13:27:44.798241-03:00"
- },
- {
-  "id": "84395c75aa",
-  "region": "provincias",
-  "provincia": "Río Negro",
-  "titulo": "El fondo de garantías de Río Negro ya avaló a 181 pymes y prevé llegar a $18.000 millones en 2027",
-  "resumen": "En su primer año, el Fondo de Garantías Río Negro (FOGARÍO) respaldó a 181 empresas de 18 localidades. El Gobierno provincial anunció que en 2027 su capital pasará de $2.000 millones a $6.000 millones.",
-  "cuerpo": "En Río Negro, el Fondo de Garantías Río Negro (FOGARÍO) cumplió su primer año con 181 empresas alcanzadas en 18 localidades. Según informó el Gobierno provincial, el programa no presta plata directamente: da garantías que respaldan los pedidos de crédito de pymes ante bancos y otras entidades, así que queda más fácil conseguir financiamiento para capital de trabajo, inversiones y crecimiento.\n\nLa mayor parte del dinero aprobado está en el Alto Valle, con $3.936 millones al cierre de septiembre. Le siguen la Zona Atlántica, con $1.471 millones, y la Zona Andina, con $930 millones. También hubo avales en el Norte, el Valle Medio y Este, y la Región Sur. Entre las localidades alcanzadas aparecen General Roca, Cipolletti, Viedma y Bariloche, entre otras.\n\nPara el año que viene está prevista una nueva etapa: el capital pasará de $2.000 millones a $6.000 millones, con aportes del Gobierno provincial y del Consejo Federal de Inversiones. La idea es respaldar hasta $18.000 millones en financiamiento para pymes durante 2027.",
-  "categoria": "economía",
-  "fuentes": [
-   {
-    "nombre": "Diario Río Negro",
-    "link": "https://www.rionegro.com.ar/politica/el-fondo-de-garantia-de-rio-negro-llego-a-181-pymes-de-18-localidades-cuanto-financiamiento-proyecta-para-2027-4849243/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar",
-   "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-26T13:27:44.798241-03:00"
  }
 ]
