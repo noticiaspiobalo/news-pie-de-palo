@@ -28,6 +28,7 @@ import email.utils
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import sys
@@ -65,6 +66,9 @@ SENSIBLES = [
     "victima", "victimas", "asesinato", "homicidio", "muerte", "murio", "fallecio",
     "violencia de genero", "detenido", "imputado", "acusado",
 ]
+# Relleno de los medios que no es noticia: no entra nunca.
+RELLENO = re.compile(r"horoscopo|calendario chino|signos? del zodiaco|a los signos en el amor|en el amor, el trabajo"
+                     r"|quiniela|numeros de la suerte")
 VACIAS = set("""a al algo ante bajo cada como con contra cual de del desde donde dos el ella
 en entre era es esa ese esta este esto fue ha han hasta hay la las le les lo los mas muy
 no nos o para pero por que se sera sin sobre son su sus tras un una uno unos y ya tras
@@ -205,12 +209,15 @@ def leer_feed(datos, fuente):
             texto = " " + re.sub(r"[^a-z0-9]+", " ", sin_tildes(f"{titulo} {desc}".lower())) + " "
             if not any(f" {sin_tildes(m.lower())}" in texto for m in menciona):
                 continue
+        if RELLENO.search(sin_tildes(titulo.lower())):
+            continue
         if titulo and link:
             notas.append({
                 "titulo": titulo, "link": link, "extracto": desc, "fecha": cuando,
                 "fuente": fuente["nombre"], "region": fuente["region"],
                 "provincia": fuente.get("provincia", ""),
                 "oficial": bool(fuente.get("oficial")),
+                "grupo": fuente.get("grupo", ""),
             })
     return notas
 
@@ -235,25 +242,76 @@ def juntar(config, base, horas, avisos):
 
 # ---------------------------------------------------------------- agrupar y elegir
 
-def agrupar(notas, umbral=0.34):
+# Palabras que aparecen en cualquier noticia: no sirven para saber si dos medios cuentan lo mismo.
+GENERICAS = set("""ano nuevo primer primera primeros dia dias hoy ayer manana tarde noche madrugada enero febrero marzo abril
+mayo junio julio agosto septiembre octubre noviembre diciembre lunes martes miercoles jueves viernes sabado domingo
+persona personas mujer hombre ocurrio hecho durante segun informo""".split())
+PARECIDO_MINIMO = 0.36  # probado el 2/1/2027 con 71 titulares reales de siete medios de San Juan: ninguna mezcla equivocada
+
+
+def _raices(texto):
+    salida = set()
+    for w in palabras(texto):
+        if w in GENERICAS or re.fullmatch(r"20\d\d", w):
+            continue
+        if len(w) > 4:
+            w = re.sub(r"(ciones|cion|mente|es|as|os|s|a|o|e)$", "", w)
+        salida.add(w[:6])
+    return salida
+
+
+def _pueden_ser_la_misma(a, b):
+    """Dos notas de provincias distintas no se juntan. Una nacional y una local, sí (pidiendo más coincidencias)."""
+    if a["region"] == b["region"]:
+        return a.get("provincia", "") == b.get("provincia", "") or a["region"] in ("sanjuan", "pais"), 3
+    return "pais" in (a["region"], b["region"]), 4
+
+
+def agrupar(notas, umbral=PARECIDO_MINIMO):
+    """Junta las notas de distintos medios que cuentan la misma noticia. Compara título y bajada, y les da más valor
+    a las palabras raras (un apellido, un lugar) que a las comunes."""
+    for n in notas:
+        n["_t"] = _raices(n["titulo"])
+        n["_x"] = n["_t"] | _raices(recortar(n.get("extracto") or "", 300))
+    veces = {}
+    for n in notas:
+        for w in n["_x"]:
+            veces[w] = veces.get(w, 0) + 1
+    peso = {w: math.log((len(notas) + 1) / (v + 0.5)) for w, v in veces.items()}
+
+    def suma(palabras_):
+        return sum(peso[w] for w in palabras_)
+
+    def parecidas(a, b):
+        comunes = a["_x"] & b["_x"]
+        puede, minimo = _pueden_ser_la_misma(a, b)
+        if not puede or len(comunes) < minimo:
+            return 0.0
+        total = min(suma(a["_x"]), suma(b["_x"])) + min(suma(a["_t"]), suma(b["_t"]))
+        return (suma(comunes) + suma(a["_t"] & b["_t"])) / total if total else 0.0
+
     grupos = []
     for n in notas:
-        p = palabras(n["titulo"])
         mejor, valor = None, 0.0
         for g in grupos:
-            if g["region"] != n["region"] and not (
-                    {g["region"], n["region"]} == {"sanjuan", "pais"} and len(p & g["palabras"]) >= 3):
-                continue
-            union = p | g["palabras"]
-            j = len(p & g["palabras"]) / len(union) if union else 0
-            if j > valor:
-                mejor, valor = g, j
+            v = [parecidas(n, x) for x in g["notas"]]
+            # Tiene que parecerse mucho a una y algo al resto: así no se encadenan noticias distintas.
+            if max(v) > valor and sum(v) / len(v) >= 0.12:
+                mejor, valor = g, max(v)
         if mejor and valor >= umbral:
             mejor["notas"].append(n)
-            mejor["palabras"] |= p
+            if mejor["region"] == "pais" and n["region"] != "pais":
+                mejor["region"], mejor["provincia"] = n["region"], n.get("provincia", "")
         else:
-            grupos.append({"region": n["region"], "provincia": n.get("provincia", ""), "palabras": set(p), "notas": [n]})
+            grupos.append({"region": n["region"], "provincia": n.get("provincia", ""), "notas": [n]})
+    for n in notas:
+        del n["_t"], n["_x"]
     return grupos
+
+
+def medios_distintos(g):
+    """Cuántos medios independientes cuentan la noticia. Dos medios del mismo dueño (mismo "grupo") valen por uno."""
+    return len({n.get("grupo") or n["fuente"] for n in g["notas"] if not n.get("radar")})
 
 
 def puntaje(g, ahora):
@@ -261,7 +319,7 @@ def puntaje(g, ahora):
     fechas = [n["fecha"] for n in g["notas"] if n["fecha"]]
     horas = (ahora - max(fechas)).total_seconds() / 3600 if fechas else 12
     fuentes = {n["fuente"] for n in g["notas"] if not n.get("radar")}
-    p = 3 * len(fuentes) + (2 if any(n["oficial"] for n in g["notas"]) else 0)
+    p = 3 * len(fuentes) + (4 if medios_distintos(g) > 1 else 0) + (2 if any(n["oficial"] for n in g["notas"]) else 0)
     if any(n.get("radar") for n in g["notas"]):
         p += 2  # lo están comentando en los streamings
 
@@ -663,11 +721,22 @@ def _dato(texto):
     return re.sub(r"<{2,}|>{2,}", " ", texto)
 
 
+def notas_para_ia(g, maximo=3):
+    """Las notas que lee la IA: primero una de cada medio, para que pueda comparar versiones."""
+    todas = [n for n in g["notas"] if not n.get("radar")]
+    vistos, primeras, resto = set(), [], []
+    for n in todas:
+        clave = n.get("grupo") or n["fuente"]
+        (resto if clave in vistos else primeras).append(n)
+        vistos.add(clave)
+    return (primeras + resto)[:maximo]
+
+
 def datos_para_ia(g):
     partes = [f"Región: {REGIONES[g['region']]}"]
     if g.get("provincia"):
         partes.append(f"Provincia donde pasó: {g['provincia']}")
-    for i, n in enumerate([x for x in g["notas"] if not x.get("radar")][:3], 1):
+    for i, n in enumerate(notas_para_ia(g), 1):
         partes.append(f"- Fuente {i}\n<<<TEXTO DEL MEDIO\nTítulo: {_dato(n['titulo'])}\n"
                       f"Extracto: {_dato(recortar(n['extracto'], 700))}")
         if n.get("texto"):
@@ -735,6 +804,39 @@ def clave_grupo(g):
     return "|".join(sorted(n["link"] for n in g["notas"] if not n.get("radar")))
 
 
+def id_de(clave):
+    return hashlib.sha1(clave.encode()).hexdigest()[:10]
+
+
+def ya_contada(g):
+    """Busca si esta noticia ya se escribió (aunque ahora la cuente un medio más). Devuelve (clave, guardado) o (None, None)."""
+    links = {n["link"] for n in g["notas"] if not n.get("radar")}
+    mejor = (None, None)
+    for clave, guardado in memoria().items():
+        if guardado.get("v") == VERSION_MEMORIA and links & set(clave.split("|")):
+            if mejor[1] is None or (len(guardado.get("fuentes", [])), mejor[1].get("cuando", "")) > (
+                    len(mejor[1].get("fuentes", [])), guardado.get("cuando", "")):
+                mejor = (clave, guardado)
+    return mejor
+
+
+def fuentes_leidas(g):
+    """Los medios que de verdad se leyeron para escribir la nota, sin repetir."""
+    salida = []
+    for n in notas_para_ia(g):
+        if n["fuente"] not in [f["nombre"] for f in salida]:
+            salida.append({"nombre": n["fuente"], "link": n["link"]})
+    return salida
+
+
+def _fuentes_guardadas(g, clave, guardado):
+    """Los medios con los que se escribió la versión guardada (no los que se sumaron después sin leerse)."""
+    if guardado.get("fuentes"):
+        return guardado["fuentes"]
+    links = clave.split("|")
+    return fuentes_leidas({"notas": [n for n in g["notas"] if n["link"] in links]})
+
+
 def memoria():
     global _memoria
     if _memoria is None:
@@ -778,16 +880,21 @@ def _normalizar(r):
 
 def resumir(g, modo, modelo, avisos):
     if modo in ("ollama", "claude"):
-        guardado = memoria().get(clave_grupo(g))
-        if guardado and guardado.get("v") == VERSION_MEMORIA:
-            return dict(guardado["resumen"]), True
+        clave, guardado = ya_contada(g)
+        if guardado:
+            g["id"] = guardado.get("id") or id_de(clave)
+            # Se vuelve a escribir solo cuando una nota de una fuente suma otra; si no, queda como estaba.
+            cuantas = len(guardado["fuentes"]) if guardado.get("fuentes") else (2 if "|" in clave else 1)
+            if cuantas > 1 or medios_distintos(g) < 2:
+                g["fuentes"] = _fuentes_guardadas(g, clave, guardado)
+                return dict(guardado["resumen"]), True
     if modo == "ollama":
         fn = lambda extra="": resumen_ollama(g, modelo or "qwen3.5:4b", extra)
     elif modo == "claude":
         fn = lambda extra="": resumen_claude(g, modelo or "claude-haiku-5-5", extra)
     else:
         return resumen_simple(g), False
-    for n in [x for x in g["notas"] if not x.get("radar")][:3]:
+    for n in notas_para_ia(g):
         if "texto" not in n:
             n["texto"] = texto_articulo(n["link"])
     try:
@@ -816,10 +923,15 @@ def resumir(g, modo, modelo, avisos):
             except Exception as e:
                 avisos.append(f"La segunda vuelta falló en «{g['notas'][0]['titulo'][:50]}»: {e}")
         r["alertas"] = revisar_redaccion(r, g)
+        g["id"] = g.get("id") or id_de(clave_grupo(g))
+        g["fuentes"] = fuentes_leidas(g)
         memoria()[clave_grupo(g)] = {"resumen": r, "cuando": dt.datetime.now(ZONA).isoformat(),
-                                    "v": VERSION_MEMORIA}
+                                    "v": VERSION_MEMORIA, "id": g["id"], "fuentes": g["fuentes"]}
         return dict(r), True
     except Exception as e:
+        if guardado:  # no se pudo sumar la fuente nueva: sigue la versión que ya estaba publicada
+            g["fuentes"] = _fuentes_guardadas(g, clave, guardado)
+            return dict(guardado["resumen"]), True
         avisos.append(f"IA falló en «{g['notas'][0]['titulo'][:50]}»: {e}. Usé el resumen simple.")
         return resumen_simple(g), False
 
@@ -828,22 +940,39 @@ def resumir(g, modo, modelo, avisos):
 
 def armar_notas(elegidos, modo, modelo, avisos):
     notas = []
+    desvios = leer_desvios()
     for i, g in enumerate(elegidos, 1):
+        if modo in ("ollama", "claude"):
+            clave, guardado = ya_contada(g)
+            previo = guardado and (guardado.get("id") or id_de(clave))
+            igual = None
+            if not guardado:
+                igual = gemela(g, notas)
+            elif previo in desvios:  # esa versión se sacó por repetida: vale la que quedó
+                igual = next((n for n in publicadas_antes() if n["id"] == destino_de(previo, desvios)), None)
+            if igual:
+                if igual["id"] in [x["id"] for x in notas]:
+                    continue
+                horas = (dt.datetime.now(ZONA) - _cuando(igual)).total_seconds() / 3600
+                suma_fuente = medios_distintos(g) > 1 and len(igual["fuentes"]) < 2
+                novedad = horas >= 6 and medios_distintos(g) >= min(2, len(igual["fuentes"]))
+                if guardado or not (suma_fuente or novedad):
+                    notas.append({**igual, "n": i})  # ya está contada: no se escribe de nuevo
+                    continue
+                g["id"], g["actualizada"] = igual["id"], horas >= 6  # hay novedades: se actualiza la misma página
         r, con_ia = resumir(g, modo, modelo, avisos)
-        fuentes = []
-        for n in g["notas"]:
-            if n.get("radar"):
-                continue
-            if n["fuente"] not in [f["nombre"] for f in fuentes]:
-                fuentes.append({"nombre": n["fuente"], "link": n["link"]})
+        fuentes = g.get("fuentes") or fuentes_leidas(g)
+        if g.get("id") and g["id"] in [x["id"] for x in notas]:
+            continue  # ya está en esta misma tanda
         notas.append({
-            "n": i, "id": hashlib.sha1(clave_grupo(g).encode()).hexdigest()[:10],
+            "n": i, "id": g.get("id") or id_de(clave_grupo(g)),
             "region": g["region"], "provincia": g.get("provincia", ""), "titulo": r["titulo"], "resumen": r["resumen"],
             "cuerpo": r.get("cuerpo", "") if con_ia else "",
             "que_cambia": r.get("que_cambia", "") if con_ia else "",
             "contexto": r.get("contexto", "") if con_ia else "",
             "versiones": r.get("versiones", "") if con_ia else "",
             "categoria": r.get("categoria", "otros"), "fuentes": fuentes,
+            **({"actualizada": True} if g.get("actualizada") and con_ia else {}),
             "resumen_con_ia": con_ia,
             "copia_extracto_del_medio": not con_ia,
             "revisar": marcas(r["titulo"], r["resumen"], fuentes) + (list(r.get("alertas", [])) if con_ia else []),
@@ -1062,6 +1191,142 @@ def placas(notas, carpeta, marca, hoy, avisos):
 PUBLICADAS = AQUI / "datos" / "notas_publicadas.json"
 
 
+CORRECCIONES = AQUI / "correcciones.json"
+
+
+def corregir(notas, avisos=None):
+    """Aplica las correcciones hechas a mano en correcciones.json. Cada una dice qué nota corrige (por la dirección
+    de su fuente) y qué texto va en lugar del equivocado. Así la actualización automática no vuelve a pisarlas."""
+    try:
+        lista = json.loads(CORRECCIONES.read_text(encoding="utf-8"))["correcciones"]
+    except OSError:
+        return notas
+    except (ValueError, KeyError, TypeError):
+        if avisos is not None:
+            avisos.append("correcciones.json está mal escrito: no se aplicó ninguna corrección")
+        return notas
+    for c in lista:
+        for n in notas:
+            if c.get("fuente") and c["fuente"] in [f.get("link") for f in n.get("fuentes", [])]:
+                n.update({k: c[k] for k in ("titulo", "resumen", "cuerpo") if c.get(k)})
+                # Los recuadros se escribieron con el dato viejo: se sacan, salvo que la corrección traiga otros.
+                n.update({k: c.get(k, "") for k in ("que_cambia", "contexto", "versiones")})
+    return notas
+
+
+DESVIOS = AQUI / "datos" / "desvios.json"
+_publicadas = None
+
+
+def publicadas_antes():
+    """Las notas que ya están en la web (se leen una sola vez por corrida)."""
+    global _publicadas
+    if _publicadas is None:
+        try:
+            _publicadas = json.loads(PUBLICADAS.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _publicadas = []
+    return _publicadas
+
+
+def _cuando(n):
+    return dt.datetime.fromisoformat(n["publicada"]) if n.get("publicada") else dt.datetime.now(ZONA)
+
+
+def pesos(textos):
+    """Cuánto vale cada palabra: las raras (un apellido, un lugar) valen más que las comunes."""
+    veces = {}
+    for raices in textos:
+        for w in raices:
+            veces[w] = veces.get(w, 0) + 1
+    return {w: math.log((len(textos) + 1) / (v + 0.5)) for w, v in veces.items()}
+
+
+def _huella(titulo, bajada):
+    t = _raices(titulo)
+    return t, t | _raices(recortar(bajada or "", 300))
+
+
+def misma_historia(a, b, ha, hb, peso):
+    """¿Dos notas YA escritas cuentan lo mismo? Más estricto que al juntar medios: medido el 2/1/2027 con 774 notas."""
+    horas = abs((_cuando(a) - _cuando(b)).total_seconds()) / 3600
+    puede, minimo = _pueden_ser_la_misma(a, b)
+    if horas > 24 or not puede or len(ha[1] & hb[1]) < minimo:
+        return False
+    suma = lambda x: sum(peso.get(w, 0.0) for w in x)
+    total = min(suma(ha[1]), suma(hb[1])) + min(suma(ha[0]), suma(hb[0]))
+    v = (suma(ha[1] & hb[1]) + suma(ha[0] & hb[0])) / total if total else 0.0
+    return v >= 0.50 or (v >= 0.46 and horas <= 8)
+
+
+def gemela(g, notas_de_hoy=()):
+    """Si esta noticia ya está en la web (o en esta misma tanda) contada con otras fuentes, devuelve esa nota."""
+    candidatas = [n for n in list(notas_de_hoy) + publicadas_antes() if n.get("cuerpo")]
+    huellas = [_huella(n["titulo"], n["resumen"]) for n in candidatas]
+    nuevas = [_huella(x["titulo"], x.get("extracto")) for x in notas_para_ia(g)]
+    peso = pesos([h[1] for h in huellas + nuevas])
+    for h in nuevas:
+        for n, hn in zip(candidatas, huellas):
+            if misma_historia({"region": g["region"], "provincia": g.get("provincia", "")}, n, h, hn, peso):
+                return n
+    return None
+
+
+def leer_desvios():
+    try:
+        return json.loads(DESVIOS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def destino_de(ident, desvios):
+    vistos = set()
+    while ident in desvios and ident not in vistos:
+        vistos.add(ident)
+        ident = desvios[ident]
+    return ident
+
+
+def sin_repetir(notas, desvios):
+    """De cada noticia queda una sola nota: la más nueva (o la que tiene más fuentes, si salieron casi juntas).
+    Las direcciones de las que se van quedan anotadas en desvios, para que los links ya compartidos lleven a la que queda."""
+    orden = sorted(notas, key=lambda n: n["publicada"], reverse=True)
+    huellas = {n["id"]: _huella(n["titulo"], n["resumen"]) for n in orden}
+    peso = pesos([h[1] for h in huellas.values()])
+    quedan = []
+    for n in orden:
+        for i, q in enumerate(quedan):
+            if misma_historia(q, n, huellas[q["id"]], huellas[n["id"]], peso):
+                cerca = (_cuando(q) - _cuando(n)).total_seconds() <= 6 * 3600
+                if cerca and len(n["fuentes"]) > len(q["fuentes"]):
+                    desvios[q["id"]] = n["id"]
+                    desvios.pop(n["id"], None)
+                    quedan[i] = n
+                else:
+                    desvios[n["id"]] = q["id"]
+                break
+        else:
+            quedan.append(n)
+    return sorted(quedan, key=lambda n: n["publicada"], reverse=True)
+
+
+def escribir_desvios(carpeta, desvios, notas):
+    """Una página mínima por cada nota repetida que se sacó: lleva sola a la que quedó."""
+    vivas = {n["id"]: n for n in notas if n.get("cuerpo")}
+    hechas = 0
+    for viejo in desvios:
+        n = vivas.get(destino_de(viejo, desvios))
+        ruta = Path(carpeta) / f"nota-{viejo}.html"
+        if n and viejo not in vivas and re.fullmatch(r"[0-9a-f]{6,16}", viejo) and not ruta.exists():
+            a, t = f"nota-{n['id']}.html", html.escape(n["titulo"])
+            ruta.write_text(f'<!DOCTYPE html><html lang="es-AR"><head><meta charset="utf-8"><title>{t}</title>'
+                            f'<meta name="robots" content="noindex"><link rel="canonical" href="{a}">'
+                            f'<meta property="og:title" content="{t}"><meta http-equiv="refresh" content="0; url={a}">'
+                            f'</head><body><p>Esta noticia se actualizó: <a href="{a}">{t}</a></p></body></html>', encoding="utf-8")
+            hechas += 1
+    return hechas
+
+
 def archivar(publicables, hoy, dias=7):
     """Guarda las notas que salieron en la web unos días, para que su página siga andando
     aunque ya no estén en la portada (por ejemplo si alguien llega desde un posteo de ayer)."""
@@ -1076,11 +1341,18 @@ def archivar(publicables, hoy, dias=7):
         if n.get("id") and n.get("cuerpo"):
             previa = por_id.get(n["id"], {})
             por_id[n["id"]] = {**{k: v for k, v in n.items() if k != "n"},
-                               "publicada": previa.get("publicada", hoy.isoformat())}
+                               "publicada": hoy.isoformat() if n.get("actualizada") else previa.get("publicada", hoy.isoformat())}
+            por_id[n["id"]].pop("actualizada", None)
     limite = (hoy - dt.timedelta(days=dias)).isoformat()
     vigentes = sorted((n for n in por_id.values() if n.get("publicada", "") >= limite),
                       key=lambda n: n["publicada"], reverse=True)
+    corregir(vigentes)
+    desvios = leer_desvios()
+    vigentes = sin_repetir(vigentes, desvios)
+    quedan = {n["id"] for n in vigentes}
+    desvios = {k: v for k, v in desvios.items() if destino_de(k, desvios) in quedan}
     PUBLICADAS.parent.mkdir(exist_ok=True)
+    DESVIOS.write_text(json.dumps(desvios, indent=0), encoding="utf-8")
     PUBLICADAS.write_text(json.dumps(vigentes, ensure_ascii=False, indent=1), encoding="utf-8")
     return vigentes
 
@@ -1124,6 +1396,7 @@ def main():
         sys.exit(1)
     elegidos = elegir(agrupar(todas))
     notas = armar_notas(elegidos, a.ia, a.modelo, avisos)
+    corregir(notas, avisos)
     guardar_memoria()
     # En automático no sale nada sensible ni ningún texto copiado del medio (si la IA falló, se espera).
     retenidas = [n for n in notas if n.get("retenida") or not n["resumen_con_ia"]] if a.automatico else []
@@ -1145,7 +1418,15 @@ def main():
     if a.web:
         import web
         archivo = archivar(publicables, hoy) if not a.demo else publicables
-        portada = list(publicables)
+        if a.demo:
+            portada = list(publicables)
+        else:  # si una quedó como repetida, en la portada va la que la reemplaza, una sola vez
+            desvios, vivas = leer_desvios(), {n["id"]: n for n in archivo}
+            portada = []
+            for n in publicables:
+                n = vivas.get(destino_de(n["id"], desvios), n)
+                if n["id"] not in [x["id"] for x in portada]:
+                    portada.append({**n, "n": len(portada) + 1})
         if len(portada) < 3 and not a.demo:
             # Pocas notas nuevas aptas: la portada se completa con las que ya salieron (últimas 36 horas).
             ya = {n.get("id") for n in portada}
@@ -1159,6 +1440,8 @@ def main():
             destino = web.generar_sitio(portada, AQUI / "sitio", a.marca, hoy, cfg.get("redes", {}),
                                         config["fuentes"], archivo=archivo,
                                         propias=web.leer_propias(AQUI / "propias", avisos))
+            if not a.demo:
+                escribir_desvios(destino, leer_desvios(), archivo)
             print(f"Página web lista en {destino} con {len(portada)} notas.")
 
     if retenidas:
