@@ -1,5 +1,30 @@
 [
  {
+  "id": "dfdaac0039",
+  "region": "provincias",
+  "provincia": "Santiago del Estero",
+  "titulo": "Primer día del año con muchos accidentes en Santiago del Estero según el SEASE 107",
+  "resumen": "El SEASE 107 tuvo una jornada intensa el primer día del año, con la mayoría de las asistencias por choques de tránsito. Un paramédico contó que hubo menos accidentes que en años anteriores, pero el ritmo de trabajo fue alto.",
+  "cuerpo": "Según un paramédico del servicio de emergencias, el viernes 1 de enero el SEASE 107 atendió muchos casos, sobre todo por siniestros viales en distintos puntos de la provincia de Santiago del Estero.\n\nEl trabajo incluyó traslados de pacientes desde el interior hacia la capital santiagueña, en recorridos de unos 250 kilómetros, para que recibieran atención en el Hospital Regional Ramón Carrillo. Entre los casos mencionados hubo personas heridas en accidentes de motocicleta en San José de Boquerón, que fueron derivadas primero al Hospital Zonal de Nueva Esperanza.\n\nEl caso más grave que recordó fue un choque en el sector de Virgen de Guadalupe, donde un auto impactó contra un poste. Dos personas fueron asistidas en estado crítico; una de ellas tenía lesiones en el rostro y golpes internos, pero estaba estable al momento de la entrevista.\n\nEl paramédico señaló que la cantidad de accidentes fue menor que en celebraciones anteriores, aunque el personal trabajó al máximo durante toda la jornada.",
+  "que_cambia": "",
+  "contexto": "Según el paramédico, la cantidad de accidentes de este primer día fue menor que en las celebraciones de años anteriores.",
+  "versiones": "",
+  "categoria": "salud",
+  "fuentes": [
+   {
+    "nombre": "Diario Panorama",
+    "link": "https://www.diariopanorama.com/noticia/578182/sease-107-registro-importante-demanda-asistencia-durante-inicio-2027-santiago-estero"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [
+   "Una sola fuente: verificar antes de publicar"
+  ],
+  "retenida": false,
+  "publicada": "2027-01-01T22:49:51.018895-03:00"
+ },
+ {
   "id": "8f60e2627b",
   "region": "sanjuan",
   "provincia": "",
@@ -624,10 +649,13 @@
   "id": "fe5cbc3d52",
   "region": "pais",
   "provincia": "",
-  "titulo": "Cierra la estación Ángel Gallardo de la Línea B por unos tres meses por obras",
-  "resumen": "Desde este lunes 4 de enero, la estación Ángel Gallardo del subte porteño de la Línea B estará cerrada unos tres meses por trabajos de renovación integral.",
-  "cuerpo": "La estación Ángel Gallardo, de la Línea B del subte de Buenos Aires, deja de funcionar este lunes 4 de enero y, según informó el Gobierno de la Ciudad, la interrupción durará aproximadamente tres meses. Los arreglos se hacen dentro del Plan de Renovación Integral de Estaciones, que lleva adelante Subterráneos de Buenos Aires.\n\nLas obras abarcan accesos, escaleras fijas y mecánicas, vestíbulos y andenes. Entre los trabajos previstos figuran impermeabilización, pintura, recambio de pisos, luces LED, nueva señalética fija y digital, señalización braille, renovación de molinetes, puertas de emergencia y mobiliario de andén, y restauración de murales, que se hará con lineamientos de organismos de patrimonio de la Ciudad y de la Nación.\n\nPor el lado de las filtraciones, se harán inyecciones y tratamiento de juntas, y se colocarán revestimientos anticorrosión en las paredes para canalizar el agua. Con este cierre, serán cinco las estaciones del subte cerradas por obras al mismo tiempo: Lavalle e Independencia (Línea C), General Urquiza y Entre Ríos (Línea E), además de Ángel Gallardo.",
-  "categoria": "otros",
+  "titulo": "Cierra la estación Ángel Gallardo de la Línea B por unos tres meses",
+  "resumen": "Desde el lunes 4 de enero la parada no va a funcionar por obras de renovación que durarán alrededor de tres meses. Es una de cinco estaciones cerradas por obras al mismo tiempo.",
+  "cuerpo": "La Ciudad de Buenos Aires informó que la estación Ángel Gallardo, de la Línea B del subte, va a estar cerrada desde el lunes 4 de enero durante aproximadamente tres meses. Los trabajos, que hasta ahora se hacían fuera del horario de servicio, buscan que la parada sea más cómoda, ordenada y luminosa, y que sea más fácil moverse por ella.\n\nLas obras incluyen impermeabilización e inyección de juntas para frenar las filtraciones, pintura, cambio de pisos, luces LED, nueva señalética fija y digital, y señalización braille en pasamanos y pórticos. También se renovarán revestimientos, molinetes, puertas de emergencia y el mobiliario del andén, como bancos y cestos, y se sumarán puntos de atención al pasajero en las bocas de acceso y en las boleterías.\n\nUn equipo de restauradores va a recuperar los murales de la estación, con criterios que bajan de organismos porteños de patrimonio y de un organismo nacional que protege monumentos y bienes históricos.\n\nCon Ángel Gallardo ya son cinco las estaciones de subte cerradas por obras al mismo tiempo: también están cerradas Lavalle e Independencia en la Línea C, y General Urquiza y Entre Ríos en la Línea E. En el plan, hasta ahora se terminaron 22 estaciones de las líneas A, B, C, D y E, entre ellas Malabia, Medrano, Carlos Gardel, Pasteur-AMIA, Pueyrredón y Uruguay.",
+  "que_cambia": "Si usás la Línea B, la parada Ángel Gallardo no va a funcionar desde el lunes 4 de enero por unos tres meses, así que conviene planificar el recorrido con anticipación.",
+  "contexto": "Las obras ya venían avanzando desde meses antes, fuera del horario de servicio, y el plan suma 22 estaciones terminadas.",
+  "versiones": "",
+  "categoria": "sociedad",
   "fuentes": [
    {
     "nombre": "La Nación",
@@ -640,9 +668,7 @@
   ],
   "resumen_con_ia": true,
   "copia_extracto_del_medio": false,
-  "revisar": [
-   "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-  ],
+  "revisar": [],
   "retenida": false,
   "publicada": "2027-01-01T16:38:36.393252-03:00"
  },
@@ -17729,71 +17755,5 @@
   ],
   "retenida": false,
   "publicada": "2026-12-25T23:39:23.973017-03:00"
- },
- {
-  "id": "6b600bb054",
-  "region": "sanjuan",
-  "provincia": "",
-  "titulo": "Fin de semana con alivio el sábado y calor de 35 grados el domingo en San Juan",
-  "resumen": "El sábado 26 de diciembre habrá temperaturas más agradables, pero el domingo 27 el calor vuelve con máximas de hasta 35 grados. No se esperan lluvias en los dos días.",
-  "cuerpo": "Después del viento Sur que marcó la Navidad, los sanjuaninos van a tener un respiro del calor el sábado 26 de diciembre. Según el Servicio Meteorológico Nacional, la mínima será de 20 grados y la máxima de 30.\n\nDurante la madrugada del sábado todavía va a soplar viento Sur, con ráfagas de hasta 59 kilómetros por hora. Más tarde el viento se calma y cambia hacia el Este, y de noche vuelve a venir del Sur, pero sin ráfagas fuertes.\n\nEl domingo 27 de diciembre el termómetro vuelve a subir: la mínima se mantiene en 20 grados y la máxima llega a 35. A la tarde el viento gira hacia el Norte y sigue desde ahí hasta la noche.\n\nLa buena noticia es que no se esperan precipitaciones en ninguno de los dos días, así que si tenés planes al aire libre, es un buen momento para aprovecharlos. Eso sí, llevá agua y buscá sombra en las horas de más calor.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Tiempo de San Juan",
-    "link": "https://www.tiempodesanjuan.com/san-juan/caluroso-y-sin-lluvias-asi-estara-el-ultimo-fin-de-semana-del-ano-en-san-juan_1798249264"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T22:49:34.013206-03:00"
- },
- {
-  "id": "820277b7a2",
-  "region": "provincias",
-  "provincia": "Chaco",
-  "titulo": "Chaco recibe fondos de Nación para atender las inundaciones",
-  "resumen": "Nación giró $19.500 millones a cinco provincias afectadas por la crecida de los ríos, entre ellas el Chaco. Es plata para atender la emergencia en las zonas inundadas.",
-  "cuerpo": "En Chaco, el Gobierno nacional envió fondos para atender los daños que dejaron las inundaciones causadas por la crecida de los ríos.\n\nEn total, la Nación giró $19.500 millones a cinco jurisdicciones que sufren las consecuencias del agua. El Chaco es una de ellas, así que el dinero está pensado para ayudar a las familias y a las zonas que quedaron afectadas.\n\nNo se detallaron todavía en qué se va a gastar cada peso en la provincia, ni cuánto le tocó exactamente a cada una de las otras cuatro jurisdicciones.\n\nPara quienes siguen de cerca la situación en el Norte, la noticia suma a la ayuda que ya circula en la región y deja en claro que el tema sigue en agenda.",
-  "categoria": "otros",
-  "fuentes": [
-   {
-    "nombre": "Diario Norte",
-    "link": "https://www.diarionorte.com/338910-el-chaco-es-una-de-las-provincias-que-recibio-fondos-para-atender-las-inundaciones"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T22:49:34.013206-03:00"
- },
- {
-  "id": "5efa6dfc65",
-  "region": "provincias",
-  "provincia": "Misiones",
-  "titulo": "Alerta amarilla por tormentas y granizo en Misiones para este sábado",
-  "resumen": "El Servicio Meteorológico Nacional emitió alerta amarilla por tormentas para Misiones este sábado 26 de diciembre, con granizo y fuertes vientos. La inestabilidad sigue el domingo.",
-  "cuerpo": "En Misiones, el Servicio Meteorológico Nacional puso alerta amarilla por tormentas para este sábado 26 de diciembre. Según el mapa de Alerta Temprana, va a estar vigente entre las 6 y las 12 horas en la zona Sur, el Centro y parte del Norte de la provincia.\n\nSe espera que haya tormentas con ráfagas fuertes, caída de granizo y lluvias intensas en los lugares afectados. Hacia la tarde y la noche, también podrían aparecer tormentas aisladas en toda la provincia. Las máximas van a llegar a 33°C en el Sur, 34°C en el Centro y 36°C en el Norte, y la sensación térmica podría pasar los 40°C.\n\nPara el domingo 27 la inestabilidad sigue, con tormentas de distinta intensidad y acumulados de entre 10 y 40 milímetros. La humedad podría llegar al 100%, pero las temperaturas bajan un poco, con máximas de 28°C a 30°C.\n\nEn la capital, la Oficina de Prevención Ante Desastres Naturales también emitió advertencia amarilla para el fin de semana. El riesgo de incendios va a ser medio el sábado y bajo el domingo, y la radiación ultravioleta se mantiene alta las dos jornadas. Ojo con salir sin protección al sol y con los caminos mojados.",
-  "categoria": "clima",
-  "fuentes": [
-   {
-    "nombre": "Primera Edición",
-    "link": "https://www.primeraedicion.com.ar/nota/101172240/alerta-amarilla-por-tormentas-granizo-y-fuertes-vientos-para-misiones-este-sabado/"
-   }
-  ],
-  "resumen_con_ia": true,
-  "copia_extracto_del_medio": false,
-  "revisar": [
-   "Una sola fuente: verificar antes de publicar"
-  ],
-  "retenida": false,
-  "publicada": "2026-12-25T22:49:34.013206-03:00"
  }
 ]
