@@ -1,24 +1,24 @@
 {
- "hora": "2027-01-02T02:35-03:00",
+ "hora": "2027-01-02T03:38-03:00",
  "ciudades": [
   {
    "nombre": "San Juan",
-   "temp": 26,
+   "temp": 25,
    "estado": "Despejado"
   },
   {
    "nombre": "Mendoza",
-   "temp": 23,
-   "estado": "Casi despejado"
+   "temp": 21,
+   "estado": "Llovizna"
   },
   {
    "nombre": "San Luis",
-   "temp": 23,
+   "temp": 22,
    "estado": "Nublado"
   },
   {
    "nombre": "Córdoba",
-   "temp": 19,
+   "temp": 18,
    "estado": "Nublado"
   },
   {
@@ -29,7 +29,7 @@
   {
    "nombre": "Tucumán",
    "temp": 22,
-   "estado": "Nublado"
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Jujuy",
@@ -38,7 +38,7 @@
   },
   {
    "nombre": "Santiago del Estero",
-   "temp": 23,
+   "temp": 22,
    "estado": "Nublado"
   },
   {
@@ -48,8 +48,8 @@
   },
   {
    "nombre": "Neuquén",
-   "temp": 27,
-   "estado": "Casi despejado"
+   "temp": 26,
+   "estado": "Despejado"
   },
   {
    "nombre": "Viedma",
@@ -58,27 +58,27 @@
   },
   {
    "nombre": "La Plata",
-   "temp": 21,
+   "temp": 20,
    "estado": "Casi despejado"
   },
   {
    "nombre": "Posadas",
    "temp": 23,
-   "estado": "Casi despejado"
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Resistencia",
-   "temp": 23,
-   "estado": "Nublado"
+   "temp": 22,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Corrientes",
-   "temp": 23,
+   "temp": 22,
    "estado": "Nublado"
   },
   {
    "nombre": "CABA",
-   "temp": 22,
+   "temp": 21,
    "estado": "Casi despejado"
   }
  ]

@@ -1,5 +1,32 @@
 [
  {
+  "id": "fe238a3752",
+  "region": "pais",
+  "provincia": "",
+  "titulo": "Israel y Estados Unidos lanzan una nueva ofensiva militar contra Irán",
+  "resumen": "El primer ministro israelí, Gadi Eisenkot, anunció una operación conjunta con Estados Unidos contra Irán y dijo que la vía diplomática se agotó. Habló de una campaña que podría ser larga.",
+  "cuerpo": "Según el anuncio del primer ministro de Israel, Gadi Eisenkot, la ofensiva militar conjunta con Estados Unidos busca debilitar de forma significativa y duradera las capacidades nucleares y militares de Irán. Eisenkot sostuvo en un video en redes sociales que las negociaciones de los últimos meses no dieron resultado.\n\nEl mandatario dijo que la campaña podría prolongarse y que los ataques serían intensos. También afirmó que ambos países van a coordinar para convertir los logros militares en resultados estratégicos y diplomáticos a largo plazo.\n\nEisenkot acusó al gobierno iraní de acelerar su búsqueda de capacidades nucleares y de destrucción masiva, y dijo que eso representa una amenaza para Israel, Estados Unidos y el mundo libre. Según el anuncio, la operación fue decidida por Israel y Estados Unidos.\n\nSe supo que Irán respondió con misiles contra territorio israelí y advirtió que decidirá cuándo termina el conflicto. El ministro de Exteriores israelí, Yair Lapid, dijo que el objetivo es impedir que Irán tenga armas nucleares.",
+  "que_cambia": "",
+  "contexto": "Según el anuncio, los esfuerzos diplomáticos de los últimos meses no lograron frenar el programa iraní, y el premier asumió el poder hace tres semanas.",
+  "versiones": "Hay versiones distintas sobre el alcance de la operación y su duración, ya que algunos textos hablan de una campaña prolongada y otros de un objetivo concreto y definido.",
+  "categoria": "política",
+  "fuentes": [
+   {
+    "nombre": "La Nación",
+    "link": "https://www.lanacion.com.ar/el-mundo/el-mensaje-del-primer-ministro-de-israel-gadi-eisenkot-tras-la-nueva-ofensiva-contra-iran-nid01012027/"
+   },
+   {
+    "nombre": "Perfil",
+    "link": "https://www.perfil.com/internacional/hablo-gadi-eisenkot-primer-ministro-de-israel-tras-el-nuevo-ataque-contra-iran-llego-el-momento-de-crear-una-nueva-realidad-en-medio-oriente-aLnsn9r097RI"
+   }
+  ],
+  "resumen_con_ia": true,
+  "copia_extracto_del_medio": false,
+  "revisar": [],
+  "retenida": false,
+  "publicada": "2027-01-02T03:38:54.559967-03:00"
+ },
+ {
   "id": "2f95b50259",
   "region": "pais",
   "provincia": "",
