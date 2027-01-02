@@ -1,71 +1,4 @@
 {
- "https://www.diariopanorama.com/noticia/577851/violento-choque-cadena-entre-auto-camion-camioneta-dejo-cuatro-heridos-banda": {
-  "resumen": {
-   "titulo": "Choque en cadena en La Banda deja cuatro heridos",
-   "resumen": "Un auto, un camión y una camioneta chocaron este martes al mediodía en la esquina de Dorrego y Bolivia, en La Banda. Cuatro personas quedaron heridas y fueron llevadas al CIS Banda.",
-   "cuerpo": "En el lugar trabajaron efectivos de Alerta Banda y personal del servicio de emergencias 107, que atendieron a los heridos y después los trasladaron al Centro Integral de Salud Banda.\n\nPor ahora no se dieron a conocer los nombres de los heridos ni qué tan graves son sus lesiones. Las autoridades investigan cómo se produjo el choque.",
-   "categoria": "sociedad",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-29T20:02:51.981089-03:00",
-  "v": 7
- },
- "https://www.unosantafe.com.ar/santa-fe/doble-alerta-santa-fe-anticipan-tormentas-fuertes-y-rafagas-intensas-este-miercoles-n10300189.html": {
-  "resumen": {
-   "titulo": "En Santa Fe, el SMN avisa tormentas fuertes y viento intenso para el miércoles",
-   "resumen": "El SMN prevé tormentas fuertes y viento intenso en la capital santafesina y gran parte de la provincia, con el pico del miércoles a la mañana.",
-   "cuerpo": "En Santa Fe, el Servicio Meteorológico Nacional (SMN) activó dos advertencias para la capital provincial y buena parte del territorio: una por tormentas que pueden ser peligrosas y otra por vientos fuertes del sur. Según el organismo, lo más complicado llegaría entre la madrugada y la mañana del miércoles 30 de diciembre.\n\nLas tormentas podrían dejar entre 50 y 120 milímetros de lluvia en poco tiempo, con algunos puntos que superarían esa cifra. Las ráfagas de viento podrían pasar los 90 kilómetros por hora, sobre todo cuando se corra el frente de tormenta.\n\nSegún el pronóstico del SMN para la ciudad de Santa Fe, el martes cierra con una máxima de 32 grados y tormentas aisladas. Desde la madrugada del miércoles sube la chance de lluvia, y a la mañana llega a un rango de entre 70 y 100%, con 24 grados y viento sur de 23 a 31 km/h.\n\nHacia la tarde la lluvia bajaría a chaparrones y lluvias sueltas, pero el viento sur se pondría más fuerte: de 32 a 41 km/h, con ráfagas de 51 a 59 km/h. La temperatura llegaría a 28 grados. Durante la noche se espera una mejora, con cielo mayormente nublado.\n\nTodo esto pasa mientras la capital santafesina atraviesa una emergencia hídrica por la crecida del río Paraná, que sigue por encima de la marca de evacuación.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-29T20:03:03.770803-03:00",
-  "v": 7
- },
- "https://www.cba24n.com.ar/cordoba/graciela-villata-cuestiono-los-cambios-en-el-gabinete-de-daniel-passerini_a6b343847cd83240d5073dd49": {
-  "resumen": {
-   "titulo": "Villata critica cambios en el gabinete de Passerini en Córdoba",
-   "resumen": "En Córdoba, la exfuncionaria Graciela Villata cuestionó los cambios de roles y funcionarios en el gabinete municipal de Daniel Passerini.",
-   "cuerpo": "En Córdoba, las críticas a la gestión de Daniel Passerini subieron de tono después de los cambios de roles y funcionarios dentro del gabinete de la ciudad.\n\nGraciela Villata fue una de las voces que cuestionó esas modificaciones. El texto que llegó a la redacción no detalla los cargos que cambiaron ni los motivos concretos de la crítica.\n\nSe sabe que el malestar sigue creciendo, pero no hay más información sobre el alcance de los cambios ni sobre cómo impactan en los servicios de la ciudad.\n\nPor ahora, la noticia es el cruce político dentro de la gestión cordobesa. Desde San Juan, es un tema de la política de otra provincia, sin un efecto directo para nosotros.",
-   "categoria": "política",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-29T20:03:06.164758-03:00",
-  "v": 7
- },
- "https://www.diarioepoca.com/1398681-mandiyu-busca-una-plaza-en-el-torneo-argentino-del-interior": {
-  "resumen": {
-   "titulo": "Mandiyú pide un lugar en el Torneo Argentino del Interior",
-   "resumen": "En Corrientes, la Liga Correntina de Fútbol pidió formalmente que Mandiyú sea invitado al Torneo Argentino del Interior. La decisión final la toma el Consejo Federal de la AFA.",
-   "cuerpo": "Según informó la Liga, la invitación todavía no está confirmada, porque la decisión depende de ese organismo nacional.\n\nSu presidente, Pablo Alonso, se mostró optimista con que el pedido prospere, aunque no hubo más precisiones sobre los tiempos.",
-   "categoria": "deportes",
-   "exclusiva": false,
-   "alertas": [
-    "Nombre que no está en la fuente: corrientes",
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-29T20:03:08.231109-03:00",
-  "v": 7
- },
- "https://www.lanacion.com.ar/politica/tras-15-anos-profugo-el-exmilitar-carlos-malatto-sera-juzgado-en-italia-por-crimenes-de-lesa-nid29122026/|https://www.perfil.com/sociedad/tras-15-anos-fijaron-la-fecha-del-juicio-en-italia-contra-el-exmilitar-carlos-malatto-por-crimenes-de-lesa-humanidad-a4J5D2U857A5": {
-  "resumen": {
-   "titulo": "Juzgarán en Italia al exmilitar Malatto por crímenes cometidos en San Juan",
-   "resumen": "La Justicia italiana fijó para el 15 de abril de 2027 el juicio contra Carlos Malatto, acusado de secuestros y homicidios en San Juan durante la dictadura.",
-   "cuerpo": "En Italia, un tribunal de Roma va a juzgar al exmilitar argentino Carlos Malatto, de 77 años, que vive en Sicilia y está acusado de crímenes de lesa humanidad cometidos en San Juan entre 1976 y 1977. La jueza Marisa Mosetti fijó el inicio del juicio para el 15 de abril de 2027, luego de una etapa previa que se alargó bastante.\n\nMalatto salió del país en 2011, cuando ya pesaba sobre él una causa en San Juan, y logró un pasaporte italiano por la doble ciudadanía. Según se informó, cambió varias veces de residencia en Italia hasta que lo ubicaron en 2019 en Sicilia. Argentina pidió su extradición en 2012, pero la Justicia italiana la rechazó en 2014 porque entonces la tortura no existía como delito en Italia.\n\nEl presidente de una asociación de cooperación Italia-Argentina, que impulsó la denuncia, explicó a un medio que la nueva causa se armó a partir de casos de privación ilegítima de la libertad que terminaron en muerte. Ocho familias se presentaron como querellantes en el proceso.\n\nLa defensa de Malatto sostiene que el exmilitar se fue del país porque considera injusta la causa. Para San Juan, es un nuevo paso en la búsqueda de justicia por los crímenes de la dictadura, ya que las víctimas son sanjuaninas.",
-   "categoria": "sociedad",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-29T20:03:25.176759-03:00",
-  "v": 7
- },
  "https://www.diariodecuyo.com.ar/san-juan/como-evoluciona-el-nino-8-anos-que-sufrio-un-principio-ahogamiento-el-san-juan-rugby-club-n6592389": {
   "resumen": {
    "titulo": "Un nene de 8 años sufrió un principio de ahogamiento en una pileta de Santa Lucía",
@@ -5002,6 +4935,57 @@
    "alertas": []
   },
   "cuando": "2027-01-01T20:01:33.922322-03:00",
+  "v": 7
+ },
+ "https://www.primeraedicion.com.ar/nota/101173739/los-helechos-un-auto-con-patente-brasilena-volco-y-sus-tres-ocupantes-terminaron-heridos/": {
+  "resumen": {
+   "titulo": "Un auto con patente brasileña volcó en Los Helechos y sus tres ocupantes quedaron heridos",
+   "resumen": "Un hombre de 28 años que manejaba un Honda Civic con patente de Brasil perdió el control y volcó en una ruta provincial de Los Helechos. Él, su pareja y una nena de cuatro años fueron atendidos en el Hospital SAMIC de Oberá.",
+   "cuerpo": "El choque pasó alrededor de las 16:30 de este viernes 1° de enero de 2027, a unos dos kilómetros del acceso al pueblo, sobre la Ruta Provincial 5. Según las primeras averiguaciones, el conductor, oriundo de Santo Cristo, Brasil, iba hacia la ruta cuando, por causas que todavía se investigan, perdió el control del auto. El vehículo se salió del camino y dio varias vueltas de campana.\n\nComo los tres quedaron lastimados, los llevaron en un auto particular hasta el Hospital SAMIC de Oberá para que los revisen. Se trata de dos adultos y una nena de cuatro años.\n\nEn el lugar trabajó la Comisaría de Los Helechos, que depende de la Unidad Regional II. Los efectivos están reuniendo datos para entender cómo fue el accidente.\n\nPor ahora no se informó el estado de salud de los heridos, así que hay que esperar los partes médicos para saber más.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2027-01-01T20:59:07.194861-03:00",
+  "v": 7
+ },
+ "https://www.diarioepoca.com/1398845-buscan-a-juan-abel-pucheta-de-12-anos-en-corrientes": {
+  "resumen": {
+   "titulo": "Buscan a Juan Abel Pucheta, un nene de 12 años desaparecido en Corrientes",
+   "resumen": "Juan Abel Pucheta, de 12 años, se ausentó el viernes por la tarde en Corrientes y lo están buscando. Si tenés algún dato, hay que llamar al 911.",
+   "cuerpo": "En Corrientes están buscando a Juan Abel Pucheta, un chico de 12 años que se fue de su casa el viernes por la tarde.\n\nSegún lo que se informó, el nene se habría ausentado ese día y todavía no se sabe dónde está.\n\nPara cualquier dato que pueda ayudar a encontrarlo, la recomendación es llamar al 911 o al número 3794-505110.\n\nSi te cruzás con algo o alguien que te haga ruido, no lo dejes pasar: avisá enseguida.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2027-01-01T20:59:09.947614-03:00",
+  "v": 7
+ },
+ "https://www.diariopanorama.com/noticia/578174/se-llevaron-perrita-prenada-visperas-ano-nuevo-familia-pide-ayuda-para-encontrarla": {
+  "resumen": {
+   "titulo": "Buscan una perrita preñada que desapareció en la capital santiagueña",
+   "resumen": "En la ciudad Capital de Santiago del Estero, una familia busca a Lila, una caniche preñada que desapareció el 31 de diciembre. Piden que la gente ayude a difundir la búsqueda.",
+   "cuerpo": "La mujer sostiene que alguien se la llevó aprovechando lo cariñosa que es Lila, que se deja acariciar por cualquier persona. La familia salió a buscarla durante la víspera de Año Nuevo, pero no hubo resultados.\n\nLo que más preocupa es que la perrita está preñada y se espera que tenga cachorros en poco tiempo. Por eso la familia quiere recuperarla lo antes posible, sobre todo por los chicos, que pasaron la noche muy afectados.\n\nQuien haya visto a Lila o tenga algún dato que ayude a encontrarla puede comunicarse con la familia. Ellos piden que la búsqueda se comparta en redes y grupos para que la perrita vuelva a su casa.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "alertas": [
+    "Nombre que no está en la fuente: santiago, estero",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2027-01-01T20:59:18.165741-03:00",
+  "v": 7
+ },
+ "https://www.lanacion.com.ar/el-mundo/israel-cerro-su-espacio-aereo-y-suspendio-todos-los-vuelos-ante-la-posible-contraofensiva-de-iran-nid01012027/": {
+  "resumen": {
+   "titulo": "Israel cierra su cielo y frena los vuelos tras el ataque conjunto a Irán",
+   "resumen": "Tras una ofensiva conjunta con Estados Unidos contra Irán, Israel cerró el espacio aéreo y suspendió los vuelos de pasajeros. Pidió a la población refugiarse ante posibles misiles.",
+   "cuerpo": "Las autoridades israelíes cerraron el espacio aéreo y dejaron en pausa todos los vuelos de pasajeros que salen o llegan al país, según confirmó la ministra de Transportes, Keren Turner. Los textos no dicen hasta cuándo va a durar la medida.\n\nEl Comando del Frente Interno pidió reforzar las medidas de prevención y seguir solo los canales oficiales. Las Fuerzas de Defensa detectaron lanzamientos de misiles desde Irán y el Comando de Defensa Civil mandó una alerta preventiva a los celulares de las zonas involucradas. A la gente le piden entrar a un espacio protegido y quedarse ahí hasta nuevo aviso, mientras los sistemas de defensa intentan interceptar la amenaza.\n\nLa operación, a la que las FDI llamaron \"Alianza Verdadera\", es militar y se hizo en conjunto con Estados Unidos. Según explicaron, apuntó a objetivos militares en todo Irán: comandantes, sitios de lanzamiento de misiles y defensas antiaéreas en el centro y el oeste del país.\n\nSegún la Fuerza de Defensa de Israel, el objetivo es debilitar el programa nuclear iraní, impedir que lo reconstruya y reducir al régimen, al que acusan de buscar la destrucción de Israel.\n\nPara quien tenga viajes previstos a Israel o a la región, lo clave es que los vuelos de pasajeros están suspendidos y conviene chequear la situación antes de salir.",
+   "categoria": "política",
+   "exclusiva": false,
+   "alertas": []
+  },
+  "cuando": "2027-01-01T20:59:30.809306-03:00",
   "v": 7
  }
 }
