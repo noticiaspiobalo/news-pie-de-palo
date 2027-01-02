@@ -1,42 +1,4 @@
 {
- "https://www.eldia.com/la-ciudad/la-provincia-modifico-el-regimen-academico-del-secundario-vuelven-las-mesas-de-examen-la-ciudad_1798570563": {
-  "resumen": {
-   "titulo": "En Buenos Aires, los alumnos de secundaria que deban más de cuatro materias tendrán que recursarlas",
-   "resumen": "La provincia cambió las reglas de la secundaria sin repitencia: quien quede con más de cuatro materias pendientes deberá recursarlas. El cambio empieza el año que viene.",
-   "cuerpo": "En la provincia de Buenos Aires, el Consejo General de Cultura y Educación aprobó una modificación al régimen de secundaria que quedó en pie desde 2025, cuando se eliminó la repitencia tradicional de todo el año. Ahora, si un alumno acumula más de cuatro materias pendientes, tendrá que recursarlas.\n\nEl motivo del cambio es un informe presentado ante el organismo, que mostró que algunos estudiantes llegan a deber hasta 17 materias y que solo uno de cada diez termina la secundaria sin pendientes. La votación tuvo siete votos a favor, dos en contra y una ausencia.\n\nDesde la Dirección General de Cultura y Educación explicaron que se mantienen dos principios: una materia aprobada no se vuelve a cursar y nadie transita las instancias de recuperación solo. Además, el año que viene será de transición y las nuevas reglas se aplicarán plenamente en 2028.\n\nLos alumnos con hasta cuatro materias sin aprobar deberán rendir ante comisiones evaluadoras institucionales en la primera semana después del receso invernal. Dentro del consejo, integrantes de la oposición votaron en contra y habían presentado una propuesta alternativa que trasladaba la recuperación al período ordinario, bajo responsabilidad del docente.",
-   "categoria": "educación",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-30T06:43:36.459396-03:00",
-  "v": 7
- },
- "https://www.cba24n.com.ar/cordoba/en-imagenes--asi-fue-el-paso-del-temporal-con-granizo-en-cordoba_a6b34c5272f7c311d85b1419f": {
-  "resumen": {
-   "titulo": "Temporal con granizo en Córdoba: cómo fue, en imágenes",
-   "resumen": "Un temporal con granizo sorprendió a conductores y peatones en Córdoba, y circularon muchas imágenes del momento. Todavía no se conocen con precisión los daños.",
-   "cuerpo": "En Córdoba se registró un temporal con granizo que tomó por sorpresa a quienes estaban en la calle y manejando. La caída de hielo y la fuerza del viento llamaron la atención de la gente, que empezó a compartir fotos y videos del momento.\n\nLa información disponible se basa sobre todo en esas imágenes, que muestran el paso de la tormenta por distintos puntos de la provincia. Por ahora no hay un balance oficial completo de las consecuencias, así que no se pueden dar cifras de daños, heridos ni afectados.\n\nPara San Juan, por lo que se sabe hasta ahora, no hay un efecto directo que informar. Si cambia el panorama o llegan datos oficiales de lo que dejó el temporal, lo vamos a contar.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-30T06:43:40.951164-03:00",
-  "v": 7
- },
- "https://www.lanacion.com.ar/lifestyle/el-que-no-considera-lo-que-tiene-como-la-riqueza-mas-grande-es-desdichado-la-leccion-del-filosofo-nid29122026/": {
-  "resumen": {
-   "titulo": "Epicuro y la trampa de querer siempre más: la calma está en lo que ya tenés",
-   "resumen": "El filósofo griego Epicuro, de hace más de dos mil años, sigue siendo citado para pensar el deseo de acumular. Su idea es que la paz llega al reconocer lo esencial.",
-   "cuerpo": "Una frase atribuida a Epicuro vuelve a circular en redes y en medios como una respuesta a la comparación constante y a las compras impulsivas. Según el texto, quien no valora lo que tiene como su mayor riqueza vive insatisfecho, aunque tenga mucho.\n\nEpicuro nació en Samos en el 341 a. C. y murió en Atenas en el 270 a. C. Fundó una comunidad llamada El Jardín, donde convivían ciudadanos, mujeres y esclavos, lejos del poder y la ostentación. Su filosofía no era una invitación al exceso, sino a la moderación, buscando la tranquilidad del alma y la ausencia de dolor físico.\n\nPara lograrlo, proponía revisar los impulsos antes de seguirlos. Distinguía entre deseos necesarios, como comer sencillo, tener un techo o sentir afecto; deseos naturales pero no necesarios; y deseos vanos, ligados a la fama o a acumular sin límite. Cuando el deseo vano manda, según esta idea, ninguna fortuna alcanza, porque la meta se corre cada vez que se la alcanza.\n\nOtro aspecto central es el valor que le daba a la amistad como sostén de una vida buena, en contraste con la idea de que los objetos dan seguridad. Leída hoy, la propuesta invita a prestar atención a lo que ya se tiene antes de buscar más.",
-   "categoria": "otros",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-30T06:43:47.400738-03:00",
-  "v": 7
- },
  "https://www.diariodecuyo.com.ar/san-juan/viento-sur-rafagas-78-kmh-mira-como-estara-el-tiempo-san-juan-este-miercoles-30-diciembre-n6592396|https://www.tiempodesanjuan.com/san-juan/tormentas-y-viento-sur-como-estara-el-tiempo-en-san-juan-este-miercoles_1798596740": {
   "resumen": {
    "titulo": "Miércoles 30 de diciembre en San Juan: tormentas a la mañana y viento sur fuerte",
@@ -3429,15 +3391,18 @@
  },
  "https://www.diariodecuyo.com.ar/argentina/hackearon-prisma-y-bloquearon-miles-tarjetas-credito-argentina-una-filtracion-datos-n6592554|https://www.tiempodesanjuan.com/el-pais/ciberataque-a-prisma-bloquearon-miles-de-tarjetas-de-credito-en-argentina-que-deben-hacer-los-usuarios_1798807393|https://www.tiempodesanjuan.com/el-pais/ciberataque-a-prisma-bloquearon-miles-de-tarjetas-de-credito-en-argentina-que-deben-hacer-los-usuarios_1798807393": {
   "resumen": {
-   "titulo": "Ciberataque a Prisma: bloquearon tarjetas de crédito y qué hacer si sos cliente",
-   "resumen": "Un ataque informático a la procesadora Prisma expuso datos de tarjetas y varios bancos bloquearon compras por internet. Hay que revisar los movimientos y no caer en mensajes falsos.",
-   "cuerpo": "En todo el país, un acceso no autorizado a los sistemas de Prisma Medios de Pago, una de las principales procesadoras de pagos de Argentina, dejó expuesta información de tarjetas Visa, Mastercard y American Express. Según estimaciones del sector financiero, podrían ser cerca de un millón de tarjetas, aunque la empresa todavía no confirmó cuántos clientes fueron afectados.\n\nComo medida preventiva, varios bancos, entre ellos el Banco Nación, Santander, Banco Provincia e ICBC, bloquearon sobre todo las compras por internet de las tarjetas que podrían estar comprometidas. Muchos clientes siguen pudiendo pagar en comercios, con tarjeta sin contacto o con billeteras como MODO. Se informó que también se mencionó al Banco San Juan, aunque no hubo confirmación oficial de cuántos de sus clientes están involucrados. Que un banco aparezca en la lista no quiere decir que todas sus tarjetas estén afectadas.\n\nSi sos cliente, lo más práctico es revisar los últimos consumos desde el home banking o la app oficial de tu banco y fijarte si hay algo que no reconozcas. Si hay un consumo raro, comunicate de inmediato con la entidad. Las restricciones y el reemplazo de plásticos dependen de cada banco, así que consultá por los canales oficiales para saber si tu tarjeta está incluida.\n\nOjo con las estafas: no compartas contraseñas, códigos de seguridad ni claves, y no abras enlaces que lleguen por WhatsApp, mail o SMS de remitentes desconocidos. Cualquier trámite tiene que hacerse solo por los canales oficiales de tu banco.",
+   "titulo": "Ciberataque a Prisma: bloquean tarjetas por compras online y qué hacer",
+   "resumen": "Un ataque informático a Prisma, la procesadora de pagos más grande del país, obligó a varios bancos a bloquear tarjetas para compras por internet. Se estima que podrían ser cerca de un millón.",
+   "cuerpo": "Un acceso no autorizado a los sistemas de Prisma Medios de Pago comprometió datos de tarjetas Visa, Mastercard y American Express. Según estimaciones del sector financiero, la filtración podría alcanzar a cerca de un millón de tarjetas, pero la empresa todavía no informó oficialmente cuántos clientes fueron afectados.\n\nLos bancos que ya empezaron a avisar a sus clientes son el Banco Nación, Santander, Banco Provincia e ICBC, entre otros. Algunas publicaciones también mencionaron entidades del Grupo Petersen, que incluye al Banco San Juan, pero no hubo una confirmación oficial de esa entidad sobre cuántos clientes quedaron alcanzados. Que un banco aparezca mencionado no quiere decir que todas sus tarjetas estén comprometidas.\n\nLas restricciones se concentran en las compras por internet. Según se informó, en muchos casos se puede seguir pagando en comercios con la tarjeta física, con pagos sin contacto y con billeteras digitales como MODO. Las limitaciones varían según el banco y cada tarjeta.\n\nLos bancos ya empezaron a reponer los plásticos comprometidos, que cambian de número, vencimiento y código de seguridad. Mientras tanto, se recomienda revisar los últimos consumos en el home banking o la app oficial y desconfiar de mensajes, llamados o correos que pidan claves o códigos.",
    "categoria": "economía",
    "exclusiva": false,
+   "que_cambia": "Si tenés tarjeta de un banco alcanzado, revisá tus consumos y consultá con tu banco si tu tarjeta está incluida. No compartas claves ni códigos, ni abras enlaces de mensajes sospechosos.",
+   "contexto": "",
+   "versiones": "Hay versiones distintas sobre la cantidad de tarjetas afectadas, ya que Prisma todavía no dio un número oficial.",
    "alertas": []
   },
-  "cuando": "2027-01-01T10:29:06.153251-03:00",
-  "v": 7
+  "cuando": "2027-01-02T07:09:02.751876-03:00",
+  "v": 8
  },
  "https://www.tiempodesanjuan.com/el-pais/milei-recibio-el-2027-con-promesas-de-menor-inflacion-y-recuperacion-de-salarios-y-jubilaciones_1798808642|https://www.tiempodesanjuan.com/el-pais/milei-recibio-el-2027-con-promesas-de-menor-inflacion-y-recuperacion-de-salarios-y-jubilaciones_1798808642": {
   "resumen": {
@@ -4759,6 +4724,21 @@
    "alertas": []
   },
   "cuando": "2027-01-02T06:29:42.576194-03:00",
+  "v": 8
+ },
+ "https://www.lanacion.com.ar/espectaculos/quien-es-murilo-tartaglia-el-empresario-brasileno-al-que-vinculan-con-pampita-en-punta-del-este-nid01012027/": {
+  "resumen": {
+   "titulo": "Murilo Tartaglia, el empresario brasileño que suena como nuevo candidato de Pampita",
+   "resumen": "Pampita y Martín Pepa se separaron el 6 de diciembre, y ahora su nombre aparece junto al de un empresario brasileño tras un encuentro en Punta del Este.",
+   "cuerpo": "La modelo ya tiene nombres circulando después de su separación definitiva del polista, ocurrida el 6 de diciembre según la versión de quien habló del tema. Entre los que más sonaron en este arranque de temporada está Murilo Tartaglia, empresario brasileño que coincidió con ella en un evento de Punta del Este, lo que disparó los rumores de romance.\n\nNo hubo declaraciones de ninguno de los dos. Se supo que ambos tendrían un vínculo previo a través de Mariano Balcarce, ex de la modelo.\n\nTartaglia tiene un perfil alejado del espectáculo: trabaja entre Brasil y Buenos Aires en actuación, análisis político, gestión cultural y gastronomía. En su Instagram, que supera los 8200 seguidores, se define por la política, la gastronomía y el cine, y se presenta como binacional brasileño-argentino. También es cofundador de un espacio de encuentros sociales y debates que reúne figuras de la política y los negocios porteños.\n\nSegún Ángeles Balbiani, en Puro Show, la separación se debió a una incompatibilidad de agenda y de países, sin terceros de por medio. Explicó que Pampita le habilitó a contarlo y que la decisión de hacerlo público fue de la propia modelo.",
+   "categoria": "sociedad",
+   "exclusiva": false,
+   "que_cambia": "",
+   "contexto": "",
+   "versiones": "Hay versiones distintas sobre el vínculo entre Pampita y el empresario brasileño, ya que ninguno de los dos habló públicamente.",
+   "alertas": []
+  },
+  "cuando": "2027-01-02T07:09:09.296030-03:00",
   "v": 8
  }
 }
