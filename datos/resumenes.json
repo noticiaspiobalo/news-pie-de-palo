@@ -1,68 +1,4 @@
 {
- "https://www.diariodecuyo.com.ar/san-juan/calor-viento-y-posibles-tormentas-asi-estara-el-tiempo-san-juan-este-martes-29-diciembre-n6592291|https://www.tiempodesanjuan.com/san-juan/tormentas-y-viento-sur-como-estara-el-tiempo-en-san-juan-este-miercoles_1798596740": {
-  "resumen": {
-   "titulo": "Martes con calor de 36°C y tormentas sueltas de noche en San Juan",
-   "resumen": "El Servicio Meteorológico Nacional prevé una máxima de 36°C para este martes en San Juan y posibles tormentas aisladas hacia la noche. Conviene tener cuidado con el calor y el viento del sur.",
-   "cuerpo": "Según el pronóstico del Servicio Meteorológico Nacional, el martes 29 de diciembre arranca con cielo algo nublado y unos 25°C por la mañana. El viento soplará del sur, entre 13 y 22 km/h, con ráfagas que podrían llegar a los 50 km/h.\n\nPor la tarde el calor pega fuerte: la temperatura llegaría a los 36°C, con cielo parcialmente nublado y sin lluvias previstas.\n\nHacia la noche aumenta la inestabilidad y podrían caer tormentas aisladas, con una probabilidad de precipitación de entre 10% y 40%. La temperatura bajaría hasta los 30°C, con viento del sur todavía presente.\n\nEl organismo nacional recuerda que en San Juan el clima es desértico, con lluvias escasas, y que en verano son más probables las precipitaciones entre diciembre y marzo. Ojo que el viento del sur suele traer ráfagas fuertes en esta época.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-30T00:45:45.404658-03:00",
-  "v": 7
- },
- "https://www.diarioepoca.com/1398687-nacion-y-provincias-un-ano-de-pactos-politicos-y-reclamos-pendientes": {
-  "resumen": {
-   "titulo": "Corrientes recibió compromisos de obras hídricas en la visita de Karina Milei",
-   "resumen": "Durante una visita a Corrientes, Karina Milei dejó compromisos para obras hídricas. El tema se da en medio de una creciente dependencia de la provincia de los fondos nacionales.",
-   "cuerpo": "En Corrientes, la visita de Karina Milei dejó compromisos para obras relacionadas con el agua. Según la información disponible, se trata de proyectos hídricos que forman parte de la relación entre el Gobierno nacional y la provincia.\n\nLa nota también señala que las provincias, Corrientes incluida, siguen dependiendo bastante de los recursos que llegan desde la Nación, y que hay reclamos pendientes que todavía no tienen respuesta.\n\nDesde San Juan, el caso sirve para ver cómo se reparten los fondos y las obras entre el centro del país y las provincias, un tema que también nos toca de cerca.",
-   "categoria": "política",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-30T00:45:48.382009-03:00",
-  "v": 7
- },
- "https://www.rionegro.com.ar/politica/tras-neuquen-y-chubut-lla-define-si-compite-por-la-gobernacion-de-rio-negro/": {
-  "resumen": {
-   "titulo": "LLA todavía no define si compite por la gobernación de Río Negro",
-   "resumen": "Tras no presentar candidatos en Neuquén y Chubut, La Libertad Avanza espera definir qué hace en Río Negro. Aníbal Tortoriello ya avisó que va a competir igual, con su propio partido si hace falta.",
-   "cuerpo": "En Río Negro todas las miradas están puestas en La Libertad Avanza. Después de que el partido de Javier Milei decidió no competir por la gobernación en Neuquén y en Chubut, se espera que la decisión sobre Río Negro llegue en cuanto se sepa la fecha de las elecciones provinciales, que todavía tiene que confirmar el gobernador Alberto Weretilneck.\n\nSegún lo que se supo, la posibilidad que se maneja en el gobierno es que los comicios sean en abril. Mientras tanto, los dos nombres visibles del partido, el diputado Aníbal Tortoriello y el senador Enzo Fullone, siguen esperando lo que definan en Buenos Aires.\n\nTortoriello dijo que quiere ser candidato a gobernador por La Libertad Avanza. Si eso no se concreta, aseguró que se presentará igual a través de su partido, CREO Río Negro. Reconoció que sigue de cerca lo que decide la conducción nacional y dijo que la estrategia apunta a la reelección de Milei y a los acuerdos con los gobernadores.\n\nHasta ahora, desde el partido no hubo una definición oficial para Río Negro. Lo que sí está claro es que la decisión se va a tomar en poco tiempo, cuando se confirme la fecha de la votación.",
-   "categoria": "política",
-   "exclusiva": false,
-   "alertas": [
-    "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use"
-   ]
-  },
-  "cuando": "2026-12-30T00:45:52.366770-03:00",
-  "v": 7
- },
- "https://www.diariopanorama.com/noticia/577876/camara-diputados-distinguio-campeones-argentinos-sub15-1986": {
-  "resumen": {
-   "titulo": "La Legislatura santiagueña homenajeó al equipo campeón Sub-15 de 1986",
-   "resumen": "A 40 años de aquel título nacional, la Cámara de Diputados de Santiago del Estero reconoció al seleccionado que venció a Santa Fe 3 a 1 en la final.",
-   "cuerpo": "En Santiago del Estero, la Cámara de Diputados de la provincia distinguió al seleccionado Sub-15 que en 1986 se consagró campeón argentino en Capital Federal. La final fue contra Santa Fe, que cayó por 3 a 1 en el Estadio de Vélez Sarsfield.\n\nEl reconocimiento salió de un proyecto presentado por el diputado provincial Daniel Zamora, con el apoyo del Círculo de Periodistas Deportivos. Según se informó, la idea fue destacar a un equipo que brilló en los años 80 y que ayudó a que el fútbol santiagueño se hiciera conocido a nivel nacional a través del ex Torneo Nacional B.\n\nEn aquella campaña, el presidente de la Liga Santiagueña de Fútbol era el doctor Virgilio Pettinichi, y el plantel reunió a chicos de los clubes afiliados. El director técnico fue Ramón Santillán.\n\nA la ceremonia fueron ex jugadores campeones del 86, junto a Ariel Pettinichi, hijo del ex presidente de la Liga. Pasaron 40 años de esa hazaña, y el homenaje fue una forma de recordarla.",
-   "categoria": "deportes",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-30T00:45:55.179618-03:00",
-  "v": 7
- },
- "https://www.lmneuquen.com/neuquen/con-lla-y-el-pj-afuera-figueroa-evito-identificar-quien-sera-el-rival-vencer-el-14f-n1266664": {
-  "resumen": {
-   "titulo": "En Neuquén, Figueroa no dijo quién es su principal rival para el 14F",
-   "resumen": "El gobernador Rolando Figueroa fijó las elecciones para el 14 de febrero y explicó que La Libertad Avanza y el PJ no se presentan con partido propio.",
-   "cuerpo": "En Neuquén, el gobernador Rolando Figueroa habló este martes sobre el escenario electoral y explicó por qué decidió que la votación sea el 14 de febrero. En una charla con periodistas, dijo que ni La Libertad Avanza ni el PJ entran en su proyecto provincial, y que él ya tenía medidas sus propias encuestas sobre esos dos partidos.\n\nSegún el mandatario, La Libertad Avanza medía 12 puntos con su mejor candidato y el peronismo siete. Con esos números, dijo, era difícil arriesgarse a un resultado malo en la primera elección. Además, contó que los dos partidos quisieron sumarse como colectoras de Comunidad, pero que no lo aceptó.\n\nFigueroa no quiso dar cifras sobre sus chances de reelección. Sí comentó que espera que cerca del 60% del electorado libertario se incline por La Neuquinidad, en un escenario con muchos indecisos. También recordó que su espacio junta al PRO, el radicalismo y el Frente Grande, y que el MPN, otro provincialismo, también participa con ellos en su mayoría.\n\nSobre quién sería el rival a vencer, evitó nombrar a un partido en particular. Dijo que se ve compitiendo contra los problemas de la provincia y que enfrentará a cinco fórmulas. Tampoco mencionó propuestas concretas de sus adversarios.",
-   "categoria": "política",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-30T00:45:58.315728-03:00",
-  "v": 7
- },
  "https://www.diarioepoca.com/1398691-de-los-corsos-a-alemania-skene-cerro-un-ano-historico-de-expansion": {
   "resumen": {
    "titulo": "Skené cerró un año récord con estrenos, funciones y proyectos en el exterior",
@@ -4785,6 +4721,72 @@
    "alertas": []
   },
   "cuando": "2027-01-02T00:39:28.967333-03:00",
+  "v": 8
+ },
+ "https://www.diarioepoca.com/1398860-el-2026-se-cerro-con-3628-partidos-en-sus-categorias-infanto-juveniles": {
+  "resumen": {
+   "titulo": "Corrientes cerró 2026 con 3.628 partidos de fútbol infanto-juvenil",
+   "resumen": "La entidad que regula el fútbol en Corrientes hizo un balance de las competencias para chicos y jóvenes del último año. Según el informe, la actividad creció y se jugaron 3.628 partidos.",
+   "cuerpo": "Desde la entidad que organiza el fútbol correntino informaron el balance de las competencias infanto-juveniles de los últimos doce meses. Según lo que se difundió, el número total de partidos en esas categorías llegó a 3.628 durante 2026.\n\nEl balance destaca un crecimiento importante de la actividad en las categorías de chicos y jóvenes. Desde la institución remarcaron el trabajo sostenido que hacen junto a los clubes afiliados.\n\nSi sos de un club o tenés hijos que juegan en estas categorías, el dato muestra que hay mucha más cancha y más fechas que antes.",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "que_cambia": "",
+   "contexto": "",
+   "versiones": "",
+   "alertas": [
+    "Nombre que no está en la fuente: corrientes"
+   ]
+  },
+  "cuando": "2027-01-02T01:39:29.379418-03:00",
+  "v": 8
+ },
+ "https://www.eldia.com/policiales/revocaron-la-condena-a-diego-garcia-por-abuso-sexual-por-que-y-como-continuara-la-causa-policiales_1798724460": {
+  "resumen": {
+   "titulo": "Anulan la condena a Diego García por abuso y deberá haber un nuevo juicio",
+   "resumen": "La Casación bonaerense dejó sin efecto la pena de seis años y ocho meses al exfutbolista, que recuperó la libertad. La acusación sigue en pie y el caso vuelve a juicio oral.",
+   "cuerpo": "El abogado de la joven denunciante, Marcelo Peña, aclaró que el fallo no es una absolución: el acusado sigue procesado y la acusación se mantiene. Por eso, el caso deberá volver a debatirse en un nuevo juicio oral.\n\nEn Uruguay, donde García jugó en Peñarol y fue desvinculado tras la condena, algunos medios especularon con un posible regreso a las canchas. Después de la decisión, el propio García publicó un mensaje en sus redes sociales hablando de un año muy difícil.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "que_cambia": "García recuperó la libertad, pero el caso no está cerrado: tiene que enfrentar un nuevo juicio oral por la acusación que sigue vigente.",
+   "contexto": "La condena de seis años y ocho meses había sido dictada en noviembre de 2025 y el exjugador cumplía arresto domiciliario con tobillera electrónica hasta que el fallo quedara firme.",
+   "versiones": "",
+   "alertas": [
+    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2027-01-02T01:39:36.576825-03:00",
+  "v": 8
+ },
+ "https://www.diariopanorama.com/noticia/578188/santiago-estero-tendra-sabado-caluroso-nublado-probabilidad-tormentas-para-noche": {
+  "resumen": {
+   "titulo": "Sábado caluroso y con posibles tormentas para la noche en Santiago del Estero",
+   "resumen": "En Santiago del Estero, el sábado 2 de enero va a ser caluroso y nublado, con chance de tormentas aisladas hacia la noche.",
+   "cuerpo": "En Santiago del Estero arranca el fin de semana con calor y mucha humedad. Según el Servicio Meteorológico Nacional, la máxima puede llegar a 32 grados y la mínima sería de 22, con la humedad rondando el 70%, así que se va a sentir pesado durante buena parte del día.\n\nDurante la mañana el ambiente seguiría cálido y húmedo, con bastante nubosidad y la temperatura subiendo de a poco. Por la tarde el cielo se mantendría mayormente nublado.\n\nEl cambio llegaría de noche, cuando podrían aparecer tormentas aisladas que no se descartan en algunos sectores de la ciudad y alrededores. Como son aisladas, no sería una lluvia generalizada, pero conviene estar atentos a las actualizaciones si vas a estar al aire libre.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "que_cambia": "Si tenés planes al aire libre para el sábado a la noche, conviene estar atento a las actualizaciones del tiempo, porque podrían caer tormentas aisladas.",
+   "contexto": "Llega después de varios días de temperaturas elevadas en la capital santiagueña.",
+   "versiones": "",
+   "alertas": []
+  },
+  "cuando": "2027-01-02T01:39:39.785439-03:00",
+  "v": 8
+ },
+ "https://www.lanacion.com.ar/el-mundo/ataque-de-estados-unidos-e-israel-a-iran-en-vivo-reporte-de-explosiones-en-plena-tension-y-las-nid01012027/": {
+  "resumen": {
+   "titulo": "Estados Unidos e Israel bombardean Irán y explosiones sacuden Teherán",
+   "resumen": "Estados Unidos e Israel lanzaron un fuerte bombardeo contra Irán, con explosiones en tres ciudades, incluida la capital. Irán pidió una reunión de emergencia en la ONU.",
+   "cuerpo": "Según informó el gobierno de Irán, Estados Unidos e Israel atacaron la república islámica con nuevos bombardeos, y se registraron explosiones en tres ciudades, incluida Teherán. La misión de Irán ante la ONU, en Nueva York, pidió una reunión de emergencia del Consejo de Seguridad para frenar lo que calificó como agresión.\n\nEn el Congreso de Estados Unidos, los demócratas, que el domingo toman el control de la Cámara de Representantes, anunciaron que presentarán un proyecto de ley para poner fin a la guerra. Su líder en la Cámara, Hakeem Jeffries, dijo que la guerra ha elevado los costos para los estadounidenses de a pie.\n\nEl líder demócrata del Senado, Chuck Schumer, pidió que la guerra se detenga de inmediato y dijo que su bancada usará todas las herramientas constitucionales para frenar a Trump. Está prevista una rueda de prensa del gobierno estadounidense el sábado por la mañana.",
+   "categoria": "política",
+   "exclusiva": false,
+   "que_cambia": "",
+   "contexto": "La guerra con Irán, que hasta ahora estaba casi congelada, volvió a intensificarse el viernes, y la mayoría en el Congreso pasa a manos de los demócratas desde el domingo.",
+   "versiones": "Hay versiones distintas sobre el alcance de los ataques, por lo que todavía no está claro el daño real.",
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2027-01-02T01:39:54.623152-03:00",
   "v": 8
  }
 }
