@@ -1,16 +1,4 @@
 {
- "https://www.eldia.com/politica-y-economia/kicillof-cierra-filas-con-intendentes-por-las-paso-politica-y-economia_1798610089": {
-  "resumen": {
-   "titulo": "Kicillof reunió a intendentes: defenderán las PASO y volverán a pedir reelecciones indefinidas",
-   "resumen": "El gobernador bonaerense cerró el año con sus intendentes del MDF. Acordaron sostener las primarias provinciales y retomar en febrero la discusión sobre las reelecciones de los jefes comunales.",
-   "cuerpo": "En Buenos Aires, el gobernador Axel Kicillof juntó a unos 40 intendentes y funcionarios de su espacio, el Movimiento Derecho al Futuro, en un almuerzo en La Plata para hacer el balance del año político. El encuentro se hizo el lunes en el local de La Patria es el Otro, la agrupación que conduce Andrés Larroque.\n\nEl grupo acordó defender que las PASO sigan existiendo en la provincia. Las PASO son las primarias que se hacen antes de las elecciones para elegir candidatos. Kicillof ya había dicho que está a favor de mantenerlas.\n\nOtro tema que quedó pendiente es la reelección indefinida de los intendentes. La idea no se pudo aprobar este año, sobre todo por diferencias dentro del propio peronismo. Según se supo, el oficialismo quiere volver a discutirla en febrero, aunque todavía necesita acuerdos en la Legislatura y mejorar la relación con La Cámpora.\n\nEl espacio también busca disputar la sucesión del gobernador con candidatura propia, ya que Kicillof no puede volver a ser reelegido. Tampoco hay todavía una candidatura de consenso para el año que viene. Por otro lado, el gobernador seguirá recorriendo provincias durante 2027, aunque no formalizó una candidatura presidencial.",
-   "categoria": "política",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-30T03:52:55.335604-03:00",
-  "v": 7
- },
  "https://www.eldia.com/politica-y-economia/se-perdieron-1-588-empresas-y-mas-de-53-000-puestos-de-trabajo-politica-y-economia_1798585918": {
   "resumen": {
    "titulo": "Buenos Aires lidera la pérdida de empresas y empleos industriales en el país",
@@ -4756,6 +4744,53 @@
    "alertas": []
   },
   "cuando": "2027-01-02T03:39:11.322580-03:00",
+  "v": 8
+ },
+ "https://www.diarionorte.com/339269-zdero-anuncio-la-puesta-en-vigencia-del-regimen-8x24-para-la-policia-del-chaco": {
+  "resumen": {
+   "titulo": "Zdero puso en vigencia el régimen 8x24 para la Policía del Chaco",
+   "resumen": "En Chaco, el gobernador Zdero anunció que ya rige el régimen 8x24 para la Policía. Lo enmarcó en un cambio más grande en la forma de organizar la seguridad de la provincia.",
+   "cuerpo": "El gobernador Zdero anunció la puesta en vigencia del régimen 8x24 para los policías chaqueños, según lo que se informó.\n\nSegún explicó el propio mandatario, la medida no aparece sola: se inscribe en un proceso más amplio que busca reordenar el sistema de seguridad en la provincia.\n\nEn lo que circuló hasta ahora no se dieron más detalles sobre cómo se aplica el esquema ni a qué sectores alcanza en particular.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "que_cambia": "",
+   "contexto": "",
+   "versiones": "",
+   "alertas": []
+  },
+  "cuando": "2027-01-02T04:46:19.467591-03:00",
+  "v": 8
+ },
+ "https://www.eldia.com/deportes/gimnasia-avanzo-por-la-llegada-de-alan-laprida-deportes_1798822826": {
+  "resumen": {
+   "titulo": "Gimnasia suma a Alan Laprida, un delantero de 22 años que venía de Central Córdoba",
+   "resumen": "Gimnasia de La Plata tendría cerrado el fichaje de Alan Laprida, extremo de 22 años que jugaba cedido en Central Córdoba de Santiago del Estero.",
+   "cuerpo": "Laprida se desempeña mayormente por la izquierda y llega desde Central Córdoba, donde tuvo poca continuidad. Antes había sido cedido por Independiente, que es el dueño de su ficha, y jugó 11 partidos sin marcar goles. Su contrato con el Rojo vale hasta diciembre de 2027, aunque no se especificaron las condiciones de la operación.\n\nLa llegada apunta a reforzar el banco en la posición de extremo, donde ya no están Maximiliano Zalazar ni Franco Torres, y tras la salida de Juan José Pérez. Además, hay una chance de cesión para Jeremías Merlo.\n\nQuedan posiciones por resolver, sobre todo un marcador central y la continuidad de Ignacio Miramón, y no se descarta que aparezca algún otro nombre antes de cerrar el plantel para la temporada.",
+   "categoria": "deportes",
+   "exclusiva": false,
+   "que_cambia": "",
+   "contexto": "Laprida tiene vínculo afectivo con el club, ya que es platense, y su llegada sería una apuesta para el mercado de pases de esta temporada.",
+   "versiones": "",
+   "alertas": [
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2027-01-02T04:46:23.158026-03:00",
+  "v": 8
+ },
+ "https://www.lanacion.com.ar/seguridad/en-un-intento-de-robo-mataron-a-un-oficial-de-la-policia-de-la-ciudad-delante-de-su-novia-en-la-nid01012027/|https://www.perfil.com/edicion-impresa/detuvieron-a-dos-jovenes-por-el-crimen-de-un-policia-de-la-ciudad-en-un-intento-de-robo-en-la-matanza-aF0t59L2e2T5": {
+  "resumen": {
+   "titulo": "Mataron a un policía de la Ciudad en un intento de robo en La Matanza",
+   "resumen": "Federico Agustín Salazar, de 27 años, fue asesinado a tiros frente a su casa en San Justo. Ya detuvieron a dos jóvenes sospechosos.",
+   "cuerpo": "El crimen ocurrió en la noche de la víspera de año nuevo, cerca de las 22.27, en Parral y Montañeses, en San Justo, partido de La Matanza, provincia de Buenos Aires. Salazar estaba de franco y salía en su auto cuando, según fuentes policiales, lo sorprendieron delincuentes que querían robarle el vehículo. Se supo que habría dicho que era policía, pero los ladrones empezaron a disparar. Su novia estaba con él y fue testigo del ataque.\n\nSegún fuentes judiciales, el auto de la víctima recibió ocho balazos. El informe preliminar indica que le dieron un solo disparo, en el tórax. Los primeros peritajes contaron que hubo al menos 15 disparos entre las armas de la víctima y las de los atacantes. La autopsia va a confirmar cuántas heridas tuvo.\n\nLa investigación, a cargo del fiscal Adrián Arribas, llegó a dos jóvenes de 21 y 25 años a partir del rastreo satelital de un Volkswagen Golf negro robado en Villa Luzuriaga. Según informaron fuentes policiales, el auto apareció abandonado en La Tablada y había estado unos ocho minutos frente a una casa del barrio Almafuerte. En el allanamiento en Villa Palito secuestraron dos pistolas de 9 milímetros, dos celulares y el auto robado.\n\nDurante el procedimiento se juntaron más de cien vecinos y hubo agresiones contra los policías, que se retiraron con autorización del fiscal. Los dos sospechosos quedaron a disposición de la Justicia. El jefe de Gobierno porteño, Jorge Macri, escribió en X que no van a parar hasta ver a los asesinos en la cárcel.",
+   "categoria": "policiales",
+   "exclusiva": false,
+   "que_cambia": "",
+   "contexto": "",
+   "versiones": "Hay versiones distintas sobre la hora exacta del crimen: una fuente habla de las 22.27 y otra de minutos antes de la medianoche.",
+   "alertas": []
+  },
+  "cuando": "2027-01-02T04:46:27.846769-03:00",
   "v": 8
  }
 }
