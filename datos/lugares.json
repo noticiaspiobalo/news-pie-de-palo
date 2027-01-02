@@ -1,9 +1,11 @@
 {
  "san-luis-cuyo": {
-  "sin_foto": "2026-12-30T22:31-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "el artículo no tiene foto principal"
  },
  "neuquen-neuquen": {
-  "sin_foto": "2026-12-30T22:31-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "el artículo no es de un lugar (disambiguation)"
  },
  "la-plata-buenos-aires": {
   "lugar": "La Plata",
@@ -12,7 +14,8 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_platense.jpg"
  },
  "santiago-del-estero-santiago-del-estero": {
-  "sin_foto": "2026-12-30T22:31-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "la foto no está en Wikimedia Commons"
  },
  "catamarca-catamarca": {
   "lugar": "Catamarca",
@@ -39,25 +42,31 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Viedma.JPG"
  },
  "san-salvador-de-jujuy-jujuy": {
-  "sin_foto": "2026-12-30T22:31-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "el artículo no tiene foto principal"
  },
  "mendoza-cuyo": {
-  "sin_foto": "2026-12-30T22:31-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "el artículo no tiene foto principal"
  },
  "jachal-sanjuan": {
-  "sin_foto": "2026-12-30T22:31-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "la foto no está en Wikimedia Commons"
  },
  "rawson-sanjuan": {
-  "sin_foto": "2026-12-30T22:31-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "la foto no está en Wikimedia Commons"
  },
  "albardon-sanjuan": {
-  "sin_foto": "2026-12-30T22:31-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "el artículo no tiene foto principal"
  },
  "zonda-sanjuan": {
   "sin_foto": "2026-12-23T22:12-03:00"
  },
  "pocito-sanjuan": {
-  "sin_foto": "2026-12-30T22:31-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "la foto no está en Wikimedia Commons"
  },
  "resistencia-chaco": {
   "lugar": "Resistencia",
@@ -66,7 +75,8 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Casadegobiernodelchaco.jpg"
  },
  "bariloche-rio-negro": {
-  "sin_foto": "2026-12-31T00:43-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "el artículo no tiene foto principal"
  },
  "mar-del-plata-buenos-aires": {
   "lugar": "Mar del Plata",
@@ -75,10 +85,12 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Mar-del-plata.JPG"
  },
  "santa-fe-santa-fe": {
-  "sin_foto": "2026-12-31T08:11-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "el artículo no tiene foto principal"
  },
  "cordoba-cordoba": {
-  "sin_foto": "2026-12-31T08:11-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "la foto no está en Wikimedia Commons"
  },
  "san-miguel-de-tucuman-tucuman": {
   "lugar": "San Miguel de Tucumán",
@@ -96,13 +108,16 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Embalse_Ullum_y_Precordillera,_provincia_de_San_Juan.jpg"
  },
  "calingasta-sanjuan": {
-  "sin_foto": "2027-01-01T09:05-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "el artículo no tiene foto principal"
  },
  "chimbas-sanjuan": {
-  "sin_foto": "2026-12-25T23:39-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "la foto no está en Wikimedia Commons"
  },
  "la-ciudad-de-san-juan-sanjuan": {
-  "sin_foto": "2026-12-27T18:59-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "el artículo no tiene foto principal"
  },
  "ischigualasto-sanjuan": {
   "lugar": "Ischigualasto",
@@ -111,10 +126,12 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Ischigualasto01.jpg"
  },
  "caucete-sanjuan": {
-  "sin_foto": "2026-12-29T14:37-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "el artículo no tiene foto principal"
  },
  "santa-lucia-sanjuan": {
-  "sin_foto": "2026-12-29T19:27-03:00"
+  "sin_foto": "2027-01-01T21:52-03:00",
+  "motivo": "no se pudo bajar (HTTPError)"
  },
  "valle-fertil-sanjuan": {
   "lugar": "Valle Fértil",

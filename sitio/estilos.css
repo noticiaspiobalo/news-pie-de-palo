@@ -141,7 +141,7 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .volver a{text-decoration:none}
 .volver a:hover{text-decoration:underline}
 .tags-nota{justify-content:flex-start;margin-bottom:var(--s4)}
-.nota-titulo{margin:0 0 var(--s4);font-family:var(--display);font-size:2.5rem;line-height:.98;font-weight:900;letter-spacing:-.005em}
+.nota-titulo{margin:0 0 var(--s4);font-family:var(--display);font-size:2.5rem;line-height:1.08;font-weight:900;letter-spacing:-.005em}
 @media (min-width:700px){.nota-titulo{font-size:3.5rem}}
 .nota-bajada{margin:0 0 var(--s3);font-size:1.25rem;line-height:1.45;font-weight:600}
 .nota-fecha{margin:0 0 var(--s5);font-size:.875rem;color:var(--gris)}
@@ -154,6 +154,12 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 /* Fotos ilustrativas */
 .con-foto{position:relative}
 .foto{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.recuadro{border:var(--linea) solid var(--borde);box-shadow:var(--sombra);padding:var(--s3) var(--s4);margin:0 0 var(--s5)}
+.recuadro p{margin:0}
+.recuadro-titulo{font-family:var(--display);font-size:1.25rem;font-weight:900;text-transform:uppercase;line-height:1.1;margin-bottom:var(--s1)!important}
+.recuadro-cambia{border-left:10px solid var(--sol)}
+.recuadro-contexto{border-left:10px solid var(--cielo)}
+.recuadro-versiones{border-left:10px solid var(--violeta)}
 .foto-credito{margin:0;padding:4px 8px;font-size:.6875rem;line-height:1.4;opacity:.8}
 .foto-credito a{color:inherit}
 .foto-lugar{margin:0}
@@ -194,7 +200,8 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 @media (min-width:700px){.pie-frase{font-size:5rem}}
 .pie-frase span{color:var(--lima)}
 .pie-grilla{display:grid;gap:var(--s5);padding:var(--s5) 0;border-top:var(--linea) solid #f3f0e8;border-bottom:var(--linea) solid #f3f0e8}
-@media (min-width:700px){.pie-grilla{grid-template-columns:1fr 1fr 1fr}}
+@media (min-width:700px){.pie-grilla{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}}
+.correo{font-weight:800;overflow-wrap:anywhere}
 .pie h2{font-family:var(--display);font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#a7a7b0;margin:0 0 var(--s2)}
 .pie p{margin:0}
 .pie a{color:var(--lima)}
