@@ -1,30 +1,4 @@
 {
- "https://www.eldia.com/politica-y-economia/se-perdieron-1-588-empresas-y-mas-de-53-000-puestos-de-trabajo-politica-y-economia_1798585918": {
-  "resumen": {
-   "titulo": "Buenos Aires lidera la pérdida de empresas y empleos industriales en el país",
-   "resumen": "Según un informe de la Confederación Económica bonaerense, cerraron 1.588 industrias en la provincia y se perdieron más de 53.000 puestos de trabajo. La caída pega fuerte en todo el país.",
-   "cuerpo": "La provincia de Buenos Aires es la que más empresas y empleos perdió en el país. Entre enero y septiembre de este año dejaron de funcionar 9.452 empleadores, lo que da una caída del 5,6% y un promedio de nueve negocios que cierran por día.\n\nOtro problema es la demanda. Según el mismo relevamiento, el 39,7% de las empresas vendió menos productos físicos, y en el comercio la proporción sube al 45,6%.\n\nEl informe, que reúne datos oficiales y un relevamiento propio sobre 242 empresas de 15 provincias, marca que el país tiene la menor cantidad de empleadores registrados desde julio de 2007.",
-   "categoria": "economía",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 2 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-30T04:59:05.042895-03:00",
-  "v": 7
- },
- "https://www.diarionorte.com/339135-la-seguridad-del-puente-general-belgrano": {
-  "resumen": {
-   "titulo": "Un incidente con un convoy de carga reabre el debate sobre el puente Belgrano en Chaco",
-   "resumen": "En Chaco, un convoy de carga tuvo un incidente cerca del puente General Manuel Belgrano, que une con Corrientes. El hecho volvió a poner en duda la seguridad de esa obra.",
-   "cuerpo": "En Chaco, cerca del puente General Manuel Belgrano, que conecta esa provincia con Corrientes, un convoy de carga protagonizó un incidente recientemente.\n\nEl caso reabrió la discusión sobre qué tan seguro es el puente y sobre la necesidad de tener respuestas concretas de las autoridades.\n\nPor ahora, el material disponible no detalla qué pasó exactamente con el camión ni si hubo heridos, así que conviene esperar más información oficial para saber el alcance real del problema.\n\nPara quienes cruzan seguido entre Chaco y Corrientes, el tema es de interés directo, porque ese puente es una vía clave para el tránsito diario.",
-   "categoria": "otros",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-30T04:59:07.696534-03:00",
-  "v": 7
- },
  "https://www.eldiarioar.com/politica/milei-dio-ferviente-apoyo-ataque-ee-uu-cuba-factor-horror-terror-zona_1_13765645.html|https://www.tiempodesanjuan.com/politica/milei-dio-su-mas-ferviente-apoyo-al-ataque-de-los-estados-unidos-contra-cuba_1798596944": {
   "resumen": {
    "titulo": "Milei respaldó el ataque de Estados Unidos contra Cuba junto a Trump",
@@ -4791,6 +4765,23 @@
    "alertas": []
   },
   "cuando": "2027-01-02T04:46:27.846769-03:00",
+  "v": 8
+ },
+ "https://www.rionegro.com.ar/servicios/verano-en-las-grutas-a-que-hora-sube-el-mar-este-sabado-2-y-cuando-llegan-las-tormentas/": {
+  "resumen": {
+   "titulo": "Las Grutas: sábado con alerta amarilla por tormentas y mar con subidas fuertes",
+   "resumen": "El sábado 2 de enero hay alerta amarilla por tormentas en San Antonio, Río Negro, y el mar sube y baja más de 5 metros en el día. Conviene saber los horarios antes de meterse al agua.",
+   "cuerpo": "En Río Negro, Las Grutas arranca la temporada de verano 2026-2027 con muchos turistas y residentes. El sábado 2 de enero de 2027 el mar tiene cuatro movimientos: dos bajamares y dos pleamares, con una diferencia máxima de 6,14 metros entre el punto más bajo del mediodía y la pleamar de la noche.\n\nEl Servicio Meteorológico Nacional emitió una alerta amarilla por tormentas para el sábado en el departamento San Antonio, que rige durante la tarde y la noche. Advierte sobre tormentas aisladas, algunas fuertes, con lluvias abundantes en poco tiempo, granizo, mucha actividad eléctrica y ráfagas intensas, y acumulados de entre 10 y 25 milímetros.\n\nLa Autoridad Interjurisdiccional de las Cuencas prevé para el sábado una máxima de 36°C en Las Grutas, con tormentas y ráfagas de hasta 47 km/h durante el día, y 14°C de noche con posibles tormentas. Para el domingo 3 anticipa un descenso marcado, con 22°C de máxima y cielo despejado.\n\nSegún el pronóstico por hora, el calor llega a 37°C a las 16:00 y después el tiempo empeora hacia el cierre de la tarde, con chaparrones a las 20:00 y lluvia casi en coincidencia con la pleamar de las 19:59. Ante la alerta, se recomienda no entrar al mar y salir de la playa abierta si se ven señales de actividad eléctrica, alejarse de acantilados, estructuras metálicas y sombrillas, y seguir lo que digan los guardavidas.",
+   "categoria": "clima",
+   "exclusiva": false,
+   "que_cambia": "Si vas a Las Grutas el sábado 2, tené en cuenta la alerta amarilla por tormentas desde la tarde y la pleamar de la noche. Salí del agua si aparecen rayos o tormentas.",
+   "contexto": "El domingo 3 se espera un cambio fuerte de temperatura: la máxima baja de 36°C el sábado a 22°C, con cielo despejado.",
+   "versiones": "",
+   "alertas": [
+    "Cifra que no está en la fuente: 5"
+   ]
+  },
+  "cuando": "2027-01-02T05:36:58.392262-03:00",
   "v": 8
  }
 }
