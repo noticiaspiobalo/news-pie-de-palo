@@ -13,7 +13,7 @@ Seguridad (por qué está hecho así):
   - Solo se aceptan links que empiezan con http:// o https:// (se descartan
     javascript:, data: y cualquier otra cosa rara).
   - Los links externos abren en otra pestaña con rel="noopener noreferrer nofollow".
-  - vercel.json agrega cabeceras de seguridad (CSP estricta, HSTS, anti-iframe, etc.).
+  - vercel.json y _headers (Cloudflare) agregan cabeceras de seguridad (CSP estricta, HSTS, anti-iframe, etc.).
   - No hay claves ni datos privados en ningún archivo del sitio.
 """
 
@@ -705,14 +705,18 @@ def _bajar_foto_lugar(lugar, destino):
     nombre, palabras, articulo, lat, lon, ambito = lugar
     resumen = _pedir_json("https://es.wikipedia.org/api/rest_v1/page/summary/" + quote(articulo.replace(" ", "_")))
     if resumen.get("type") != "standard":
-        return None
+        return {"motivo": "el artículo no es de un lugar (" + str(resumen.get("type")) + ")"}
     coord = resumen.get("coordinates") or {}
     if not isinstance(coord.get("lat"), (int, float)) or _distancia_km((lat, lon), (coord["lat"], coord["lon"])) > 60:
-        return None  # el artículo no es de este lugar
+        return {"motivo": "el artículo no queda cerca de este lugar o no tiene coordenadas"}
     fuente = (resumen.get("originalimage") or {}).get("source", "")
     if not fuente.startswith("https://upload.wikimedia.org/"):
-        return None
+        return {"motivo": "el artículo no tiene foto principal"}
     archivo = urlsplit(fuente).path.rsplit("/", 1)[-1]
+    nombre_archivo = _sin_tildes(unquote_seguro(archivo).lower())
+    if nombre_archivo.endswith(".svg") or any(x in nombre_archivo for x in
+                                              ("mapa", "map", "locator", "ubicacion", "location", "escudo", "bandera", "flag", "coat")):
+        return {"motivo": "la imagen principal es un mapa, escudo o bandera, no una foto"}
     datos = _pedir_json("https://commons.wikimedia.org/w/api.php?" + urlencode({
         "action": "query", "format": "json", "titles": "File:" + unquote_seguro(archivo),
         "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": "1400"}))
@@ -720,12 +724,12 @@ def _bajar_foto_lugar(lugar, destino):
     meta = info.get("extmetadata", {})
     licencia = re.sub(r"<[^>]+>", "", (meta.get("LicenseShortName") or {}).get("value", "")).strip()
     if _sin_tildes(licencia.lower()) not in LICENCIAS_LIBRES:
-        return None
+        return {"motivo": "licencia no libre para uso comercial: " + licencia[:40]}
     autor = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", (meta.get("Artist") or {}).get("value", "")))).strip()[:80]
     pagina = info.get("descriptionurl", "")
     imagen = info.get("thumburl") or info.get("url", "")
     if not pagina.startswith("https://commons.wikimedia.org/") or not imagen.startswith("https://upload.wikimedia.org/"):
-        return None
+        return {"motivo": "la foto no está en Wikimedia Commons"}
     from PIL import Image, ImageOps
     import io
     import urllib.request
@@ -763,7 +767,7 @@ def preparar_lugares(necesarios, hoy):
         archivo = CARPETA_LUGARES / f"{clave}.jpg"
         if datos.get("autor") and archivo.exists():
             continue
-        if datos.get("sin_foto"):
+        if datos.get("sin_foto") and "motivo" in datos:  # los viejos, sin motivo anotado, se prueban de nuevo
             try:
                 if hoy - dt.datetime.fromisoformat(datos["sin_foto"]) < dt.timedelta(days=7):
                     continue
@@ -771,9 +775,12 @@ def preparar_lugares(necesarios, hoy):
                 pass
         try:
             credito = _bajar_foto_lugar(lugar, archivo)
-        except Exception:
-            credito = None
-        registro[clave] = credito if credito else {"sin_foto": hoy.isoformat(timespec="minutes")}
+        except Exception as error:
+            credito = {"motivo": f"no se pudo bajar ({error.__class__.__name__})"}
+        if credito and credito.get("autor"):
+            registro[clave] = credito
+        else:
+            registro[clave] = {"sin_foto": hoy.isoformat(timespec="minutes"), "motivo": (credito or {}).get("motivo", "")}
         cambiado = True
     if cambiado:
         REGISTRO_LUGARES.parent.mkdir(parents=True, exist_ok=True)
@@ -932,12 +939,30 @@ def cabecera_google(titulo, descripcion, ruta, datos, tipo_og="website"):
     return "\n".join(partes) + "\n" + json_ld(datos)
 
 
-def aviso_errores():
-    """Si en sitio.json hay un "correo", invita a escribir ahí. Si no hay, no promete un contacto que no existe."""
+def correo_contacto():
+    """El correo de la gaceta, tal como está en sitio.json ("correo"). Vacío si falta o está mal escrito."""
     correo = str(SITIO.get("correo") or "").strip()
-    if re.fullmatch(r"[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", correo):
-        return f'¿Viste uno? Escribinos a <a href="mailto:{e(correo)}">{e(correo)}</a> y lo corregimos a la vista.'
+    return correo if re.fullmatch(r"[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", correo) else ""
+
+
+def enlace_correo(asunto):
+    correo = correo_contacto()
+    return f'<a class="correo" href="mailto:{e(correo)}?subject={quote(asunto, safe="")}">{e(correo)}</a>'
+
+
+def aviso_errores():
+    """Invita a escribir solo si hay correo: no promete un contacto que no existe."""
+    if correo_contacto():
+        return f'¿Viste uno? Escribinos a {enlace_correo("Error en una nota")} y lo corregimos a la vista.'
     return "Si nos equivocamos, lo corregimos a la vista."
+
+
+def bloque_publicidad():
+    """Contacto para anunciantes, en el pie de todas las páginas. Sale solo si hay correo en sitio.json."""
+    if not correo_contacto():
+        return ""
+    return (f'<div id="publicidad"><h2>Publicidad</h2><p>¿Querés anunciar en {e(SITIO.get("marca", ""))}? '
+            f'Escribinos a {enlace_correo("Publicidad")}</p></div>')
 
 
 def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inicio", total=None, hay_propias=False,
@@ -1000,6 +1025,7 @@ def plantilla(titulo, marca, cuerpo, redes, descripcion, hoy=None, actual="inici
       <div><h2>Seguinos</h2>{redes_html}</div>
       <div><h2>Transparencia</h2><p><a href="como-trabajamos.html">Cómo trabajamos y qué fuentes leemos</a></p></div>
       <div><h2>Errores</h2><p>{aviso_errores()}</p></div>
+      {bloque_publicidad()}
     </div>
     <p class="pie-marca">{LOGO_PIE.format(marca=e(marca))} Escribimos cada nota con nuestras palabras, con información de medios y organismos públicos.</p>
   </div>
@@ -1015,6 +1041,14 @@ def _sin_puntos_suspensivos(texto):
         return texto
     corte = texto.rfind(". ")
     return texto[:corte + 1] if corte > 40 else texto[:-1].rstrip(" ,;:") + "."
+
+
+def recuadro(texto, titulo, clase):
+    """Lo que suma la redacción a cada nota: qué cambia para el lector, un antecedente y si hay versiones distintas."""
+    texto = (texto or "").strip()
+    if not texto:
+        return ""
+    return f'<aside class="recuadro {clase}"><p class="recuadro-titulo">{e(titulo)}</p><p>{e(texto)}</p></aside>\n'
 
 
 def etiqueta_region(n, region):
@@ -1062,7 +1096,8 @@ def pagina_nota(n, marca, redes, hoy):
 <p class="nota-bajada">{e(n.get("resumen"))}</p>
 <p class="nota-fecha">{e(fecha_larga(cuando)) if cuando else ""}</p>
 {imagen_nota(n, cat, region, "nota-ilustracion")}
-<div class="nota-texto">{texto}</div>
+{recuadro(n.get("que_cambia"), "Qué cambia para vos", "recuadro-cambia")}<div class="nota-texto">{texto}</div>
+{recuadro(n.get("contexto"), "Para entender", "recuadro-contexto")}{recuadro(n.get("versiones"), "Ojo: hay versiones distintas", "recuadro-versiones")}
 {barra_compartir(n.get("titulo", ""), pagina_de(n) or "")}
 <p class="credito credito-nota">Nota de la redacción, con información de medios y organismos públicos. <a href="como-trabajamos.html#fuentes">Qué fuentes leemos</a>.</p>
 </div></article>"""
@@ -1300,7 +1335,7 @@ def pagina_como_trabajamos(marca, fuentes, redes):
 <section class="region"><div class="ancho">
 <header class="region-cabeza"><h2>Reglas</h2><span class="cuenta">{len(reglas):02d}</span></header>
 <ol class="grilla reglas">{items}</ol>
-<p class="nota-aparte">La publicidad, si la hay, va marcada y nunca decide qué noticias contamos.</p>
+<p class="nota-aparte">La publicidad, si la hay, va marcada y nunca decide qué noticias contamos.{(" Para anunciar, escribinos a " + enlace_correo("Publicidad") + ".") if correo_contacto() else ""}</p>
 <header class="region-cabeza" id="fuentes"><h2>Fuentes</h2><span class="cuenta">{len(set(f["nombre"] for f in fuentes)):02d}</span></header>
 <ul class="lista-fuentes">{lista}</ul>
 </div></section>"""
@@ -1452,7 +1487,7 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 .volver a{text-decoration:none}
 .volver a:hover{text-decoration:underline}
 .tags-nota{justify-content:flex-start;margin-bottom:var(--s4)}
-.nota-titulo{margin:0 0 var(--s4);font-family:var(--display);font-size:2.5rem;line-height:.98;font-weight:900;letter-spacing:-.005em}
+.nota-titulo{margin:0 0 var(--s4);font-family:var(--display);font-size:2.5rem;line-height:1.08;font-weight:900;letter-spacing:-.005em}
 @media (min-width:700px){.nota-titulo{font-size:3.5rem}}
 .nota-bajada{margin:0 0 var(--s3);font-size:1.25rem;line-height:1.45;font-weight:600}
 .nota-fecha{margin:0 0 var(--s5);font-size:.875rem;color:var(--gris)}
@@ -1465,6 +1500,12 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 /* Fotos ilustrativas */
 .con-foto{position:relative}
 .foto{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.recuadro{border:var(--linea) solid var(--borde);box-shadow:var(--sombra);padding:var(--s3) var(--s4);margin:0 0 var(--s5)}
+.recuadro p{margin:0}
+.recuadro-titulo{font-family:var(--display);font-size:1.25rem;font-weight:900;text-transform:uppercase;line-height:1.1;margin-bottom:var(--s1)!important}
+.recuadro-cambia{border-left:10px solid var(--sol)}
+.recuadro-contexto{border-left:10px solid var(--cielo)}
+.recuadro-versiones{border-left:10px solid var(--violeta)}
 .foto-credito{margin:0;padding:4px 8px;font-size:.6875rem;line-height:1.4;opacity:.8}
 .foto-credito a{color:inherit}
 .foto-lugar{margin:0}
@@ -1505,7 +1546,8 @@ a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
 @media (min-width:700px){.pie-frase{font-size:5rem}}
 .pie-frase span{color:var(--lima)}
 .pie-grilla{display:grid;gap:var(--s5);padding:var(--s5) 0;border-top:var(--linea) solid #f3f0e8;border-bottom:var(--linea) solid #f3f0e8}
-@media (min-width:700px){.pie-grilla{grid-template-columns:1fr 1fr 1fr}}
+@media (min-width:700px){.pie-grilla{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}}
+.correo{font-weight:800;overflow-wrap:anywhere}
 .pie h2{font-family:var(--display);font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#a7a7b0;margin:0 0 var(--s2)}
 .pie p{margin:0}
 .pie a{color:var(--lima)}
@@ -1543,6 +1585,23 @@ VERCEL = {
 }
 
 
+def pagina_no_esta(marca, redes):
+    """La página que se ve cuando el enlace no existe, por ejemplo el de una nota que ya salió del archivo."""
+    cuerpo = ('<section class="portada"><div class="ancho"><h1 class="lema">Esta nota <span>ya no está.</span></h1>'
+              '<p class="bajada">Las noticias quedan una semana en la web. Puede que esta ya haya salido o que el enlace '
+              'esté mal escrito.</p><p class="bajada"><a href="index.html">Ver las noticias de hoy</a></p></div></section>')
+    return plantilla(f"Esta nota ya no está · {marca}", marca, cuerpo, redes, "Esta nota ya no está en la web.",
+                     actual="nada")
+
+
+def cabeceras_cloudflare():
+    """Las mismas cabeceras de seguridad que VERCEL, en el formato que lee Cloudflare (archivo _headers)."""
+    lineas = ["/*"]
+    for c in VERCEL["headers"][0]["headers"]:
+        lineas.append(f"  {c['key']}: {c['value']}")
+    return "\n".join(lineas) + "\n"
+
+
 NACIONAL = re.compile(r"(?i)\b(milei|bullrich|villarruel|casa rosada|quinta de olivos|cadena nacional|riesgo pa[ií]s|"
                       r"el senado|c[aá]mara de diputados|congreso de la naci[oó]n)\b")
 DE_SAN_JUAN = re.compile(r"(?i)san juan|sanjuanin|\b(25 de mayo|9 de julio|albard[oó]n|angaco|calingasta|caucete|chimbas|"
@@ -1550,13 +1609,21 @@ DE_SAN_JUAN = re.compile(r"(?i)san juan|sanjuanin|\b(25 de mayo|9 de julio|albar
                          r"valle f[eé]rtil|zonda|barreal|rodeo|parque de mayo|villa krause|circunvalaci[oó]n|orrego|"
                          r"difunta correa|ischigualasto|cuesta del viento|pie de palo|media agua|veladero)\b")
 
+# Temas nacionales que, si están en el título y el título no nombra nada de San Juan, mandan la nota a País aunque el
+# texto mencione a San Juan al pasar ("para la gente de San Juan es una señal...").
+TITULO_NACIONAL = re.compile(r"(?i)\b(riesgo pa[ií]s|banco central|reservas internacionales|indec|merval|milei|bullrich|"
+                             r"villarruel|caputo|casa rosada|el senado|c[aá]mara de diputados|cadena nacional)\b")
+
 
 def ubicar(n):
     """Un medio sanjuanino también publica política nacional. Si la nota habla del Gobierno o el Congreso de la Nación
     y no nombra ningún lugar de San Juan, va a País. Ante la duda, queda donde estaba."""
     if n.get("region") != "sanjuan":
         return n
-    corto = f"{n.get('titulo', '')} {n.get('resumen', '')}"
+    titulo = str(n.get("titulo", ""))
+    if TITULO_NACIONAL.search(titulo) and not DE_SAN_JUAN.search(titulo) and "provincia" not in titulo.lower():
+        return dict(n, region="pais")
+    corto = f"{titulo} {n.get('resumen', '')}"
     if NACIONAL.search(corto) and not DE_SAN_JUAN.search(f"{corto} {n.get('cuerpo', '')}"):
         return dict(n, region="pais")
     return n
@@ -1662,6 +1729,7 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
         (carpeta / f"analisis-{p['slug']}.html").write_text(pagina_propia(p, marca, redes), encoding="utf-8")
         mapa.append((f"analisis-{p['slug']}.html", p["fecha"]))
     (carpeta / "como-trabajamos.html").write_text(pagina_como_trabajamos(marca, fuentes, redes), encoding="utf-8")
+    (carpeta / "404.html").write_text(pagina_no_esta(marca, redes), encoding="utf-8")
     (carpeta / "estilos.css").write_text(ESTILOS, encoding="utf-8")
     (carpeta / "icono.svg").write_text(ICONO, encoding="utf-8")
     (carpeta / "logo.svg").write_text(LOGO_CLARO, encoding="utf-8")
@@ -1678,6 +1746,10 @@ def generar_sitio(notas, carpeta, marca, hoy, redes, fuentes, archivo=None, prop
         robots += f"\nSitemap: {url_absoluta('sitemap.xml')}\n"
     (carpeta / "robots.txt").write_text(robots, encoding="utf-8")
     (carpeta / "vercel.json").write_text(json.dumps(VERCEL, indent=2), encoding="utf-8")
+    # Lo mismo para Cloudflare. Sale de la lista de arriba, así las dos versiones nunca quedan distintas.
+    (carpeta / "_headers").write_text(cabeceras_cloudflare(), encoding="utf-8")
+    (carpeta / "_redirects").write_text("/ /index.html 200\n", encoding="utf-8")  # la portada, sin cambiar la dirección
+    (carpeta / ".assetsignore").write_text("vercel.json\n.assetsignore\n", encoding="utf-8")
     return carpeta
 
 
