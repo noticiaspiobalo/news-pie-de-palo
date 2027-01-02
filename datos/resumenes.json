@@ -1,44 +1,4 @@
 {
- "https://www.diarioepoca.com/1398691-de-los-corsos-a-alemania-skene-cerro-un-ano-historico-de-expansion": {
-  "resumen": {
-   "titulo": "Skené cerró un año récord con estrenos, funciones y proyectos en el exterior",
-   "resumen": "El colectivo teatral correntino Skené terminó un año con mucha actividad: cinco estrenos y más de 75 artistas en escena. También tuvo trabajos audiovisuales y alianzas con empresas privadas.",
-   "cuerpo": "También se mencionan producciones audiovisuales para campañas de alcance nacional y acuerdos con privados, algo poco común para un colectivo de teatro independiente.\n\nAdemás, se supo que el grupo tuvo presencia fuera del país, con una proyección hacia Alemania. Los detalles de esa parte no se precisaron en la información disponible.\n\nLa noticia muestra cómo un grupo que arrancó con los corsos llegó a moverse en más frentes, sin depender solo de la escena local.",
-   "categoria": "cultura",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-30T01:48:14.355768-03:00",
-  "v": 7
- },
- "https://www.diariopanorama.com/noticia/577878/tiempo-santiago-estero-para-este-miercoles-30-diciembre-2026-alerta-amarilla-tormentas-fuertes-maxima-30-c": {
-  "resumen": {
-   "titulo": "Alerta amarilla por tormentas en Santiago para este miércoles, con granizo y ráfagas de hasta 90 km/h",
-   "resumen": "El Servicio Meteorológico Nacional mantiene una alerta amarilla por tormentas fuertes para nueve departamentos santiagueños. Mañana de temporal y después mejora para el fin de año.",
-   "cuerpo": "Según el organismo, se esperan tormentas de intensidad variable, algunas fuertes, con lluvias intensas en poco tiempo, posible granizo, ráfagas de hasta 90 km/h y mucha actividad eléctrica. La acumulación prevista ronda los 30 a 70 milímetros, y en algún punto podría superar ese valor.\n\nEn la Capital, la temperatura máxima llegaría a 30 °C y la mínima a 23 °C. Hacia la tarde el cielo se despejaría bastante, con poca chance de lluvia, aunque el viento del sur sería fuerte. Por la noche, sin lluvias y con unos 27 °C.\n\nPara el jueves 31, el pronóstico marca cielo parcialmente nublado, sin lluvias en todo el día, con mínima de 21 °C y máxima de 31 °C. Para la cena de fin de año, el SMN prevé unos 27 °C y viento del noreste de hasta 22 km/h, sin ráfagas. Si tenés planes al aire libre, va a estar bien para el brindis.",
-   "categoria": "clima",
-   "exclusiva": false,
-   "alertas": [
-    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
-   ]
-  },
-  "cuando": "2026-12-30T01:48:21.099938-03:00",
-  "v": 7
- },
- "https://www.diariodecuyo.com.ar/politica/milei-respaldo-trump-la-cena-del-escudo-las-americas-cuba-ha-sido-un-factor-terror-la-region-n6592394|https://www.perfil.com/politica/milei-se-sienta-a-la-mesa-de-mar-a-lago-tras-el-ataque-a-cuba-a88X48A2HkQ8": {
-  "resumen": {
-   "titulo": "Milei respaldó a Trump contra Cuba en una cena en Mar-a-Lago",
-   "resumen": "En la cena del Escudo de las Américas, Milei apoyó las acciones de Estados Unidos contra Cuba y la llamó una dictadura asesina. Su postura contrasta con la de varios países de la región.",
-   "cuerpo": "Milei había dicho que no viajaba a la cena con Donald Trump, pero cambió de opinión después de que le avisaran que la Casa Blanca lo quería al lado del anfitrión en la foto oficial. Según reportes, el viaje se confirmó poco antes de una ofensiva de Estados Unidos sobre instalaciones militares en La Habana.\n\nEn su discurso, el presidente argentino dijo que Cuba es un factor de desestabilización y de terror en la región, y expresó su total apoyo a las acciones que tomó y que prepara Trump. También calificó al gobierno de la isla como una dictadura asesina y habló de una herida profunda desde los años 70, cuando, según sostuvo, en Cuba se entrenó a terroristas que secuestraron, torturaron y mataron personas en Argentina.\n\nDel lado de Estados Unidos, Trump dijo que mantienen contactos constantes con representantes cubanos a través de Marco Rubio, jefe de la diplomacia, y que quieren ver una Cuba libre. Explicó que el ataque apuntó a depósitos donde, según su versión, se armaban drones, misiles y sumergibles explosivos, y que investigan el origen de ese equipamiento. Afirmó que no murió nadie en el operativo y advirtió que su paciencia no es ilimitada.\n\nHay posturas distintas en la región: mientras Argentina se alinea con Washington, otros países como Brasil, México y la mayoría de los del Caribe critican las acciones de Estados Unidos contra Cuba.",
-   "categoria": "política",
-   "exclusiva": false,
-   "alertas": []
-  },
-  "cuando": "2026-12-30T01:48:24.834072-03:00",
-  "v": 7
- },
  "https://www.eldia.com/la-ciudad/la-secundaria-sin-repitencia-sigue-pero-ponen-limites-a-las-materias-pendientes-la-ciudad_1798608144": {
   "resumen": {
    "titulo": "En Buenos Aires, la secundaria pone tope de cuatro materias para recursar",
@@ -4787,6 +4747,41 @@
    ]
   },
   "cuando": "2027-01-02T01:39:54.623152-03:00",
+  "v": 8
+ },
+ "https://www.eldia.com/politica-y-economia/una-renuncia-reaviva-la-interna-del-pj-bonaerense-politica-y-economia_1798867539": {
+  "resumen": {
+   "titulo": "Sale Marcelo Figueras de Radio Provincia y se reabre la interna peronista",
+   "resumen": "En la provincia de Buenos Aires, el cambio al frente de Radio Provincia dejó afuera a Marcelo Figueras y avivó las tensiones dentro del peronismo bonaerense.",
+   "cuerpo": "Desde esos sectores leyeron el movimiento como parte de una serie de cambios que dejan a cuadros leales a la expresidenta en una posición más débil, y lo vincularon a un intento del kicillofismo de armar un proyecto propio. En cambio, desde la Gobernación y el Ministerio de Comunicación Pública bajaron el tono: no negaron el cambio, pero lo presentaron como una reorganización de la radio pensada para renovar su programación, su estilo y su perfil frente a los nuevos desafíos de comunicación y presupuesto de la Provincia.\n\nEn el entorno del gobernador Axel Kicillof remarcan que los cambios en funcionarios y directores de áreas estratégicas responden a criterios de gestión y a la formación de equipos de confianza, y niegan que la salida de Figueras sea un ataque personal a Cristina Fernández de Kirchner.",
+   "categoria": "política",
+   "exclusiva": false,
+   "que_cambia": "",
+   "contexto": "",
+   "versiones": "Hay versiones distintas sobre los motivos del cambio: desde el oficialismo bonaerense hablan de una reestructuración de la radio, mientras que en el sector cristinista lo leen como una señal política.",
+   "alertas": [
+    "Nombre que no está en la fuente: buenos, aires",
+    "Saqué 1 párrafo(s) del texto completo (cifra o nombre sin fuente, link, frase igual al medio, nombre de otro medio o cita larga)"
+   ]
+  },
+  "cuando": "2027-01-02T02:35:30.379180-03:00",
+  "v": 8
+ },
+ "https://www.lanacion.com.ar/el-mundo/se-registraron-explosiones-en-mashhad-iran-tras-la-amenaza-de-trump-nid01012027/|https://www.perfil.com/edicion-impresa/estados-unidos-e-israel-lanzaron-una-nueva-ofensiva-militar-en-iran-ah3Et7U0OM0K": {
+  "resumen": {
+   "titulo": "EE.UU. e Israel atacan Irán y la región entra en alerta máxima",
+   "resumen": "Estados Unidos e Israel lanzaron una nueva ofensiva contra Irán, con explosiones en varias ciudades. Irán advirtió que va a responder y el mundo mira con preocupación el precio de la energía.",
+   "cuerpo": "Las explosiones se registraron en distintas ciudades de Irán, entre ellas la capital, Teherán, y Mashhad, la segunda más poblada del país. Según reportes de agencias internacionales, el ataque llegó después de varios días de amenazas cruzadas y a diez meses del inicio de la guerra entre Washington, Tel Aviv y Teherán.\n\nEl presidente de Estados Unidos, Donald Trump, justificó la ofensiva en un mensaje en redes sociales y habló de un país que nunca debe tener un arma nuclear. Por su parte, las autoridades militares de Israel activaron alertas preventivas y enviaron notificaciones a los celulares de la población.\n\nDesde Irán, el secretario del Consejo Supremo de Seguridad Nacional, Mohsen Rezaei, advirtió que habría una respuesta con una capacidad ofensiva sin precedentes. También responsabilizó a Washington por las consecuencias económicas de una nueva escalada.\n\nLa preocupación más grande está en el estrecho de Ormuz, por donde pasa buena parte del petróleo del mundo. Las fuerzas navales iraníes aseguraron que varios petroleros chocaron con minas en una zona cercana, pero esa versión no tuvo confirmación independiente.\n\nEl Reino Unido anunció que retira temporalmente a su personal diplomático de Irán.",
+   "categoria": "política",
+   "exclusiva": false,
+   "que_cambia": "",
+   "contexto": "El ataque llega diez meses después del inicio de las hostilidades y después de ataques iraníes contra instalaciones estadounidenses en la región.",
+   "versiones": "Hay versiones distintas sobre si los petroleros iraníes chocaron con minas, y no hay confirmación independiente.",
+   "alertas": [
+    "La fuente menciona algo propio o exclusivo: revisá que la nota no lo use"
+   ]
+  },
+  "cuando": "2027-01-02T02:35:38.774430-03:00",
   "v": 8
  }
 }
